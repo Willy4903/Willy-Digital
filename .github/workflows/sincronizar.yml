@@ -2,6 +2,7 @@ name: Sincronizar proyectos y publicar Willy Digital
 on:
   schedule:
     # Comprobar código y datos cada dos horas, con publicación tras validación.
+    # Incluye el monitor de cambios y las fechas de IA Responsable.
     - cron: '43 */2 * * *'
   workflow_dispatch:
   push:
