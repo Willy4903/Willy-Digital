@@ -2,12 +2,11 @@ name: Actualizar prensa del día
 
 # Lee los PDF nuevos de un grupo de Telegram, extrae titulares y estadísticas y publica coyuntura-peru/data/medios.*
 # (sección «Prensa del día» de #/datos). Hora de Lima = UTC-5.
-# Dos pasadas al día, a los 47 minutos para evitar la congestión de GitHub: 12:47 y 15:47 (Lima).
+# Doce comprobaciones al día (cada dos horas); solo se procesa prensa nueva.
 # Si faltan los secretos de Telegram, el flujo termina sin error y explica qué falta (ver coyuntura-peru/README.md).
 on:
   schedule:
-    - cron: "47 17 * * *"
-    - cron: "47 20 * * *"
+    - cron: "47 1-23/2 * * *"
   workflow_dispatch:
     inputs:
       dias:

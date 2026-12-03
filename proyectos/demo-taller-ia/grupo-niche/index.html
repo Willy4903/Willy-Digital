@@ -464,6 +464,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     <a href="#linea">Línea de tiempo</a>
     <a href="#discos">Discografía</a>
     <a href="#canciones">Canciones</a>
+    <a href="#catalogo-completo">Más grabaciones</a>
     <a href="#vocalistas">Vocalistas</a>
     <a href="#gira">Gira</a>
     <a href="#fuentes">Fuentes</a>
@@ -661,6 +662,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     </div>
   </section>
 
+  <section class="sec" id="catalogo-completo" aria-labelledby="h-catalogo"><div class="container"><div class="sec-head"><p class="eyebrow">Discografía de referencia</p><h2 id="h-catalogo">Explorar <em>más grabaciones</em></h2><p class="sec-intro">Catálogo complementario de MusicBrainz. Las fechas corresponden a la edición registrada, no necesariamente a la primera grabación o a la composición. Los autores e intérpretes individuales requieren confirmación por ficha.</p><p><a href="https://musicbrainz.org/artist/5436ce22-af50-4714-addc-afd5d2efc77f" target="_blank" rel="noopener">Consultar discografía en MusicBrainz</a> · <a href="https://gruponiche.com/acerca/" target="_blank" rel="noopener">Historia oficial del grupo</a></p></div><div class="song-filters"><div class="search-wrap"><label for="catalogSearch">Buscar pista o álbum</label><input class="field" type="search" id="catalogSearch"></div><div class="sel"><label for="catalogYear">Año de edición</label><select class="field" id="catalogYear"><option value="">Todos</option></select></div></div><p class="note" id="catalogStatus" role="status">Consultando catálogo…</p><div id="catalogRows" class="songs"></div><button class="btn btn-glass" type="button" id="catalogMore" hidden>Ver más resultados</button></div></section>
   <section class="sec glow-r" id="vocalistas" aria-labelledby="h-vocalistas"><div class="container"><div class="sec-head"><p class="eyebrow">Las voces del Niche</p><h2 id="h-vocalistas">Vocalistas <em>a través del tiempo</em></h2><p class="sec-intro">Selección histórica de intérpretes. Los años entre paréntesis indican grabaciones acreditadas, no permanencia completa en la orquesta.</p></div><div class="songs"><article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979–2012</span></div><h3>Jairo Varela</h3><p class="meta">Quibdó, Colombia</p><p>Fundador, compositor, director y cantante; voz de Ana Milé.</p><button class="play" type="button" data-voice="Jairo Varela">Ver canciones</button></article>
 <article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979–1983</span></div><h3>Álvaro del Castillo</h3><p class="meta">Puerto Tejada, Colombia</p><p>Una de las primeras voces; Buenaventura y Caney.</p><button class="play" type="button" data-voice="Álvaro del Castillo">Ver canciones</button></article>
 <article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1984–1986</span></div><h3>Moncho Santana</h3><p class="meta">Cali, Colombia</p><p>Voz emblemática de Cali pachanguero y Del puente pa' allá.</p><button class="play" type="button" data-voice="Moncho Santana">Ver canciones</button></article>
@@ -865,7 +867,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
   const credits = {"Al pasito":["Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","https://es.wikipedia.org/wiki/Al_pasito"],"Buenaventura y Caney":["Jairo Varela","https://es.wikipedia.org/wiki/Querer_es_poder"],"Ana Milé":["Jairo Varela","https://es.wikipedia.org/wiki/Triunfo_(%C3%A1lbum)"],"Nuestro sueño":["Jairo Varela","https://es.wikipedia.org/wiki/12_a%C3%B1os"],"Cómo podré disimular":["Jairo Varela","https://es.wikipedia.org/wiki/12_a%C3%B1os"],"Una aventura":["Jairo Varela","https://www.qobuz.com/es-es/album/cielo-de-tambores-grupo-niche/eikirqh7ws0v0"],"Cielo de tambores":["Jairo Varela","https://www.qobuz.com/es-es/album/cielo-de-tambores-grupo-niche/eikirqh7ws0v0"]};
   const appleTracks = {"Cali pachanguero":"1712805812","Buenaventura y Caney":"1712807138","Ana Milé":"1712808062","Una aventura":"1862271669","Cielo de tambores":"321435763","Busca por dentro":"1676310953"};
   const officialVideos = {"Cali pachanguero":"7KxkMLAZlzw","Ana Milé":"ak8VLf7KnOM","Sin sentimiento":"V0QmB-H8zCQ","Debiera olvidarla":"qg9XZrizRQE"};
-  SONGS.push(...extraSongs);
+  SONGS.push(...extraSongs, ...[{"t":"Culebra","y":2004,"album":"Imaginación","voz":"Osvaldo Román","autor":"Por confirmar","story":"Tema de la etapa de Imaginación.","src":"https://es.wikipedia.org/wiki/Imaginaci%C3%B3n_(%C3%A1lbum_de_Niche)"},{"t":"Ni como amiga ni como amante","y":2004,"album":"Imaginación","voz":"Osvaldo Román","autor":"Por confirmar","story":"Tema de la etapa de Imaginación.","src":"https://www.senalcolombia.tv/cultura/cantantes-grupo-niche"},{"t":"Un alto en el camino","y":1993,"album":"Un Alto en el Camino","voz":"Charlie Cardona / Javier Vásquez / Carlos Guerrero","autor":"Jairo Varela","story":"Pista titular de la producción de 1993.","src":"https://es.wikipedia.org/wiki/Un_alto_en_el_camino_(%C3%A1lbum)"},{"t":"Eres","y":1997,"album":"A Prueba de Fuego","voz":"Willy García","autor":"Por confirmar","story":"Tema destacado de A Prueba de Fuego.","src":"https://es.wikipedia.org/wiki/A_prueba_de_fuego"}]);
   SONGS.forEach(s => {if(credits[s.t]) { [s.autor,s.src] = credits[s.t]; } s.apple=appleTracks[s.t]; s.youtube=officialVideos[s.t];});
   const GIGS = [
     { date: '2026-02-21', city: 'Santo Domingo, República Dominicana', venue: 'Teatro La Fiesta', tour: 'Niche Disco Tour', note: 'Arranque de la gira 2026.', src: 'El Caribe' },
@@ -1257,6 +1259,19 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     if (b) openPlayer(Number(b.dataset.play));
   });
   $('#pClose').addEventListener('click', closePlayer);
+
+  /* Catálogo complementario de MusicBrainz. */
+  fetch('catalogo-musicbrainz.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error();return r.json();}).then(data=>{
+    if(!Array.isArray(data.rows))throw Error();
+    const rows=data.rows, field=$('#catalogSearch'), year=$('#catalogYear'), box=$('#catalogRows'), more=$('#catalogMore'); let limit=36;
+    [...new Set(rows.map(r=>r.year))].sort((a,b)=>a-b).forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;year.appendChild(o);});
+    const render=()=>{const term=norm(field.value.trim()), subset=rows.filter(r=>(!year.value||String(r.year)===year.value)&&norm(r.title+' '+r.album).includes(term));
+      $('#catalogStatus').textContent=subset.length+' pistas coincidentes · '+data.releases+' ediciones catalogadas · revisión: '+new Date(data.checked_at).toLocaleDateString('es-PE');
+      box.innerHTML=subset.slice(0,limit).map(r=>{const match=SONGS.find(s=>s.y===r.year&&norm(s.t)===norm(r.title)&&norm(s.album)===norm(r.album));const id=/^[a-f0-9-]{36}$/.test(r.recording_id)?r.recording_id:'';return '<article class="song"><span class="song-year">'+esc(r.year)+'</span><h3>'+esc(r.title)+'</h3><p class="meta">Álbum: '+esc(r.album)+'</p><p class="meta">Voz: '+esc(match?match.voz:'Por confirmar')+'</p><p class="meta">Autor: '+esc(match?match.autor:'Por confirmar')+'</p><p class="meta">Año de escritura: No documentado</p><div class="links">'+pills(r.title)+(id?'<a class="link-pill" href="https://musicbrainz.org/recording/'+id+'" target="_blank" rel="noopener">Créditos / ficha</a>':'')+'</div></article>';}).join('');
+      more.hidden=subset.length<=limit;
+    };
+    [field,year].forEach(el=>el.addEventListener('input',()=>{limit=36;render();}));more.addEventListener('click',()=>{limit+=36;render();});render();
+  }).catch(()=>{$('#catalogStatus').textContent='La importación bibliográfica aún no está disponible. Las fichas verificadas del cancionero anterior siguen accesibles.';});
 
   /* ---------- Gira: boletos, cuenta regresiva y .ics ---------- */
   const startOf = (g) => (g.utc ? new Date(g.utc) : new Date(g.date + 'T00:00:00-05:00'));

@@ -45,11 +45,28 @@ jobs:
           Path('/tmp/niche-check.js').write_text('\n'.join(scripts))
           PY
           node --check /tmp/niche-check.js
+      - name: Consultar catálogo bibliográfico (máximo una vez al día)
+        working-directory: fuente
+        run: |
+          set -euo pipefail
+          if python3 grupo-niche/actualizar_catalogo.py; then
+            git add grupo-niche/catalogo-musicbrainz.json
+            if ! git diff --cached --quiet; then
+              git config user.name "grupo-niche-bot"
+              git config user.email "actions@users.noreply.github.com"
+              git commit -m "Actualizar catálogo bibliográfico de Grupo Niche"
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          else
+            echo "::warning::MusicBrainz no disponible; se conserva el catálogo previo."
+          fi
       - name: Copiar la página a gh-pages/grupo-niche/
         run: |
           rm -rf sitio/grupo-niche
           mkdir -p sitio/grupo-niche
           cp -r fuente/grupo-niche/. sitio/grupo-niche/
+          rm -f sitio/grupo-niche/actualizar_catalogo.py
           touch sitio/.nojekyll
       - name: Publicar en gh-pages
         working-directory: sitio

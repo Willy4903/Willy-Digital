@@ -3,6 +3,8 @@ name: Publicar Salar Rojo
 # Juego estático de la carpeta shooter-cobertura/. Se publica en gh-pages/salar-rojo/ sin tocar el resto de la rama
 # (mismo patrón que Inglés con input y PERÚ INFORMADO). Solo se publica desde main.
 on:
+  schedule:
+    - cron: "21 1-23/2 * * *"
   push:
     branches: [main]
     paths:
