@@ -67,6 +67,23 @@ jobs:
         run: |
           set -euo pipefail
           cd "$RUNNER_TEMP/build/taller-estadistica-garrita"
+          # Mientras dure la migración, las páginas centrales leen datos deportivos
+          # del sitio original (mismo origen), con copia local si falla la consulta.
+          python - <<'PY'
+          from pathlib import Path
+          p=Path('apps/willy-stats/src/main.jsx')
+          s=p.read_text()
+          old="const r=await fetch('data/snapshot.json?v='+Date.now(),{cache:'no-store'});if(!r.ok)throw Error();"
+          new="const url='data/snapshot.json?v='+Date.now();let r;try{r=await fetch('/taller-estadistica-garrita/futbol/'+url,{cache:'no-store'});}catch{}if(!r||!r.ok)r=await fetch(url,{cache:'no-store'});if(!r.ok)throw Error();"
+          if old not in s: raise SystemExit('Revisar integración Willy Stats')
+          p.write_text(s.replace(old,new))
+          p=Path('site/liga1/app.js')
+          s=p.read_text()
+          old='fetch("data/live.json?v=" + Date.now(), { cache: "no-store" })'
+          new='fetch("/taller-estadistica-garrita/liga1/data/live.json?v=" + Date.now(), { cache: "no-store" }).catch(function(){return null;}).then(function(r){return r && r.ok ? r : fetch("data/live.json?v=" + Date.now(), { cache: "no-store" });})'
+          if old not in s: raise SystemExit('Revisar integración Liga 1')
+          p.write_text(s.replace(old,new))
+          PY
           (cd apps/willy-stats && npm ci && npm test && npm run build)
           if [ -f site/liga1/img/historia-hero-fondo.jpg.base64 ]; then
             base64 --decode site/liga1/img/historia-hero-fondo.jpg.base64 > site/liga1/img/historia-hero-fondo.jpg
