@@ -1,0 +1,1637 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>[hidden]{display:none!important}img{max-width:100%}body{margin:0}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
+<title>IA Responsable Perú</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: columna editorial de 1120px; bandas a todo el ancho por sección; nav fija con anclas */
+:root{
+  --bg:#0B1628; --surface:#12223A; --ink:#F1F6FB; --muted:#A3B4C8; --line:rgba(255,255,255,.12);
+  --accent:#4FD1C5; --accent2:#7C9CF5; --accent-soft:rgba(79,209,197,.12); --band:#0E1B30;
+  --ok:#4FD1C5; --warn:#9DB6FF; --high:#7C9CF5; --ban:#F38BA8;
+  --ok-bg:rgba(79,209,197,.14); --warn-bg:rgba(157,182,255,.14); --high-bg:rgba(124,156,245,.18); --ban-bg:rgba(243,139,168,.16);
+  --glass:linear-gradient(160deg,rgba(255,255,255,.09),rgba(255,255,255,.02));
+  --glow:0 0 0 1px rgba(79,209,197,.45),0 0 28px rgba(79,209,197,.22);
+  --f-display:"Plus Jakarta Sans",system-ui,sans-serif; --f-body:"Inter",system-ui,sans-serif; --f-mono:"JetBrains Mono",ui-monospace,monospace;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:120px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{font-size:16.5px;background:radial-gradient(1200px 600px at 85% -10%,rgba(79,209,197,.22),transparent 60%),radial-gradient(900px 500px at -10% 30%,rgba(124,156,245,.16),transparent 60%),var(--bg);background-attachment:fixed;color:var(--ink);font-family:var(--f-body);font-size:17px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--f-display);text-wrap:balance;line-height:1.15;margin:0}
+h2{font-size:clamp(1.6rem,3.2vw,2.4rem);font-weight:800;letter-spacing:-.02em;background:linear-gradient(90deg,#fff 30%,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+h3{font-size:1.08rem;font-weight:600;font-family:var(--f-display)}
+p{margin:0}
+a{color:var(--accent)}
+.eyebrow{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.lead{color:var(--muted);max-width:65ch}
+section{padding-block:72px;position:relative;overflow:clip}
+section.band{background:rgba(14,27,48,.55)}
+.sec-head{display:grid;gap:10px;margin-bottom:32px}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* nav */
+.topbar{position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+.nav{position:relative;background:rgba(7,11,31,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;gap:16px;min-height:54px;padding-block:6px}
+.brand{font-family:var(--f-display);font-weight:800;letter-spacing:-.01em;white-space:nowrap}
+.brand span{color:var(--accent)}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 4px;min-width:0;flex:1}
+.nav ul::-webkit-scrollbar{display:none}
+.nav a{display:block;padding:5px 7px;border-radius:6px;text-decoration:none;color:var(--muted);font-size:.84rem;white-space:nowrap}
+.nav a[href="#noticias"]{color:var(--accent);border:1px solid rgba(79,209,197,.45)}
+.menu-btn,.nav .nav-quick{display:none}
+
+.ck-flip{width:100%;max-width:330px}
+.ck-flip .face{padding:10px 14px;gap:3px;border-radius:10px}
+.ck-flip.pe .face{text-align:right;border-right:3px solid var(--s1)}
+.ck-flip.eu .face{border-left:3px solid var(--s2)}
+.ck-flip.fut .face{border-style:dashed}
+.ck-flip .face b{font-size:.9rem;font-family:var(--f-display)}
+.ck-flip .face span{font-size:.78rem;color:var(--muted)}
+.ck-flip .face .dt{font-family:var(--f-mono);font-size:.7rem;color:var(--accent)}
+.ck-flip .face p{font-size:.84rem;line-height:1.45}
+.ck-flip .face .when{color:var(--accent);font-size:.76rem}
+.ck-flip .hint{font-size:.62rem;padding-top:2px}
+.ck-flip.pe .hint{justify-content:flex-end}
+.ck-flip .face.front::after{display:none}
+.totop{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:40;width:50px;height:50px;border-radius:50%;border:1px solid rgba(79,209,197,.6);background:rgba(11,22,40,.85);backdrop-filter:blur(8px);color:var(--accent);display:grid;place-items:center;cursor:pointer;box-shadow:0 0 22px rgba(79,209,197,.35);opacity:0;transform:translateY(12px);pointer-events:none;transition:opacity .3s,transform .3s}
+.totop.show{opacity:1;transform:none;pointer-events:auto}
+.totop:hover{background:var(--accent);color:#06231F}
+.totop svg{width:22px;height:22px}
+
+.clocks-m{display:none}
+.ckm-yr{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);margin:10px 0 2px;padding-left:2px}
+.ck-flip.ckm{max-width:none}
+.ck-flip.ckm .face{text-align:left!important;border-right:1px solid var(--line)!important}
+.ck-flip.ckm.pe .face{border-left:3px solid var(--s1)}
+.ck-flip.ckm.eu .face{border-left:3px solid var(--s2)}
+.ck-flip.ckm .hint{justify-content:flex-start}
+.ck-flip .who{font-family:var(--f-mono);font-size:.66rem;letter-spacing:.08em;text-transform:uppercase}
+.ck-flip .who.pe{color:var(--s1)}.ck-flip .who.eu{color:#9DB6FF}
+@media (max-width:620px){.clocks{display:none}.clocks-m{display:grid;gap:8px}}
+
+/* reverso de tarjetas: color claro de alto contraste al voltear */
+:root{--back-a:linear-gradient(150deg,#7FE7DC,#4FD1C5 55%,#3FB8C9);--back-b:linear-gradient(150deg,#A9BEFF,#7C9CF5 55%,#5C7CE0);--back-ink:#06182A}
+.flip .face.back{background:var(--back-a)!important;color:var(--back-ink)!important;border-color:rgba(255,255,255,.55)!important;box-shadow:0 0 34px rgba(79,209,197,.45)}
+.flip:nth-child(even) .face.back{background:var(--back-b)!important;box-shadow:0 0 34px rgba(124,156,245,.45)}
+.flip .face.back *{color:var(--back-ink)!important}
+.flip .face.back .bt{opacity:.75;letter-spacing:.12em}
+.flip .face.back a{text-decoration:underline;font-weight:700}
+.flip .face.back .why,.flip .face.back .when{border-top-color:rgba(6,24,42,.25)!important;font-weight:600}
+.flip .face.back .nfacts dt{opacity:.7}
+.flip .face.back .hint::before{border-color:var(--back-ink);border-right-color:transparent}
+.flip .face.back svg{stroke:var(--back-ink)}
+.ck-flip.pe .face.back{background:var(--back-a)!important}
+.ck-flip.eu .face.back{background:var(--back-b)!important}
+.flip.on{z-index:2}
+
+.xp{background:var(--back-a)!important;border-color:rgba(255,255,255,.55)!important;color:var(--back-ink)!important;box-shadow:0 0 34px rgba(79,209,197,.35)!important}
+.xp *{color:var(--back-ink)!important}
+.xp .bt{opacity:.75}
+.xp .why{border-top-color:rgba(6,24,42,.25)!important;font-weight:600}
+.ld-frase{background:var(--back-a)!important;color:var(--back-ink)!important;border-color:rgba(255,255,255,.5)!important}
+
+/* al pasar el mouse, el frente cambia de color */
+@media (hover:hover){
+ .flip:not(.on):hover .face.front{background:linear-gradient(160deg,rgba(79,209,197,.32),rgba(124,156,245,.18)),var(--surface)!important;border-color:var(--accent)!important}
+ .flip:nth-child(even):not(.on):hover .face.front{background:linear-gradient(160deg,rgba(124,156,245,.36),rgba(79,209,197,.14)),var(--surface)!important;border-color:#9DB6FF!important}
+ .flip:not(.on):hover .flip-in{transform:rotateY(-8deg) translateY(-3px)}
+ .law:hover{background:linear-gradient(160deg,rgba(79,209,197,.32),rgba(124,156,245,.18)),var(--surface)!important}
+}
+.flip .face{transition:background .3s,border-color .3s,box-shadow .25s}
+
+.sub-step{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-weight:700;font-size:1.05rem;margin:28px 0 12px}
+.sub-step span{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#06231F;font-size:.85rem}
+.diag-kpi{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:16px}
+.diag-kpi .dkx{border:1px solid var(--line);border-radius:14px;padding:14px;background:var(--glass),rgba(18,34,58,.55);display:grid;gap:4px}
+.diag-kpi .dkn{font-family:var(--f-display);font-size:1.6rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.diag-kpi .dkl{font-size:.85rem;color:var(--muted)}
+.pe-hitos{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.lawlinks{display:flex;flex-wrap:wrap;gap:6px}
+
+/* Recorrido estilo Estrategia IA */
+.strat-h{font-size:clamp(2.6rem,6vw,4.4rem)!important;font-weight:800!important;letter-spacing:-.03em;line-height:1!important;background:none!important;-webkit-background-clip:initial!important;color:#fff!important}
+.strat-h span{color:#fff}
+.strat-h em{font-style:normal;background:linear-gradient(90deg,#9FD0FF,#4F8CFF);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 0 30px rgba(111,183,255,.45)}
+.strat-sub{font-family:var(--f-display);font-size:clamp(1.2rem,2.4vw,1.8rem);color:#C9D6E6;font-weight:500}
+.steps{grid-template-columns:repeat(4,1fr)!important;gap:26px!important;padding-block:40px 70px!important;align-items:end}
+.steps .curve{top:auto;bottom:40px;height:78%}
+.step{border:1px solid rgba(255,255,255,.22)!important;border-radius:12px!important;background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.03) 55%,rgba(111,183,255,.06)),rgba(14,24,42,.55)!important;backdrop-filter:blur(14px);box-shadow:0 20px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25)!important;padding:18px 16px 14px!important;justify-items:start!important;text-align:left!important;gap:10px!important;min-height:250px;align-content:space-between;-webkit-box-reflect:below 6px linear-gradient(transparent 62%,rgba(255,255,255,.16));transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s!important}
+.step:nth-child(2){transform:translateY(0)!important}
+.step:nth-child(3){transform:translateY(-40px)!important}
+.step:nth-child(4){transform:translateY(-80px)!important}
+.step:nth-child(5){transform:translateY(-120px)!important}
+.step .art{width:100%;display:grid;place-items:center;padding-top:6px}
+.step .art svg{width:118px!important;height:118px!important;filter:drop-shadow(0 10px 18px rgba(0,0,0,.45)) drop-shadow(0 0 16px rgba(111,183,255,.25))!important;transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.step:hover .art svg{transform:translateY(-6px) rotate(-4deg) scale(1.05)}
+.step .lbl{font-family:var(--f-body);font-size:.9rem;color:#E6EDF6;font-weight:500}
+.step small{font-size:.68rem!important;color:var(--muted)!important}
+.step:hover{border-color:rgba(255,217,138,.6)!important;box-shadow:0 24px 48px rgba(0,0,0,.4),0 0 30px rgba(255,217,138,.25),inset 0 1px 0 rgba(255,255,255,.3)!important}
+.step[aria-selected="true"]{border-color:#9FD0FF!important;box-shadow:0 24px 48px rgba(0,0,0,.4),0 0 34px rgba(111,183,255,.45),inset 0 1px 0 rgba(255,255,255,.35)!important}
+
+.step .art img{width:150px;height:150px;object-fit:contain;transition:transform .5s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.step .art img.o1{filter:drop-shadow(0 0 22px rgba(255,180,90,.55)) drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.step .art img.o3{filter:drop-shadow(0 0 24px rgba(79,156,255,.7)) drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.step .art img.o0,.step .art img.o2{filter:drop-shadow(0 0 16px rgba(200,220,255,.25)) drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.step:hover .art img{transform:translateY(-8px) rotate(-4deg) scale(1.06)}
+
+/* tarjetas que se voltean: botones del reverso y pasos */
+.flip .face.back .fxbtn{display:inline-block;margin-top:6px;background:var(--back-ink)!important;color:#fff!important;border:0;border-radius:8px;padding:8px 14px;font:inherit;font-weight:700;font-size:.85rem;text-decoration:none!important;cursor:pointer;width:fit-content}
+.flip .face.back .fxbtn:hover{filter:brightness(1.25)}
+.flip .face.back p{font-size:.9rem}
+.stepf{border-radius:12px;-webkit-box-reflect:below 6px linear-gradient(transparent 62%,rgba(255,255,255,.16))}
+.steps>.stepf:nth-child(3){transform:translateY(-40px)}
+.steps>.stepf:nth-child(4){transform:translateY(-80px)}
+.steps>.stepf:nth-child(5){transform:translateY(-120px)}
+.stepf .face{min-height:260px;padding:18px 16px 14px;border-radius:12px;justify-content:space-between;border:1px solid rgba(255,255,255,.22);box-shadow:0 20px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.25)}
+.stepf .face.front{background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,.03) 55%,rgba(111,183,255,.06)),rgba(14,24,42,.55)}
+.stepf .art{width:100%;display:grid;place-items:center;padding-top:6px}
+.stepf .art img{width:150px;height:150px;object-fit:contain;transition:transform .5s cubic-bezier(.2,.8,.2,1);filter:drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.stepf .art img.o1{filter:drop-shadow(0 0 22px rgba(255,180,90,.55)) drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.stepf .art img.o3{filter:drop-shadow(0 0 24px rgba(79,156,255,.7)) drop-shadow(0 14px 18px rgba(0,0,0,.45))}
+.stepf .lbl{font-size:.92rem;color:#E6EDF6;font-weight:500}
+.stepf small{font-family:var(--f-mono);font-size:.68rem;color:var(--muted)}
+.stepf[data-sel] .face.front{border-color:#9FD0FF;box-shadow:0 24px 48px rgba(0,0,0,.4),0 0 34px rgba(111,183,255,.45),inset 0 1px 0 rgba(255,255,255,.35)}
+.stepf:hover .art img{transform:translateY(-8px) rotate(-4deg) scale(1.06)}
+.stepf .face.back{justify-content:flex-start;gap:6px}
+/* leyes */
+.lawf .face{min-height:250px}
+.lawf .ic{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:rgba(79,209,197,.1);border:1px solid rgba(79,209,197,.35);color:var(--accent)}
+.lawf .ic svg{width:28px;height:28px}
+.lawf .code{font-family:var(--f-mono);font-size:.74rem;color:#9DB6FF}
+.lawf .one{font-size:.92rem;color:var(--muted)}
+.lawf .kpi{font-family:var(--f-display);font-size:1.25rem;color:var(--accent)}
+.lawf .kpi small{display:block;font-family:var(--f-body);font-size:.78rem;color:var(--muted)}
+/* diagnóstico */
+.dk .face{min-height:130px}
+.dk .dkn{font-family:var(--f-display);font-size:1.7rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.dk .dkl{font-size:.85rem;color:var(--muted)}
+@media (max-width:860px){
+ .stepf:nth-child(n){transform:none!important;-webkit-box-reflect:below 0 linear-gradient(transparent,transparent)}
+ .stepf .face{min-height:230px}
+ .stepf .art img{width:112px;height:112px}
+}
+@media (max-width:860px){.step .art img{width:112px;height:112px}}
+@media (max-width:860px){
+ .steps{grid-template-columns:1fr 1fr!important;gap:14px!important;padding-block:20px 10px!important;align-items:stretch}
+ .steps .curve{display:none}
+ .step:nth-child(n){transform:none!important;-webkit-box-reflect:below 0 linear-gradient(transparent,transparent);min-height:200px}
+ .step .art svg{width:88px!important;height:88px!important}
+}
+@media (max-width:860px){.diag-kpi{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){
+ .nav .wrap{flex-wrap:wrap;gap:8px}
+ .brand{display:block!important}
+ .nav .nav-quick,.menu-btn{display:inline-flex;align-items:center;gap:6px;font:inherit;font-size:.86rem;padding:6px 12px;border-radius:8px;text-decoration:none}
+ .nav-quick{margin-left:auto;color:var(--accent);border:1px solid rgba(79,209,197,.45)}
+ .menu-btn{background:var(--accent-soft);color:var(--ink);border:1px solid var(--line);cursor:pointer}
+ .nav ul{display:none;flex-basis:100%;grid-template-columns:1fr 1fr;gap:6px;padding-bottom:8px}
+ .nav.open ul{display:grid}
+ .nav ul a{border:1px solid var(--line);text-align:center;padding:8px}
+}
+.nav a:hover,.nav a.on{color:var(--ink);background:var(--accent-soft)}
+
+/* hero */
+.hero{padding-block:64px 56px;border-bottom:1px solid var(--line)}
+.hero-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:48px;align-items:center}
+.hero h1{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:800;letter-spacing:.01em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent2),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{font-size:1.15rem;margin-top:18px}
+.hero-meta{margin-top:26px;display:flex;flex-wrap:wrap;gap:10px}
+.chip{font-family:var(--f-mono);font-size:.78rem;padding:5px 10px;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:var(--bg)}
+.pyramid{display:grid;gap:6px;justify-items:center}
+.pyr{text-decoration:none;box-shadow:var(--glow);width:var(--w);padding:12px 14px;text-align:center;border-radius:6px;font-family:var(--f-display);font-weight:600;font-size:.95rem;border:0;color:var(--ink);transition:transform .15s}
+.pyr small{display:block;font-family:var(--f-body);font-weight:400;font-size:.8rem;color:var(--muted)}
+.pyr:hover{transform:scale(1.03)}
+.pyr.ban{background:var(--ban-bg)} .pyr.high{background:var(--high-bg)} .pyr.warn{background:var(--warn-bg)} .pyr.ok{background:var(--ok-bg)}
+.pyr-cap{font-size:.82rem;color:var(--muted);text-align:center;margin-top:10px}
+
+/* tabs */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.tab{border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:9px 16px;border-radius:8px;font-weight:600;font-size:.95rem}
+.tab[aria-selected="true"]{background:linear-gradient(90deg,var(--accent2),var(--accent));border-color:transparent;color:#0B1628}
+.panel{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.panel ul{margin:8px 0 0;padding-left:18px}
+.panel li{margin-bottom:4px}
+.weeks{font-family:var(--f-mono);font-size:.8rem;color:var(--muted)}
+.deliv{margin-top:14px;padding:12px 14px;background:var(--accent-soft);border-radius:8px;font-size:.95rem}
+
+/* principles */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.pcard{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;text-align:left;color:var(--ink);display:grid;gap:6px;align-content:start}
+.pcard .q{font-size:.92rem;color:var(--muted)}
+.pcard .a{display:none;font-size:.95rem;border-top:1px dashed var(--line);padding-top:10px;margin-top:4px}
+.pcard.open .a{display:block}
+.pcard .tag{font-family:var(--f-mono);font-size:.72rem;color:var(--accent)}
+
+/* dilemma */
+.dilemma{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:12px;padding:28px;display:grid;gap:18px}
+.case-box{border-left:4px solid var(--accent);padding:4px 0 4px 16px}
+.lens-row{display:flex;flex-wrap:wrap;gap:8px}
+.lens{border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:8px 14px;border-radius:999px;font-weight:600;font-size:.92rem}
+.lens.on{background:var(--accent2);color:#fff;border-color:var(--accent2)}
+.lens-out{min-height:120px;background:var(--bg);border-radius:8px;padding:18px;display:grid;gap:8px}
+.verdict{font-family:var(--f-mono);font-size:.82rem;color:var(--accent)}
+
+/* risk classifier */
+.risk{display:grid;grid-template-columns:1fr 1.1fr;gap:22px}
+.uses{display:grid;gap:8px}
+.use{text-align:left;border:1px solid var(--line);background:var(--surface);color:var(--ink);padding:12px 14px;border-radius:8px;display:flex;justify-content:space-between;gap:10px;align-items:center}
+.use.on{border-color:var(--accent);box-shadow:0 0 0 2px var(--accent-soft)}
+.use .s{font-size:.8rem;color:var(--muted)}
+.result{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;display:grid;gap:14px;align-content:start;position:sticky;top:116px}
+.level{display:inline-block;font-family:var(--f-mono);font-size:.8rem;font-weight:500;padding:5px 10px;border-radius:6px}
+.lv-ban{background:var(--ban-bg);color:var(--ban)} .lv-high{background:var(--high-bg);color:var(--high)} .lv-warn{background:var(--warn-bg);color:var(--warn)} .lv-ok{background:var(--ok-bg);color:var(--ok)}
+.result dl{margin:0;display:grid;gap:10px}
+.result dt{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.result dd{margin:0}
+
+/* timeline */
+.tl{position:relative;display:grid;gap:0;margin-left:8px}
+.tl::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:2px;background:var(--line)}
+.ev{position:relative;padding:0 0 26px 28px;display:grid;grid-template-columns:120px 1fr;gap:16px}
+.ev::before{content:"";position:absolute;left:-5px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:3px solid var(--accent)}
+.ev .d{font-family:var(--f-mono);font-size:.85rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.ev h3{font-size:1.02rem}
+.ev p{color:var(--muted);font-size:.95rem;margin-top:4px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:10px}
+.stat{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px}
+.stat b{display:block;font-family:var(--f-display);font-size:2rem;color:var(--accent);font-variant-numeric:tabular-nums}
+.stat span{font-size:.9rem;color:var(--muted)}
+.stat a{font-size:.8rem}
+
+/* latam */
+.latam{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.ctry{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:8px;align-content:start}
+.ctry header{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.st{font-family:var(--f-mono);font-size:.7rem;padding:3px 8px;border-radius:5px;white-space:nowrap}
+.st-law{background:var(--ok-bg);color:var(--ok)} .st-bill{background:var(--warn-bg);color:var(--warn)} .st-pol{background:var(--accent-soft);color:var(--accent)}
+.ctry p{font-size:.94rem;color:var(--muted)}
+
+/* compare table */
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:760px;font-size:.93rem}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{font-family:var(--f-mono);font-size:.74rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);background:var(--bg)}
+tr:last-child td{border-bottom:0}
+td b{font-family:var(--f-display);font-weight:600}
+
+/* cases */
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+.cases{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:14px}
+.case{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px;display:grid;gap:10px;align-content:start}
+.case .meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.sector{font-family:var(--f-mono);font-size:.72rem;color:var(--accent);text-transform:uppercase;letter-spacing:.08em}
+.case p{font-size:.95rem}
+.lesson{font-size:.92rem;background:var(--bg);border-radius:6px;padding:10px 12px}
+.lesson b{font-family:var(--f-display);font-weight:600}
+.src{font-size:.8rem;color:var(--muted)}
+
+/* news */
+.news{display:grid;grid-template-columns:repeat(auto-fill,minmax(330px,1fr));gap:16px}
+.ncard{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:linear-gradient(160deg,rgba(124,156,245,.12),rgba(79,209,197,.04)),var(--surface);display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
+.ncard:hover{box-shadow:var(--glow);transform:translateY(-2px)}
+.nimg{position:relative;aspect-ratio:16/9;max-width:100%;background:linear-gradient(135deg,rgba(124,156,245,.45),rgba(79,209,197,.3)),var(--band);overflow:hidden}
+.nimg img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.nimg .fb{position:absolute;inset:0;display:grid;place-items:center;color:var(--ink);opacity:.85}
+.nimg .fb svg{width:56px;height:56px}
+.nimg img+.fb{z-index:-1}
+.nimg .ntag{position:absolute;top:10px;left:10px;background:rgba(7,11,31,.8);color:var(--accent);z-index:2}
+.nbody{padding:16px 18px;display:grid;gap:10px;flex:1;align-content:start}
+.nbody .d{font-family:var(--f-mono);font-size:.78rem;color:var(--accent2)}
+.nbody h3{font-size:1.02rem;line-height:1.3}
+.nbody h3 a{color:var(--ink);text-decoration:none}
+.nbody h3 a:hover{color:var(--accent)}
+.nsum{font-size:.93rem;color:var(--muted)}
+.nfacts{display:grid;gap:8px;margin:0}
+.nfacts div{display:grid;grid-template-columns:92px 1fr;gap:8px;font-size:.88rem}
+.nfacts dt{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);padding-top:2px}
+.nfacts dd{margin:0}
+.nfoot{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:12px 18px;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
+.nfoot a{font-weight:600}
+.ntag{font-family:var(--f-mono);font-size:.7rem;padding:3px 8px;border-radius:5px;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
+
+/* tool */
+.tool{display:grid;grid-template-columns:1.2fr 1fr;gap:22px}
+.checks{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;gap:4px}
+.checks label{display:flex;gap:12px;align-items:flex-start;padding:9px 6px;border-radius:6px;cursor:pointer}
+.checks label:hover{background:var(--bg)}
+.checks input{margin-top:5px;accent-color:var(--accent);width:18px;height:18px;flex:none}
+.checks .grp{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:12px 0 2px}
+.score{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:12px;padding:22px;display:grid;gap:14px;align-content:start;position:sticky;top:116px}
+.bar{height:12px;background:var(--bg);border-radius:999px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--accent2),var(--accent));transition:width .3s}
+.big{font-family:var(--f-display);font-size:2.6rem;font-weight:800;font-variant-numeric:tabular-nums}
+
+/* quiz */
+.quiz{background:linear-gradient(160deg,rgba(124,156,245,.10),rgba(79,209,197,.04)),var(--surface);border:1px solid var(--line);border-radius:12px;padding:26px;display:grid;gap:16px;max-width:760px}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;border:1px solid var(--line);background:var(--bg);color:var(--ink);padding:12px 14px;border-radius:8px}
+.opt.right{border-color:var(--ok);background:var(--ok-bg)}
+.opt.wrong{border-color:var(--ban);background:var(--ban-bg)}
+.qfoot{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.btn{border:0;background:linear-gradient(90deg,var(--accent2),var(--accent));color:#0B1628;padding:10px 18px;border-radius:8px;font-weight:700}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+
+/* sources */
+.srcs{columns:2;column-gap:32px;font-size:.92rem}
+.srcs li{break-inside:avoid;margin-bottom:6px}
+footer{padding-block:32px;border-top:1px solid var(--line);color:var(--muted);font-size:.88rem}
+.note{font-size:.85rem;color:var(--muted)}
+
+
+/* ticker */
+.ticker{background:linear-gradient(90deg,rgba(124,156,245,.25),rgba(79,209,197,.18));border-bottom:1px solid var(--line);overflow:hidden;position:relative}
+.ticker .wrap{display:flex;align-items:center;gap:14px;height:38px}
+.ticker{background-color:rgba(11,22,40,.92);backdrop-filter:blur(10px)}
+.tk-label{cursor:pointer}
+.tk-label{flex:none;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.12em;color:#0B1628;background:var(--accent);padding:4px 10px;border-radius:4px;font-weight:500}
+.tk-view{overflow:hidden;flex:1;min-width:0;mask-image:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}
+.tk-track{display:inline-flex;gap:40px;white-space:nowrap;animation:tk 70s linear infinite;padding-left:100%}
+.tk-view:hover .tk-track{animation-play-state:paused}
+.tk-track a{color:var(--ink);text-decoration:none;font-size:.92rem}
+.tk-track a:hover{color:var(--accent)}
+.tk-track b{color:var(--accent2);font-family:var(--f-mono);font-weight:500;font-size:.8rem;margin-right:8px}
+@keyframes tk{from{transform:translateX(0)}to{transform:translateX(-100%)}}
+@media (prefers-reduced-motion:reduce){.tk-track{animation:none;padding-left:0}.tk-view{overflow-x:auto}}
+/* laws */
+.laws{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.law{position:relative;text-align:left;border:1px solid var(--line);border-radius:14px;padding:20px;background:linear-gradient(160deg,rgba(124,156,245,.16),rgba(79,209,197,.06)),var(--surface);color:var(--ink);display:grid;gap:10px;align-content:start;transition:transform .2s,box-shadow .2s}
+.law:hover{transform:translateY(-3px);box-shadow:var(--glow)}
+.law .ic{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;background:rgba(79,209,197,.1);border:1px solid rgba(79,209,197,.35);color:var(--accent)}
+.law .ic svg{width:28px;height:28px}
+.law .code{font-family:var(--f-mono);font-size:.74rem;color:var(--accent2)}
+.law .one{font-size:.92rem;color:var(--muted)}
+.law .kpi{font-family:var(--f-display);font-size:1.25rem;color:var(--accent)}
+.law .kpi small{display:block;font-family:var(--f-body);font-size:.78rem;color:var(--muted)}
+.law .more{font-size:.82rem;color:var(--accent);font-weight:600}
+dialog.lawd{max-width:720px;width:calc(100% - 32px);border:1px solid var(--line);border-radius:16px;padding:0;background:var(--surface);color:var(--ink);box-shadow:0 0 60px rgba(124,156,245,.35)}
+dialog.lawd::backdrop{background:rgba(3,5,15,.7);backdrop-filter:blur(3px)}
+.ld-head{display:flex;gap:16px;align-items:center;padding:22px 24px;border-bottom:1px solid var(--line);background:linear-gradient(90deg,rgba(124,156,245,.2),rgba(79,209,197,.1))}
+.ld-body{padding:22px 24px;display:grid;gap:16px;max-height:70vh;overflow:auto}
+.ld-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.ld-box{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px}
+.ld-box .eyebrow{margin-bottom:6px}
+.ld-data{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.ld-data div{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px;text-align:center}
+.ld-data b{display:block;font-family:var(--f-display);color:var(--accent);font-size:1.2rem}
+.ld-data span{font-size:.8rem;color:var(--muted)}
+.ld-foot{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;padding:16px 24px;border-top:1px solid var(--line)}
+.ld-foot a{text-decoration:none}
+@media (max-width:620px){.ld-grid{grid-template-columns:1fr}.ld-data{gap:6px}.ld-data div{padding:8px 4px}.ld-data b{font-size:.92rem}.ld-data span{font-size:.7rem}}
+
+/* flip */
+.flip{perspective:1400px;cursor:pointer;outline:none;border-radius:14px}
+.flip:focus-visible{box-shadow:0 0 0 3px var(--accent)}
+.flip-in{position:relative;display:grid;height:100%;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.flip.on .flip-in{transform:rotateY(180deg)}
+.face{backdrop-filter:blur(8px);grid-area:1/1;backface-visibility:hidden;-webkit-backface-visibility:hidden;border:1px solid var(--line);border-radius:14px;padding:20px;display:grid;gap:10px;align-content:start;background:linear-gradient(160deg,rgba(124,156,245,.14),rgba(79,209,197,.05)),var(--surface);color:var(--ink);transition:box-shadow .25s}
+.flip:hover .face{box-shadow:var(--glow)}
+.face{display:flex;flex-direction:column}
+.face .meta{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.face.front{position:relative}
+.face.front::after{content:"";position:absolute;right:-30px;bottom:-30px;width:160px;height:160px;border-radius:50%;background:radial-gradient(circle,rgba(79,209,197,.16),transparent 70%);pointer-events:none;transition:transform .5s}
+.flip:hover .face.front::after{transform:scale(1.4)}
+.face.back{transform:rotateY(180deg);background:linear-gradient(160deg,rgba(79,209,197,.16),rgba(124,156,245,.10)),var(--surface)}
+.face.nopad{padding:0;overflow:hidden}
+.hint{display:inline-flex;align-items:center;gap:6px;font-family:var(--f-mono);font-size:.7rem;letter-spacing:.06em;color:var(--accent);margin-top:auto;padding-top:6px}
+.hint::before{content:"";width:14px;height:14px;border:2px solid currentColor;border-radius:50%;border-right-color:transparent;transition:transform .5s}
+.flip:hover .hint::before{transform:rotate(200deg)}
+.back .bt{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}
+.face p{font-size:.95rem}
+@media (prefers-reduced-motion:reduce){.flip-in{transition:none}}
+
+/* hero v2 */
+.hero{position:relative;overflow:hidden;background:linear-gradient(180deg,rgba(11,22,40,0),rgba(11,22,40,.6)),radial-gradient(800px 420px at 90% 10%,rgba(79,209,197,.35),transparent 60%),radial-gradient(700px 400px at 70% 100%,rgba(124,156,245,.25),transparent 60%)}
+.hero::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(90deg,transparent,#000 60%);pointer-events:none}
+.hero .wrap{position:relative}
+.hero h1{font-size:clamp(2.6rem,6.5vw,5rem);font-weight:800;letter-spacing:-.035em;line-height:1.02}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .sub{font-family:var(--f-display);font-size:clamp(1.2rem,2.4vw,1.8rem);font-weight:500;margin-top:10px;color:var(--ink)}
+.hero-art{display:grid;place-items:center}
+.hero-art svg{width:100%;max-width:420px;height:auto;filter:drop-shadow(0 0 30px rgba(79,209,197,.35))}
+.hero-art .pulse{animation:pl 3.2s ease-in-out infinite;transform-origin:center}
+@keyframes pl{0%,100%{opacity:.55}50%{opacity:1}}
+.hero-art .orbit{animation:spin 40s linear infinite;transform-origin:210px 210px}
+@keyframes spin{to{transform:rotate(360deg)}}
+/* steps */
+.steps{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding-block:30px 10px}
+.steps .curve{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.step{position:relative;border:1px solid var(--line);border-radius:16px;background:var(--glass),rgba(18,34,58,.6);backdrop-filter:blur(10px);padding:22px 16px;display:grid;justify-items:center;gap:14px;text-align:center;color:var(--ink);font-family:var(--f-display);font-weight:600;font-size:1.02rem;transition:transform .25s,box-shadow .25s}
+.step:nth-child(2){transform:translateY(18px)}.step:nth-child(3){transform:translateY(-4px)}.step:nth-child(4){transform:translateY(-22px)}
+.step:hover,.step[aria-selected="true"]{box-shadow:var(--glow)}
+.step[aria-selected="true"]{border-color:var(--accent)}
+.step svg{width:62px;height:62px;color:var(--accent);filter:drop-shadow(0 0 10px rgba(79,209,197,.5))}
+.step small{font-family:var(--f-mono);font-size:.7rem;color:var(--muted);font-weight:400}
+.sec-ic{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--glass);border:1px solid var(--line);color:var(--accent);box-shadow:0 0 18px rgba(79,209,197,.2)}
+.sec-ic svg{width:24px;height:24px}
+.p-ic{width:40px;height:40px;border-radius:10px;display:grid;place-items:center;background:rgba(79,209,197,.12);border:1px solid rgba(79,209,197,.35);color:var(--accent)}
+.p-ic svg{width:22px;height:22px}
+
+.oia{margin-top:36px;border:1px solid rgba(79,209,197,.45);border-radius:18px;padding:26px;background:var(--glass),rgba(18,34,58,.6);box-shadow:0 0 40px rgba(79,209,197,.12)}
+.oia-head{display:flex;gap:18px;align-items:flex-start}
+.oia-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}
+.oia-ul{margin:6px 0 0;padding-left:18px;font-size:.93rem}.oia-ul li{margin-bottom:4px}
+.roles{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:10px}
+.role{border:1px solid var(--line);border-radius:12px;padding:12px;display:grid;gap:4px;background:rgba(255,255,255,.03)}
+.role b{font-family:var(--f-display);font-size:.9rem}.role span{font-size:.8rem;color:var(--muted)}
+.role.core,.roles .role-core .face{border-color:var(--accent);box-shadow:var(--glow)}
+
+/* fx */
+#fxBg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+#fxTop{position:fixed;inset:0;width:100%;height:100%;z-index:60;pointer-events:none}
+.cursor-light{position:fixed;left:0;top:0;width:520px;height:520px;margin:-260px 0 0 -260px;border-radius:50%;pointer-events:none;z-index:-1;background:radial-gradient(circle,rgba(79,209,197,.13),rgba(124,156,245,.06) 40%,transparent 70%);transition:opacity .4s;opacity:0}
+section.flash::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(100deg,transparent 35%,rgba(79,209,197,.22) 50%,rgba(124,156,245,.12) 56%,transparent 70%);animation:sweep 1.2s ease-out forwards}
+section.flash .sec-ic{animation:icpop .9s ease-out}
+@keyframes sweep{from{transform:translateX(-100%)}to{transform:translateX(100%)}}
+@keyframes icpop{0%{transform:scale(1)}35%{transform:scale(1.35) rotate(-8deg);box-shadow:0 0 40px rgba(79,209,197,.9)}100%{transform:scale(1)}}
+.sec-ic{transition:transform .3s,box-shadow .3s}
+.sec-head:hover .sec-ic{transform:rotate(-6deg) scale(1.08);box-shadow:0 0 30px rgba(79,209,197,.55)}
+@media (prefers-reduced-motion:reduce){section.flash::after,section.flash .sec-ic{animation:none}.cursor-light{display:none}}
+
+/* charts */
+:root{--s1:#26A69A;--s2:#5C7CE0;--mute:rgba(163,180,200,.32)}
+.cifras-sec{padding-block:40px;border-bottom:1px solid var(--line)}
+.cifras{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.cifra{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--glass),rgba(18,34,58,.55);display:grid;gap:6px;align-content:start}
+.cifra b{font-family:var(--f-display);font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.02em;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.05}
+.cifra span{font-size:.92rem;color:var(--ink)}
+.cifra a{font-size:.75rem;color:var(--muted)}
+.chart-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:16px}
+.chart-card{border:1px solid var(--line);border-radius:16px;padding:22px;background:var(--glass),rgba(18,34,58,.55);margin-bottom:16px;min-width:0}
+.ch-head{display:grid;gap:6px;margin-bottom:16px}
+.ch-head h3{font-size:1.1rem}
+.legend{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.legend i.hollow{border:2px solid var(--muted);background:transparent}
+/* hbars */
+.hbars{display:grid;gap:5px;position:relative}
+.hb{display:grid;grid-template-columns:118px 1fr 44px;align-items:center;gap:10px;font-size:.86rem;border-radius:6px;padding:2px 0}
+.hb:hover{background:rgba(255,255,255,.04)}
+.hb .lab{color:var(--muted);text-align:right;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hb.me .lab{color:var(--ink);font-weight:600}
+.hb .tr{position:relative;height:16px}
+.hb .bar{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--mute);width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.hb.me .bar{background:var(--s1);box-shadow:0 0 14px rgba(38,166,154,.6)}
+.hb .val{font-variant-numeric:tabular-nums;color:var(--ink);font-size:.84rem}
+.hb .ref{position:absolute;top:-4px;bottom:-4px;width:0;border-left:1px dashed rgba(255,255,255,.28)}
+.hb-axis{display:grid;grid-template-columns:118px 1fr 44px;gap:10px;font-size:.72rem;color:var(--muted);margin-top:6px}
+.hb-axis .ax{position:relative;height:14px}.hb-axis .ax span{position:absolute;transform:translateX(-50%)}
+/* track */
+.track{display:grid;gap:12px}
+.tk-head,.tk-row{display:grid;grid-template-columns:96px 1fr;gap:10px;align-items:center}
+.tk-stages{display:grid;grid-template-columns:repeat(4,1fr);font-size:.7rem;color:var(--muted);text-align:center;font-family:var(--f-mono)}
+.tk-line{position:relative;height:22px}
+.tk-line::before{content:"";position:absolute;left:12.5%;right:12.5%;top:50%;height:2px;background:rgba(255,255,255,.1);transform:translateY(-50%)}
+.tk-fill{position:absolute;left:12.5%;top:50%;height:2px;transform:translateY(-50%);background:linear-gradient(90deg,rgba(38,166,154,.2),var(--s1));width:0;transition:width 1s cubic-bezier(.2,.8,.2,1)}
+.tk-tick{position:absolute;top:50%;width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.2);transform:translate(-50%,-50%)}
+.tk-dot{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;background:var(--s1);border:2px solid var(--bg);transform:translate(-50%,-50%);box-shadow:0 0 12px rgba(38,166,154,.8);transition:left 1s cubic-bezier(.2,.8,.2,1);left:12.5%}
+.tk-row .lab{font-size:.86rem;text-align:right;color:var(--muted)}
+.tk-row.me .lab{color:var(--ink);font-weight:600}
+.tk-row:hover .tk-dot{transform:translate(-50%,-50%) scale(1.3)}
+/* clocks */
+.clocks{display:grid;grid-template-columns:1fr 64px 1fr;gap:0 12px}
+.ck-h{font-family:var(--f-display);font-weight:700;font-size:.95rem;padding-bottom:10px;border-bottom:1px solid var(--line);margin-bottom:6px}
+.ck-h.pe{color:var(--s1);text-align:right}.ck-h.eu{color:var(--s2)}
+.ck-yr{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);text-align:center;padding-top:12px;position:relative}
+.ck-yr::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:linear-gradient(var(--s1),var(--s2));opacity:.35;transform:translateX(-50%);z-index:-1}
+.ck-col{display:grid;gap:8px;padding-block:10px;align-content:start}
+.ck-col.pe{justify-items:end}
+.ck-ev{display:grid;gap:2px;max-width:330px;border:1px solid var(--line);border-radius:10px;padding:8px 12px;background:rgba(255,255,255,.03);position:relative}
+.ck-col.pe .ck-ev{text-align:right;border-right:3px solid var(--s1)}
+.ck-col.eu .ck-ev{border-left:3px solid var(--s2)}
+.ck-ev.fut{border-style:dashed;opacity:.8}
+.ck-ev b{font-size:.88rem;font-family:var(--f-display)}
+.ck-ev span{font-size:.78rem;color:var(--muted)}
+.ck-ev .dt{font-family:var(--f-mono);font-size:.7rem;color:var(--accent)}
+.ck-now{grid-column:1/-1;display:flex;align-items:center;gap:10px;font-family:var(--f-mono);font-size:.72rem;color:var(--accent);margin:4px 0}
+.ck-now::before,.ck-now::after{content:"";flex:1;height:1px;background:var(--accent);box-shadow:0 0 8px var(--accent)}
+/* gantt */
+.gantt{display:grid;gap:10px;position:relative}
+.gt-row,.gt-axis{display:grid;grid-template-columns:minmax(120px,240px) 1fr;gap:12px;align-items:center}
+.gt-row .lab{font-size:.86rem}
+.gt-row .lab small{display:block;color:var(--muted);font-size:.74rem}
+.gt-tr{position:relative;height:22px;background:rgba(255,255,255,.04);border-radius:4px}
+.gt-bar{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;background:var(--s1);width:0;transition:width 1.1s cubic-bezier(.2,.8,.2,1);display:flex;align-items:center;justify-content:flex-end;padding-right:8px;font-size:.72rem;color:#06231F;font-weight:600;white-space:nowrap}
+.gt-bar.done{background:rgba(38,166,154,.45);color:var(--ink)}
+.gt-axis .ax{position:relative;height:16px;font-size:.7rem;color:var(--muted);font-family:var(--f-mono)}
+.gt-axis .ax span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.gt-now{position:absolute;top:-6px;bottom:-6px;border-left:2px solid var(--accent);box-shadow:0 0 10px var(--accent);pointer-events:none}
+.gt-now span{position:absolute;top:-16px;left:4px;font-family:var(--f-mono);font-size:.68rem;color:var(--accent)}
+/* matrix */
+.matrix{display:grid;grid-template-columns:minmax(170px,1.3fr) repeat(4,minmax(110px,1fr));min-width:720px}
+.mx-c{padding:12px 14px;border-bottom:1px solid var(--line);font-size:.88rem;display:flex;align-items:center;gap:8px}
+.mx-h{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.mx-c b{font-family:var(--f-display)}
+.mx-c small{display:block;color:var(--muted);font-size:.74rem}
+.yes,.no,.part{width:14px;height:14px;border-radius:50%;flex:none}
+.yes{background:var(--s1);box-shadow:0 0 10px rgba(38,166,154,.7)}
+.part{background:linear-gradient(90deg,var(--s1) 50%,transparent 50%);border:2px solid var(--s1)}
+.no{border:2px solid rgba(255,255,255,.25)}
+.mx-row:hover>.mx-c{background:rgba(255,255,255,.03)}
+.mx-row{display:contents}
+/* dims */
+.dims{display:grid;gap:8px}
+.dim{display:grid;grid-template-columns:84px 1fr 38px;gap:8px;align-items:center;font-size:.82rem}
+.dim .tr{height:8px;border-radius:4px;background:rgba(255,255,255,.07);overflow:hidden}
+.dim .tr i{display:block;height:100%;width:0;background:var(--s1);transition:width .4s}
+.dim .v{font-variant-numeric:tabular-nums;color:var(--muted);text-align:right}
+.tip{position:fixed;z-index:70;pointer-events:none;background:#06101F;border:1px solid var(--accent);border-radius:8px;padding:8px 10px;font-size:.8rem;max-width:260px;box-shadow:0 0 20px rgba(79,209,197,.3);opacity:0;transition:opacity .15s}
+.tip b{font-family:var(--f-display)}
+.go{display:inline-flex;margin-top:14px;font-weight:600;text-decoration:none}
+
+.pyramid .pyr{border:1px solid var(--line);font-family:var(--f-display);transition:transform .2s,box-shadow .2s}
+.pyramid .pyr.ban{background:linear-gradient(90deg,rgba(243,139,168,.35),rgba(243,139,168,.18))}
+.pyramid .pyr.high{background:linear-gradient(90deg,rgba(92,124,224,.45),rgba(92,124,224,.22))}
+.pyramid .pyr.warn{background:linear-gradient(90deg,rgba(124,156,245,.25),rgba(79,209,197,.15))}
+.pyramid .pyr.ok{background:linear-gradient(90deg,rgba(38,166,154,.4),rgba(38,166,154,.18))}
+.pyramid .pyr small{color:var(--ink);opacity:.8}
+.gt-axis .ax span:first-child{transform:none}.gt-axis .ax span:last-child{transform:translateX(-100%)}
+.hb-axis .ax span:first-child{transform:none}.hb-axis .ax span:last-child{transform:translateX(-100%)}
+.ckpi{font-family:var(--f-display);font-size:2rem;font-weight:800;color:var(--accent);line-height:1}
+.ckpi small{display:block;font-family:var(--f-body);font-size:.75rem;font-weight:400;color:var(--muted);margin-top:4px}
+.cbar{height:6px;border-radius:3px;background:rgba(255,255,255,.08);overflow:hidden}.cbar i{display:block;height:100%;background:var(--s1)}
+
+.cifras .face{gap:8px}
+.cifras .cnum{font-family:var(--f-display);font-size:clamp(1.8rem,3.4vw,2.6rem);font-weight:800;letter-spacing:-.02em;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.05}
+.cifras .front span.t{font-size:.95rem;color:var(--ink)}
+.cifras .back .big1{font-family:var(--f-display);font-weight:700;font-size:1.02rem;line-height:1.3}
+.cifras .back p{font-size:.9rem;color:var(--ink)}
+.cifras .back .why{font-size:.86rem;color:var(--accent);border-top:1px dashed var(--line);padding-top:8px}
+.cifras .src{font-size:.75rem;color:var(--muted)}
+@media (max-width:520px){#cifrasGrid{grid-template-columns:1fr}.cifras .back p{font-size:.9rem}}
+
+.xp{margin-top:16px;border:1px solid rgba(79,209,197,.5);border-radius:14px;padding:16px 18px;background:linear-gradient(160deg,rgba(79,209,197,.12),rgba(124,156,245,.06));display:grid;gap:6px;box-shadow:0 0 24px rgba(79,209,197,.12)}
+.xp .bt{font-family:var(--f-mono);font-size:.7rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent2)}
+.xp .h{font-family:var(--f-display);font-weight:700;font-size:1.08rem;line-height:1.3}
+.xp p{font-size:.93rem}
+.xp .why{font-size:.88rem;color:var(--accent);border-top:1px dashed var(--line);padding-top:8px}
+.xp.pop{animation:xpop .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes xpop{from{transform:translateY(8px) scale(.98);opacity:.3}to{transform:none;opacity:1}}
+.tap{cursor:pointer}
+.tap.sel{background:rgba(79,209,197,.10)!important;box-shadow:inset 3px 0 0 var(--accent)}
+.ck-ev.tap.sel{box-shadow:0 0 0 1px var(--accent),0 0 18px rgba(79,209,197,.35)}
+.xhint{font-family:var(--f-mono);font-size:.7rem;color:var(--accent);margin-top:-8px;margin-bottom:10px}
+button.chip{cursor:pointer;font:inherit;font-family:var(--f-mono);font-size:.78rem;transition:border-color .2s,color .2s,box-shadow .2s}
+button.chip:hover{border-color:var(--accent);color:var(--accent);box-shadow:0 0 12px rgba(79,209,197,.35)}
+.ld-frase{font-family:var(--f-display);font-weight:700;font-size:1.15rem;line-height:1.35;padding:14px 16px;border-radius:12px;background:linear-gradient(90deg,rgba(79,209,197,.16),rgba(124,156,245,.08));border:1px solid rgba(79,209,197,.4)}
+.roles .flip .face{padding:14px}
+.roles .flip .face b{font-family:var(--f-display);font-size:.92rem}
+.roles .flip .face span{font-size:.8rem;color:var(--muted)}
+.roles .flip .face p{font-size:.82rem}
+
+.cifras .front{position:relative}
+.cifras .bigic{position:absolute;right:16px;bottom:44px;width:84px;height:84px;color:var(--accent);opacity:.9;filter:drop-shadow(0 0 14px rgba(79,209,197,.55));transition:transform .4s}
+.cifras .flip:hover .bigic{transform:scale(1.12) rotate(-4deg)}
+.cifras .cnum,.cifras .front span.t{position:relative;z-index:1}
+.cifras .front{min-height:250px}
+.cases .bigic2,.latam .bigic2{position:absolute;right:16px;bottom:40px;width:64px;height:64px;color:var(--accent);opacity:.55}
+@media (max-width:520px){.cifras .front{min-height:200px}.cifras .bigic{width:64px;height:64px;bottom:40px}}
+@media (max-width:1100px){.cifras{grid-template-columns:repeat(3,1fr)}}
+
+.dots{display:grid;gap:8px}
+.dt-row{display:grid;grid-template-columns:minmax(150px,260px) 1fr 52px;gap:12px;align-items:center;font-size:.86rem;border-radius:6px;padding:2px 0}
+.dt-row .lab{color:var(--ink)}
+.dt-tr{position:relative;height:16px}
+.dt-tr::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:rgba(255,255,255,.1)}
+.dt-tr .half{position:absolute;left:50%;top:-2px;bottom:-2px;border-left:1px dashed rgba(255,255,255,.25)}
+.dt-dot{position:absolute;top:50%;width:14px;height:14px;border-radius:50%;transform:translate(-50%,-50%);border:2px solid var(--bg);left:0;transition:left 1s cubic-bezier(.2,.8,.2,1)}
+.dt-row .v{font-variant-numeric:tabular-nums;color:var(--muted);text-align:right;font-family:var(--f-mono);font-size:.78rem}
+.dt-axis{display:grid;grid-template-columns:minmax(150px,260px) 1fr 52px;gap:12px;font-size:.7rem;color:var(--muted);font-family:var(--f-mono)}
+.dt-axis .ax{position:relative;height:14px}.dt-axis .ax span{position:absolute;transform:translateX(-50%)}.dt-axis .ax span:first-child{transform:none}.dt-axis .ax span:last-child{transform:translateX(-100%)}
+@media (max-width:520px){.dt-row,.dt-axis{grid-template-columns:1fr 44px}.dt-row .lab{grid-column:1/-1}.dt-axis>div:first-child{display:none}}
+
+.live{border:1px solid rgba(79,209,197,.45);border-radius:16px;padding:18px;background:var(--glass),rgba(18,34,58,.6);box-shadow:0 0 30px rgba(79,209,197,.1);display:grid;gap:12px}
+.live-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.live-head b{font-family:var(--f-display)}
+.pulse-dot{width:10px;height:10px;border-radius:50%;background:#F38BA8;box-shadow:0 0 0 0 rgba(243,139,168,.7);animation:pd 1.8s infinite}
+@keyframes pd{70%{box-shadow:0 0 0 10px rgba(243,139,168,0)}100%{box-shadow:0 0 0 0 rgba(243,139,168,0)}}
+.live-list{display:grid;gap:8px}
+.lv{border:1px solid var(--line);border-radius:10px;padding:10px 14px;background:rgba(255,255,255,.03);display:grid;gap:4px;cursor:pointer}
+.lv:hover{border-color:var(--accent)}
+.lv .m{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-family:var(--f-mono);font-size:.7rem;color:var(--muted)}
+.lv b{font-family:var(--f-display);font-size:.95rem;line-height:1.3}
+.lv .more{display:none;font-size:.88rem;color:var(--muted)}
+.lv.open .more{display:grid;gap:6px}
+.lv .more a{font-weight:600}
+.srcbox{margin-top:30px;border:1px solid var(--line);border-radius:16px;padding:20px;background:rgba(255,255,255,.02)}
+.srclist{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px;margin-top:14px}
+.src-i{border:1px solid var(--line);border-radius:10px;padding:10px 12px;display:grid;gap:3px;font-size:.84rem}
+.src-i b{font-family:var(--f-display);font-size:.9rem;display:flex;align-items:center;gap:8px}
+.src-i .st{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--mute);flex:none}
+.src-i .st.ok{background:var(--s1);box-shadow:0 0 8px var(--s1)}
+.src-i .st.err{background:#F38BA8}
+.src-i span{color:var(--muted)}
+@media (prefers-reduced-motion:reduce){.pulse-dot{animation:none}}
+@media (max-width:860px){.cifras{grid-template-columns:1fr 1fr}.chart-grid{grid-template-columns:1fr}.clocks{grid-template-columns:1fr 40px 1fr}.ck-ev{padding:6px 8px}.hb,.hb-axis{grid-template-columns:92px 1fr 40px}}
+@media (max-width:520px){.clocks{grid-template-columns:1fr 34px 1fr;gap:0 6px}.ck-ev b{font-size:.8rem}.gt-row,.gt-axis{grid-template-columns:1fr}.gt-axis>div:first-child{display:none}}
+@media (max-width:860px){.oia-grid{grid-template-columns:1fr}.roles{grid-template-columns:1fr 1fr}.oia-head{flex-direction:column}}
+@media (max-width:860px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(n){transform:none}.hero-art svg{max-width:280px}}
+@media (max-width:860px){
+  .hero-grid,.panel,.risk,.tool{grid-template-columns:1fr}
+  .grid3{grid-template-columns:1fr 1fr}
+  .stats{grid-template-columns:1fr}
+  .result,.score{position:static}
+  .srcs{columns:1}
+  .ev{grid-template-columns:1fr;gap:2px}
+  .brand{display:none}
+}
+@media (max-width:520px){.grid3,.grid2{grid-template-columns:1fr} section{padding-block:52px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+
+/* ajustes finales móvil: pasos en una columna, sin reflejo */
+@media (max-width:860px){
+ .steps>.stepf{-webkit-box-reflect:below 0 linear-gradient(transparent,transparent)!important;transform:none!important}
+ .stepf .face.back p{font-size:.88rem}
+}
+@media (max-width:600px){
+ .steps{grid-template-columns:1fr!important}
+ .stepf .face{min-height:0}
+ .stepf .art img{width:120px;height:120px}
+}
+</style>
+</head>
+<body>
+
+<canvas id="fxBg" aria-hidden="true"></canvas><canvas id="fxTop" aria-hidden="true"></canvas><div class="cursor-light" id="cursorLight" aria-hidden="true"></div>
+<button class="totop" id="toTop" type="button" aria-label="Volver al inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<div class="topbar">
+<nav class="nav" aria-label="Secciones">
+  <div class="wrap">
+    <div class="brand">IA<span>·</span>Responsable</div>
+    <a class="nav-quick" href="#noticias">Lo último</a><button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navlist">Secciones ☰</button>
+    <ul id="navlist">
+      <li><a href="#curso">Recorrido</a></li>
+      <li><a href="#principios">Principios</a></li>
+      <li><a href="#dilema">Dilemas</a></li>
+      <li><a href="#riesgo">Riesgo</a></li>
+      <li><a href="#leyes">Leyes</a></li>
+      <li><a href="#peru">Perú</a></li>
+      <li><a href="#oia">Oficial IA</a></li>
+      <li><a href="#latam">Latam</a></li>
+      <li><a href="#marcos">Marcos</a></li>
+      <li><a href="#casos">Casos</a></li>
+      <li><a href="#protocolo">Protocolo</a></li>
+      <li><a href="#quiz">Quiz</a></li>
+      <li><a href="#noticias">Lo último</a></li>
+      <li><a href="#fuentes">Fuentes</a></li>
+    </ul>
+  </div>
+</nav>
+<div class="ticker" aria-label="Últimas noticias">
+  <div class="wrap"><a class="tk-label" href="#noticias" style="text-decoration:none">LO ÚLTIMO</a><div class="tk-view"><div class="tk-track" id="tkTrack"></div></div></div>
+</div>
+</div>
+
+<header class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Guía de ética, normas y gobernanza de la IA generativa</div>
+      <h1 style="margin-top:16px">Estrategia <em>IA</em> Responsable</h1>
+      <p class="sub">De los valores a la gobernanza, en el Perú y la región</p>
+      <p class="lead" style="margin-top:16px">Guía interactiva para directivos: principios, la Ley 31814 y su reglamento vigente desde enero de 2026, regulación en América Latina y casos reales de banca, telecomunicaciones, energía y Estado.</p>
+      <div class="hero-meta">
+        <button type="button" class="chip" data-law="0">Ley 31814</button><button type="button" class="chip" data-law="1">DS 115-2025-PCM</button><button type="button" class="chip" data-law="2">ENIA 2026-2030</button><button type="button" class="chip" data-law="4">Ley 29733</button><button type="button" class="chip" data-law="6">EU AI Act</button><button type="button" class="chip" data-law="3">Directiva OIA</button><button type="button" class="chip" data-law="8">ISO/IEC 42001</button>
+      </div>
+    </div>
+    <div class="hero-art"><svg viewBox="0 0 420 420" fill="none" aria-hidden="true">
+<defs><linearGradient id="gA" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FD1C5"/><stop offset="1" stop-color="#7C9CF5"/></linearGradient>
+<radialGradient id="gB" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#4FD1C5" stop-opacity=".35"/><stop offset="1" stop-color="#4FD1C5" stop-opacity="0"/></radialGradient></defs>
+<circle cx="210" cy="210" r="200" fill="url(#gB)"/>
+<g class="orbit"><circle cx="210" cy="210" r="185" stroke="url(#gA)" stroke-opacity=".35" stroke-dasharray="4 10"/><circle cx="395" cy="210" r="6" fill="#4FD1C5"/><circle cx="25" cy="210" r="5" fill="#7C9CF5"/><circle cx="210" cy="25" r="4" fill="#4FD1C5"/></g>
+<path d="M210 70l110 40v86c0 72-46 128-110 150-64-22-110-78-110-150v-86z" fill="rgba(18,34,58,.75)" stroke="url(#gA)" stroke-width="3"/>
+<g stroke="url(#gA)" stroke-width="2" class="pulse"><path d="M160 170l50 -30 50 30M160 170l50 30 50-30M160 170v60l50 30 50-30v-60M210 200v60M160 230l100-60M160 170l100 60"/></g>
+<g fill="#0B1628" stroke="#4FD1C5" stroke-width="2.5"><circle cx="210" cy="140" r="9"/><circle cx="160" cy="170" r="9"/><circle cx="260" cy="170" r="9"/><circle cx="210" cy="200" r="11" fill="#4FD1C5"/><circle cx="160" cy="230" r="9"/><circle cx="260" cy="230" r="9"/><circle cx="210" cy="260" r="9"/></g>
+<path d="M150 300h120" stroke="url(#gA)" stroke-width="3" stroke-linecap="round"/><path d="M175 318h70" stroke="url(#gA)" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+</svg></div>
+  </div>
+</header>
+
+<section id="cifras" class="cifras-sec">
+  <div class="wrap">
+    <div class="eyebrow" style="margin-bottom:6px">Por qué importa ahora</div>
+    <p class="note" style="margin-bottom:14px">Toca cada cifra para entender qué significa.</p>
+    <div class="cifras" id="cifrasGrid"></div>
+
+      </div>
+</section>
+
+<section id="curso">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Inicio · El recorrido</div>
+      <h2 class="strat-h"><span>Estrategia</span> <em>IA</em></h2>
+      <p class="strat-sub">De los valores a la gobernanza</p>
+      <p class="lead">Cuatro pasos, cada uno es una parte de esta página. Elige uno para ver su contenido y saltar a él.</p>
+    </div>
+    <div class="steps" role="tablist" id="unitTabs"><svg class="curve" viewBox="0 0 1000 300" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="gC" x1="0" x2="1"><stop offset="0" stop-color="#FFC56B" stop-opacity=".25"/><stop offset=".35" stop-color="#FFD98A"/><stop offset=".6" stop-color="#FFFFFF"/><stop offset="1" stop-color="#6FB7FF"/></linearGradient></defs><path d="M0 250 C 150 250, 220 215, 330 205 S 520 150, 640 130 S 860 70, 1000 40" stroke="url(#gC)" stroke-width="3" fill="none" style="filter:drop-shadow(0 0 6px #FFD98A) drop-shadow(0 0 14px rgba(111,183,255,.7))"/></svg></div>
+    <div class="panel" id="unitPanel" role="tabpanel" style="margin-top:22px"></div>
+  </div>
+</section>
+
+<section id="principios" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 1 · Fundamentos éticos</div>
+      <h2>Nueve principios convertidos en preguntas</h2>
+      <p class="lead">Toca una tarjeta: al frente la pregunta de gerencia, atrás el concepto y cómo aplicarlo.</p>
+    </div>
+    <div class="grid3" id="principles"></div>
+  </div>
+</section>
+
+<section id="dilema">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 1 · Fundamentos éticos</div>
+      <h2>Un dilema, cuatro lentes éticas</h2>
+      <p class="lead">Elige un caso y una lente. Compara qué decisión sugiere cada enfoque.</p>
+    </div>
+    <div class="dilemma">
+      <div class="tabs" id="dilTabs" style="margin:0"></div>
+      <div class="case-box"><h3 id="dilTitle"></h3><p id="dilText" class="lead" style="margin-top:6px"></p></div>
+      <div class="lens-row" id="lensRow"></div>
+      <div class="lens-out" id="lensOut" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="riesgo" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 2 · Riesgos y derechos</div>
+      <h2>¿Cuánto riesgo tiene tu caso de uso?</h2>
+      <p class="lead">Toca un nivel o un caso. Verás el nivel de riesgo y un acceso directo a las normas que aplican. Es orientativo y no reemplaza una opinión legal.</p>
+    </div>
+    <div class="pyramid" aria-label="Pirámide de riesgo" style="margin-bottom:26px">
+        <button class="pyr ban" style="--w:42%" type="button">Prohibido<small>Vigilancia masiva sin base legal, manipulación. Perú: uso indebido</small></button>
+        <button class="pyr high" style="--w:62%" type="button">Alto<small>Crédito, empleo, salud, educación, programas sociales</small></button>
+        <button class="pyr warn" style="--w:82%" type="button">Transparencia<small>Chatbots y contenido sintético: avisar que es IA. Perú: aceptable · UE: limitado</small></button>
+        <button class="pyr ok" style="--w:100%" type="button">Bajo<small>Resúmenes, filtros de spam: buenas prácticas. Perú: aceptable · UE: mínimo</small></button>
+      </div>
+      <div class="risk">
+      <div class="uses" id="uses"></div>
+      <div class="result" id="riskResult" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="leyes">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 3 · Normativa y estándares</div>
+      <h2>Las normas que tienes que conocer</h2>
+      <p class="lead">Toca una ficha: objetivo, a quién aplica, ejemplo, impacto y enlace al texto oficial.</p>
+    </div>
+    <div class="laws" id="laws"></div>
+  </div>
+  <dialog class="lawd" id="lawDlg" aria-labelledby="ldTitle"></dialog>
+</section>
+
+<section id="peru" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 3 · Normativa · Perú</div>
+      <h2>Perú: diagnóstico, normas y plazos</h2>
+      <p class="lead">Primero dónde está el país, luego cómo se construyeron sus reglas y al final qué plazos corren y quién responde.</p>
+    </div>
+    
+    <div class="sub-step"><span>1</span>Diagnóstico del país</div>
+    <div class="diag-kpi" id="diagKpi"></div>
+    <div class="chart-card">
+      <div class="ch-head"><h3>Dónde el Perú es fuerte y dónde es débil en IA</h3><p class="note">Puesto entre 70 economías en subfactores del Ranking Mundial Digital y de IA 2026 (IMD y Centrum PUCP). Más a la izquierda es mejor.</p><div class="legend"><span><i style="background:var(--s1)"></i>Mitad superior</span><span><i style="background:#F38BA8"></i>Entre los 10 últimos</span><span><i style="background:var(--mute)"></i>Resto</span></div></div>
+      <div class="dots" id="peDots"></div>
+    </div>
+    <div class="sub-step"><span>2</span>Hitos normativos</div>
+    <div class="chart-card">
+      <div class="ch-head"><h3>Cómo llegó el Perú a tener reglas de IA</h3><div class="xhint">Toca un hito: se voltea y te explica de qué trata</div></div>
+      <div class="pe-hitos" id="peHitos"></div>
+    </div>
+    <div class="sub-step"><span>3</span>Plazos y Oficial de IA</div>
+    <div class="chart-card">
+      <div class="ch-head"><h3>Plazos del Estado para cumplir el reglamento de IA</h3><p class="note">Plazos máximos contados desde la publicación del DS 115-2025-PCM (set. 2025). La línea vertical marca hoy.</p></div>
+      <div class="gantt" id="gantt"></div>
+    </div>
+    
+    <div class="oia" id="oia">
+      <div class="oia-head">
+        <div class="sec-ic" style="width:56px;height:56px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/><path d="M17 3l1.5 1.5L21 2"/></svg></div>
+        <div><div class="eyebrow">Nuevo rol obligatorio · Directiva 002-2026-PCM/SGTD</div><h3 style="font-size:1.6rem;margin-top:4px">El Oficial de Inteligencia Artificial (OIA)</h3>
+        <p class="lead" style="margin-top:6px">Desde octubre de 2026, las entidades públicas deben designar a una persona responsable de la IA. Es la figura que conecta la estrategia, la ley y el día a día de los sistemas.</p></div>
+      </div>
+      <div class="oia-grid">
+        <div class="ld-box"><div class="eyebrow">Qué hace</div><ul class="oia-ul"><li>Formula la política institucional de uso de IA.</li><li>Dirige el Plan de Acción de IA de la entidad.</li><li>Supervisa que los sistemas cumplan la normativa.</li><li>Integra el Comité de Gobierno y Transformación Digital.</li></ul></div>
+        <div class="ld-box"><div class="eyebrow">Quién debe designarlo</div><ul class="oia-ul"><li>Ministerios y sus adscritas, Poder Judicial, Congreso y organismos autónomos.</li><li>Universidades públicas e IPRESS públicas II-2 o superior.</li><li>Gobiernos regionales y municipalidades tipo A y C.</li><li>Empresas públicas regionales y locales.</li></ul></div>
+        <div class="ld-box"><div class="eyebrow">Plazos</div><ul class="oia-ul"><li>Designación en 6 a 12 meses según el tipo de entidad.</li><li>Perfil mínimo: grado de bachiller y al menos 40 horas de especialización en IA, exigible a los 12 meses de vigencia de la directiva.</li><li>Lo designa la máxima autoridad administrativa.</li></ul></div>
+      </div>
+      <div class="eyebrow" style="margin-top:22px">Con quién trabaja</div>
+      <div class="roles" id="roles"></div>
+      <p class="note" style="margin-top:12px">Para el sector privado no existe aún un cargo obligatorio equivalente, pero designar un responsable de IA es una buena práctica alineada con ISO/IEC 42001. Fuentes: <a href="https://www.gob.pe/institucion/pcm/normas-legales/8743150-004-2026-pcm-sgtd">Resolución 004-2026-PCM/SGTD</a>, <a href="https://elperuano.pe/noticia/307286-inteligencia-artificial-en-el-estado-establecen-perfil-y-responsabilidades-de-un-nuevo-oficial">El Peruano</a>, <a href="https://lpderecho.pe/oficial-inteligencia-artificial-oia-perfil-funciones-plazos-directiva-002-2026-pcm-sgtd/">LP Derecho</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section id="latam">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 3 · Normativa · América Latina</div>
+      <h2>¿Quién está más preparado y quién regula más rápido?</h2>
+      <p class="lead">Comparación entre países: capacidad en IA (ILIA 2026), avance de la regulación y ranking IMD. El detalle del Perú está en la sección anterior.</p>
+    </div>
+    <div class="chart-grid">
+      <div class="chart-card">
+        <div class="ch-head"><h3>Preparación para la IA · ILIA 2026</h3><p class="note">Puntaje de 0 a 100. Pioneros desde 60, adoptantes de 35 a 60. Fuente: CEPAL y CENIA, oct. 2026.</p></div>
+        <div class="hbars" id="ilia"></div>
+      </div>
+      <div class="chart-card">
+        <div class="ch-head"><h3>Avance de la regulación de la IA</h3><p class="note">Etapa más avanzada alcanzada por cada país a noviembre de 2026.</p></div>
+        <div class="track" id="regTrack"></div>
+      </div>
+    </div>
+    <div class="chart-card">
+      <div class="ch-head"><h3>Ranking Mundial Digital y de IA 2026 · América Latina</h3><p class="note">Puntaje de 0 a 100 y puesto entre 70 economías. Fuente: IMD y Centrum PUCP, publicado por Gestión el 24 nov. 2026.</p></div>
+      <div class="hbars" id="imd"></div>
+    </div>
+    <div class="filters" id="latFilters" style="margin-top:26px"></div>
+    <div class="latam" id="latGrid"></div>
+    <p class="note" style="margin-top:14px">El estado legislativo cambia rápido. Verifica en los portales oficiales de cada congreso antes de usar estos datos en un informe.</p>
+  </div>
+</section>
+
+<section id="marcos" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 3 · Marcos internacionales</div>
+      <h2>Los principios orientan, las leyes obligan y los estándares lo demuestran</h2>
+      <p class="lead">Qué es obligatorio, qué es certificable y dónde aplica cada marco. Al final, los plazos del Perú frente a los de la Unión Europea.</p>
+    </div>
+    <div class="tbl-wrap"><div class="matrix" id="matrix"></div></div>
+    <div class="chart-card">
+      <div class="ch-head"><h3>Dos relojes: los plazos del Perú frente a los de la Unión Europea</h3><div class="legend"><span><i style="background:var(--s1)"></i>Perú</span><span><i style="background:var(--s2)"></i>Unión Europea</span><span><i class="hollow"></i>Próximo</span></div></div>
+      <div class="clocks" id="clocks"></div>
+      <div class="clocks-m" id="clocksM"></div>
+    </div>
+
+  </div>
+</section>
+
+<section id="casos">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 4 · Gobernanza aplicada</div>
+      <h2>Aciertos y errores reales</h2>
+      <p class="lead">Cada caso deja una lección de gobernanza. Toca una tarjeta para verla.</p>
+    </div>
+    <div class="filters" id="caseFilters"></div>
+    <div class="cases" id="cases"></div>
+  </div>
+</section>
+
+<section id="protocolo" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 4 · Gobernanza aplicada</div>
+      <h2>¿Qué tan lista está tu organización?</h2>
+      <p class="lead">Marca lo que ya existe. Verás tu nivel general y por dimensión. Solo se guarda en este navegador.</p>
+    </div>
+    <div class="tool">
+      <div class="checks" id="checks"></div>
+      <div class="score" aria-live="polite">
+        <div class="eyebrow">Nivel de madurez</div>
+        <div class="big" id="pct">0%</div>
+        <div class="bar"><i id="barFill"></i></div>
+        <h3 id="lvlName"></h3>
+        <p id="lvlText" class="lead"></p>
+        <div class="dims" id="dims"></div>
+        <div><div class="eyebrow" style="margin-bottom:6px">Siguiente paso sugerido</div><p id="nextStep"></p></div>
+        <button class="btn ghost" id="resetChecks" type="button">Reiniciar</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="quiz">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Paso 4 · Cierre</div>
+      <h2>Pon a prueba lo aprendido</h2>
+    </div>
+    <div class="quiz" id="quizBox"></div>
+  </div>
+</section>
+
+<section id="noticias" class="band">
+  <div class="wrap">
+    <div class="sec-head">
+      <div class="eyebrow">Consulta · Lo último</div>
+      <h2>Lo que se está moviendo</h2>
+      <p class="lead">Arriba, las noticias que se actualizan solas cuatro veces al día. Abajo, las notas clave analizadas: tócalas para ver objetivo, público, impacto y ejemplo.</p>
+    </div>
+    <div class="live" id="live">
+      <div class="live-head"><span class="pulse-dot" aria-hidden="true"></span><b>En vivo</b><span id="liveStamp" class="note">Cargando noticias automáticas…</span></div>
+      <div class="tabs" id="liveTabs" style="margin:0"></div>
+      <div class="live-list" id="liveList"></div>
+      <button class="btn ghost" id="liveMore" type="button" hidden>Ver más noticias</button>
+    </div>
+    <h3 style="margin:34px 0 14px">Notas clave analizadas</h3>
+    <div class="filters" id="newsFilters"></div>
+    <div class="news" id="news"></div>
+    <div class="srcbox" id="fuentes-vivo">
+      <div class="eyebrow">Fuentes que alimentan esta sección</div>
+      <h3 style="margin-top:6px">Cómo se construye "Lo último"</h3>
+      <p class="note" style="margin-top:6px">Un proceso automático revisa estas fuentes todos los días a las 6:00, 12:00, 16:00 y 20:00 (hora de Lima), conserva solo lo que trata de inteligencia artificial, la separa en "Ética y regulación" (leyes, derechos, datos, sesgos, deepfakes, empleo) y "Miscelánea IA" (productos, empresas, ciencia y usos), elimina duplicados y publica las noticias de los últimos 21 días. Si una fuente falla, se mantienen sus noticias anteriores. Los horarios dependen de GitHub Actions y pueden retrasarse unos minutos.</p>
+      <div class="srclist" id="srcList"></div>
+      <p class="note" id="srcFoot" style="margin-top:10px"></p>
+    </div>
+  </div>
+</section>
+
+<section id="fuentes">
+  <div class="wrap">
+    <div class="sec-head"><div class="eyebrow">Consulta · Fuentes</div><h2>Referencias confiables</h2></div>
+    <ul class="srcs">
+      <li><a href="#fuentes-vivo">Fuentes automáticas de la sección Lo último</a>: Gestión, El Comercio, Andina, El Peruano, Gob.pe, Infobae Perú, CEPAL y UNESCO.</li>
+      <li><a href="https://gestion.pe">Gestión, edición del 24 nov. 2026</a>: Ranking Mundial Digital y de IA 2026 (IMD y Centrum PUCP), cooperación China-Perú en IA, Millicom y Entel Perú, minería autónoma, informe del MIT sobre IA en educación y Financial Times sobre regulación de IA en EE. UU.</li>
+      <li><a href="https://busquedas.elperuano.pe/dispositivo/NL/2192926-1">Ley 31814 (El Peruano)</a></li>
+      <li><a href="https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ley_29733.pdf">Ley 29733 (Congreso)</a></li>
+      <li><a href="https://www.gob.pe/institucion/anpd/normas-legales/6554453-16-2024-jus">DS 016-2024-JUS (ANPD)</a></li>
+      <li><a href="https://busquedas.elperuano.pe/dispositivo/NL/1003117-1">Ley 30096 (El Peruano)</a></li>
+      <li><a href="https://busquedas.elperuano.pe/dispositivo/NL/2436426-1">DS 115-2025-PCM, Reglamento de la Ley 31814 (El Peruano)</a></li>
+      <li><a href="https://elperuano.pe/noticia/294852-estrategia-2026-2030-promovera-uso-seguro-etico-e-inclusivo-de-ia">ENIA 2026-2030 (El Peruano)</a></li>
+      <li><a href="https://www.garrigues.com/es_ES/noticia/peru-aprueba-estrategia-nacional-inteligencia-artificial-enia-establece-obligaciones">Garrigues: Perú aprueba la ENIA</a></li>
+      <li><a href="https://www.gob.pe/institucion/pcm/noticias/1387571-gobierno-presenta-la-estrategia-nacional-de-inteligencia-artificial-enia-para-fortalecer-la-gestion-segura-inclusiva-y-etica-de-la-ia">PCM: presentación de la ENIA</a></li>
+      <li><a href="https://www.unesco.org/en/artificial-intelligence/recommendation-ethics">UNESCO: Recomendación sobre la Ética de la IA</a></li>
+      <li><a href="https://oecd.ai/en/ai-principles">OCDE: Principios de IA</a></li>
+      <li><a href="https://www.nist.gov/itl/ai-risk-management-framework">NIST AI RMF</a> y <a href="https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence">NIST AI 600-1</a></li>
+      <li><a href="https://www.iso.org/standard/42001">ISO/IEC 42001:2023</a></li>
+      <li><a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj">Reglamento (UE) 2024/1689</a></li>
+      <li><a href="https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act">White &amp; Case: entra en vigor el Digital Omnibus</a></li>
+      <li><a href="https://www.gob.pe/institucion/pcm/normas-legales/8743150-004-2026-pcm-sgtd">Resolución 004-2026-PCM/SGTD: Directiva del Oficial de IA</a></li>
+      <li><a href="https://www.cepal.org/es/publicaciones/90413-indice-latinoamericano-inteligencia-artificial-ilia-2026">CEPAL: ILIA 2026</a></li>
+      <li><a href="https://www.garrigues.com/es_ES/noticia/peru-aprueba-reglamento-ley-promueve-uso-inteligencia-artificial-favor-desarrollo-economico">Garrigues: vigencia del reglamento de IA</a></li>
+      <li><a href="https://www.wipo.int/publications/en/details.jsp?id=4713">OMPI: IA generativa y propiedad intelectual</a></li>
+      <li><a href="https://unesdoc.unesco.org/ark:/48223/pf0000386693">UNESCO: IA generativa en educación e investigación</a></li>
+      <li><a href="https://oecd.ai/en/catalogue/tools">OCDE: catálogo de herramientas de IA confiable</a></li>
+      <li><a href="https://www.swissinfo.ch/spa/la-justicia-de-per%C3%BA-emplear%C3%A1-la-ia-para-analizar-expedientes-y-proyectar-resoluciones/89775025">Poder Judicial: asistente Curia (Swissinfo/EFE)</a></li>
+      <li><a href="https://observatorioblockchain.com/ia/la-administracion-tributaria-de-peru-fija-12-reglas-para-utilizar-la-ia/">SUNAT: 12 compromisos de uso de IA</a></li>
+      <li><a href="https://www.bbva.com/es/innovacion/ocho-principios-para-una-ia-responsable-en-bbva/">BBVA: ocho principios de IA responsable</a></li>
+      <li><a href="https://acento.com.do/radar-innovador/regulacion-de-la-ia-en-america-latina-quien-avanza-quien-frena-y-que-esta-en-juego-en-2026-9641659.html">Regulación de la IA en América Latina 2026</a></li>
+      <li><a href="https://andina.pe/agencia/noticia-elecciones-2026-jne-presento-guia-contra-desinformacion-1060767.aspx">JNE: Guía contra la desinformación</a></li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Guía informativa sobre ética, normatividad y gobernanza de la IA generativa en el Perú y América Latina. No constituye asesoría legal. Contenido revisado el 28 de noviembre de 2026; las noticias de "Lo último" se actualizan solas.</div>
+</footer>
+
+<script>
+const $=s=>document.querySelector(s);
+const el=(t,a={},h="")=>{const e=document.createElement(t);for(const k in a)e.setAttribute(k,a[k]);e.innerHTML=h;return e};
+
+const HOVER=matchMedia("(hover:hover) and (pointer:fine)").matches;
+const flipCard=(front,back,cls="")=>{
+ const c=el("div",{class:"flip "+cls,role:"button",tabindex:"0","aria-pressed":"false"},`<div class="flip-in"><div class="face front">${front}<span class="hint">${HOVER?"Pasa el mouse o toca":"Toca para voltear"}</span></div><div class="face back">${back}<span class="hint">Volver</span></div></div>`);
+ let pin=false,hov=false;
+ const sync=()=>{const on=pin||hov;c.classList.toggle("on",on);c.setAttribute("aria-pressed",String(on))};
+ c.addEventListener("click",e=>{if(e.target.closest("a,button"))return;if(c.classList.contains("on")){pin=false;hov=false}else{pin=true}sync()});
+ c.addEventListener("keydown",e=>{if(e.target!==c)return;if(e.key==="Enter"||e.key===" "){e.preventDefault();pin=!pin;sync()}});
+ if(HOVER){c.addEventListener("mouseenter",()=>{hov=true;sync()});c.addEventListener("mouseleave",()=>{hov=false;pin=false;sync()})}
+ return c};
+const IC={
+ net:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2l8 4.5v9L12 20l-8-4.5v-9z"/><path d="M12 2v18M4 6.5l16 9M20 6.5l-16 9"/><circle cx="12" cy="11" r="2"/></svg>',
+ eye:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>',
+ bulb:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 18h6M10 21h4M12 3a6 6 0 00-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0012 3z"/></svg>',
+ user:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>',
+ hand:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 11V6a2 2 0 014 0v5M11 10V4a2 2 0 014 0v6M15 10V6a2 2 0 014 0v8a7 7 0 01-7 7h-1a6 6 0 01-5-2.7L3 14a2 2 0 013-2.5L7 13"/></svg>',
+ people:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c1-3.5 3.3-5 6-5s5 1.5 6 5M15 15c2.6 0 4.6 1.4 5.5 4"/></svg>',
+ leaf:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 19C5 10 11 4 20 4c0 9-6 15-15 15z"/><path d="M5 19l8-8"/></svg>',
+ case:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 012-2h2a2 2 0 012 2v2M3 13h18"/></svg>',
+ news:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg>',
+ check:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 9l2 2 4-4M8 15h8"/></svg>',
+ quiz:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 015 .5c0 1.7-2.5 2-2.5 3.5M12 17h.01"/></svg>',
+ shield:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6l8-3z"/><path d="M9 12l2 2 4-4"/></svg>',
+ chip:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/><path d="M10 10h4v4h-4z"/></svg>',
+ doc:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 3h7l5 5v13H7z"/><path d="M14 3v5h5M10 13h6M10 17h6"/></svg>',
+ lock:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 018 0v3"/><circle cx="12" cy="15" r="1.4"/></svg>',
+ map:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 6l5-2 6 2 5-2v14l-5 2-6-2-5 2z"/><path d="M9 4v14M15 6v14"/></svg>',
+ alert:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3l9 16H3z"/><path d="M12 10v4M12 17h.01"/></svg>',
+ globe:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg>',
+ scale:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M12 3v18M5 21h14M5 7h14"/><path d="M5 7l-3 6a3 3 0 006 0zM19 7l-3 6a3 3 0 006 0z"/></svg>'
+};
+const ilia=[["Chile",71.4],["Brasil",68.4],["Uruguay",67.0],["Colombia",56.8],["Costa Rica",56.0],["Argentina",55.6],["Perú",52.7],["México",52.0],["Ecuador",51.8],["Rep. Dominicana",45.1],["Panamá",39.3],["El Salvador",37.9],["Trinidad y Tobago",35.5]];
+
+/* ---------- CIFRAS QUE SE VOLTEAN ---------- */
+const BIG={
+ reg:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8h22l10 10v38H18z"/><path d="M40 8v10h10"/><path d="M24 30h20M24 38h20M24 46h12"/><circle cx="46" cy="48" r="9" fill="rgba(79,209,197,.15)"/><path d="M42 48l3 3 6-6"/></svg>',
+ ilia:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 56h48"/><rect x="12" y="34" width="8" height="22" rx="2"/><rect x="26" y="22" width="8" height="34" rx="2"/><rect x="40" y="12" width="8" height="44" rx="2" fill="rgba(79,209,197,.15)"/><path d="M14 26l12-10 12 6 14-12"/><circle cx="52" cy="10" r="3" fill="currentColor"/></svg>',
+ emp:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><rect x="10" y="20" width="26" height="36" rx="2"/><path d="M36 30h18v26H36"/><path d="M16 28h4M26 28h4M16 36h4M26 36h4M16 44h4M26 44h4M42 38h6M42 46h6"/><circle cx="48" cy="14" r="8" fill="rgba(79,209,197,.15)"/><path d="M45 14h6M48 11v6"/></svg>',
+ imd:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><circle cx="32" cy="32" r="22"/><path d="M10 32h44M32 10c7 6 10 14 10 22s-3 16-10 22c-7-6-10-14-10-22s3-16 10-22z"/><circle cx="46" cy="46" r="9" fill="rgba(243,139,168,.15)" stroke="#F38BA8"/><path d="M43 46h6" stroke="#F38BA8"/></svg>',
+ jne:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2"><rect x="12" y="30" width="40" height="26" rx="3"/><path d="M24 30V12h16v18"/><path d="M28 20h8"/><path d="M32 4l10 18H22z" fill="rgba(243,139,168,.15)" stroke="#F38BA8"/><path d="M32 11v5M32 19v.5" stroke="#F38BA8"/></svg>'};
+
+const CE={"reg": "Un banco que usa IA para evaluar créditos debe poder mostrar cómo funciona el sistema y que una persona revisa los casos sensibles.", "ilia": "Un ministerio que quiere usar IA necesita primero datos ordenados y personal capacitado; sin eso, el proyecto no despega.", "imd": "Un hospital quiere un asistente de IA, pero faltan especialistas locales para construirlo y mantenerlo.", "emp": "Una tienda prueba un chatbot, pero no usa IA en inventarios ni en precios: eso todavía no es adopción real.", "jne": "Circula un video falso de un candidato; el JNE lo detecta y lo desmiente por sus canales oficiales."};
+const cifras=[
+ {n:"22 ene. 2026",t:"Entra en vigor el Reglamento de la Ley 31814 de IA (DS 115-2025-PCM)",ic:"reg",h:"Desde ese día, la IA en el Perú tiene reglas obligatorias.",p:"Prohíbe los usos que dañan derechos, como la vigilancia masiva sin base legal, y exige control humano cuando la IA decide sobre crédito, empleo, salud o educación.",w:"Si tu organización usa IA para decidir sobre personas, ya debe cumplir.",u:"https://www.garrigues.com/es_ES/noticia/peru-aprueba-reglamento-ley-promueve-uso-inteligencia-artificial-favor-desarrollo-economico",f:"Garrigues"},
+ {n:"52,7",c:52.7,d:1,t:"Puntos del Perú en el Índice Latinoamericano de IA (ILIA 2026) de CEPAL: puesto 7 de 20",ic:"ilia",h:"El Perú aprueba a medias en preparación para la IA.",p:"El índice mide talento, infraestructura, investigación y gobierno. El Perú está a casi 19 puntos de Chile (71,4) y avanzó solo 0,8 en un año.",w:"Sin talento ni datos, las leyes no bastan para competir.",u:"https://www.cepal.org/es/publicaciones/90413-indice-latinoamericano-inteligencia-artificial-ilia-2026",f:"CEPAL"},
+ {n:"65 de 70",ic:"imd",t:"Puesto del Perú en el Ranking Mundial Digital y de IA 2026 (IMD y Centrum PUCP)",h:"En la región, el Perú solo supera a Venezuela en adopción digital y uso de la IA.",p:"Con 56,3 puntos de 100, subió un puesto, pero es último en talento (70.º) y está 68.º en adopción de IA en empresas. Chile, el mejor de la región, ocupa el puesto 45.",w:"El talento es el cuello de botella: sin personas preparadas, la IA no escala.",u:"https://gestion.pe",f:"Gestión, 24 nov. 2026"},
+ {n:"5%",c:5,suf:"%",t:"De empresas peruanas integra IA en sus procesos clave (estudio Tivit, nov. 2026)",ic:"emp",h:"Solo 5 de cada 100 empresas usa IA donde de verdad mueve el negocio.",p:"La mayoría se queda en pilotos o en un chatbot. Aun así, la mitad de ejecutivos ya tiene algún gobierno formal de IA generativa.",w:"Quien ordene hoy su gobierno de IA podrá escalar antes que su competencia.",u:"https://forbes.pe/tecnologia/2026-11-19/peru-avanza-en-soberania-de-datos-pero-solo-el-5-de-sus-empresas-integra-la-ia-a-procesos-clave-segun-la-tecnologica-tivit",f:"Forbes Perú"},
+ {n:"+700",c:700,pre:"+",t:"Alertas de desinformación detectadas por el JNE en las Elecciones Generales 2026",ic:"jne",h:"La IA ya influye en cómo nos informamos para votar.",p:"El JNE rastreó más de 700 casos de contenido falso en redes, incluidos videos y audios manipulados con IA, y publicó una guía para detectar deepfakes.",w:"Verificar antes de compartir también es usar la IA con responsabilidad.",u:"https://andina.pe/agencia/noticia-elecciones-2026-jne-detecta-mas-700-alertas-desinformacion-1065586.aspx",f:"Andina"}];
+(()=>{const g=$("#cifrasGrid");cifras.forEach(x=>g.append(flipCard(
+ `<span class="bigic">${BIG[x.ic]}</span><b class="cnum"${x.c?` data-count="${x.c}" data-dec="${x.d||0}" data-pre="${x.pre||""}" data-suf="${x.suf||""}"`:""}>${x.n}</b><span class="t">${x.t}</span>`,
+ `<span class="bt">Qué significa</span><span class="big1">${x.h}</span><p>${x.p}</p><span class="bt">Ejemplo</span><p>${CE[x.ic]}</p><span class="why">${x.w}</span><a class="src" href="${x.u}" target="_blank" rel="noopener">Fuente: ${x.f}</a><a class="src" href="${({reg:"#leyes",ilia:"#latam",imd:"#peru",emp:"#peru",jne:"#noticias"})[x.ic]}">${({reg:"Ver la norma",ilia:"Ver la comparación regional",imd:"Ver el diagnóstico del Perú",emp:"Ver el diagnóstico del Perú",jne:"Ver lo último"})[x.ic]} →</a>`,"cifra-f")))})();
+
+/* ---------- DIAGNÓSTICO DEL PERÚ ---------- */
+(()=>{const box=$("#diagKpi");if(!box)return;const D=[["65.º de 70", "Ranking Mundial Digital y de IA 2026 (IMD y Centrum PUCP)", "Es el puesto del Perú entre 70 economías según su preparación digital y de IA.", "Es como sacar 56,3 sobre 100: aprueba, pero por debajo de Chile, Brasil, Argentina, Colombia y México."], ["56,3", "puntos de 100; en la región solo supera a Venezuela", "Es el puntaje total del Perú en el ranking, de 0 a 100.", "Chile, el mejor de la región, llega a 72,7; Venezuela, el último, a 39,1."], ["70.º", "en talento: el último lugar del mundo", "Mide si el país tiene personas con las habilidades para crear y usar IA.", "Un banco que quiere armar un equipo de IA no encuentra suficientes especialistas locales."], ["68.º", "en adopción de IA en empresas", "Mide cuántas empresas usan IA en su operación diaria, no solo en pruebas.", "Una tienda con un chatbot de prueba, pero sin IA en inventarios ni precios, cuenta como adopción baja."]];
+ D.forEach(d=>box.append(flipCard(`<b class="dkn">${d[0]}</b><span class="dkl">${d[1]}</span>`,`<span class="bt">Qué significa</span><p>${d[2]}</p><span class="bt">Ejemplo</span><p>${d[3]}</p>`,"dk")))})();
+/* ---------- ROLES DEL OIA ---------- */
+(()=>{const roles=[["Oficial de IA","Política, plan y cumplimiento de IA","Es el dueño de la IA en la entidad.","Aprueba la política de uso, dirige el plan de IA y vigila que cada sistema cumpla la norma."],
+ ["Oficial de Datos Personales","Ley 29733 y DS 016-2024-JUS","Cuida los datos de las personas.","Verifica que la IA use datos con consentimiento, finalidad clara y seguridad."],
+ ["Oficial de Seguridad y Confianza Digital","Ciberseguridad e incidentes","Protege a la IA de ataques y fallas.","Gestiona riesgos de ciberseguridad y responde cuando algo sale mal."],
+ ["Comité de Gobierno y Transformación Digital","Aprueba y supervisa proyectos de IA","Decide qué proyectos de IA avanzan.","Lidera, evalúa y supervisa los sistemas de IA estratégicos de la entidad."],
+ ["SGTD de la PCM","Autoridad nacional de IA","Pone las reglas para todo el Estado.","Dirige, evalúa y supervisa el uso de la IA en el país y da asistencia técnica."]];
+ const RE=["En un hospital regional, revisa que el sistema de triaje con IA tenga supervisión médica antes de usarse.", "Si un ministerio quiere entrenar un modelo con datos de ciudadanos, verifica el consentimiento y la finalidad.", "Si alguien engaña a un chatbot institucional para filtrar datos, activa la respuesta al incidente.", "Aprueba que una municipalidad pruebe un asistente virtual en su mesa de partes antes de ampliarlo.", "Orienta a un ministerio sobre cómo clasificar el riesgo de su sistema de IA."];
+ const box=$("#roles");if(!box)return;roles.forEach((r,i)=>box.append(flipCard(`<b>${r[0]}</b><span>${r[1]}</span>`,`<span class="bt">Qué significa</span><b>${r[2]}</b><p>${r[3]}</p><span class="bt">Ejemplo</span><p>${RE[i]}</p>`,i===0?"role-core":"")))})();
+/* ---------- UNIDADES ---------- */
+const units=[
+ {t:"I. Fundamentos éticos",w:"Principios · Dilemas",d:"Qué es la IA generativa y con qué lentes éticas evaluarla.",c:["Diferencias entre IA, aprendizaje automático, modelos fundacionales y LLM","Capacidades, alucinaciones y límites","Enfoques deontológico, utilitarista, de la virtud y del cuidado","Principios: equidad, transparencia, explicabilidad, privacidad, supervisión humana"],e:"Distinguir qué es la IA generativa y razonar un dilema con distintas teorías éticas.",r:["UNESCO 2021","OCDE 2024","Floridi 2023","Coeckelbergh 2020"]},
+ {t:"II. Riesgos y derechos",w:"Clasificador de riesgo",d:"Dónde la IA generativa puede dañar personas o a la organización.",c:["Sesgos, estereotipos, deepfakes y desinformación","Datos personales, consentimiento, anonimización, ataques por prompt","Derechos de autor, licencias, atribución y plagio","Declaración transparente del uso de IA"],e:"Detectar sesgos, alucinaciones y riesgos de privacidad y propiedad intelectual.",r:["NIST AI 600-1","OMPI 2024","Comisión Europea: protección de datos"]},
+ {t:"III. Normativa y estándares",w:"Leyes · Perú · Latam · Marcos",d:"Qué es obligatorio, qué es recomendable y quién responde.",c:["Ética, ley, regulación, política y estándar; hard law y soft law","Responsabilidades de proveedor, desarrollador, implementador y usuario","UNESCO, OCDE, NIST AI RMF, ISO/IEC 42001","EU AI Act y legislación nacional"],e:"Saber qué norma o estándar aplica y quién responde en cada caso.",r:["Reglamento (UE) 2024/1689","ISO/IEC 42001","NIST AI 100-1"]},
+ {t:"IV. Gobernanza aplicada",w:"Casos · Protocolo · Quiz",d:"Llevar todo a un protocolo que funcione en la institución.",c:["Evaluación de impacto: partes interesadas, daños, probabilidad y severidad","Controles preventivos, detectivos y correctivos; riesgo residual","Usos permitidos, condicionados y prohibidos","Indicadores, auditoría, reclamos, incidentes y rendición de cuentas"],e:"Diseñar un protocolo de uso responsable y medir si funciona.",r:["NIST AI RMF Playbook","OCDE: catálogo de herramientas","ISO/IEC 42001"]}
+];
+const ut=$("#unitTabs"),up=$("#unitPanel");
+function showUnit(i){[...ut.querySelectorAll(".stepf")].forEach((b,j)=>b.toggleAttribute("data-sel",i===j));const u=units[i];
+ up.innerHTML=`<div><div class="weeks">${u.w}</div><h3 style="font-size:1.4rem;margin-top:6px">${u.t}</h3><p class="lead" style="margin-top:8px">${u.d}</p><div class="deliv"><b>Lo que podrás hacer:</b> ${u.e}</div><a class="go" href="${["#principios","#riesgo","#leyes","#casos"][i]}">Ir al paso →</a></div>
+ <div><div class="eyebrow">Contenidos</div><ul>${u.c.map(x=>`<li>${x}</li>`).join("")}</ul><div class="eyebrow" style="margin-top:16px">Lecturas clave</div><div class="hero-meta" style="margin-top:8px">${u.r.map(x=>`<span class="chip">${x}</span>`).join("")}</div></div>`;}
+const UI=["brujula","piramide","escudo","icosaedro"].map((f,i)=>`<img src="img/${f}.png" alt="" width="640" height="640" loading="lazy" class="obj o${i}">`);
+const UL=["Valores y Ética","Gestión de Riesgos","Normatividad","Gobernanza"];
+const UC=[["Los principios que guían cómo usar la IA: equidad, transparencia, privacidad y supervisión humana.", "Un banco avisa al cliente que lo atiende una IA y le deja pedir hablar con una persona."], ["Clasificar cada uso de IA según el daño que puede causar y aplicar controles proporcionales.", "Un chatbot de consultas es de riesgo bajo; un sistema que aprueba créditos es de riesgo alto y exige supervisión humana."], ["Las leyes y estándares que dicen qué es obligatorio: Ley 31814 y su reglamento, el AI Act de la UE e ISO/IEC 42001.", "Una empresa que usa IA para decidir contrataciones debe registrar cómo funciona el sistema y revisar sus resultados con una persona."], ["Convertir las reglas en práctica: responsables, políticas, medición y mejora continua.", "Una entidad pública designa un Oficial de IA que aprueba la política de uso y revisa los incidentes."]];
+units.forEach((u,i)=>{
+ const c=flipCard(`<span class="art">${UI[i]}</span><span class="lbl">0${i+1} · ${UL[i]}</span><small>${u.w}</small>`,
+  `<span class="bt">Qué significa</span><p>${UC[i][0]}</p><span class="bt">Ejemplo</span><p>${UC[i][1]}</p><a class="fxbtn" href="${["#principios","#riesgo","#leyes","#casos"][i]}">Ir al paso →</a>`,"stepf");
+ c.setAttribute("aria-label",`Paso ${i+1}: ${UL[i]}`);c.addEventListener("click",()=>showUnit(i));ut.append(c)});showUnit(0);
+
+/* ---------- PRINCIPIOS ---------- */
+const prin=[
+ ["Equidad","¿Probamos si el modelo trata distinto a mujeres, adultos mayores o personas de regiones?","Que el sistema no produzca resultados injustos o discriminatorios para ningún grupo de personas.","Medir tasas de error y de aprobación por grupo antes de lanzar, y repetir la medición cada trimestre.","UNESCO · OCDE","Un banco descubre que su modelo aprueba menos créditos a trabajadores informales y corrige los datos y las reglas."],
+ ["Transparencia","¿El cliente sabe que habla con una IA?","Que las personas sepan cuándo interactúan con una IA o ven contenido generado por ella, y para qué se usa.","Aviso visible de IA en chatbots y etiqueta en imágenes, audios y videos sintéticos.","Ley 31814 · EU AI Act art. 50","Un chatbot de una telecom empieza con «Soy un asistente de IA» y ofrece pasar con una persona."],
+ ["Explicabilidad","¿Podemos explicarle a alguien por qué le negamos un crédito?","Poder dar una razón comprensible de por qué el sistema llegó a una decisión concreta.","Documentar las variables que más pesan y entregar una explicación sencilla al afectado.","OCDE · NIST","Al rechazar un préstamo, el banco explica que pesaron el historial de pagos y los ingresos declarados."],
+ ["Privacidad","¿Qué datos personales entran al prompt y a dónde viajan?","Usar solo los datos personales necesarios, con consentimiento y protegidos durante todo el ciclo de vida.","Minimizar y anonimizar datos; no subir información de clientes a herramientas públicas sin contrato.","Ley 29733 · DS 016-2024-JUS","Un empleado no debe pegar la lista de clientes en un chatbot público: usa datos anonimizados o una herramienta con contrato."],
+ ["Seguridad","¿Resistimos un ataque por inyección de prompt?","Que el sistema funcione de forma robusta y resista errores, fallas y ataques maliciosos.","Pruebas de red team, filtros de entrada y salida, y monitoreo de fugas de información.","NIST AI 600-1","Antes de lanzar un asistente interno, el equipo intenta engañarlo con instrucciones maliciosas para ver si filtra datos."],
+ ["Supervisión humana","¿Quién puede revisar y revertir lo que decide el sistema?","Que una persona competente pueda vigilar, intervenir y anular las decisiones de la IA.","Nombrar un responsable con autoridad real en cada decisión de alto impacto.","DS 115-2025-PCM · EU AI Act art. 14","El sistema sugiere rechazar un subsidio y un funcionario revisa el caso antes de decidir."],
+ ["Responsabilidad","Si el chatbot promete algo falso, ¿quién responde?","Que siempre haya una persona u organización identificable que rinda cuentas por la IA.","Asignar un dueño a cada sistema y registrar sus decisiones e incidentes.","Caso Air Canada 2024","En 2024 Air Canada tuvo que cumplir el reembolso que su chatbot prometió por error."],
+ ["Inclusión","¿Funciona en quechua, para personas con discapacidad o con baja conectividad?","Que los beneficios de la IA lleguen a todos y no amplíen las brechas existentes.","Probar con usuarios diversos y mantener siempre un canal humano alternativo.","UNESCO · ENIA","Un servicio público ofrece el trámite en quechua y en ventanilla, además del chatbot."],
+ ["Sostenibilidad","¿Cuánta energía y agua consume nuestro uso de IA?","Que el uso de la IA considere su impacto ambiental y social a largo plazo.","Elegir el modelo más pequeño que resuelva la tarea y medir su huella.","UNESCO","Una empresa usa un modelo pequeño para clasificar correos en vez de uno enorme y gasta mucha menos energía."]
+];
+const pg=$("#principles");
+const PI=[IC.scale,IC.eye,IC.bulb,IC.lock,IC.shield,IC.user,IC.hand,IC.people,IC.leaf];
+prin.forEach((p,k)=>pg.append(flipCard(`<div class="p-ic">${PI[k]}</div><span class="tag" style="font-family:var(--f-mono);font-size:.72rem;color:var(--accent)">${p[4]}</span><h3>${p[0]}</h3><p style="color:var(--muted)">${p[1]}</p>`,
+ `<span class="bt">Qué significa</span><h3>${p[0]}</h3><p>${p[2]}</p><span class="bt">Ejemplo</span><p>${p[5]}</p>`)));
+
+/* ---------- DILEMAS ---------- */
+const dils=[
+ {t:"Scoring de crédito con IA",x:"Un banco puede aprobar créditos en segundos con un modelo que reduce la morosidad 15%, pero rechaza más a trabajadores informales de regiones, que tienen menos historial.",
+  l:{"Deontológico":["Hay un deber de no discriminar y de explicar la decisión al cliente, sin importar la ganancia.","Exige explicación individual y revisión humana de cada rechazo."],
+     "Utilitarista":["Suma el beneficio de más créditos y menor mora frente al daño de excluir a miles de informales.","Aceptable solo si se corrige el sesgo y el beneficio neto alcanza también a los excluidos."],
+     "Ética de la virtud":["¿Qué haría un banquero prudente y justo? No escondería un sesgo detrás de un número.","Publicar criterios y aceptar un poco menos de eficiencia a cambio de justicia."],
+     "Ética del cuidado":["Pone el foco en la relación con el cliente más vulnerable y en su contexto.","Crear una ruta alternativa con datos no tradicionales y acompañamiento humano."]}},
+ {t:"Chatbot del Estado en salud",x:"Un hospital público usa un asistente de IA generativa para orientar a pacientes. Reduce colas, pero a veces inventa información (alucina) sobre medicamentos.",
+  l:{"Deontológico":["El Estado tiene el deber de no dañar y de informar con verdad.","No debe dar indicaciones clínicas; solo orientar trámites, con aviso claro de que es IA."],
+     "Utilitarista":["Miles de consultas resueltas frente a pocos errores graves de alto costo.","Viable si se limitan los temas y se mide la tasa de error con umbrales de retiro."],
+     "Ética de la virtud":["Un servidor público íntegro no lanza algo que no entiende.","Piloto controlado y transparencia sobre sus límites."],
+     "Ética del cuidado":["El paciente mayor o con poca alfabetización digital es el más expuesto.","Derivación inmediata a una persona y diseño en lenguaje sencillo y en quechua."]}},
+ {t:"Monitoreo de empleados con IA",x:"Una empresa de telecomunicaciones quiere analizar llamadas de su call center con IA para evaluar el desempeño y decidir bonos y despidos.",
+  l:{"Deontológico":["Las personas no son medios: deben saberlo y consentir, y tener derecho a impugnar.","Informar, limitar la finalidad y prohibir despidos decididos solo por la IA."],
+     "Utilitarista":["Mejor calidad de servicio frente a estrés, vigilancia y posibles errores.","Usar la IA para capacitar, no para sancionar automáticamente."],
+     "Ética de la virtud":["Un buen líder busca confianza, no control total.","Construir el sistema con los trabajadores y sus representantes."],
+     "Ética del cuidado":["Considera el impacto emocional y la desigualdad de poder.","Canal de reclamo, revisión humana y datos que no salgan del propósito."]}}
+];
+let dI=0,lK=null;
+const dt=$("#dilTabs"),lr=$("#lensRow"),lo=$("#lensOut");
+function drawDil(){[...dt.children].forEach((b,j)=>b.setAttribute("aria-selected",j===dI));const d=dils[dI];$("#dilTitle").textContent=d.t;$("#dilText").textContent=d.x;
+ lr.innerHTML="";Object.keys(d.l).forEach(k=>{const b=el("button",{class:"lens"+(k===lK?" on":""),type:"button"},k);b.onclick=()=>{lK=k;drawDil()};lr.append(b)});
+ lo.innerHTML=lK?`<div class="verdict">Lente: ${lK}</div><p>${d.l[lK][0]}</p><p><b>Decisión que sugiere:</b> ${d.l[lK][1]}</p>`:`<p class="lead">Elige una lente para ver cómo cambia la respuesta. Compara al menos dos: ahí está el aprendizaje.</p>`;}
+dils.forEach((d,i)=>{const b=el("button",{class:"tab",type:"button"},d.t);b.onclick=()=>{dI=i;drawDil()};dt.append(b)});
+lK="Deontológico";drawDil();
+
+/* ---------- RIESGO ---------- */
+const lv={ban:["Prohibido","lv-ban"],high:["Alto","lv-high"],warn:["Transparencia","lv-warn"],ok:["Bajo","lv-ok"]};
+const LVJ={ban:["Uso indebido (prohibido)","Prohibido"],high:["Riesgo alto","Alto riesgo"],warn:["Riesgo aceptable","Riesgo limitado"],ok:["Riesgo aceptable","Riesgo mínimo"]};
+const uses=[
+ {n:"Puntaje social de ciudadanos para dar o quitar beneficios",s:"Sector público",l:"ban",pe:"Probable uso indebido (prohibido): el reglamento prohíbe los sistemas que afectan de forma irreversible y significativa los derechos fundamentales, como la vigilancia masiva sin base legal.",eu:"Práctica prohibida (art. 5) desde febrero de 2025.",c:["No implementar","Revisar sistemas existentes que se parezcan a esta práctica"]},
+ {n:"IA que manipula decisiones explotando vulnerabilidades (edad, discapacidad)",s:"Comercial",l:"ban",pe:"Uso indebido (prohibido): la manipulación engañosa está entre los usos prohibidos por el reglamento.",eu:"Práctica prohibida (art. 5).",c:["No implementar","Auditar campañas de marketing automatizadas"]},
+ {n:"Evaluación crediticia de personas",s:"Banca",l:"high",pe:"Riesgo alto: el reglamento incluye decisiones sobre acceso al crédito. Exige registro del funcionamiento, supervisión humana y evaluación previa.",eu:"Alto riesgo (Anexo III).",c:["Evaluación de impacto y pruebas de sesgo","Explicación al cliente y revisión humana","Registros y trazabilidad","Gestión de datos de calidad"]},
+ {n:"Selección, ascenso o despido de personal",s:"RR. HH.",l:"high",pe:"Riesgo alto: el reglamento incluye la selección, evaluación, contratación y cese de trabajadores.",eu:"Alto riesgo (Anexo III, empleo).",c:["Informar a postulantes y trabajadores","Pruebas de equidad por género y edad","Decisión final humana"]},
+ {n:"Triaje o apoyo al diagnóstico en salud",s:"Salud",l:"high",pe:"Riesgo alto: compromete la vida y la integridad.",eu:"Alto riesgo como dispositivo médico.",c:["Validación clínica","Supervisión del profesional de salud","Monitoreo de errores en producción"]},
+ {n:"Gestión de red eléctrica o de agua",s:"Energía",l:"high",pe:"Riesgo alto: infraestructura crítica y seguridad física.",eu:"Alto riesgo (infraestructura crítica).",c:["Pruebas de robustez y ciberseguridad","Plan de contingencia manual","Registro de incidentes"]},
+ {n:"Asignación de programas sociales",s:"Sector público",l:"high",pe:"Riesgo alto y evaluación de impacto obligatoria para entidades públicas.",eu:"Alto riesgo (acceso a servicios públicos esenciales).",c:["Evaluación de impacto algorítmico","Mecanismo de reclamo y reparación","Publicar el uso del sistema"]},
+ {n:"Chatbot de atención al cliente",s:"Telecom / banca",l:"warn",pe:"Riesgo aceptable. El principio de transparencia recomienda avisar que el usuario interactúa con IA.",eu:"Riesgo limitado (art. 50): informar que se interactúa con IA.",c:["Aviso visible de IA","Derivación a humano","Revisar lo que promete el bot"]},
+ {n:"Generación de imágenes o videos de marketing",s:"Comercial",l:"warn",pe:"Riesgo aceptable. Etiquetar el contenido sintético es buena práctica; el riesgo sube si se usa para engañar.",eu:"Riesgo limitado: marcar contenido sintético y deepfakes.",c:["Etiquetado de contenido sintético","Revisión de derechos de autor e imagen"]},
+ {n:"Resumen de documentos internos o correo",s:"Productividad",l:"ok",pe:"Riesgo bajo; aplican buenas prácticas y protección de datos.",eu:"Riesgo mínimo.",c:["No ingresar datos sensibles en herramientas públicas","Verificación humana de lo generado","Política interna de uso"]},
+ {n:"Filtro de spam o clasificación de tickets",s:"Operaciones",l:"ok",pe:"Riesgo bajo.",eu:"Riesgo mínimo.",c:["Monitoreo básico de desempeño"]}
+];
+const ul=$("#uses"),rr=$("#riskResult");
+rr.addEventListener("click",e=>{const b=e.target.closest("[data-lw]");if(b)openLaw(+b.dataset.lw)});
+function showUse(i){[...ul.children].forEach((b,j)=>b.classList.toggle("on",j===i));const u=uses[i],L=lv[u.l];
+ rr.innerHTML=`<div style="display:flex;gap:8px;flex-wrap:wrap"><span class="level ${L[1]}">Perú: ${LVJ[u.l][0]}</span><span class="level ${L[1]}">UE: ${LVJ[u.l][1]}</span></div><h3 style="font-size:1.25rem">${u.n}</h3>
+ <dl><div><dt>Perú · Ley 31814 y reglamento</dt><dd>${u.pe}</dd></div><div><dt>Unión Europea · AI Act</dt><dd>${u.eu}</dd></div>
+ <div><dt>Normas que aplican</dt><dd class="lawlinks"><button type="button" class="chip" data-lw="1">Reglamento DS 115-2025-PCM</button>${u.l==="high"||u.l==="ban"?`<button type="button" class="chip" data-lw="4">Ley 29733 de datos personales</button>`:""}<button type="button" class="chip" data-lw="6">EU AI Act</button></dd></div>
+ <div><dt>Controles mínimos</dt><dd><ul style="margin:4px 0 0;padding-left:18px">${u.c.map(x=>`<li>${x}</li>`).join("")}</ul></dd></div></dl>`;}
+uses.forEach((u,i)=>{const L=lv[u.l];const b=el("button",{class:"use",type:"button"},`<span>${u.n}<br><span class="s">${u.s}</span></span><span class="level ${L[1]}">${L[0]}</span>`);b.onclick=()=>showUse(i);ul.append(b)});
+showUse(2);
+document.querySelectorAll(".pyr").forEach((a,i)=>a.addEventListener("click",()=>{const k=["ban","high","warn","ok"][i];showUse(uses.findIndex(u=>u.l===k))}));
+
+/* ---------- PERU TIMELINE ---------- */
+
+/* ---------- LATAM ---------- */
+const lat=[
+ {c:"Perú",k:"law",s:"Ley vigente",t:"Ley 31814 (2023) y reglamento DS 115-2025-PCM vigente desde 2026. ENIA 2026-2030 para el sector público."},
+ {c:"El Salvador",k:"law",s:"Ley vigente",t:"Ley de Fomento de la IA y Tecnologías (2025), orientada a promover inversión e innovación."},
+ {c:"Brasil",k:"bill",s:"Proyecto avanzado",t:"PL 2338/2023 aprobado por el Senado en dic. 2024, inspirado en el enfoque de riesgo europeo. En revisión en la Cámara de Diputados. Tiene la LGPD y una autoridad de datos (ANPD) activa."},
+ {c:"Chile",k:"bill",s:"Proyecto avanzado",t:"Proyecto de ley de IA basado en riesgo (Boletín 16821-19) aprobado en la Cámara y en trámite en el Senado. Nueva ley de datos personales 21.719 entra en vigor en dic. 2026. Lidera el ILIA 2026 con 71,4 puntos."},
+ {c:"Colombia",k:"pol",s:"Política + proyectos",t:"Política Nacional de IA (CONPES 4144, feb. 2025) y proyectos de ley en trámite. La SIC aplica la Ley 1581 de datos. Su Corte Constitucional fijó criterios sobre jueces que usan IA (T-323 de 2024)."},
+ {c:"México",k:"bill",s:"Proyectos",t:"Varias iniciativas en el Congreso sin ley general aprobada. Protección de datos bajo la nueva ley federal de 2025."},
+ {c:"Uruguay",k:"pol",s:"Estrategia",t:"Estrategia Nacional de IA actualizada y tercer lugar en el ILIA 2026 (67,0 puntos). Ley de datos con nivel adecuado reconocido por la UE."},
+ {c:"Argentina",k:"pol",s:"Lineamientos",t:"Recomendaciones para una IA fiable en el sector público y proyectos de ley en discusión. Caso de Salta (2018) es referencia de riesgo en programas sociales."}
+];
+const lf=$("#latFilters"),lg=$("#latGrid");let lk="all";
+const latF=[["all","Todos"],["law","Ley vigente"],["bill","Proyecto de ley"],["pol","Política o estrategia"]];
+const LEX={"Perú": "Un banco en Lima que usa IA para evaluar créditos debe cumplir hoy el reglamento: control humano y registros del sistema.", "El Salvador": "Una empresa tecnológica que invierte en IA en El Salvador encuentra una ley pensada para promover la innovación.", "Brasil": "Una empresa que ofrece IA en Brasil debe prepararse para clasificar sus sistemas por riesgo cuando se apruebe la ley.", "Chile": "Un banco chileno prepara controles de riesgo y protección de datos ante su proyecto de ley de IA y su nueva ley de datos.", "Colombia": "Una empresa en Colombia sigue la política CONPES 4144 y cumple la Ley 1581 de datos mientras llega una ley de IA.", "México": "Una empresa en México usa IA bajo las reglas de datos personales; todavía no existe una ley general de IA.", "Uruguay": "Una empresa que opera en Uruguay se apoya en su estrategia nacional y en una ley de datos reconocida por la UE.", "Argentina": "Un programa social que use IA debe cuidar el riesgo de estigmatizar, como mostró el caso de Salta en 2018."};
+function drawLat(){[...lf.children].forEach((b,i)=>b.setAttribute("aria-selected",latF[i][0]===lk));lg.innerHTML="";
+ lat.filter(x=>lk==="all"||x.k===lk).forEach(x=>lg.append(flipCard(`<header style="display:flex;justify-content:space-between;gap:8px;align-items:baseline"><h3 style="font-size:1.4rem">${x.c}</h3><span class="st st-${x.k}">${x.s}</span></header>${(()=>{const v=(ilia.find(r=>r[0]===x.c)||[])[1];return v?`<div class="ckpi">${v.toFixed(1).replace(".",",")}<small>puntos ILIA 2026</small></div><div class="cbar"><i style="width:${v}%"></i></div>`:""})()}<p style="color:var(--muted)">¿Cómo regula la IA ${x.c}?</p>`,`<span class="bt">${x.c} · ${x.s}</span><p>${x.t}</p><span class="bt">Ejemplo</span><p>${LEX[x.c]||""}</p>`)));}
+latF.forEach(f=>{const b=el("button",{class:"tab",type:"button"},f[1]);b.onclick=()=>{lk=f[0];drawLat()};lf.append(b)});drawLat();
+
+/* ---------- CASOS ---------- */
+const cases=[
+ {s:"Banca",t:"BBVA: ocho principios e inventario de modelos",r:"ok",p:"El grupo, con fuerte presencia en Perú, Colombia y México, gobierna su IA con ocho principios, normas internas alineadas al AI Act y un inventario centralizado de modelos.",l:"Saber qué modelos tienes en producción es el primer control. Sin inventario no hay gobernanza.",u:"https://www.bbva.com/es/innovacion/ocho-principios-para-una-ia-responsable-en-bbva/",f:"BBVA"},
+ {s:"Banca",t:"Apple Card: límites de crédito distintos para parejas",r:"bad",p:"En 2019 clientes denunciaron que el algoritmo daba límites menores a mujeres. El regulador de Nueva York (2021) no halló discriminación ilegal, pero criticó la falta de transparencia con los clientes.",l:"Aunque el modelo no use el género, el banco debe poder explicar cada decisión y medir resultados por grupo.",u:"https://www.dfs.ny.gov/reports_and_publications/press_releases/pr202103231",f:"NYDFS"},
+ {s:"Banca",t:"Nubank y Bancolombia lideran madurez de IA",r:"ok",p:"El ranking regional de Evident ubica a Nubank primero y a Bancolombia entre los diez bancos más avanzados de América Latina, evaluando talento, innovación, liderazgo y transparencia.",l:"La transparencia sobre el uso de IA ya es un factor de reputación que se mide públicamente.",u:"https://www.enter.co/?p=585487",f:"Enter.co"},
+ {s:"Telecom",t:"Telefónica: principios de IA desde 2018",r:"ok",p:"Fue una de las primeras empresas de la región en publicar principios de IA: justa, transparente y explicable, centrada en las personas, con privacidad y seguridad desde el diseño, extendida a sus proveedores. En 2024 los actualizó y sumó un principio sobre medio ambiente.",l:"Los principios deben alcanzar a la cadena de proveedores, no solo a los desarrollos propios.",u:"https://www.telefonica.com/es/centro-global-de-transparencia/inteligencia-artificial-y-nuevas-tecnologias/principios-de-inteligencia-artificial/",f:"Telefónica"},
+ {s:"Telecom",t:"Samsung: código confidencial filtrado en un chatbot",r:"bad",p:"En 2023 ingenieros pegaron código fuente y notas internas en ChatGPT. La empresa restringió el uso de IA generativa pública.",l:"Política de uso clara: qué datos nunca se ingresan y qué herramientas están aprobadas.",u:"https://www.bloomberg.com/news/articles/2023-05-02/samsung-bans-chatgpt-and-other-generative-ai-use-by-staff-after-leak",f:"Bloomberg"},
+ {s:"Energía",t:"Minería autónoma en el Perú",r:"ok",p:"Las mineras peruanas ya operan con equipos automatizados y gestión remota. Según el Ministerio de Energía y Minas, la automatización puede ahorrar entre 10% y 15% de energía.",l:"Automatizar no es reemplazar: exige reconvertir talento hacia análisis de datos, mantenimiento predictivo y operación remota.",u:"https://gestion.pe",f:"Gestión, 24 nov. 2026 (opinión de Komatsu-Mitsui)"},
+ {s:"Telecom",t:"Tigo y Entel Perú: atención al cliente con IA",r:"mix",p:"Millicom (Tigo), que acordó comprar Entel Perú por US$ 1,714 millones, estima ahorrar US$ 30 millones el próximo año trasladando parte de la atención al cliente a soluciones digitales y de IA.",l:"La eficiencia con IA debe ir con transparencia ante el cliente, un canal humano disponible y un plan para los trabajadores afectados.",u:"https://gestion.pe",f:"Gestión, 24 nov. 2026"},
+ {s:"Energía",t:"Infraestructura crítica: alto riesgo por diseño",r:"mix",p:"Las eléctricas usan IA para pronóstico de demanda, mantenimiento predictivo e integración de renovables. Tanto el reglamento peruano como el AI Act tratan la gestión de redes como uso de riesgo alto.",l:"Plan manual de contingencia, pruebas de robustez y ciberseguridad antes de automatizar decisiones sobre la red.",u:"https://eur-lex.europa.eu/eli/reg/2024/1689/oj",f:"Reglamento (UE) 2024/1689, Anexo III"},
+ {s:"Servicios",t:"Air Canada: responsable por lo que dijo su chatbot",r:"bad",p:"En 2024 un tribunal canadiense obligó a la aerolínea a respetar una política de reembolso falsa que inventó su chatbot. La empresa alegó que el bot era una entidad separada y perdió.",l:"La organización responde por lo que dice su IA frente al consumidor.",u:"https://www.canlii.org/en/bc/bccrt/doc/2024/2024bccrt149/2024bccrt149.html",f:"CanLII"},
+ {s:"RR. HH.",t:"Amazon: reclutamiento que penalizaba a mujeres",r:"bad",p:"Un modelo entrenado con diez años de CV, mayormente de hombres, aprendió a bajar el puntaje de candidatas. Amazon lo abandonó en 2018.",l:"Los datos históricos traen los sesgos del pasado. Hay que probar equidad antes de usarlos.",u:"https://www.euronews.com/2018/10/10/amazon-scraps-secret-ai-recruiting-tool-that-showed-bias-against-women",f:"Reuters vía Euronews"},
+ {s:"Sector público",t:"SUNAT: IA en fiscalización con 12 compromisos",r:"ok",p:"Usa IA y análisis masivo de datos para fiscalización y su asistente SOFIA, y aprobó una política de uso responsable en cumplimiento de la Ley 31814.",l:"Publicar compromisos da legitimidad, pero hace falta auditoría y vías de reclamo para el contribuyente.",u:"https://observatorioblockchain.com/ia/la-administracion-tributaria-de-peru-fija-12-reglas-para-utilizar-la-ia/",f:"Observatorio Blockchain"},
+ {s:"Sector público",t:"Poder Judicial: asistente Curia para jueces",r:"mix",p:"Asistente de IA generativa registrado ante Indecopi para analizar expedientes y proyectar resoluciones, presentado con compromisos de uso ético y transparente.",l:"El juez debe seguir siendo autor de la decisión; la IA solo propone y todo debe ser verificable.",u:"https://www.swissinfo.ch/spa/la-justicia-de-per%C3%BA-emplear%C3%A1-la-ia-para-analizar-expedientes-y-proyectar-resoluciones/89775025",f:"Swissinfo / EFE"},
+ {s:"Sector público",t:"JNE: IA contra la desinformación electoral",r:"ok",p:"Para 2026 usó herramientas de IA para rastrear contenido en redes, publicó una guía para detectar deepfakes y desarrolló Elexia, probada en elecciones complementarias de 2025.",l:"La IA también sirve para defender la integridad de la información.",u:"https://andina.pe/agencia/noticia-elecciones-2026-jne-presento-guia-contra-desinformacion-1060767.aspx",f:"Andina"},
+ {s:"Sector público",t:"Países Bajos: escándalo de subsidios infantiles",r:"bad",p:"Un sistema de riesgo marcó como fraudulentas a miles de familias, con peso de la doble nacionalidad. El gobierno renunció en enero de 2021.",l:"Evaluación de impacto obligatoria y derecho a reclamo en programas sociales.",u:"https://www.amnesty.org/en/documents/eur35/4686/2021/en/",f:"Amnistía Internacional"},
+ {s:"Sector público",t:"Salta, Argentina: predecir embarazo adolescente",r:"bad",p:"En 2018 Salta y Microsoft anunciaron una plataforma para predecir qué adolescentes quedarían embarazadas, usando datos como etnia, discapacidad o acceso a agua caliente. No se evaluó su impacto en niñas y mujeres.",l:"Predecir no es intervenir bien. Los grupos vulnerables necesitan protección extra.",u:"https://futurism.com/microsoft-algorithm-teens-pregnant",f:"Futurism, con base en Wired"},
+ {s:"Justicia",t:"Colombia: juez usa ChatGPT en una sentencia",r:"mix",p:"En 2023 un juez de Cartagena consultó ChatGPT en un fallo de tutela. La Corte Constitucional (T-323 de 2024) aceptó el uso de IA con transparencia, verificación y sin sustituir al juez.",l:"Declarar el uso de IA y verificar cada dato es la regla mínima.",u:"https://www.corteconstitucional.gov.co/relatoria/2024/T-323-24.htm",f:"Corte Constitucional"}
+];
+const rTag={ok:["Buena práctica","lv-ok"],bad:["Falla","lv-ban"],mix:["Con reservas","lv-warn"]};
+const cf=$("#caseFilters"),cg=$("#cases");let ck="Todos";
+const cSec=["Todos",...new Set(cases.map(c=>c.s))];
+function drawCases(){[...cf.children].forEach((b,i)=>b.setAttribute("aria-selected",cSec[i]===ck));cg.innerHTML="";
+ cases.filter(c=>ck==="Todos"||c.s===ck).forEach(c=>{const R=rTag[c.r];const IC2={
+ gov:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-5 9 5"/><path d="M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/></svg>',
+ signal:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 13v8M9 21h6"/><circle cx="12" cy="11" r="2"/><path d="M8.5 7.5a5 5 0 000 7M15.5 7.5a5 5 0 010 7M5.6 4.6a9 9 0 000 12.8M18.4 4.6a9 9 0 010 12.8"/></svg>',
+ bolt:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>',
+ bank:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18M7 15h4"/></svg>',
+ chat:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 5h16v10H9l-5 4z"/><path d="M8 9h8M8 12h5"/></svg>'};
+const SI={"Banca":IC2.bank,"Telecom":IC2.signal,"Energía":IC2.bolt,"Servicios":IC2.chat,"RR. HH.":IC.people,"Sector público":IC2.gov,"Justicia":IC.scale};cg.append(flipCard(`<span class="bigic2">${SI[c.s]||IC.case}</span><div class="meta"><span class="sector">${c.s}</span><span class="level ${R[1]}">${R[0]}</span></div><h3>${c.t}</h3><p style="color:var(--muted)">¿Qué pasó y qué aprendimos?</p>`,`<span class="bt">Ejemplo real</span><p>${c.p}</p><span class="bt">Lección de gobernanza</span><p>${c.l}</p><a class="src" href="${c.u}" target="_blank" rel="noopener">Fuente: ${c.f}</a>`))});}
+cSec.forEach(s=>{const b=el("button",{class:"tab",type:"button"},s);b.onclick=()=>{ck=s;drawCases()};cf.append(b)});drawCases();
+
+/* ---------- NOTICIAS ---------- */
+const news=[
+ {d:"24 nov. 2026",r:"Perú",t:"El Perú solo supera a Venezuela en adopción digital y uso de IA en la región",u:"https://gestion.pe",f:"Gestión",
+  s:"En el Ranking Mundial Digital y de IA 2026 de IMD y Centrum PUCP, el Perú ocupa el puesto 65 de 70 con 56,3 puntos. Subió un lugar, pero es último en talento y 68.º en adopción de IA en empresas.",
+  o:"Medir qué tan preparados están los países para adoptar tecnología digital e IA.",p:"Gobierno, empresas, universidades e inversionistas.",i:"El 56,7% de ejecutivos peruanos señala infraestructura digital insuficiente; la falta de talento es la barrera más citada.",e:"Un banco que quiere escalar IA no encuentra suficientes especialistas en el país.",a:"Es la fuente del diagnóstico por subfactor que se analiza en la sección Perú.",ic:"globe"},
+ {d:"24 nov. 2026",r:"Perú",t:"China propone cooperar con el Perú en IA para agricultura, minería, salud, educación y desastres",u:"https://gestion.pe",f:"Gestión",
+  s:"La embajada china plantea compartir modelos de IA de código abierto y el sistema de alerta temprana Mazu para El Niño, además de comandos de monitoreo inteligente para seguridad urbana.",
+  o:"Ampliar la cooperación tecnológica bajo el Plan de Acción Conjunta 2024-2029.",p:"Ministerios, gobiernos regionales y municipios.",i:"Abre oportunidades, pero los sistemas de monitoreo de seguridad deben evaluarse frente al reglamento peruano, que prohíbe la vigilancia masiva sin base legal.",e:"Usar IA para alertar huaicos a comunidades con horas de anticipación.",ic:"alert"},
+ {d:"24 nov. 2026",r:"Perú",t:"Tigo prevé ahorrar US$ 30 millones con atención digital e IA tras comprar Entel Perú",u:"https://gestion.pe",f:"Gestión",
+  s:"Millicom acordó comprar Entel Perú por US$ 1,714 millones y planea trasladar parte de la atención al cliente a soluciones digitales y de IA.",
+  o:"Reducir costos e integrar operaciones tras la compra.",p:"Clientes de telefonía móvil, trabajadores y regulador.",i:"La IA en atención al cliente exige avisar que es IA, mantener un canal humano y gestionar el impacto laboral.",e:"Un chatbot que resuelve reclamos y deriva a una persona cuando no puede.",ic:"chip"},
+ {d:"24 nov. 2026",r:"Mundo",t:"En EE. UU., la IA enfrenta un nuevo frente político que pide más regulación",u:"https://gestion.pe",f:"Financial Times en Gestión",
+  s:"Tras las elecciones de mitad de período, el nuevo Congreso presiona por regular la IA. El CEO de Anthropic, que acaba de salir a bolsa, sostiene que la IA debe regularse, y OpenAI se comprometió a cubrir los costos locales de energía de sus centros de datos.",
+  o:"Entender el giro político sobre la IA en el principal mercado tecnológico.",p:"Empresas que usan modelos de IA estadounidenses.",i:"Más reglas en EE. UU. pueden cambiar las condiciones de los modelos que usan las empresas peruanas.",e:"Un proveedor de IA que debe documentar mejor sus modelos para cumplir nuevas leyes.",ic:"scale"},
+ {d:"24 nov. 2026",r:"Mundo",t:"Informe del MIT advierte sobre la rendición cognitiva por el uso de IA en educación",u:"https://gestion.pe",f:"Gestión (opinión UTEC)",
+  s:"El informe, publicado en agosto de 2026, alerta que recurrir de inmediato a la IA puede crear una ilusión de aprendizaje y recomienda reglas claras sobre cuándo se permite su uso.",
+  o:"Usar la IA para ampliar capacidades sin renunciar al pensamiento propio.",p:"Educadores, estudiantes y áreas de capacitación de empresas.",i:"Las organizaciones deben definir cuándo se permite, exige o restringe la IA y exigir transparencia en ambos sentidos.",e:"Una política interna que pide declarar el uso de IA en informes y verificar cada dato.",ic:"bulb"},
+ {d:"24 nov. 2026",r:"Mundo",t:"EE. UU. incluye a Megaspeed en su lista negra por desviar chips de IA a China",u:"https://gestion.pe",f:"EFE en Gestión",
+  s:"El Departamento de Comercio exigirá licencia a las empresas estadounidenses para venderle productos o tecnología a la firma singapurense.",
+  o:"Hacer cumplir los controles de exportación de chips de IA.",p:"Fabricantes y distribuidores de hardware de IA.",i:"La geopolítica del cómputo afecta el costo y acceso a la IA en países como el Perú.",e:"Retrasos o mayores precios en servidores para proyectos de IA.",ic:"net"},
+ {d:"21 oct. 2026",r:"Perú",t:"El Estado define el perfil y las funciones del Oficial de Inteligencia Artificial",u:"https://elperuano.pe/noticia/307286-inteligencia-artificial-en-el-estado-establecen-perfil-y-responsabilidades-de-un-nuevo-oficial",f:"El Peruano",
+  s:"La PCM aprobó la Directiva 002-2026-PCM/SGTD, que obliga a las entidades públicas a designar un Oficial de IA y fija su perfil, responsabilidades y coordinación institucional.",
+  o:"Que cada entidad tenga un responsable visible de la IA.",p:"Ministerios, gobiernos regionales y locales, universidades, hospitales y empresas públicas.",i:"La gobernanza de IA deja de ser difusa: hay un cargo que rinde cuentas.",e:"Una universidad pública designa a su OIA para aprobar la política de uso de IA generativa.",ic:"user"},
+ {d:"20 oct. 2026",r:"Latam",t:"ILIA 2026: Chile lidera y el Perú se ubica en el séptimo lugar",u:"https://www.cepal.org/es/publicaciones/90413-indice-latinoamericano-inteligencia-artificial-ilia-2026",f:"CEPAL",
+  s:"La cuarta edición del Índice Latinoamericano de IA de CEPAL y CENIA ubica a Chile (71,4), Brasil (68,4) y Uruguay (67,0) como pioneros. El Perú obtiene 52,7 puntos.",
+  o:"Medir la preparación de 20 países en talento, infraestructura, investigación y gobernanza de IA.",p:"Gobiernos, academia, inversionistas y empresas.",i:"Muestra que el Perú avanza poco (+0,8 puntos) frente a los líderes.",e:"Un ministerio usa el índice para priorizar inversión en talento de IA.",ic:"globe"},
+ {d:"19 nov. 2026",r:"Perú",t:"Solo el 5% de empresas peruanas integra IA a procesos clave",u:"https://forbes.pe/tecnologia/2026-11-19/peru-avanza-en-soberania-de-datos-pero-solo-el-5-de-sus-empresas-integra-la-ia-a-procesos-clave-segun-la-tecnologica-tivit",f:"Forbes Perú",
+  s:"Un estudio de la tecnológica Tivit ubica al Perú con la menor proporción de empresas que usan IA a escala entre los mercados evaluados, aunque la mitad de ejecutivos ya reporta algún gobierno formal de IA generativa.",
+  o:"Medir la madurez real de adopción de IA y de soberanía de datos en empresas.",p:"Gerentes generales, CIO y directorios.",i:"La brecha entre pilotos y uso en procesos clave limita productividad; la gobernanza aparece antes que la escala.",e:"Un retail que tiene un chatbot en pruebas pero no usa IA en inventarios ni precios.",ic:"chip"},
+ {d:"Nov. 2026",r:"Perú",t:"Especialistas piden un Consejo Nacional Científico y Ciudadano de IA",u:"https://altavoz.pe/politica/peru-esta-expuesto-a-la-dependencia-tecnologica-intelectuales-reclaman-una-estrategia-nacional-de-inteligencia-artificial/",f:"Altavoz",
+  s:"Tres colectivos de académicos advierten que el país depende de tecnologías extranjeras y proponen crear un consejo con participación científica y ciudadana para orientar la política de IA.",
+  o:"Sumar a la ciencia y la ciudadanía en las decisiones públicas sobre IA.",p:"Congreso, PCM, universidades y sociedad civil.",i:"Presiona por mayor soberanía tecnológica y control social de la ENIA.",e:"Un consejo que revise antes de su compra los sistemas de IA que adquiere el Estado.",ic:"globe"},
+ {d:"2026",r:"Perú",t:"UNESCO Perú lleva a la FIL 2026 el debate sobre los horizontes éticos de la IA",u:"https://www.unesco.org/es/articles/unesco-peru-impulsa-en-la-fil2026-dialogo-sobre-los-horizontes-eticos-de-la-inteligencia-artificial",f:"UNESCO",
+  s:"La oficina de UNESCO en el Perú organizó en la Feria Internacional del Libro un diálogo público sobre la ética de la IA a partir de su Recomendación de 2021.",
+  o:"Acercar la ética de la IA al público general y al sector cultural.",p:"Ciudadanía, docentes, estudiantes y creadores.",i:"Difunde estándares internacionales y alfabetización en IA.",e:"Debate sobre autoría de libros escritos con ayuda de IA.",ic:"globe"},
+ {d:"2026",r:"Perú",t:"Minsa prepara una política de IA en salud",u:"https://consultorsalud.com/inteligencia-artificial-salud-peru-politica/",f:"ConsultorSalud",
+  s:"El Ministerio de Salud avanza en lineamientos para el uso seguro y ético de la IA en los sistemas de salud del país.",
+  o:"Ordenar el uso de IA en diagnóstico, gestión hospitalaria y telesalud.",p:"Hospitales, EsSalud, clínicas y proveedores de tecnología médica.",i:"Los usos clínicos son de riesgo alto: exigirán validación y supervisión del profesional.",e:"Un software de lectura de radiografías que solo sugiere y el médico decide.",ic:"shield"},
+ {d:"May. 2026",r:"Perú",t:"Gobierno aprueba la Estrategia Nacional de IA 2026-2030",u:"https://andina.pe/ingles/noticia-peru-government-approves-national-artificial-intelligence-strategy-2026–2030-1073446.aspx",f:"Andina",
+  s:"La RM 152-2026-PCM aprueba la ENIA para toda la administración pública, con cuatro pilares que incluyen un marco ético y regulatorio.",
+  o:"Pasar de un Estado digital a un Estado inteligente con IA segura e inclusiva.",p:"Ministerios, gobiernos regionales y locales, y empresas públicas.",i:"Obliga a las entidades a planificar su uso de IA con metas al 2030.",e:"Una municipalidad que automatiza licencias alineada a la ENIA.",ic:"map"},
+ {d:"27 jul. 2026",r:"Europa",t:"Entra en vigor el Digital Omnibus que posterga el alto riesgo del AI Act",u:"https://www.whitecase.com/insight-alert/eu-ai-omnibus-enters-force-amending-ai-act",f:"White & Case",
+  s:"El Reglamento (UE) 2026/1744, publicado el 24 de julio de 2026, mueve las obligaciones de alto riesgo del 2 de agosto de 2026 al 2 de diciembre de 2027, y al 2 de agosto de 2028 para la IA integrada en productos.",
+  o:"Dar más tiempo para estándares técnicos y reducir la carga de cumplimiento.",p:"Empresas que ofrecen IA en Europa, incluidas latinoamericanas.",i:"Más plazo, pero las prohibiciones y reglas de modelos generales siguen vigentes.",e:"Una fintech peruana con clientes en España gana tiempo para adecuar su scoring.",ic:"scale"},
+ {d:"Mar. 2026",r:"Perú",t:"JNE detecta más de 700 alertas de desinformación en la campaña",u:"https://andina.pe/agencia/noticia-elecciones-2026-jne-detecta-mas-700-alertas-desinformacion-1065586.aspx",f:"Andina",
+  s:"El comité de verificación del JNE reforzó con herramientas de IA el rastreo de contenido falso en TikTok, X, Facebook y plataformas de streaming durante las Elecciones Generales 2026.",
+  o:"Proteger la integridad del proceso electoral frente a desinformación y deepfakes.",p:"Electores, partidos, medios y plataformas digitales.",i:"La IA se usa tanto para crear desinformación como para detectarla.",e:"Un video manipulado de un candidato desmentido por los canales oficiales del JNE.",ic:"alert"},
+ {d:"2026",r:"Latam",t:"¿Quién avanza y quién frena en la regulación de IA en la región?",u:"https://acento.com.do/radar-innovador/regulacion-de-la-ia-en-america-latina-quien-avanza-quien-frena-y-que-esta-en-juego-en-2026-9641659.html",f:"Acento",
+  s:"Brasil y Chile tienen proyectos de ley avanzados, mientras el Perú y El Salvador ya cuentan con leyes de IA vigentes.",
+  o:"Comparar el estado regulatorio de la IA en América Latina.",p:"Empresas regionales, reguladores y abogados.",i:"Las multinacionales deberán cumplir reglas distintas por país.",e:"Un banco con operaciones en Perú, Chile y Colombia que adapta su gobernanza a cada marco.",ic:"globe"},
+ {d:"2026",r:"Perú",t:"SUNAT, comercio y banca: los avances en IA para 2026",u:"https://gestion.pe/g-de-gestion/reportaje/sunat-comercio-y-banca-los-avances-en-ia-y-nube-para-el-2026-segun-sonda-peru-noticia/",f:"Gestión",
+  s:"Según Sonda Perú, el 45,6% de empresas locales ya había implementado alguna solución de IA en 2025, con la SUNAT, la banca y el comercio a la cabeza.",
+  o:"Mostrar dónde se concentra la inversión en IA y nube en el país.",p:"Empresas privadas y entidades públicas en transformación digital.",i:"Más adopción exige más gobernanza de datos y ciberseguridad.",e:"La SUNAT cruzando datos con IA para priorizar fiscalizaciones.",ic:"chip"}
+];
+const nf=$("#newsFilters"),ng=$("#news");let nk="Todas";const nTags=["Todas","Perú","Latam","Europa","Mundo"];
+const shot=u=>"https://s.wordpress.com/mshots/v1/"+encodeURIComponent(u)+"?w=640&h=360";
+function drawNews(){[...nf.children].forEach((b,i)=>b.setAttribute("aria-selected",nTags[i]===nk));ng.innerHTML="";
+ news.filter(n=>nk==="Todas"||n.r===nk).forEach(n=>{const c=flipCard(`<div class="nimg"><span class="ntag">${n.r}</span><img src="${shot(n.u)}" alt="Captura de la nota en ${n.f}" loading="lazy" onerror="this.remove()"><div class="fb">${IC[n.ic]}</div></div><div class="nbody"><div class="d">${n.d} · ${n.f}</div><h3>${n.t}</h3><p class="nsum">${n.s}</p></div>`,
+ `<div class="nbody"><span class="bt">${n.d} · ${n.r}</span><h3>${n.t}</h3><dl class="nfacts"><div><dt>Objetivo</dt><dd>${n.o}</dd></div><div><dt>Dirigido a</dt><dd>${n.p}</dd></div><div><dt>Impacto</dt><dd>${n.i}</dd></div><div><dt>Ejemplo</dt><dd>${n.e}</dd></div>${n.a?`<div><dt>Qué añade</dt><dd>${n.a}</dd></div>`:""}</dl><a href="${n.u}" target="_blank" rel="noopener" style="font-weight:600">Leer nota en ${n.f} →</a></div>`,"ncard2");
+ c.querySelectorAll(".face").forEach(f=>f.classList.add("nopad"));c.querySelectorAll(".hint").forEach(h=>h.style.padding="0 18px 16px");ng.append(c)});}
+nTags.forEach(t=>{const b=el("button",{class:"tab",type:"button"},t);b.onclick=()=>{nk=t;drawNews()};nf.append(b)});drawNews();
+
+/* ---------- PROTOCOLO ---------- */
+const checks=[
+ ["Gobernar",["Designamos un Oficial de IA o responsable con autoridad para aprobar y detener sistemas","Existe un comité que supervisa los proyectos de IA","Tenemos una política de uso de IA generativa aprobada por la dirección","Definimos usos permitidos, condicionados y prohibidos"]],
+ ["Mapear",["Tenemos un inventario de todos los sistemas y herramientas de IA en uso","Clasificamos cada sistema por nivel de riesgo","Identificamos partes interesadas y grupos vulnerables afectados"]],
+ ["Medir",["Hacemos evaluación de impacto antes de lanzar sistemas de riesgo alto","Probamos sesgos y alucinaciones con casos reales","Medimos el desempeño de los modelos en producción"]],
+ ["Gestionar",["Hay supervisión humana con poder de revertir decisiones","Avisamos a usuarios cuando interactúan con IA o ven contenido sintético","Tenemos un procedimiento de reporte y respuesta a incidentes","Ofrecemos un canal de reclamo y reparación a los afectados","Capacitamos al personal y revisamos la política al menos una vez al año"]]
+];
+const cb=$("#checks");let saved={};try{saved=JSON.parse(localStorage.getItem("iar-checks")||"{}")}catch(e){}
+let idx=0;checks.forEach(g=>{cb.append(el("div",{class:"grp"},g[0]));g[1].forEach(t=>{const id="ck"+idx++;const l=el("label",{for:id},`<input type="checkbox" id="${id}"${saved[id]?" checked":""}><span>${t}</span>`);cb.append(l)})});
+const levels=[[0,"Inicial","La IA se usa sin reglas formales. El riesgo depende del criterio de cada persona.","Designa un Oficial de IA o responsable y aprueba una política breve de uso de IA generativa."],
+ [30,"En desarrollo","Hay reglas básicas, pero falta visibilidad de qué sistemas existen y cuánto riesgo tienen.","Construye el inventario de sistemas y clasifícalos por riesgo según el reglamento de la Ley 31814."],
+ [60,"Definido","La gobernanza existe y se aplica en los casos importantes.","Formaliza evaluaciones de impacto y un procedimiento de incidentes."],
+ [85,"Gestionado","Gobernanza madura, comparable a un sistema ISO/IEC 42001.","Evalúa una auditoría externa o la certificación ISO/IEC 42001."]];
+function score(){const all=[...cb.querySelectorAll("input")];const n=all.filter(i=>i.checked).length;const p=Math.round(n/all.length*100);
+ const s={};all.forEach(i=>{if(i.checked)s[i.id]=1});try{localStorage.setItem("iar-checks",JSON.stringify(s))}catch(e){}
+ $("#pct").textContent=p+"%";
+ const dz=$("#dims");if(dz){let k=0;dz.innerHTML=checks.map(g=>{const ins=all.slice(k,k+g[1].length);k+=g[1].length;const q=Math.round(ins.filter(i=>i.checked).length/ins.length*100);return `<div class="dim"><span>${g[0]}</span><span class="tr"><i style="width:${q}%"></i></span><span class="v">${q}%</span></div>`}).join("")}$("#barFill").style.width=p+"%";const L=[...levels].reverse().find(l=>p>=l[0]);$("#lvlName").textContent=L[1];$("#lvlText").textContent=L[2];$("#nextStep").textContent=L[3];}
+cb.addEventListener("change",score);$("#resetChecks").onclick=()=>{cb.querySelectorAll("input").forEach(i=>i.checked=false);score()};score();
+
+/* ---------- QUIZ ---------- */
+const qs=[
+ ["¿Qué norma reglamenta la Ley 31814 de IA en el Perú?",["DS 016-2024-JUS","DS 115-2025-PCM","RM 152-2026-PCM","Ley 29733"],1,"El DS 115-2025-PCM es el reglamento. El DS 016-2024-JUS reglamenta la ley de datos personales y la RM 152-2026-PCM aprueba la ENIA."],
+ ["Un banco usa IA para aprobar créditos. ¿Qué nivel de riesgo tiene?",["Bajo","Transparencia","Alto","Prohibido"],2,"El reglamento peruano incluye las decisiones sobre acceso al crédito como riesgo alto; en la UE también es alto riesgo."],
+ ["¿Cuáles son las cuatro funciones del NIST AI RMF?",["Planificar, hacer, verificar, actuar","Gobernar, mapear, medir, gestionar","Identificar, proteger, detectar, responder","Diseñar, entrenar, desplegar, retirar"],1,"Gobernar, Mapear, Medir y Gestionar. El ciclo PHVA corresponde a ISO/IEC 42001."],
+ ["¿Qué enseña el caso Air Canada (2024)?",["Los chatbots no tienen responsabilidad legal","La empresa responde por lo que dice su IA","Hay que prohibir los chatbots","Solo aplica en Europa"],1,"El tribunal rechazó que el bot fuera una entidad separada: la empresa respondió por la información falsa."],
+ ["¿Qué tipo de instrumento es ISO/IEC 42001?",["Una ley internacional","Un tratado de la ONU","Un estándar certificable de sistema de gestión","Un código de ética voluntario sin requisitos"],2,"Es un estándar de sistema de gestión de IA que puede auditarse y certificarse."],
+ ["¿Qué norma crea el Oficial de Inteligencia Artificial en las entidades públicas peruanas?",["Ley 29733","Directiva 002-2026-PCM/SGTD","EU AI Act","ISO/IEC 42001"],1,"La Directiva 002-2026-PCM/SGTD, de octubre de 2026, fija su perfil, funciones y plazos."],
+ ["En el Perú, ¿para quién es obligatoria la evaluación de impacto según el reglamento?",["Solo para startups","Para entidades públicas","Para nadie","Solo para bancos"],1,"Es obligatoria para entidades públicas; para el sector privado es voluntaria, aunque recomendable en usos de riesgo alto."]
+];
+let qi=0,good=0,answered=false;const qb=$("#quizBox");
+function drawQ(){answered=false;if(qi>=qs.length){qb.innerHTML=`<div class="eyebrow">Resultado</div><div class="big">${good} / ${qs.length}</div><p class="lead">${good>=6?"Dominas los conceptos clave de la guía.":good>=3?"Buen avance. Repasa las secciones de marcos y riesgo.":"Vuelve a recorrer la página y prueba otra vez."}</p><div><button class="btn" id="qRe" type="button">Reintentar</button></div>`;$("#qRe").onclick=()=>{qi=0;good=0;drawQ()};return}
+ const q=qs[qi];qb.innerHTML=`<div class="eyebrow">Pregunta ${qi+1} de ${qs.length}</div><h3 style="font-size:1.2rem">${q[0]}</h3><div class="opts">${q[1].map((o,i)=>`<button class="opt" data-i="${i}" type="button">${o}</button>`).join("")}</div><p id="qExp" class="lead" aria-live="polite"></p><div class="qfoot"><span class="note">Aciertos: ${good}</span><button class="btn" id="qNext" type="button" hidden>Siguiente</button></div>`;
+ qb.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{if(answered)return;answered=true;const i=+b.dataset.i;if(i===q[2])good++;else b.classList.add("wrong");qb.querySelectorAll(".opt")[q[2]].classList.add("right");$("#qExp").textContent=q[3];$("#qNext").hidden=false;});
+ $("#qNext").onclick=()=>{qi++;drawQ()};}
+drawQ();
+
+/* ---------- TICKER ---------- */
+$("#tkTrack").innerHTML=news.map(n=>`<a href="${n.u}" target="_blank" rel="noopener"><b>${n.d} · ${n.r}</b>${n.t}</a>`).join("");
+
+/* ---------- LEYES ---------- */
+
+const laws=[
+ {i:"chip",c:"Ley N.º 31814 · 2023",fr:"La IA en el Perú tiene ley desde 2023: hay que usarla con ética, seguridad y respeto a los derechos.",t:"Ley que promueve el uso de la IA",one:"La primera ley peruana dedicada a la IA.",k:"Jul. 2023",ks:"publicada en El Peruano",
+  obj:"Promover el desarrollo y uso de la IA para el desarrollo económico y social, con respeto a los derechos humanos.",
+  dir:"Entidades públicas, empresas privadas, academia y sociedad civil que desarrollen o usen IA en el Perú.",
+  ej:"Un ministerio que implementa un chatbot de atención debe hacerlo con transparencia y seguridad basada en riesgos.",
+  imp:"Designa a la Secretaría de Gobierno y Transformación Digital de la PCM como autoridad técnico-normativa (art. 4) y fija principios como estándares de seguridad basados en riesgos, ética, privacidad y colaboración nacional e internacional.",
+  d:[["Jul. 2023","publicación"],["SGTD-PCM","autoridad (art. 4)"],["Riesgos","enfoque central"]],
+  u:"https://busquedas.elperuano.pe/dispositivo/NL/2192926-1"},
+ {i:"shield",c:"DS 115-2025-PCM · 2025",fr:"Define qué IA está prohibida, cuál es de riesgo alto y qué controles exige. Es la norma que se cumple día a día.",t:"Reglamento de la Ley 31814",one:"Pasa de los principios a obligaciones concretas por nivel de riesgo.",k:"22 ene. 2026",ks:"entrada en vigor",
+  obj:"Establecer cómo se clasifica y supervisa la IA: uso indebido (prohibido), riesgo alto (con controles) y riesgo aceptable.",
+  dir:"Todo desarrollador e implementador de IA en el país. Obligaciones más estrictas para entidades públicas.",
+  ej:"Un banco que usa IA para evaluar créditos está en riesgo alto: necesita supervisión humana, trazabilidad y transparencia con el cliente.",
+  imp:"Prohíbe usos como la vigilancia masiva sin base legal o los sistemas letales autónomos. Para riesgo alto exige registro de cómo funciona el sistema, sus datos y su lógica, evaluación de impacto previa y supervisión humana. Las entidades públicas deben aprobar una política institucional de IA.",
+  d:[["22 ene. 2026","entrada en vigor"],["1 a 3 años","implementación en el Estado"],["10 set. 2026","primer plazo sectorial"]],
+  u:"https://busquedas.elperuano.pe/dispositivo/NL/2436426-1"},
+ {i:"map",c:"RM 152-2026-PCM · 2026",fr:"Es el plan del Estado para que la IA mejore los servicios públicos sin dañar derechos.",t:"Estrategia Nacional de IA 2026-2030",one:"La hoja de ruta del Estado para pasar de digital a inteligente.",k:"2026-2030",ks:"horizonte",
+  obj:"Orientar y coordinar las acciones del Estado para desarrollar y gestionar la IA de forma segura, ética e inclusiva.",
+  dir:"Todas las entidades de la administración pública, incluidas empresas públicas regionales y locales.",
+  ej:"Una municipalidad que quiera usar IA para trámites debe alinearse a los pilares y metas de la ENIA.",
+  imp:"Cuatro ejes: talento y capacidades; innovación y emprendimiento (con el Centro Nacional de Innovación Digital e IA); marco ético y regulatorio; y participación ciudadana y colaboración. La conduce la SGTD y encarga definir el perfil del Oficial de IA.",
+  d:[["4","pilares"],["2 may. 2026","entrada en vigor"],["5 años","de ejecución"]],
+  u:"https://elperuano.pe/noticia/294852-estrategia-2026-2030-promovera-uso-seguro-etico-e-inclusivo-de-ia"},
+ {i:"user",c:"Directiva 002-2026-PCM/SGTD · 2026",fr:"Cada entidad pública debe tener una persona responsable de la IA. Sin responsable, no hay gobernanza.",t:"Oficial de Inteligencia Artificial",one:"Cada entidad pública debe tener un responsable de IA.",k:"6 a 12 meses",ks:"para designarlo según la entidad",
+  obj:"Fijar el perfil, las funciones y los plazos del Oficial de IA en las entidades públicas.",
+  dir:"Ministerios, organismos autónomos, Poder Judicial, Congreso, universidades públicas, IPRESS II-2 o más, gobiernos regionales, municipalidades tipo A y C, y empresas públicas.",
+  ej:"Un hospital regional nombra a su Oficial de IA, que aprueba la política de uso, lidera el plan de IA y revisa que el sistema de triaje tenga supervisión médica.",
+  imp:"Da un rostro y una responsabilidad concreta a la gobernanza de la IA en el Estado. Coordina con el Oficial de Datos Personales y el de Seguridad y Confianza Digital.",
+  d:[["21 oct. 2026","publicación"],["RSGTD 004-2026","norma que la aprueba"],["12 meses","para cumplir el perfil"]],
+  u:"https://www.gob.pe/institucion/pcm/normas-legales/8743150-004-2026-pcm-sgtd"},
+ {i:"lock",c:"Ley N.º 29733 · 2011",fr:"Si tu IA usa datos de personas, esta ley manda: consentimiento, finalidad y seguridad.",t:"Ley de Protección de Datos Personales",one:"Todo sistema de IA que use datos de personas debe cumplirla.",k:"Mar. 2025",ks:"rige su nuevo reglamento",
+  obj:"Garantizar el derecho fundamental a la protección de los datos personales.",
+  dir:"Empresas y entidades públicas que recopilan, almacenan o procesan datos personales en el Perú.",
+  ej:"Una teleco que entrena un modelo con grabaciones de llamadas necesita consentimiento, finalidad clara y medidas de seguridad.",
+  imp:"Su reglamento (DS 016-2024-JUS, vigente desde fines de marzo de 2025) obliga a las entidades públicas, y a empresas de forma escalonada desde nov. 2025, a designar un Oficial de Datos Personales, que debe coordinar con el Oficial de IA. También regula el tratamiento automatizado y la notificación de incidentes.",
+  d:[["2011","año de la ley"],["ANPD","autoridad"],["ARCO","derechos del titular"]],
+  u:"https://www.congreso.gob.pe/Docs/DGP/DIDP/files/ley_29733.pdf"},
+ {i:"alert",c:"Ley N.º 30096 · 2013",fr:"Estafar o suplantar con IA sigue siendo delito: la ley penal alcanza a los deepfakes usados para fraude.",t:"Ley de Delitos Informáticos",one:"Sanciona fraudes y suplantaciones, también cuando se hacen con IA.",k:"4 reformas",ks:"Ley 30171, DL 1591, DL 1614 y DL 1700",
+  obj:"Prevenir y sancionar conductas ilícitas que afectan sistemas y datos informáticos.",
+  dir:"Cualquier persona. Relevante para bancos, telecos y comercio electrónico.",
+  ej:"Una estafa con voz clonada por IA para pedir transferencias puede encuadrarse como fraude informático o suplantación de identidad.",
+  imp:"Da base penal para perseguir deepfakes usados en fraudes, aunque no menciona la IA de forma expresa. Sus reformas, en especial las de 2023 y 2026, endurecieron la lucha contra la ciberdelincuencia y el tráfico ilícito de datos.",
+  d:[["Oct. 2013","publicación"],["Dic. 2023","DL 1614 contra ciberdelincuencia"],["Ene. 2026","DL 1700, tráfico de datos"]],
+  u:"https://busquedas.elperuano.pe/dispositivo/NL/1003117-1"},
+ {i:"scale",c:"Reglamento (UE) 2024/1689",fr:"La ley europea que marca el estándar mundial. Si atiendes clientes en Europa, te alcanza.",t:"EU AI Act",one:"La referencia mundial de regulación por riesgo.",k:"Hasta 7%",ks:"de la facturación global en multas",
+  obj:"Asegurar que la IA en el mercado europeo sea segura y respete los derechos fundamentales.",
+  dir:"Proveedores e implementadores de IA en la UE, incluidas empresas peruanas que ofrezcan IA a clientes europeos.",
+  ej:"Una fintech peruana que ofrece scoring de crédito a usuarios en España debe cumplir las reglas de alto riesgo.",
+  imp:"Prohibiciones vigentes desde feb. 2025 y reglas para modelos de propósito general desde ago. 2025. El Digital Omnibus (Reglamento (UE) 2026/1744, vigente desde el 27 jul. 2026) posterga las obligaciones de alto riesgo a dic. 2027 y ago. 2028.",
+  d:[["4","niveles de riesgo"],["35 M€","multa máxima"],["Dic. 2027","alto riesgo (nuevo plazo)"]],
+  u:"https://eur-lex.europa.eu/eli/reg/2024/1689/oj"},
+ {i:"globe",c:"UNESCO · 2021",fr:"El primer acuerdo mundial sobre ética de la IA: pone a las personas en el centro.",t:"Recomendación sobre la Ética de la IA",one:"El primer acuerdo mundial sobre ética de la IA.",k:"193",ks:"Estados miembros la adoptaron",
+  obj:"Ofrecer valores, principios y áreas de política para una IA al servicio de las personas.",
+  dir:"Gobiernos, con impacto en empresas, universidades y sociedad civil.",
+  ej:"Con la metodología RAM, UNESCO ayuda a cada país a medir qué tan preparado está para la IA y dónde están sus brechas.",
+  imp:"Inspira estrategias nacionales y leyes en la región, incluida la peruana. Es soft law: orienta pero no sanciona.",
+  d:[["4","valores"],["10","principios"],["11","áreas de política"]],
+  u:"https://www.unesco.org/en/artificial-intelligence/recommendation-ethics"},
+ {i:"doc",c:"ISO/IEC 42001 · 2023",fr:"El certificado que demuestra que tu organización gobierna su IA con orden y evidencias.",t:"Sistema de gestión de IA",one:"El estándar certificable para demostrar que gobiernas bien tu IA.",k:"38",ks:"controles en el Anexo A",
+  obj:"Definir requisitos para establecer, mantener y mejorar un sistema de gestión de IA.",
+  dir:"Cualquier organización que desarrolle, ofrezca o use sistemas de IA.",
+  ej:"Un banco certifica su gestión de IA con ISO/IEC 42001 para demostrar control ante reguladores y clientes.",
+  imp:"Se integra con ISO 27001 y facilita cumplir el reglamento peruano y el EU AI Act con evidencias auditables.",
+  d:[["PHVA","ciclo de mejora"],["38","controles"],["Certificable","por terceros"]],
+  u:"https://www.iso.org/standard/42001"}
+];
+const lg2=$("#laws"),dlg=$("#lawDlg");
+laws.forEach((L,i)=>{const c=flipCard(`<div class="ic">${IC[L.i]}</div><div class="code">${L.c}</div><h3>${L.t}</h3><p class="one">${L.one}</p><div class="kpi">${L.k}<small>${L.ks}</small></div>`,
+ `<span class="bt">Qué significa</span><p><b>${L.fr}</b></p><span class="bt">Ejemplo</span><p>${L.ej}</p><button type="button" class="fxbtn" data-open="${i}">Ver ficha completa →</button>`,"lawf");
+ c.querySelector("[data-open]").addEventListener("click",e=>{e.stopPropagation();openLaw(i)});lg2.append(c)});
+function openLaw(i){const L=laws[i];
+ dlg.innerHTML=`<div class="ld-head"><div class="law" style="padding:0;border:0;background:none"><div class="ic">${IC[L.i]}</div></div><div><div class="code" style="font-family:var(--f-mono);font-size:.78rem;color:var(--accent2)">${L.c}</div><h3 id="ldTitle" style="font-size:1.3rem">${L.t}</h3></div></div>
+ <div class="ld-body"><div class="ld-frase">${L.fr}</div><div class="ld-data">${L.d.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span></div>`).join("")}</div>
+ <div class="ld-grid"><div class="ld-box"><div class="eyebrow">Objetivo</div><p>${L.obj}</p></div><div class="ld-box"><div class="eyebrow">Dirigido a</div><p>${L.dir}</p></div>
+ <div class="ld-box"><div class="eyebrow">Ejemplo</div><p>${L.ej}</p></div><div class="ld-box"><div class="eyebrow">Impacto</div><p>${L.imp}</p></div></div></div>
+ <div class="ld-foot"><button class="btn ghost" type="button" id="ldClose">Cerrar</button><a class="btn" href="${L.u}" target="_blank" rel="noopener">Abrir texto oficial</a></div>`;
+ $("#ldClose").onclick=()=>dlg.close();dlg.showModal();}
+dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+document.querySelectorAll("button.chip[data-law]").forEach(b=>b.addEventListener("click",()=>openLaw(+b.dataset.law)));
+
+const SEC={leyes:"doc",curso:"map",principios:"scale",dilema:"bulb",riesgo:"alert",peru:"map",latam:"globe",marcos:"net",casos:"case",noticias:"news",protocolo:"check",quiz:"quiz",fuentes:"doc"};
+for(const id in SEC){const h=document.querySelector(`#${id} .sec-head`);if(h)h.insertAdjacentHTML("afterbegin",`<div class="sec-ic">${IC[SEC[id]]}</div>`)}
+
+/* ---------- GRÁFICAS ---------- */
+const tip=el("div",{class:"tip",role:"tooltip"});document.body.append(tip);
+const showTip=(e,h)=>{tip.innerHTML=h;tip.style.opacity=1;const x=Math.min(e.clientX+14,innerWidth-270);tip.style.left=x+"px";tip.style.top=(e.clientY+14)+"px"};
+const hideTip=()=>tip.style.opacity=0;
+const bindTip=(node,h)=>{node.addEventListener("pointermove",e=>showTip(e,h));node.addEventListener("pointerleave",hideTip)};
+const onView=(node,fn)=>{const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){fn();o.disconnect()}},{threshold:.2});o.observe(node)};
+const explain=(card,o)=>{let x=card.querySelector(":scope > .xp");if(!x){x=el("div",{class:"xp","aria-live":"polite"});card.append(x)}
+ x.innerHTML=`<span class="bt">Qué significa</span><span class="h">${o.h}</span><p>${o.p}</p>${o.w?`<span class="why">${o.w}</span>`:""}`;x.classList.remove("pop");void x.offsetWidth;x.classList.add("pop");return x};
+const tappable=(node,group,fn)=>{node.classList.add("tap");node.setAttribute("tabindex","0");node.setAttribute("role","button");
+ const go=(scroll)=>{group().forEach(n=>n.classList.remove("sel"));node.classList.add("sel");const x=fn();if(scroll&&x&&innerWidth<860)x.scrollIntoView({behavior:"smooth",block:"nearest"})};
+ node.addEventListener("click",()=>go(true));node.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();go(true)}});return go};
+const hint=(card,t="Toca un elemento del gráfico para ver qué significa")=>{const h=card.querySelector(".ch-head");if(h)h.insertAdjacentHTML("beforeend",`<div class="xhint">${t}</div>`)};
+/* ILIA */
+
+(()=>{const box=$("#ilia");ilia.forEach(([c,v],i)=>{const r=el("div",{class:"hb"+(c==="Perú"?" me":"")},`<span class="lab">${c}</span><span class="tr"><span class="bar" data-w="${v}"></span><span class="ref" style="left:60%"></span><span class="ref" style="left:35%"></span></span><span class="val">${v.toFixed(1).replace(".",",")}</span>`);
+ bindTip(r,`<b>${c}</b><br>${v.toFixed(1).replace(".",",")} puntos · puesto ${i+1}<br>${v>=60?"Pionero":"Adoptante"}`);box.append(r);
+ const card=box.closest(".chart-card"),f=n=>n.toFixed(1).replace(".",","),pe=52.7,dif=v-pe;
+ const go=tappable(r,()=>box.querySelectorAll(".hb"),()=>explain(card,{
+  h:c==="Perú"?"El Perú aprueba a medias: está en el grupo de adoptantes, no de pioneros.":v>=60?`${c} lidera la región en preparación para la IA.`:`${c} avanza, pero todavía no alcanza a los pioneros.`,
+  p:`${c} obtiene ${f(v)} puntos y ocupa el puesto ${i+1} de 20. ${c==="Chile"?"Es el primero por cuarto año consecutivo.":`Está a ${f(71.4-v)} puntos de Chile, el líder.`} El índice mide talento, infraestructura, investigación, adopción y gobierno de la IA.`,
+  w:c==="Perú"?"Pioneros desde 60 puntos: al Perú le faltan 7,3 puntos para entrar a ese grupo.":`Frente al Perú: ${dif>0?f(dif)+" puntos más":f(-dif)+" puntos menos"}.`}));
+ if(c==="Perú")setTimeout(()=>go(false),0)});
+ hint(box.closest(".chart-card"));
+ box.insertAdjacentHTML("afterend",`<div class="hb-axis"><div></div><div class="ax"><span style="left:0">0</span><span style="left:35%">35</span><span style="left:60%">60</span><span style="left:100%">100</span></div><div></div></div>`);
+ onView(box,()=>box.querySelectorAll(".bar").forEach(b=>b.style.width=b.dataset.w+"%"));})();
+/* Avance regulatorio */
+const stages=["Estrategia","Proyecto de ley","Ley aprobada","Reglamento vigente"];
+const reg=[["Perú",4,"Ley 31814 (2023) y reglamento vigente desde ene. 2026"],["El Salvador",3,"Ley de Fomento de la IA y Tecnologías (2025)"],["Brasil",2.5,"PL 2338/2023 aprobado por el Senado; en la Cámara"],["Chile",2.5,"Proyecto aprobado por la Cámara; en el Senado"],["Colombia",2,"CONPES 4144 y proyectos de ley en trámite"],["México",2,"Iniciativas en el Congreso, sin ley general"],["Argentina",2,"Proyectos en discusión y lineamientos públicos"],["Uruguay",1,"Estrategia Nacional de IA actualizada"]];
+(()=>{const box=$("#regTrack");box.append(el("div",{class:"tk-head"},`<span></span><div class="tk-stages">${stages.map(x=>`<span>${x}</span>`).join("")}</div>`));
+ const pos=v=>12.5+(v-1)*25;
+ reg.forEach(([c,v,t])=>{const r=el("div",{class:"tk-row"+(c==="Perú"?" me":"")},`<span class="lab">${c}</span><div class="tk-line">${[1,2,3,4].map(k=>`<span class="tk-tick" style="left:${pos(k)}%"></span>`).join("")}<span class="tk-fill" data-w="${pos(v)-12.5}"></span><span class="tk-dot" data-l="${pos(v)}"></span></div>`);
+  bindTip(r,`<b>${c}</b><br>${t}`);box.append(r);
+  const card=box.closest(".chart-card");
+  const H={4:"Ya tiene reglas obligatorias en marcha.",3:"Ya tiene ley; falta ponerla en práctica con reglamento.",2.5:"Su ley de IA está a un paso de aprobarse.",2:"Debate proyectos, pero aún no tiene ley de IA.",1:"Orienta con una estrategia; no tiene ley específica."};
+  const W={4:"Las empresas y entidades que operan allí ya deben adecuarse.",3:"Conviene prepararse: el reglamento traerá obligaciones concretas.",2.5:"Si operas allí, empieza hoy: estos proyectos siguen el modelo de riesgo europeo.",2:"Hay tiempo, pero las reglas que vienen se parecen a las peruanas y europeas.",1:"Las reglas de datos personales ya aplican aunque no haya ley de IA."};
+  const go=tappable(r,()=>box.querySelectorAll(".tk-row"),()=>explain(card,{h:`${c}: ${H[v]}`,p:t+".",w:W[v]}));
+  if(c==="Perú")setTimeout(()=>go(false),0)});
+ hint(box.closest(".chart-card"));
+ onView(box,()=>{box.querySelectorAll(".tk-fill").forEach(f=>f.style.width=f.dataset.w+"%");box.querySelectorAll(".tk-dot").forEach(d=>d.style.left=d.dataset.l+"%")});})();
+/* Dos relojes */
+const TODAY=new Date();TODAY.setHours(0,0,0,0);
+const HOYL=TODAY.toLocaleDateString("es-PE",{day:"numeric",month:"short",year:"numeric"}).replace(/\./g,"").toUpperCase();
+const clk=[
+ [2023,"pe","5 jul. 2023","Ley 31814","Primera ley de IA del país",new Date(2023,6,5)],
+ [2024,"eu","1 ago. 2024","Entra en vigor el AI Act","Reglamento (UE) 2024/1689",new Date(2024,7,1)],
+ [2025,"eu","2 feb. 2025","Prohibiciones y alfabetización","Prácticas de riesgo inaceptable",new Date(2025,1,2)],
+ [2025,"eu","2 ago. 2025","Modelos de propósito general","Reglas para proveedores de GPAI",new Date(2025,7,2)],
+ [2025,"pe","9 set. 2025","Reglamento DS 115-2025-PCM","Uso indebido, riesgo alto y aceptable",new Date(2025,8,9)],
+ [2026,"pe","22 ene. 2026","Reglamento en vigor","90 días hábiles tras su publicación",new Date(2026,0,22)],
+ [2026,"pe","May. 2026","ENIA 2026-2030","Cuatro ejes, conduce la SGTD",new Date(2026,4,2)],
+ [2026,"eu","27 jul. 2026","Digital Omnibus","Posterga el alto riesgo",new Date(2026,6,27)],
+ [2026,"pe","10 set. 2026","Primer plazo sectorial","Salud, educación, justicia, finanzas",new Date(2026,8,10)],
+ [2026,"pe","21 oct. 2026","Oficial de IA","Directiva 002-2026-PCM/SGTD",new Date(2026,9,21)],
+ [2027,"pe","Set. 2027","Gobiernos regionales","También EsSalud y universidades",new Date(2027,8,10)],
+ [2027,"eu","2 dic. 2027","Alto riesgo autónomo","Nuevo plazo tras el Omnibus",new Date(2027,11,2)],
+ [2028,"eu","2 ago. 2028","Alto riesgo en productos","Dispositivos y máquinas",new Date(2028,7,2)],
+ [2028,"pe","Set. 2028","Gobiernos locales","Último plazo del Estado",new Date(2028,8,10)]];
+(()=>{const box=$("#clocks");box.innerHTML=`<div class="ck-h pe">Perú</div><div></div><div class="ck-h eu">Unión Europea</div>`;
+ let nowShown=false;const fy=(clk.filter(e=>e[5]>TODAY).map(e=>e[0]).sort()[0])||9999;
+ for(let y=2023;y<=2028;y++){
+  if(!nowShown&&y===fy){box.insertAdjacentHTML("beforeend",`<div class="ck-now">HOY · ${HOYL}</div>`);nowShown=true}
+  const ev=(side)=>clk.filter(e=>e[0]===y&&e[1]===side).map(e=>`<div class="ck-ev${e[5]>TODAY?" fut":""}" data-k="${clk.indexOf(e)}"><span class="dt">${e[2]}</span><b>${e[3]}</b><span>${e[4]}</span></div>`).join("");
+  box.insertAdjacentHTML("beforeend",`<div class="ck-col pe">${ev("pe")}</div><div class="ck-yr">${y}</div><div class="ck-col eu">${ev("eu")}</div>`)}
+ const XP={"Ley 31814": "El Perú fue de los primeros de la región en tener una ley de IA. Promueve su uso y fija principios, pero aún sin obligaciones detalladas.", "Entra en vigor el AI Act": "La primera ley integral de IA del mundo. Clasifica la IA por riesgo y aplica a quien ofrezca IA en Europa, aunque esté fuera.", "Prohibiciones y alfabetización": "Desde esta fecha están prohibidos en Europa usos como el puntaje social o la manipulación, y las empresas deben capacitar a quien usa IA.", "Modelos de propósito general": "Los creadores de modelos como los de chat deben documentar cómo los entrenan y respetar los derechos de autor.", "Reglamento DS 115-2025-PCM": "La ley peruana pasa de principios a reglas: qué está prohibido, qué es de riesgo alto y qué controles exige.", "Reglamento en vigor": "Desde aquí las reglas son exigibles en el Perú. Quien usa IA para decidir sobre personas debe tener control humano y registros.", "ENIA 2026-2030": "El Estado tiene hoja de ruta: formar talento, innovar, regular con ética y abrir la participación ciudadana.", "Digital Omnibus": "Europa da más tiempo a las empresas: las reglas de riesgo alto se postergan hasta fines de 2027 y 2028.", "Primer plazo sectorial": "Salud, educación, justicia, seguridad, economía y finanzas debían adecuar su uso de IA en el Estado. El plazo ya venció.", "Oficial de IA": "Cada entidad pública debe nombrar a una persona responsable de la IA. La gobernanza ya tiene nombre y apellido.", "Gobiernos regionales": "Gobiernos regionales, EsSalud y universidades públicas deben cumplir el reglamento hasta esta fecha.", "Alto riesgo autónomo": "Desde aquí en Europa la IA para crédito, empleo o educación deberá cumplir requisitos estrictos.", "Alto riesgo en productos": "La IA dentro de dispositivos médicos, máquinas o juguetes entra a las reglas de alto riesgo.", "Gobiernos locales": "Las municipalidades son las últimas en cumplir. Para entonces todo el Estado peruano deberá estar adecuado."};const card=box.closest(".chart-card");
+ const EX={"Ley 31814": "Una entidad que quiere usar IA debe hacerlo con ética, seguridad y respeto a los derechos, aunque la ley aún no detalle cada paso.", "Entra en vigor el AI Act": "Una empresa peruana que vende software con IA a clientes europeos empieza a revisar en qué nivel de riesgo cae.", "Prohibiciones y alfabetización": "Un sistema que puntúa socialmente a las personas queda prohibido y las empresas deben capacitar a quienes usan IA.", "Modelos de propósito general": "Quien ofrece un modelo de lenguaje debe documentar con qué datos lo entrenó y respetar los derechos de autor.", "Reglamento DS 115-2025-PCM": "Un banco que evalúa créditos con IA sabe ahora que está en riesgo alto y qué controles necesita.", "Reglamento en vigor": "Desde esa fecha, un banco o una entidad debe poder mostrar que una persona supervisa las decisiones de alto impacto.", "ENIA 2026-2030": "Un gobierno regional alinea su proyecto de IA con los ejes de talento, innovación, ética y participación.", "Digital Omnibus": "Una fintech con clientes en España gana hasta diciembre de 2027 para cumplir las reglas de alto riesgo.", "Primer plazo sectorial": "Un hospital público debe tener lista su política de uso de IA y la supervisión de sus sistemas.", "Oficial de IA": "Un ministerio nombra a la persona responsable de su política de IA y de su plan de acción.", "Gobiernos regionales": "Un gobierno regional adecua sus sistemas de IA y aprueba su política institucional.", "Alto riesgo autónomo": "Una empresa que usa IA para seleccionar personal en Europa debe documentar el sistema y mantener supervisión humana.", "Alto riesgo en productos": "Un fabricante de dispositivos médicos con IA debe cumplir las reglas de alto riesgo para vender en la UE.", "Gobiernos locales": "Una municipalidad que automatiza trámites con IA cumple el reglamento: es el último plazo del Estado."};
+ box.querySelectorAll(".ck-ev").forEach(n=>{const e=clk[+n.dataset.k];const side=e[1];
+  const front=`<span class="dt">${e[2]}</span><b>${e[3]}</b><span>${e[4]}</span>`;
+  const back=`<span class="bt">${e[5]>TODAY?"Lo que viene":"Qué significa"}</span><p>${XP[e[3]]}</p><span class="bt">Ejemplo</span><p>${EX[e[3]]}</p><span class="when">${e[5]>TODAY?"Todavía no llega: hay tiempo para prepararse.":"Ya ocurrió: es parte de las reglas vigentes."}</span>`;
+  const f=flipCard(front,back,`ck-flip ${side}${e[5]>TODAY?" fut":""}`);n.replaceWith(f)});
+ hint(card,"Toca un hito: se voltea y te explica de qué trata");
+ /* hitos normativos del Perú en su propia sección */
+ const ph=$("#peHitos");if(ph)[...clk].filter(e=>e[1]==="pe"&&e[5]<=TODAY).sort((a,b)=>a[5]-b[5]).forEach(e=>ph.append(flipCard(`<span class="dt">${e[2]}</span><b>${e[3]}</b><span>${e[4]}</span>`,`<span class="bt">Qué significa</span><p>${XP[e[3]]}</p><span class="bt">Ejemplo</span><p>${EX[e[3]]}</p>`,"ck-flip ckm pe")));
+ /* versión de una columna para celular */
+ const m=$("#clocksM");let last=0,now=false;
+ [...clk].sort((a,b)=>a[5]-b[5]).forEach(e=>{
+  if(!now&&e[5]>TODAY){m.insertAdjacentHTML("beforeend",`<div class="ck-now">HOY · ${HOYL}</div>`);now=true}
+  if(e[0]!==last){m.insertAdjacentHTML("beforeend",`<div class="ckm-yr">${e[0]}</div>`);last=e[0]}
+  const who=e[1]==="pe"?"Perú":"Unión Europea";
+  const front=`<span class="who ${e[1]}">${who}</span><span class="dt">${e[2]}</span><b>${e[3]}</b><span>${e[4]}</span>`;
+  const back=`<span class="bt">${who} · ${e[5]>TODAY?"Lo que viene":"Qué significa"}</span><p>${XP[e[3]]}</p><span class="bt">Ejemplo</span><p>${EX[e[3]]}</p><span class="when">${e[5]>TODAY?"Todavía no llega: hay tiempo para prepararse.":"Ya ocurrió: es parte de las reglas vigentes."}</span>`;
+  m.append(flipCard(front,back,`ck-flip ckm ${e[1]}${e[5]>TODAY?" fut":""}`))});})();
+/* Gantt */
+(()=>{const start=new Date(2025,8,10),end=new Date(2028,8,10),span=end-start,pct=d=>Math.max(0,Math.min(100,(d-start)/span*100));
+ const rows=[["Poder Ejecutivo, Legislativo y Judicial","1 año",new Date(2026,8,10)],["Organismos constitucionales autónomos","1 año",new Date(2026,8,10)],["Uso de IA en salud, educación, justicia, seguridad y finanzas","1 año",new Date(2026,8,10)],["Gobiernos regionales, EsSalud y universidades públicas","2 años",new Date(2027,8,10)],["Gobiernos locales","3 años",new Date(2028,8,10)]];
+ const box=$("#gantt");
+ rows.forEach(([n,t,d])=>{const done=d<=TODAY;const r=el("div",{class:"gt-row"},`<div class="lab">${n}<small>${t}${done?" · plazo vencido":""}</small></div><div class="gt-tr"><div class="gt-bar${done?" done":""}" data-w="${pct(d)}">${d.toLocaleDateString("es-PE",{month:"short",year:"numeric"})}</div></div>`);
+  bindTip(r,`<b>${n}</b><br>Plazo máximo: ${t}<br>Hasta ${d.toLocaleDateString("es-PE",{day:"numeric",month:"long",year:"numeric"})}`);box.append(r);
+  const card=box.closest(".chart-card"),months=Math.round((d-TODAY)/2629800000);
+  const go=tappable(r,()=>box.querySelectorAll(".gt-row"),()=>explain(card,{h:done?`${n}: el plazo ya venció.`:`${n}: le quedan unos ${months} meses.`,
+   p:`Tenían ${t} desde la publicación del reglamento para adecuarse. Eso implica aprobar una política institucional de IA, garantizar supervisión humana en decisiones de alto impacto y evaluar el impacto de los sistemas de riesgo alto.`,
+   w:done?"Si una de estas entidades aún no cumple, ya está fuera de plazo.":"Empezar ahora evita correr al final, como pasó con otras normas digitales."}));
+  if(n.startsWith("Gobiernos regionales"))setTimeout(()=>go(false),0)});
+ hint(box.closest(".chart-card"),"Toca una fila para ver qué implica");
+ const ticks=[[new Date(2025,8,10),"set. 2025"],[new Date(2026,8,10),"set. 2026"],[new Date(2027,8,10),"set. 2027"],[new Date(2028,8,10),"set. 2028"]];
+ box.insertAdjacentHTML("beforeend",`<div class="gt-axis"><div></div><div class="ax">${ticks.map(([d,l])=>`<span style="left:${pct(d)}%">${l}</span>`).join("")}</div></div>`);
+ const trs=box.querySelectorAll(".gt-tr");trs.forEach((t,i)=>{if(i===0)t.insertAdjacentHTML("beforeend",`<div class="gt-now" style="left:${pct(TODAY)}%"><span>hoy</span></div>`);else t.insertAdjacentHTML("beforeend",`<div class="gt-now" style="left:${pct(TODAY)}%"></div>`)});
+ onView(box,()=>box.querySelectorAll(".gt-bar").forEach(b=>b.style.width=b.dataset.w+"%"));})();
+
+/* IMD Latam */
+(()=>{const D=[["Chile",72.7,45],["Brasil",66.2,54],["Argentina",65.0,58],["Colombia",62.0,62],["México",57.8,63],["Perú",56.3,65],["Venezuela",39.1,70]];
+ const box=$("#imd");if(!box)return;const card=box.closest(".chart-card"),f=n=>n.toFixed(1).replace(".",",");
+ D.forEach(([c,v,pos])=>{const r=el("div",{class:"hb"+(c==="Perú"?" me":"")},`<span class="lab">${c}</span><span class="tr"><span class="bar" data-w="${v}"></span></span><span class="val">${pos}.º</span>`);
+  bindTip(r,`<b>${c}</b><br>${f(v)} puntos · puesto ${pos} de 70`);box.append(r);
+  const go=tappable(r,()=>box.querySelectorAll(".hb"),()=>explain(card,{
+   h:c==="Perú"?"El Perú solo supera a Venezuela en la región.":c==="Chile"?"Chile es el mejor de la región, pero apenas en la mitad del ranking mundial.":`${c} está por delante del Perú.`,
+   p:`${c}: ${f(v)} puntos, puesto ${pos} de 70 economías. El ranking mide gobernanza, tecnología e infraestructura, eficiencia, fuerza laboral y valores. Lidera Estados Unidos con 100 puntos.`,
+   w:c==="Perú"?"Subió un puesto en 2026, pero es último del mundo en talento.":`Frente al Perú: ${pos<65?(65-pos)+" puestos arriba":"5 puestos abajo"}.`}));
+  if(c==="Perú")setTimeout(()=>go(false),0)});
+ box.insertAdjacentHTML("afterend",`<div class="hb-axis"><div></div><div class="ax"><span style="left:0">0</span><span style="left:50%">50</span><span style="left:100%">100 puntos</span></div><div></div></div>`);
+ hint(card,"Toca un país para ver qué significa");
+ onView(box,()=>box.querySelectorAll(".bar").forEach(b=>b.style.width=b.dataset.w+"%"));})();
+/* Perú fortalezas y debilidades */
+(()=>{const D=[
+ ["Prestación de servicios públicos digitales",15,"El Estado peruano digitaliza bien sus servicios: es una de sus mayores fortalezas."],
+ ["Sistemas centrales de gobierno",17,"Los sistemas digitales del Estado están entre los mejor ubicados del país."],
+ ["Velocidad de banda ancha",21,"La conectividad no es el principal problema: el Perú destaca en velocidad."],
+ ["Educación y formación",50,"Avanza, pero todavía está en la mitad inferior."],
+ ["Confianza",66,"Cayó con fuerza y arrastró al factor Valores (61.º)."],
+ ["Estrategia nacional de IA",67,"Pese a la ENIA, el ranking la ubica entre las más débiles."],
+ ["Adopción de IA en empresas",68,"Las empresas peruanas casi no integran IA en su operación."],
+ ["Acceso de la sociedad a la IA",68,"La mayoría de personas aún no accede ni usa IA."],
+ ["Habilidades en IA",68,"Faltan personas que sepan usar y construir IA."],
+ ["Propiedad intelectual",68,"La legislación de propiedad intelectual figura entre las más débiles."],
+ ["Capital e inversión en IA",69,"Casi no hay inversión en IA: penúltimo lugar."],
+ ["Gestión de brechas de datos",70,"Último lugar en ciberseguridad de datos: un riesgo directo para la IA."],
+ ["Talento",70,"Último del mundo en talento: es la barrera central para escalar la IA."]];
+ const box=$("#peDots");if(!box)return;const card=box.closest(".chart-card");
+ D.forEach(([n,p,t])=>{const col=p<=35?"var(--s1)":p>=61?"#F38BA8":"var(--mute)";const x=(p-1)/69*100;
+  const r=el("div",{class:"dt-row"},`<span class="lab">${n}</span><span class="dt-tr"><span class="half"></span><span class="dt-dot" data-l="${x}" style="background:${col}"></span></span><span class="v">${p}.º</span>`);
+  bindTip(r,`<b>${n}</b><br>Puesto ${p} de 70`);box.append(r);
+  const go=tappable(r,()=>box.querySelectorAll(".dt-row"),()=>explain(card,{h:`${n}: puesto ${p} de 70.`,p:t,w:p<=35?"Es una fortaleza que conviene aprovechar para la IA en el Estado.":p>=61?"Está entre los 10 peores del mundo: es una prioridad.":"Hay margen de mejora."}));
+  if(n==="Talento")setTimeout(()=>go(false),0)});
+ box.insertAdjacentHTML("afterend",`<div class="dt-axis"><div></div><div class="ax"><span style="left:0">1.º</span><span style="left:50%">35.º</span><span style="left:100%">70.º</span></div><div></div></div>`);
+ hint(card,"Toca un indicador para ver qué significa");
+ onView(box,()=>box.querySelectorAll(".dt-dot").forEach(d=>d.style.left=d.dataset.l+"%"));})();
+/* Matriz de marcos */
+(()=>{const cols=["Obligatorio","Certificable","Enfoque de riesgo","Ámbito"];
+ const D=[["Recomendación UNESCO","2021",["no","no","part","193 Estados"],"Soft law: orienta políticas, no sanciona."],
+  ["Principios OCDE","2019, act. 2024",["no","no","part","Países adherentes, incluido Perú"],"Cinco principios de IA confiable."],
+  ["NIST AI RMF y AI 600-1","EE. UU., 2023-2024",["no","no","yes","Voluntario, uso global"],"Gobernar, mapear, medir y gestionar. Perfil de 12 riesgos de IA generativa."],
+  ["ISO/IEC 42001","2023",["no","yes","yes","Global"],"Sistema de gestión de IA auditable por terceros."],
+  ["EU AI Act","Reglamento (UE) 2024/1689",["yes","part","yes","Unión Europea"],"Multas de hasta 35 M€ o 7% de la facturación. Evaluación de conformidad para alto riesgo."],
+  ["Ley 31814 y DS 115-2025-PCM","Perú",["yes","no","yes","Perú"],"Uso indebido, riesgo alto y aceptable. Oficial de IA en el Estado."]];
+ const L={yes:"Sí",no:"No",part:"Parcial"};
+ const m=$("#matrix");m.innerHTML=`<div class="mx-c mx-h">Marco</div>${cols.map(c=>`<div class="mx-c mx-h">${c}</div>`).join("")}`;
+ D.forEach(([n,sub,v,note])=>{const row=el("div",{class:"mx-row"},`<div class="mx-c"><div><b>${n}</b><small>${sub}</small></div></div>${v.map((x,i)=>i<3?`<div class="mx-c"><span class="${x}" aria-hidden="true"></span>${L[x]}</div>`:`<div class="mx-c" style="color:var(--muted)">${x}</div>`).join("")}`);
+  m.append(row);const FR={"Recomendación UNESCO":"Orienta a los países, pero no obliga ni sanciona.","Principios OCDE":"Es un acuerdo de valores entre países, no una ley.","NIST AI RMF y AI 600-1":"Es una guía práctica para gestionar riesgos, voluntaria pero muy usada.","ISO/IEC 42001":"Es la forma de demostrar con un certificado que gobiernas bien tu IA.","EU AI Act":"Es ley: obliga y sanciona a quien ofrezca IA en Europa.","Ley 31814 y DS 115-2025-PCM":"Es ley en el Perú: obliga a quien desarrolla o usa IA en el país."};
+  const WH={"Recomendación UNESCO":"Útil para fundamentar la política ética de tu organización.","Principios OCDE":"Te da un lenguaje común con socios internacionales.","NIST AI RMF y AI 600-1":"El mejor punto de partida para ordenar riesgos paso a paso.","ISO/IEC 42001":"Clientes y reguladores la piden cada vez más como prueba.","EU AI Act":"Si vendes o atiendes clientes en Europa, aplica aunque estés en el Perú.","Ley 31814 y DS 115-2025-PCM":"Es la norma que debes cumplir primero si operas en el Perú."};
+  const cells=[...row.children];cells.forEach(c=>bindTip(c,`<b>${n}</b><br>${note}`));
+  const go=()=>{$$mx().forEach(x=>x.classList.remove("sel"));cells.forEach(c=>c.classList.add("sel"));const x=explain($("#marcos .wrap"),{h:`${n}: ${FR[n]}`,p:note,w:WH[n]});if(innerWidth<860)x.scrollIntoView({behavior:"smooth",block:"nearest"})};
+  cells.forEach(c=>{c.classList.add("tap");c.addEventListener("click",go)});if(n.startsWith("Ley 31814"))setTimeout(go,0)});
+ function $$mx(){return m.querySelectorAll(".mx-c.tap")}
+ m.insertAdjacentHTML("afterend",`<div class="xhint" style="padding:0 14px;margin:8px 0 0">Toca una fila para ver qué significa</div><div class="legend" style="padding:12px 14px"><span><i class="yes"></i>Sí</span><span><i class="part"></i>Parcial</span><span><i class="no"></i>No</span></div>`);})();
+/* Contadores de cifras */
+document.querySelectorAll(".cifras b[data-count]").forEach(b=>{const T=+b.dataset.count,dec=+(b.dataset.dec||0),pre=b.dataset.pre||"",suf=b.dataset.suf||"";
+ if(matchMedia("(prefers-reduced-motion: reduce)").matches)return;
+ onView(b,()=>{const t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1200),e=1-Math.pow(1-k,3);b.textContent=pre+(T*e).toFixed(dec).replace(".",",")+suf;if(k<1)requestAnimationFrame(f)};requestAnimationFrame(f)})});
+
+
+/* ---------- NOTICIAS AUTOMÁTICAS (data/news.json) ---------- */
+(()=>{const list=$("#liveList"),stamp=$("#liveStamp"),more=$("#liveMore"),srcList=$("#srcList"),foot=$("#srcFoot");if(!list)return;
+ const SRC=[["Gestión","Diario de economía y negocios","https://gestion.pe"],["El Comercio","Diario nacional","https://elcomercio.pe/tecnologia/"],["Andina","Agencia oficial de noticias","https://andina.pe"],["El Peruano","Diario oficial","https://elperuano.pe"],["Gob.pe (PCM y SGTD)","Portal del Estado peruano","https://www.gob.pe"],["Infobae Perú","Medio digital","https://www.infobae.com/peru/"],["CEPAL","Organismo de Naciones Unidas","https://www.cepal.org"],["UNESCO","Organismo de Naciones Unidas","https://www.unesco.org"]];
+ const host=u=>u.replace(/^https?:\/\//,"").replace(/\/$/,"");
+ const drawSrc=rows=>{srcList.innerHTML=rows.map(r=>`<div class="src-i"><b><i class="st ${r.ok===true?"ok":r.ok===false?"err":""}"></i>${r.name}</b><span>${r.kind}${r.count!=null?` · ${r.count} noticias en la última revisión`:""}</span><a href="${r.site}" target="_blank" rel="noopener">${host(r.site)}</a></div>`).join("")};
+ drawSrc(SRC.map(([name,kind,site])=>({name,kind,site})));
+ const fmt=d=>new Date(d).toLocaleString("es-PE",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Lima"});
+ fetch("data/news.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  stamp.textContent=`Última actualización: ${d.updated_lima} (hora de Lima) · revisiones diarias: ${d.schedule_lima.join(", ")}`;
+  drawSrc(d.sources.map(x=>({name:x.name,kind:x.kind,site:x.site,ok:x.ok,count:x.count})));
+  const okN=d.sources.filter(x=>x.ok).length;
+  foot.textContent=`${okN} de ${d.sources.length} fuentes respondieron en la última revisión. Cada noticia enlaza a la nota original del medio.`;
+  const items=d.items||[];
+  if(!items.length){list.innerHTML=`<p class="note">No hubo noticias nuevas sobre IA en la última revisión.</p>`;return}
+  const CAT=[["todas","Todas"],["etica","Ética y regulación"],["misc","Miscelánea IA"]];let cat="todas",shown=8;
+  const tabs=$("#liveTabs");
+  const cnt=k=>k==="todas"?items.length:items.filter(i=>(i.c||"etica")===k).length;
+  const drawTabs=()=>{tabs.innerHTML="";CAT.forEach(([k,l])=>{const b=el("button",{class:"tab",type:"button","aria-selected":String(k===cat)},`${l} · ${cnt(k)}`);b.onclick=()=>{cat=k;shown=8;drawTabs();draw()};tabs.append(b)})};
+  const draw=()=>{list.innerHTML="";const pool=cat==="todas"?items:items.filter(i=>(i.c||"etica")===cat);pool.slice(0,shown).forEach(n=>{
+   const c=el("article",{class:"lv",tabindex:"0",role:"button"},`<div class="m"><span class="ntag">${n.r}</span><span class="ntag" style="background:${(n.c||"etica")==="etica"?"rgba(243,139,168,.16);color:#F38BA8":"rgba(124,156,245,.18);color:#9DB6FF"}">${(n.c||"etica")==="etica"?"Ética y regulación":"Miscelánea IA"}</span><span>${fmt(n.d)}</span><span>${n.f}</span></div><b>${n.t}</b><div class="more">${n.s?`<p>${n.s}</p>`:""}<a href="${n.u}" target="_blank" rel="noopener">Leer la nota en ${n.f} →</a></div>`);
+   const t=()=>c.classList.toggle("open");
+   c.addEventListener("click",e=>{if(e.target.closest("a"))return;t()});
+   c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();t()}});
+   list.append(c)});
+   more.hidden=shown>=pool.length};
+  more.onclick=()=>{shown+=8;draw()};drawTabs();draw();
+  const tk=$("#tkTrack");if(tk)tk.insertAdjacentHTML("afterbegin",items.slice(0,8).map(n=>`<a href="${n.u}" target="_blank" rel="noopener"><b>${fmt(n.d)} · ${n.f}</b>${n.t}</a>`).join(""));
+ }).catch(()=>{stamp.textContent="Las noticias automáticas aparecen en el sitio publicado y se renuevan a las 6:00, 12:00, 16:00 y 20:00 (hora de Lima).";list.innerHTML="";foot.textContent=""});})();
+
+/* ---------- MENÚ EN CELULAR ---------- */
+(()=>{const nav=document.querySelector(".nav"),b=$("#menuBtn");if(!b)return;
+ b.onclick=()=>{nav.classList.toggle("open");b.setAttribute("aria-expanded",nav.classList.contains("open"))};
+ nav.querySelectorAll("#navlist a").forEach(a=>a.addEventListener("click",()=>{nav.classList.remove("open");b.setAttribute("aria-expanded","false")}))})();
+/* ---------- VOLVER AL INICIO ---------- */
+(()=>{const b=$("#toTop");if(!b)return;const on=()=>b.classList.toggle("show",scrollY>700);addEventListener("scroll",on,{passive:true});on();
+ b.onclick=()=>{window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}})();
+/* ---------- NAV ACTIVA ---------- */
+const links=[...document.querySelectorAll("#navlist a")];
+const obs=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id))}}),{rootMargin:"-45% 0px -50% 0px"});
+document.querySelectorAll("section[id]").forEach(s=>obs.observe(s));
+
+/* ---------- FX: fondo animado, destellos y barridos ---------- */
+(()=>{
+const RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const bg=document.getElementById("fxBg"),top=document.getElementById("fxTop");
+const bx=bg.getContext("2d"),tx=top.getContext("2d");let W=0,H=0,DPR=Math.min(devicePixelRatio||1,2);
+function size(){W=innerWidth;H=innerHeight;[bg,top].forEach(c=>{c.width=W*DPR;c.height=H*DPR});bx.setTransform(DPR,0,0,DPR,0,0);tx.setTransform(DPR,0,0,DPR,0,0)}
+size();addEventListener("resize",size);
+const COL=["79,209,197","124,156,245","157,182,255"];
+const N=W<700?22:48;const P=[];
+for(let i=0;i<N;i++){const a=Math.random()*Math.PI*2,v=.15+Math.random()*.45;P.push({x:Math.random()*W,y:Math.random()*H,vx:Math.cos(a)*v,vy:Math.sin(a)*v,k:Math.random()<.35?"arrow":"dot",r:1.2+Math.random()*2.2,c:COL[i%3],ph:Math.random()*6})}
+let mx=-999,my=-999;
+function drawBg(t){bx.clearRect(0,0,W,H);
+ for(const p of P){if(!RM){p.x+=p.vx;p.y+=p.vy;
+   const dx=p.x-mx,dy=p.y-my,d=Math.hypot(dx,dy);if(d<120&&d>0){p.x+=dx/d*1.2;p.y+=dy/d*1.2}
+   if(p.x<-20)p.x=W+20;if(p.x>W+20)p.x=-20;if(p.y<-20)p.y=H+20;if(p.y>H+20)p.y=-20}}
+ for(let i=0;i<P.length;i++)for(let j=i+1;j<P.length;j++){const a=P[i],b=P[j],d=Math.hypot(a.x-b.x,a.y-b.y);if(d<130){bx.strokeStyle=`rgba(79,209,197,${(1-d/130)*.18})`;bx.lineWidth=1;bx.beginPath();bx.moveTo(a.x,a.y);bx.lineTo(b.x,b.y);bx.stroke()}}
+ for(const p of P){const tw=.45+.35*Math.sin(t/900+p.ph);
+  if(p.k==="dot"){bx.fillStyle=`rgba(${p.c},${tw})`;bx.shadowColor=`rgba(${p.c},.9)`;bx.shadowBlur=8;bx.beginPath();bx.arc(p.x,p.y,p.r,0,7);bx.fill();bx.shadowBlur=0}
+  else{const ang=Math.atan2(p.vy,p.vx);bx.save();bx.translate(p.x,p.y);bx.rotate(ang);bx.strokeStyle=`rgba(${p.c},${tw*.8})`;bx.lineWidth=1.6;bx.lineCap="round";bx.beginPath();bx.moveTo(-5,-5);bx.lineTo(1,0);bx.lineTo(-5,5);bx.moveTo(-14,0);bx.lineTo(0,0);bx.stroke();bx.restore()}}}
+/* destellos */
+const S=[];
+function burst(x,y,n=26){if(RM)return;for(let i=0;i<n;i++){const a=Math.random()*Math.PI*2,v=1.5+Math.random()*4.5;S.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v,l:1,c:COL[i%3],r:1.5+Math.random()*2.5})}S.push({ring:1,x,y,l:1})}
+function drawTop(){tx.clearRect(0,0,W,H);for(let i=S.length-1;i>=0;i--){const s=S[i];
+ if(s.ring){const R=(1-s.l)*90;tx.strokeStyle=`rgba(79,209,197,${s.l*.8})`;tx.lineWidth=2.5*s.l+.5;tx.beginPath();tx.arc(s.x,s.y,R,0,7);tx.stroke();s.l-=.035}
+ else{s.x+=s.vx;s.y+=s.vy;s.vx*=.94;s.vy*=.94;s.vy+=.04;tx.fillStyle=`rgba(${s.c},${s.l})`;tx.shadowColor=`rgba(${s.c},1)`;tx.shadowBlur=12;tx.beginPath();tx.arc(s.x,s.y,s.r*s.l+.4,0,7);tx.fill();tx.shadowBlur=0;s.l-=.022}
+ if(s.l<=0)S.splice(i,1)}}
+function loop(t){drawBg(t);drawTop();if(!RM||S.length)requestAnimationFrame(loop)}
+requestAnimationFrame(loop);if(RM)drawBg(0);
+/* luz que sigue al cursor */
+const cl=document.getElementById("cursorLight");
+addEventListener("pointermove",e=>{mx=e.clientX;my=e.clientY;if(e.pointerType==="mouse"&&!RM){cl.style.opacity=1;cl.style.transform=`translate(${mx}px,${my}px)`}},{passive:true});
+document.addEventListener("pointerleave",()=>{cl.style.opacity=0;mx=my=-999});
+/* destello en cada clic sobre algo interactivo */
+document.addEventListener("click",e=>{const t=e.target.closest("button,a,.flip,.step,.tab,.use,.law,label,.opt,.lens,.pcard");if(!t)return;
+ const x=e.clientX||(t.getBoundingClientRect().left+t.offsetWidth/2),y=e.clientY||(t.getBoundingClientRect().top+t.offsetHeight/2);
+ burst(x,y,t.classList.contains("opt")&&t.classList.contains("right")?48:26)},true);
+/* barrido de luz al llegar a un apartado */
+function flash(sec){if(!sec||RM)return;sec.classList.remove("flash");void sec.offsetWidth;sec.classList.add("flash");setTimeout(()=>sec.classList.remove("flash"),1300)}
+document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener("click",()=>{const id=a.getAttribute("href").slice(1);const el=document.getElementById(id);const sec=el&&(el.closest("section")||el);setTimeout(()=>flash(sec),450)}));
+const seen=new WeakSet();const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&!seen.has(e.target)){seen.add(e.target);flash(e.target)}}),{threshold:.25});
+document.querySelectorAll("main section, body > section").forEach(s=>io.observe(s));
+if(location.hash){const el=document.getElementById(location.hash.slice(1));if(el)setTimeout(()=>flash(el.closest("section")||el),600)}
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+/* Guía ciudadana: una sola lectura, con fuentes y navegación nativa. */
+#main #elnino-ciudadano{scroll-margin-top:0}
+#main #elnino-ciudadano .oc-section{scroll-margin-top:12px}
+#elnino-ciudadano{margin:8px 0 24px;min-width:0;border:1px solid var(--oceano-line);border-radius:16px;background:var(--oceano-base);color:var(--oceano-text);font:400 16px/1.8 Inter,system-ui,sans-serif;scroll-margin-top:0}
+#elnino-ciudadano *{box-sizing:border-box}
+#elnino-ciudadano .oc-intro{padding:30px 32px 24px;border-bottom:1px solid var(--oceano-line-soft)}
+#elnino-ciudadano .oc-intro .kicker{color:var(--oceano-cyan);font-size:11px;letter-spacing:.09em}
+#elnino-ciudadano h2,#elnino-ciudadano h3,#elnino-ciudadano h4{font-family:Inter,system-ui,sans-serif;color:var(--oceano-text)}
+#elnino-ciudadano h2{max-width:30ch;margin:10px 0 12px;font-size:clamp(1.7rem,3vw,2.35rem);line-height:1.2;font-weight:750;letter-spacing:-.035em;text-wrap:balance}
+#elnino-ciudadano .oc-intro>p{max-width:70ch;margin:0;color:var(--oceano-muted);line-height:1.75}
+#elnino-ciudadano .oc-reading-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+#elnino-ciudadano .oc-reading-nav a{display:inline-flex;align-items:center;min-height:44px;padding:9px 13px;border:1px solid var(--oceano-line);border-radius:8px;background:#0b263b;color:var(--oceano-text);font-size:13px;font-weight:600;line-height:1.45}
+#elnino-ciudadano .oc-reading-nav a:hover{border-color:var(--oceano-cyan);background:var(--oceano-raised)}
+#elnino-ciudadano .oc-reading{max-width:84ch;margin:0 auto;padding:4px 32px 32px}
+#elnino-ciudadano .oc-section{padding-top:30px;scroll-margin-top:14px}
+#elnino-ciudadano .oc-section+.oc-section{margin-top:30px;border-top:1px solid var(--oceano-line-soft)}
+#elnino-ciudadano h3{margin:0 0 16px;font-size:clamp(1.25rem,2vw,1.5rem);line-height:1.4;font-weight:750;letter-spacing:-.02em}
+#elnino-ciudadano p{margin:0 0 16px;color:var(--oceano-muted)}
+#elnino-ciudadano strong{color:var(--oceano-text);font-weight:650}
+#elnino-ciudadano .oc-explainer{display:grid;gap:12px;margin-top:22px;padding:0 0 0 18px;border-left:3px solid var(--oceano-line)}
+#elnino-ciudadano .oc-explainer p{margin:0}
+#elnino-ciudadano .oc-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+#elnino-ciudadano .oc-actions a{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 14px;border:1px solid var(--oceano-cyan);border-radius:8px;color:var(--oceano-cyan);font-size:14px;font-weight:650;line-height:1.5;text-decoration:none}
+#elnino-ciudadano .oc-actions a:first-child{background:var(--oceano-cyan);color:#082331}
+#elnino-ciudadano .oc-step{margin:22px 0}
+#elnino-ciudadano h4{margin:0 0 8px;font-size:16px;line-height:1.5;font-weight:700}
+#elnino-ciudadano .oc-practical-list{list-style:disc;margin:0;padding-left:22px;color:var(--oceano-muted)}
+#elnino-ciudadano .oc-practical-list li{padding-left:3px;margin:8px 0}
+#elnino-ciudadano .oc-source-list{list-style:none;margin:0;padding:0}
+#elnino-ciudadano .oc-source-list li{padding:16px 0;border-bottom:1px solid var(--oceano-line-soft)}
+#elnino-ciudadano .oc-source-list li:first-child{padding-top:0}
+#elnino-ciudadano .oc-source-list p{margin:4px 0 0;font-size:14px;line-height:1.7}
+#elnino-ciudadano .oc-source-list a{display:inline-flex;align-items:center;min-height:44px;font-weight:650}
+#elnino-ciudadano a:not(.oc-reading-nav a):not(.oc-actions a){color:var(--oceano-cyan);text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}
+#elnino-ciudadano a:focus-visible{outline:3px solid var(--oceano-cyan);outline-offset:4px;border-radius:4px}
+#elnino-ciudadano .oc-reading-note{margin:22px 0 0;font-size:14px;line-height:1.7}
+@media(max-width:800px){
+ #elnino-ciudadano .oc-intro{padding:22px 20px}
+ #elnino-ciudadano .oc-reading{padding:0 20px 26px}
+ #elnino-ciudadano .oc-reading-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ #elnino-ciudadano .oc-reading-nav a{min-width:0;padding:10px;font-size:12px}
+ #elnino-ciudadano .oc-section{padding-top:24px}
+ #elnino-ciudadano .oc-section+.oc-section{margin-top:24px}
+ #elnino-ciudadano .oc-actions{display:grid;grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}}
+
+/* ───── Bloque ciudadano integrado al tema oscuro del observatorio ───── */
+#elnino-ciudadano{background:transparent;border:0;border-radius:0;overflow:visible;color:#e6f1fb;margin:8px 0 0;scroll-margin-top:90px}
+#elnino-ciudadano .oc-intro{border-radius:22px;border:1px solid #38bdf833;background:linear-gradient(135deg,#0b2236,#10314a 55%,#2b1d2a)}
+#elnino-ciudadano .oc-body{padding:22px 0 0}
+#elnino-ciudadano .oc-sources{border-top-color:#38bdf833;color:#9fb6cc}
+#elnino-ciudadano .bg-white,#elnino-ciudadano .bg-slate-50{background-color:#0f2236!important}
+#elnino-ciudadano .bg-slate-100{background-color:#16324b!important}
+#elnino-ciudadano .bg-slate-200{background-color:#244a68!important}
+#elnino-ciudadano .bg-slate-900{background-color:#071522!important}
+#elnino-ciudadano .border-slate-200,#elnino-ciudadano .border-slate-100{border-color:#2b4a66!important}
+#elnino-ciudadano .text-slate-900,#elnino-ciudadano .text-slate-800{color:#f2f8ff!important}
+#elnino-ciudadano .text-slate-700,#elnino-ciudadano .text-slate-600{color:#c3d5e6!important}
+#elnino-ciudadano .text-slate-500{color:#9fb6cc!important}
+#elnino-ciudadano .bg-orange-50{background-color:#3a2418!important}
+#elnino-ciudadano .border-orange-200{border-color:#8a4a24!important}
+#elnino-ciudadano .bg-sky-50{background-color:#0d2f45!important}
+#elnino-ciudadano .border-sky-200{border-color:#2b6a8c!important}
+#elnino-ciudadano .text-sky-700{color:#7dd3fc!important}
+#elnino-ciudadano .bg-red-50{background-color:#3b1b22!important}
+#elnino-ciudadano .bg-amber-50{background-color:#3a3015!important}
+#elnino-ciudadano .oc-tab-btn[aria-selected="true"]{background:#7dd3fc;color:#06202e;border-color:#7dd3fc}
+#elnino-ciudadano .oc-check.done .label{color:#7f97ad}
+#elnino-ciudadano .oc-check:hover{background:#16324b!important}
+#elnino-ciudadano .oc-check input{accent-color:#35e0d2}

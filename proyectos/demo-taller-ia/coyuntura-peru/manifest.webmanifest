@@ -1,0 +1,16 @@
+{
+  "name": "PERÚ INFORMADO",
+  "short_name": "PERÚ INFORMADO",
+  "description": "La coyuntura peruana explicada para cualquiera. Se actualiza 8 veces al día (hora de Lima).",
+  "lang": "es-PE",
+  "start_url": "./index.html#/",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090D16",
+  "theme_color": "#090D16",
+  "icons": [
+    { "src": "assets/icono-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icono-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

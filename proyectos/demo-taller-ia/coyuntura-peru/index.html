@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PERÚ INFORMADO · Noticias, datos y actualidad</title>
+<meta name="description" content="PERÚ INFORMADO: noticias con fuentes, indicadores del Perú y contexto sobre El Niño, con fechas de actualización verificables.">
+<meta name="theme-color" content="#F8FAFC">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="PERÚ INFORMADO">
+<meta name="format-detection" content="telephone=no">
+<script>try{var t=localStorage.getItem("cp_tema");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/icono-180.png">
+<link rel="icon" type="image/png" href="assets/icono-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700;800&family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="assets/styles.css?v=__V__">
+<link rel="stylesheet" href="assets/visual.css?v=__V__">
+<link rel="stylesheet" href="assets/civic-theme.css?v=__V__">
+<link rel="stylesheet" href="assets/newsroom.css?v=__V__">
+<link rel="stylesheet" href="assets/medios.css?v=__V__">
+<link rel="stylesheet" href="assets/editorial.css?v=__V__">
+<link rel="stylesheet" href="assets/cines.css?v=__V__">
+</head>
+<body>
+<a class="skip" href="#app">Saltar al contenido</a>
+
+<header class="top">
+  <div class="top-in">
+    <a class="brand" href="#/" aria-label="PERÚ INFORMADO, ir al inicio">
+      <span class="wm">PERÚ <b>INFORMADO</b></span>
+      <span class="lema">Entender la coyuntura con datos oficiales</span>
+    </a>
+    <nav class="mnav" aria-label="Navegación principal">
+      <a href="#/" data-n="inicio">Inicio</a>
+      <a href="#/noticias" data-n="noticias">Noticias</a>
+      <a href="#/cines" data-n="cines">Cines</a>
+      <a href="#/datos" data-n="datos">Datos del Perú</a>
+      <a href="#/s/nino" data-n="nino" class="nav-nino">El Niño</a>
+      <button class="mn-b" id="b-buscar" type="button"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Buscar</span></button>
+    </nav>
+    <div class="top-act">
+      <button class="ib" id="b-tema" type="button" aria-label="Cambiar entre tema claro y oscuro"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button>
+      <button class="mas-b" id="b-mas" type="button" aria-haspopup="dialog"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span>Más</span></button>
+    </div>
+  </div>
+</header>
+
+<div class="offline" id="offline" role="status" hidden></div>
+
+<div class="ticker" id="ticker" role="region" aria-label="Lo último y más relevante">
+  <span class="tk-l"><i aria-hidden="true"></i>Lo último</span>
+  <div class="tk-w"><div class="tk-t" id="tk-t"></div></div>
+  <button class="tk-p" id="tk-p" type="button" aria-label="Pausar ticker" aria-pressed="false">❚❚</button>
+</div>
+
+<div class="status" id="status" role="status"></div>
+
+<main id="app" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-in">
+    <div>
+      <a class="brand" href="#/"><span class="wm">PERÚ <b>INFORMADO</b></span><span class="lema">Entender la coyuntura con datos oficiales</span></a>
+      <p>Proyecto educativo para entender la coyuntura peruana. No sustituye a las fuentes oficiales ni está afiliado a los medios citados.</p>
+    </div>
+    <div>
+      <h4>Actualización automática</h4>
+      <p>Se actualiza aproximadamente cada 2 horas (minuto 17 de las horas pares, hora de Lima, UTC−5; GitHub puede retrasarlo).<br>Última comprobación del sistema: <span id="f-ult">—</span><br>Corte del contenido editorial: <span id="f-corte">—</span></p>
+    </div>
+    <div>
+      <div id="f-talleres"><h4>Talleres de IA</h4>
+      <p>Aprende a usar la inteligencia artificial con ejemplos prácticos.<br><a href="#/talleres">Ver talleres →</a></p></div>
+    </div>
+    <div>
+      <h4>Antes de compartir</h4>
+      <p>Contrasta cifras en las fuentes oficiales. Titulares y resúmenes pertenecen a cada medio y enlazan a la fuente original.</p>
+      <ul class="foot-guia" aria-label="Guía de contraste de fuentes oficiales"><li><a href="https://www.bcrp.gob.pe" target="_blank" rel="noopener noreferrer">BCRP: economía</a></li><li><a href="https://www.inei.gob.pe" target="_blank" rel="noopener noreferrer">INEI: estadísticas</a></li><li><a href="https://www.gob.pe/enfen" target="_blank" rel="noopener noreferrer">ENFEN: El Niño</a></li><li><a href="https://www.dge.gob.pe/portalnuevo/" target="_blank" rel="noopener noreferrer">CDC-Minsa: salud</a></li></ul>
+    </div>
+  </div>
+</footer>
+
+<nav class="tabbar" id="tabbar" aria-label="Navegación principal">
+  <a href="#/" data-t="inicio"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg><span>Inicio</span></a>
+  <a href="#/noticias" data-t="noticias"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z"/><path d="M9 8h6M9 12h6M9 16h3"/></svg><span>Noticias</span></a>
+  <a href="#/cines" data-t="cines"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4m-4 6h4m10-6h4m-4 6h4"/></svg><span>Cines</span></a>
+  <a href="#/datos" data-t="datos"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V4M4 20h16"/><path d="M8 16v-4M12 16V8M16 16v-6"/></svg><span>Datos</span></a>
+  <a href="#/s/nino" data-t="nino"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9c2.2-2.4 4.4-2.4 6.6 0s4.4 2.4 6.6 0 4.4-2.4 6.6 0"/><path d="M2 15c2.2-2.4 4.4-2.4 6.6 0s4.4 2.4 6.6 0 4.4-2.4 6.6 0"/></svg><span>El Niño</span></a>
+  <button type="button" data-t="buscar" id="t-bus"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Buscar</span></button>
+</nav>
+
+<!-- hojas modales -->
+<div class="veil" id="veil"></div>
+<div class="sheet" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-t"><div class="sheet-in" id="m-caja"></div></div>
+<div class="sheet" id="menu" role="dialog" aria-modal="true" aria-label="Secciones"><div class="sheet-in" id="menu-in"></div></div>
+<div class="sheet full" id="buscar" role="dialog" aria-modal="true" aria-label="Buscar"><div class="sheet-in" id="buscar-in"></div></div>
+<div class="pop" id="pop" role="tooltip"></div>
+<div class="confeti" id="confeti" aria-hidden="true"></div>
+
+<script src="data/editorial.js?v=__V__"></script>
+<script src="data/noticias.js?v=__V__"></script>
+<script src="data/talleres.js?v=__V__"></script>
+<script src="data/medios.js?v=__V__"></script>
+<script src="assets/critical-reading.js?v=__V__"></script>
+<script src="data/geografia.js?v=__V__"></script>
+<script src="assets/geografia.js?v=__V__"></script>
+<script src="assets/newsroom.js?v=__V__"></script>
+<script src="assets/medios.js?v=__V__"></script>
+<script src="assets/cines.js?v=__V__"></script>
+<script src="assets/app.js?v=__V__"></script>
+<script src="assets/civic-experience.js?v=__V__"></script>
+</body>
+</html>

@@ -1,0 +1,1348 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Grupo Niche Archivo</title>
+<meta name="description" content="Archivo de un hincha: historia, línea de tiempo, discografía, canciones y gira 2026-2027 de Grupo Niche, salsa caleña desde 1979.">
+<meta name="theme-color" content="#0D0B0E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,800;0,900;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* Noche caleña y lujo tropical: escenario oscuro, vidrio esmerilado, bronce dorado y carmesí. Una sola apariencia oscura, elegida a propósito. */
+:root {
+  --ink: #0D0B0E;
+  --ink-2: #161318;
+  --ink-3: #1f1a21;
+  --cream: #F5EFE6;
+  --cream-2: rgba(245, 239, 230, .74);
+  --cream-3: rgba(245, 239, 230, .52);
+  --gold: #D4AF37;
+  --gold-deep: #9c7c1f;
+  --gold-glow: rgba(212, 175, 55, .20);
+  --crimson: #D93829;
+  --crimson-glow: rgba(217, 56, 41, .22);
+  --line: rgba(245, 239, 230, .10);
+  --line-gold: rgba(212, 175, 55, .38);
+  --glass: rgba(22, 19, 24, .60);
+  --glass-soft: rgba(245, 239, 230, .045);
+  --display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  --radius: 18px;
+  --beat: 632ms;
+  --gut-l: max(20px, env(safe-area-inset-left, 0px));
+  --gut-r: max(20px, env(safe-area-inset-right, 0px));
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: var(--ink); }
+body {
+  margin: 0;
+  background: var(--ink);
+  color: var(--cream);
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 80; background: var(--ink); }
+::selection { background: var(--gold); color: var(--ink); }
+a { color: var(--gold); }
+img, svg, canvas { max-width: 100%; }
+:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 6px; }
+h1, h2, h3 { text-wrap: balance; margin: 0; }
+p { margin: 0 0 1em; }
+.container { width: 100%; max-width: 1220px; margin-inline: auto; padding-left: var(--gut-l); padding-right: var(--gut-r); }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* Barra de progreso y grano */
+.progress { position: fixed; top: env(safe-area-inset-top, 0px); left: 0; right: 0; height: 3px; z-index: 90; pointer-events: none; }
+.progress span { display: block; height: 100%; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--crimson), var(--gold)); box-shadow: 0 0 12px var(--gold-glow); }
+.grain {
+  position: fixed; inset: -60px; z-index: 75; pointer-events: none; opacity: .065;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .6 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+/* Navegación flotante */
+.nav {
+  position: fixed; z-index: 70;
+  top: calc(env(safe-area-inset-top, 0px) + 14px);
+  left: calc(env(safe-area-inset-left, 0px) + 12px);
+  right: calc(env(safe-area-inset-right, 0px) + 12px);
+  max-width: 1196px; margin-inline: auto;
+  display: flex; align-items: center; gap: 16px;
+  padding: 9px 10px 9px 22px;
+  border-radius: 999px;
+  background: var(--glass);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 40px rgba(0, 0, 0, .38);
+}
+.brand { font-family: var(--display); font-weight: 800; letter-spacing: .14em; font-size: 15px; color: var(--gold); text-decoration: none; text-transform: uppercase; white-space: nowrap; }
+.nav-links { display: flex; gap: 2px; margin-inline: auto; overflow-x: auto; scrollbar-width: none; min-width: 0; }
+.nav-links::-webkit-scrollbar { display: none; }
+.nav-links a { position: relative; color: var(--cream-2); text-decoration: none; font-size: 13.5px; font-weight: 500; padding: 8px 12px; border-radius: 999px; white-space: nowrap; transition: color .25s; }
+.nav-links a:hover { color: var(--cream); }
+.nav-links a[aria-current="true"] { color: var(--gold); }
+.nav-links a[aria-current="true"]::after { content: ""; position: absolute; left: 12px; right: 12px; bottom: 3px; height: 2px; border-radius: 2px; background: var(--gold); }
+.nav-actions { display: flex; align-items: center; gap: 8px; flex: none; }
+.ritmo {
+  display: inline-flex; align-items: center; gap: 9px; cursor: pointer;
+  font: 600 12.5px/1 var(--sans); color: var(--cream-2);
+  padding: 9px 13px; border-radius: 999px; background: var(--glass-soft); border: 1px solid var(--line);
+  transition: color .25s, border-color .25s;
+}
+.ritmo[aria-pressed="true"] { color: var(--gold); border-color: var(--line-gold); }
+.eq { display: inline-flex; align-items: flex-end; gap: 2px; height: 14px; }
+.eq i { display: block; width: 3px; height: 35%; border-radius: 1px; background: currentColor; }
+.eq i:nth-child(2) { height: 70%; } .eq i:nth-child(3) { height: 50%; } .eq i:nth-child(4) { height: 85%; }
+.btn-listen { display: inline-flex; align-items: center; gap: 7px; cursor: pointer; border: 0; border-radius: 999px; padding: 10px 16px; font: 700 12.5px/1 var(--sans); color: #fff; background: var(--crimson); box-shadow: 0 6px 22px var(--crimson-glow); }
+.btn-listen svg { width: 12px; height: 12px; }
+@media (max-width: 820px) {
+  .nav { flex-wrap: wrap; border-radius: 22px; padding: 10px 10px 6px 16px; gap: 6px 10px; }
+  .nav-links { order: 3; flex: 1 0 100%; margin: 0 -6px; }
+  .nav-actions { margin-left: auto; }
+  .ritmo .lbl-a { display: none; }
+}
+@media (max-width: 520px) { .btn-listen .lbl { display: none; } .btn-listen { padding: 10px 13px; } .ritmo { padding: 9px 11px; } .kicker::before { display: none; } }
+@media (max-width: 360px) { .brand { font-size: 13px; letter-spacing: .1em; } }
+
+/* Modo Ritmo: pulso dorado al compás */
+@keyframes pulse { 0% { box-shadow: 0 0 0 1px rgba(212, 175, 55, .75), 0 0 28px rgba(212, 175, 55, .28); } 100% { box-shadow: 0 0 0 1px rgba(212, 175, 55, .12), 0 0 0 rgba(212, 175, 55, 0); } }
+@keyframes eq { 0% { transform: scaleY(.25); } 100% { transform: scaleY(1); } }
+.eq i { transform-origin: bottom; }
+html.ritmo .eq i { animation: eq calc(var(--beat) / 2) ease-in-out infinite alternate; }
+html.ritmo .eq i:nth-child(2) { animation-delay: -.12s; } html.ritmo .eq i:nth-child(3) { animation-delay: -.24s; } html.ritmo .eq i:nth-child(4) { animation-delay: -.06s; }
+html.ritmo .pulse { animation: pulse var(--beat) ease-out infinite; }
+
+/* Hero */
+.hero {
+  position: relative; isolation: isolate; overflow: hidden;
+  min-height: max(660px, min(100svh, 980px));
+  display: flex; align-items: flex-end;
+  margin-top: calc(-1 * env(safe-area-inset-top, 0px));
+  padding-top: calc(env(safe-area-inset-top, 0px) + 140px);
+  padding-bottom: 56px;
+  background:
+    radial-gradient(55% 48% at 78% 22%, rgba(212, 175, 55, .17), transparent 70%),
+    radial-gradient(48% 42% at 12% 88%, rgba(217, 56, 41, .16), transparent 70%),
+    linear-gradient(180deg, #130f14 0%, var(--ink) 100%);
+}
+.hero canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -2; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg, rgba(13, 11, 14, .82) 0%, rgba(13, 11, 14, .35) 55%, transparent 80%), linear-gradient(0deg, var(--ink) 0%, transparent 30%); }
+.beams { position: absolute; inset: -10% 0 auto auto; width: 70%; height: 90%; z-index: -2; pointer-events: none; filter: blur(30px); opacity: .55; }
+.beams i { position: absolute; top: -20%; width: 18%; height: 120%; background: linear-gradient(180deg, rgba(245, 239, 230, .22), transparent 75%); transform-origin: top center; border-radius: 50%; }
+.beams i:nth-child(1) { left: 28%; transform: rotate(18deg); }
+.beams i:nth-child(2) { left: 52%; transform: rotate(-6deg); }
+.beams i:nth-child(3) { left: 76%; transform: rotate(-22deg); }
+@keyframes sway { 0%, 100% { rotate: -3deg; } 50% { rotate: 3deg; } }
+@media (prefers-reduced-motion: no-preference) { .beams i { animation: sway 9s ease-in-out infinite; } .beams i:nth-child(2) { animation-duration: 11s; } .beams i:nth-child(3) { animation-duration: 13s; } }
+.hero-inner { position: relative; width: 100%; }
+.kicker { font: 600 12px/1.2 var(--sans); letter-spacing: .28em; text-transform: uppercase; color: var(--gold); margin: 0 0 18px; display: flex; align-items: center; gap: 12px; }
+.kicker::before { content: ""; width: 34px; height: 1px; background: var(--gold); }
+.hero h1 { font-family: var(--display); font-weight: 900; font-size: clamp(58px, 12.6vw, 182px); line-height: .86; letter-spacing: -.012em; text-transform: uppercase; color: var(--cream); }
+@supports ((-webkit-background-clip: text) or (background-clip: text)) {
+  .hero h1 { background: linear-gradient(180deg, #fff8ea 0%, #f0e0b8 42%, var(--gold) 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+}
+.hero .sub { font-family: var(--display); font-style: italic; font-weight: 400; font-size: clamp(22px, 3.2vw, 34px); color: var(--gold); margin: 14px 0 0; }
+.hero .lead { max-width: 54ch; color: var(--cream-2); font-size: clamp(15.5px, 1.6vw, 17.5px); margin: 18px 0 0; }
+.ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.btn { display: inline-flex; align-items: center; gap: 10px; cursor: pointer; text-decoration: none; border-radius: 999px; padding: 14px 22px; font: 700 14px/1 var(--sans); transition: transform .25s, box-shadow .25s, background .25s; }
+.btn:hover { transform: translateY(-2px); }
+.btn-gold { color: var(--ink); background: linear-gradient(180deg, #e7c75a, var(--gold)); border: 0; box-shadow: 0 10px 30px rgba(212, 175, 55, .25); }
+.btn-glass { color: var(--cream); background: var(--glass-soft); border: 1px solid var(--line); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px); }
+.btn svg { width: 14px; height: 14px; }
+.kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 46px; }
+.kpi { min-width: 0; padding: 18px 20px; border-radius: var(--radius); background: var(--glass); border: 1px solid var(--line); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.kpi-num { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(34px, 4.4vw, 54px); line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; }
+.kpi-num small { font-size: .5em; font-weight: 600; margin-left: 4px; color: var(--cream); }
+.kpi-label { display: block; margin-top: 10px; font-size: 13px; line-height: 1.45; color: var(--cream-2); }
+@media (max-width: 760px) { .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } .hero { padding-top: calc(env(safe-area-inset-top, 0px) + 150px); } }
+
+/* Secciones */
+.sec { position: relative; padding-block: clamp(84px, 11vw, 150px); scroll-margin-top: 80px; }
+.sec + .sec { border-top: 1px solid var(--line); }
+.glow-r::before, .glow-l::before { content: ""; position: absolute; z-index: -1; width: 620px; height: 620px; max-width: 90vw; border-radius: 50%; filter: blur(20px); pointer-events: none; }
+.glow-r::before { right: -180px; top: 40px; background: radial-gradient(closest-side, rgba(212, 175, 55, .12), transparent); }
+.glow-l::before { left: -200px; top: 120px; background: radial-gradient(closest-side, rgba(217, 56, 41, .10), transparent); }
+.sec { isolation: isolate; overflow-x: clip; }
+.eyebrow { font: 600 12px/1 var(--sans); letter-spacing: .26em; text-transform: uppercase; color: var(--gold); margin: 0 0 16px; }
+.sec h2 { font-family: var(--display); font-weight: 800; font-size: clamp(38px, 6vw, 76px); line-height: 1.02; letter-spacing: -.01em; }
+.sec h2 em { font-weight: 400; color: var(--gold); }
+.sec-intro { color: var(--cream-2); max-width: 62ch; margin-top: 18px; font-size: 16.5px; }
+.sec-head { margin-bottom: clamp(34px, 5vw, 56px); }
+.note { font-size: 13px; color: var(--cream-3); }
+
+/* Aparición al hacer scroll */
+html.js .reveal { opacity: .2; transform: translateY(22px); transition: opacity .9s cubic-bezier(.2, .7, .2, 1), transform .9s cubic-bezier(.2, .7, .2, 1); }
+html.js .reveal.in { opacity: 1; transform: none; }
+
+/* Chips y controles */
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { cursor: pointer; font: 600 13px/1 var(--sans); color: var(--cream-2); background: var(--glass-soft); border: 1px solid var(--line); padding: 10px 15px; border-radius: 999px; transition: color .2s, background .2s, border-color .2s; }
+.chip:hover { color: var(--cream); border-color: var(--line-gold); }
+.chip[aria-pressed="true"] { color: var(--ink); background: var(--gold); border-color: var(--gold); }
+.icon-btn { display: inline-grid; place-items: center; width: 46px; height: 46px; border-radius: 50%; cursor: pointer; color: var(--cream); background: var(--glass-soft); border: 1px solid var(--line); transition: border-color .2s, opacity .2s; }
+.icon-btn:hover { border-color: var(--gold); }
+.icon-btn:disabled { opacity: .35; cursor: default; }
+.icon-btn svg { width: 18px; height: 18px; }
+.field { font: 500 15px var(--sans); color: var(--cream); background: var(--glass-soft); border: 1px solid var(--line); border-radius: 999px; padding: 13px 18px 13px 44px; width: 100%; }
+.field::placeholder { color: var(--cream-3); }
+.search-wrap { position: relative; flex: 1 1 280px; max-width: 420px; }
+.search-wrap svg { position: absolute; left: 16px; top: 50%; translate: 0 -50%; width: 17px; height: 17px; color: var(--cream-3); pointer-events: none; }
+select.field { padding-left: 18px; appearance: none; -webkit-appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--gold) 50%), linear-gradient(135deg, var(--gold) 50%, transparent 50%); background-position: calc(100% - 22px) 52%, calc(100% - 16px) 52%; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 44px; }
+select.field option { background: var(--ink-2); color: var(--cream); }
+
+/* Historia */
+.story { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, .9fr); gap: clamp(36px, 6vw, 84px); align-items: start; }
+.prose p { font-size: clamp(16px, 1.5vw, 18px); color: var(--cream-2); max-width: 64ch; }
+.prose p:first-of-type::first-letter { float: left; font-family: var(--display); font-weight: 800; font-size: 4.6em; line-height: .82; padding: 6px 12px 0 0; color: var(--gold); }
+.prose strong { color: var(--cream); font-weight: 600; }
+.person { position: relative; display: inline; }
+.person > button { font: inherit; color: var(--gold); background: none; border: 0; padding: 0; cursor: help; border-bottom: 1px dashed var(--line-gold); }
+.tip {
+  position: absolute; z-index: 30; bottom: calc(100% + 12px); left: calc(50% + var(--dx, 0px));
+  width: min(290px, 82vw); transform: translate(-50%, 6px);
+  padding: 14px 16px; border-radius: 14px; text-align: left;
+  background: rgba(22, 19, 24, .94); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  border: 1px solid var(--line-gold); box-shadow: 0 18px 40px rgba(0, 0, 0, .5);
+  color: var(--cream); font: 400 13.5px/1.55 var(--sans);
+  opacity: 0; visibility: hidden; pointer-events: none; transition: opacity .2s, transform .2s, visibility .2s;
+}
+.tip b { display: block; font-family: var(--display); font-size: 17px; color: var(--gold); margin-bottom: 4px; font-weight: 600; }
+.person:hover .tip, .person > button:focus-visible + .tip, .person.open .tip { opacity: 1; visibility: visible; transform: translate(-50%, 0); }
+.facts { position: sticky; top: 110px; display: grid; gap: 16px; }
+.fact { position: relative; padding: 26px 26px 22px; border-radius: var(--radius); background: linear-gradient(160deg, rgba(212, 175, 55, .09), rgba(245, 239, 230, .02)); border: 1px solid var(--line); }
+.fact::before { content: "\201C"; position: absolute; top: -6px; left: 18px; font-family: var(--display); font-size: 84px; line-height: 1; color: var(--gold); opacity: .35; }
+.fact p { font-family: var(--display); font-style: italic; font-size: clamp(19px, 1.8vw, 23px); line-height: 1.4; color: var(--cream); margin: 0; position: relative; }
+.fact cite { display: block; margin-top: 12px; font: 600 11.5px/1.4 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); font-style: normal; }
+.lineup { padding: 22px 24px; border-radius: var(--radius); background: var(--glass-soft); border: 1px solid var(--line); }
+.lineup h3 { font: 600 12px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); margin-bottom: 12px; }
+.lineup ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 14.5px; color: var(--cream-2); }
+.lineup li span { color: var(--cream-3); }
+@media (max-width: 900px) { .story { grid-template-columns: minmax(0, 1fr); } .facts { position: static; } }
+
+/* Línea de tiempo horizontal */
+.tl-controls { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 18px; }
+.tl-nav { display: flex; gap: 10px; }
+.tl-track {
+  display: flex; gap: 18px; overflow-x: auto; overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory; scroll-padding-inline: 4px;
+  padding: 26px 4px 30px; cursor: grab; scrollbar-width: none;
+}
+.tl-track::-webkit-scrollbar { display: none; }
+.tl-track.dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; -webkit-user-select: none; }
+.tl-track.dragging .tl-card { pointer-events: none; }
+.tl-card {
+  position: relative; flex: 0 0 clamp(250px, 74vw, 292px); min-width: 0; scroll-snap-align: start;
+  padding: 26px 22px 22px; border-radius: var(--radius); cursor: pointer;
+  background: linear-gradient(180deg, rgba(245, 239, 230, .055), rgba(245, 239, 230, .015));
+  border: 1px solid var(--line);
+  transition: flex-basis .5s cubic-bezier(.2, .7, .2, 1), border-color .3s, background .3s, transform .3s;
+}
+.tl-card:hover { border-color: var(--line-gold); transform: translateY(-3px); }
+.tl-card::before { content: ""; position: absolute; top: -26px; left: 22px; width: 1px; height: 26px; background: var(--line-gold); }
+.tl-dot { position: absolute; top: -32px; left: 16px; width: 13px; height: 13px; border-radius: 50%; background: var(--ink); border: 2px solid var(--gold); }
+.tl-card.is-hito .tl-dot { background: var(--crimson); border-color: var(--crimson); box-shadow: 0 0 14px var(--crimson-glow); }
+.tl-card.active { flex-basis: clamp(280px, 86vw, 440px); border-color: var(--gold); background: radial-gradient(120% 80% at 0% 0%, rgba(212, 175, 55, .16), rgba(245, 239, 230, .02) 60%); }
+.tl-year { display: block; font-family: var(--display); font-weight: 800; font-size: 44px; line-height: 1; color: var(--gold); background: none; border: 0; padding: 0; cursor: pointer; font-variant-numeric: tabular-nums; }
+.tl-tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 12px 0 10px; min-height: 22px; }
+.tag { font: 700 10.5px/1 var(--sans); letter-spacing: .1em; text-transform: uppercase; padding: 6px 8px; border-radius: 6px; background: rgba(245, 239, 230, .07); color: var(--cream-2); }
+.tag-hito { background: rgba(217, 56, 41, .2); color: #ff9c90; }
+.tag-premio { background: rgba(212, 175, 55, .18); color: var(--gold); }
+.tag-gira { background: rgba(120, 190, 180, .16); color: #9fd8cf; }
+.tl-card h3 { font-family: var(--display); font-weight: 600; font-size: 21px; line-height: 1.25; margin-bottom: 8px; }
+.tl-card > p { font-size: 14.5px; color: var(--cream-2); margin: 0; }
+.tl-detail { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .45s ease; }
+.tl-detail > div { overflow: hidden; }
+.tl-card.active .tl-detail { grid-template-rows: 1fr; }
+.tl-detail p { margin: 14px 0 0; padding-top: 14px; border-top: 1px solid var(--line); font-size: 14.5px; color: var(--cream); }
+.tl-detail .src { border: 0; padding: 0; margin-top: 8px; font-size: 12px; color: var(--cream-3); }
+.tl-progress { position: relative; height: 2px; background: var(--line); border-radius: 2px; }
+.tl-progress span { position: absolute; inset: 0; transform-origin: 0 50%; transform: scaleX(0); background: linear-gradient(90deg, var(--crimson), var(--gold)); border-radius: 2px; }
+.tl-scale { display: flex; justify-content: space-between; align-items: center; margin-top: 12px; font: 600 12px/1 var(--sans); color: var(--cream-3); font-variant-numeric: tabular-nums; }
+.tl-scale #tlNow { font-family: var(--display); font-size: 20px; color: var(--gold); }
+
+/* Discografía: estante de vinilos */
+.disc-controls { display: grid; gap: 16px; margin-bottom: 40px; }
+.disc-controls .row { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; }
+.group-label { font: 600 11px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--cream-3); margin-right: 4px; }
+.shelf { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 190px), 1fr)); gap: 46px 30px; }
+@media (max-width: 520px) { .shelf { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 18px; } }
+.lp { display: block; position: relative; padding: 0 22% 0 0; margin: 0; background: none; border: 0; color: inherit; font: inherit; text-align: left; cursor: pointer; min-width: 0; }
+.lp .stack { position: relative; display: block; aspect-ratio: 1; }
+.lp .disc { position: absolute; top: 3%; left: 3%; width: 94%; height: 94%; z-index: 0; transition: transform .75s cubic-bezier(.2, .7, .2, 1); }
+.platter {
+  display: block; width: 100%; height: 100%; border-radius: 50%;
+  background:
+    radial-gradient(circle, var(--ink) 0 2.4%, var(--gold) 2.8% 15%, var(--gold-deep) 15.4% 16%, transparent 16.4%),
+    conic-gradient(from 30deg, rgba(255, 255, 255, .08), transparent 18%, rgba(255, 255, 255, .06) 50%, transparent 68%, rgba(255, 255, 255, .08)),
+    repeating-radial-gradient(circle, #121013 0 1.6px, #1e1b1f 1.6px 3.2px);
+  box-shadow: 0 14px 34px rgba(0, 0, 0, .65), inset 0 0 0 1px rgba(255, 255, 255, .05);
+  animation: spin 2.2s linear infinite; animation-play-state: paused;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.lp .sleeve { position: relative; z-index: 1; display: block; width: 100%; height: 100%; border-radius: 6px; overflow: hidden; transform-origin: left center; transition: transform .6s cubic-bezier(.2, .7, .2, 1), box-shadow .6s; box-shadow: 0 18px 40px rgba(0, 0, 0, .55), inset 0 0 0 1px rgba(255, 255, 255, .07); }
+.lp:hover .disc, .lp:focus-visible .disc { transform: translateX(34%); }
+.lp:hover .platter, .lp:focus-visible .platter { animation-play-state: running; }
+.lp:hover .sleeve, .lp:focus-visible .sleeve { transform: perspective(900px) rotateY(-12deg); box-shadow: 0 24px 50px rgba(0, 0, 0, .6), inset 0 0 0 1px rgba(212, 175, 55, .35); }
+@media (hover: none) { .lp .disc { transform: translateX(20%); } }
+.lp-cap { display: block; margin-top: 16px; }
+.lp-year { display: block; font: 700 12px/1 var(--sans); letter-spacing: .14em; color: var(--gold); font-variant-numeric: tabular-nums; }
+.lp-title { display: block; margin-top: 6px; font-family: var(--display); font-weight: 600; font-size: 17px; line-height: 1.25; overflow-wrap: anywhere; }
+/* Carátulas generadas: no reproducen las portadas reales */
+.sleeve { background-color: var(--a); }
+.sleeve.m0 { background: radial-gradient(circle at 30% 68%, var(--b) 0 7%, transparent 7.5%), repeating-radial-gradient(circle at 30% 68%, var(--a) 0 11px, var(--b) 11px 12.5px); }
+.sleeve.m1 { background: repeating-linear-gradient(135deg, var(--a) 0 16px, var(--b) 16px 18.5px); }
+.sleeve.m2 { background: repeating-conic-gradient(from 0deg at 50% 112%, var(--a) 0 6deg, var(--b) 6deg 7.2deg); }
+.sleeve.m3 { background: radial-gradient(circle at 62% 58%, var(--b) 0 23%, transparent 23.5%), linear-gradient(180deg, transparent 0 58%, rgba(0, 0, 0, .38) 58%), var(--a); }
+.sleeve.m4 { background: radial-gradient(circle, var(--b) 0 2.2px, transparent 2.7px) 0 0 / 15px 15px, var(--a); }
+.sleeve::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(13, 11, 14, .86) 0%, rgba(13, 11, 14, .1) 55%, transparent 70%), linear-gradient(115deg, rgba(255, 255, 255, .14), transparent 40%); }
+.cv-year { position: absolute; z-index: 2; top: 10px; left: 12px; font: 700 11px/1 var(--sans); letter-spacing: .14em; color: var(--cream); text-shadow: 0 1px 4px rgba(0, 0, 0, .6); }
+.cv-tag { position: absolute; z-index: 2; top: 8px; right: 8px; font: 700 9.5px/1 var(--sans); letter-spacing: .08em; text-transform: uppercase; padding: 5px 7px; border-radius: 5px; background: var(--crimson); color: #fff; }
+.cv-tag.gold { background: var(--gold); color: var(--ink); }
+.cv-title { position: absolute; z-index: 2; left: 12px; right: 12px; bottom: 11px; font-family: var(--display); font-weight: 800; font-size: clamp(14px, 1.45vw, 19px); line-height: 1.1; color: var(--cream); text-transform: uppercase; letter-spacing: .01em; overflow-wrap: anywhere; }
+.shelf-empty { padding: 40px 0; color: var(--cream-2); }
+details.acc { margin-top: 56px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--glass-soft); overflow: hidden; }
+details.acc > summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 20px 24px; font-family: var(--display); font-weight: 600; font-size: 21px; }
+details.acc > summary::-webkit-details-marker { display: none; }
+details.acc > summary .count { font: 600 12px/1 var(--sans); color: var(--cream-3); letter-spacing: .12em; text-transform: uppercase; margin-left: auto; }
+details.acc > summary .plus { flex: none; width: 30px; height: 30px; border-radius: 50%; border: 1px solid var(--line-gold); display: grid; place-items: center; color: var(--gold); transition: transform .3s; }
+details.acc[open] > summary .plus { transform: rotate(45deg); }
+.acc-body { padding: 0 24px 24px; }
+.comp { list-style: none; margin: 0; padding: 0; columns: 3 220px; column-gap: 30px; }
+.comp li { break-inside: avoid; display: flex; gap: 12px; padding: 9px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; color: var(--cream-2); }
+.comp li span { color: var(--gold); font-weight: 700; font-variant-numeric: tabular-nums; flex: none; }
+
+/* Modal de álbum */
+dialog.album { width: min(820px, calc(100% - 32px)); max-height: calc(100% - 40px); padding: 0; border-radius: 24px; color: var(--cream); background: var(--ink-2); border: 1px solid var(--line-gold); box-shadow: 0 40px 100px rgba(0, 0, 0, .7); overflow: auto; }
+dialog.album::backdrop { background: rgba(6, 5, 7, .74); -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.dlg { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 32px; padding: 34px; }
+.dlg .lp { pointer-events: none; padding-right: 26%; }
+.dlg .lp .disc { transform: translateX(36%); }
+.dlg .lp .platter { animation-play-state: running; }
+.dlg h3 { font-family: var(--display); font-weight: 800; font-size: clamp(28px, 4vw, 40px); line-height: 1.05; margin: 6px 0 14px; }
+.dlg dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 16px; margin: 0 0 18px; font-size: 14.5px; }
+.dlg dt { color: var(--cream-3); }
+.dlg dd { margin: 0; }
+.dlg .hits { list-style: none; padding: 0; margin: 8px 0 18px; display: grid; gap: 6px; }
+.dlg .hits li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 12px; border-radius: 10px; background: var(--glass-soft); font-size: 14.5px; }
+.dlg .hits a { font-size: 12.5px; font-weight: 600; white-space: nowrap; }
+.dlg-close { position: absolute; top: 14px; right: 14px; }
+.links { display: flex; flex-wrap: wrap; gap: 8px; }
+.link-pill { display: inline-flex; align-items: center; gap: 6px; font: 600 12.5px/1 var(--sans); text-decoration: none; color: var(--cream); padding: 10px 13px; border-radius: 999px; border: 1px solid var(--line); background: var(--glass-soft); transition: border-color .2s; white-space: nowrap; }
+.link-pill:hover { border-color: var(--gold); }
+@media (max-width: 680px) { .dlg { grid-template-columns: minmax(0, 1fr); padding: 26px 22px; gap: 20px; } .dlg .lp { max-width: 260px; } }
+
+/* Canciones */
+.song-filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 18px; margin-bottom: 32px; }
+.song-filters .sel { flex: 0 1 280px; }
+.songs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap: 18px; }
+.song { position: relative; display: flex; flex-direction: column; gap: 10px; min-width: 0; padding: 24px; border-radius: var(--radius); background: linear-gradient(180deg, rgba(245, 239, 230, .05), rgba(245, 239, 230, .015)); border: 1px solid var(--line); transition: border-color .3s, transform .3s; }
+.song:hover { border-color: var(--line-gold); transform: translateY(-3px); }
+.song.playing { border-color: var(--gold); background: radial-gradient(120% 80% at 0% 0%, rgba(212, 175, 55, .14), rgba(245, 239, 230, .02) 60%); }
+.song-top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; }
+.song-year { font-family: var(--display); font-weight: 800; font-size: 26px; color: var(--gold); line-height: 1; font-variant-numeric: tabular-nums; }
+.song-dec { font: 600 11px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--cream-3); }
+.song h3 { font-family: var(--display); font-weight: 600; font-size: 23px; line-height: 1.2; }
+.song .meta { font-size: 13.5px; color: var(--cream-2); margin: 0; }
+.song .meta span { color: var(--cream-3); }
+.song .play { margin-top: auto; align-self: flex-start; display: inline-flex; align-items: center; gap: 9px; cursor: pointer; font: 700 13px/1 var(--sans); color: var(--ink); background: var(--gold); border: 0; border-radius: 999px; padding: 11px 16px; }
+.song .play svg { width: 12px; height: 12px; }
+
+/* Reproductor flotante */
+.player {
+  position: fixed; z-index: 72;
+  left: calc(env(safe-area-inset-left, 0px) + 12px); right: calc(env(safe-area-inset-right, 0px) + 12px);
+  bottom: calc(env(safe-area-inset-bottom, 0px) + 12px);
+  max-width: 1196px; margin-inline: auto;
+  display: grid; grid-template-columns: auto minmax(0, 1fr) auto auto; align-items: center; gap: 18px;
+  padding: 14px 16px 14px 20px; border-radius: 22px;
+  background: rgba(22, 19, 24, .82); -webkit-backdrop-filter: blur(20px) saturate(140%); backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--line-gold); box-shadow: 0 20px 60px rgba(0, 0, 0, .6);
+  transform: translateY(0); transition: transform .45s cubic-bezier(.2, .7, .2, 1), opacity .3s;
+}
+.player[hidden] { display: none !important; }
+.viz { display: flex; align-items: center; gap: 3px; height: 46px; width: 92px; }
+.viz i { display: block; flex: 1; height: 100%; border-radius: 2px; background: linear-gradient(180deg, var(--gold), var(--crimson)); transform: scaleY(.25); transform-origin: center; }
+@keyframes viz { 0% { transform: scaleY(.15); } 100% { transform: scaleY(1); } }
+@media (prefers-reduced-motion: no-preference) { .player .viz i { animation: viz var(--d, .7s) ease-in-out infinite alternate; } }
+.p-info { min-width: 0; }
+.p-title { font-family: var(--display); font-weight: 700; font-size: 19px; line-height: 1.2; }
+.p-meta { font-size: 12.5px; color: var(--gold); margin-top: 2px; }
+.p-story { font-size: 13.5px; color: var(--cream-2); margin: 6px 0 0; max-height: 4.6em; overflow-y: auto; padding-right: 6px; }
+body.has-player { padding-bottom: 390px; }
+.player { max-height: 75dvh; overflow-y:auto; }
+.song[hidden] { display:none !important; }
+.song-filters .search-wrap {max-width:none;}
+#pPreview iframe {display:block;width:100%;border:0;border-radius:12px;}
+#pPreview .note{margin:6px 0;}
+@media (max-width: 760px) {
+  .player { grid-template-columns: auto minmax(0, 1fr) auto; gap: 12px 14px; padding: 14px; }
+  .player .links { grid-column: 1 / -1; order: 4; }
+  .viz { width: 56px; height: 38px; }
+  .p-story { max-height: 6.2em; }
+  body.has-player { padding-bottom: 300px; }
+}
+
+/* Gira: boletos */
+.countdown { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 24px 40px; padding: clamp(24px, 4vw, 38px); border-radius: 24px; margin-bottom: 34px; background: radial-gradient(90% 120% at 100% 0%, rgba(212, 175, 55, .16), transparent 60%), var(--glass-soft); border: 1px solid var(--line-gold); }
+.countdown .lbl { font: 600 11.5px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; color: var(--gold); }
+.countdown h3 { font-family: var(--display); font-weight: 700; font-size: clamp(24px, 3.4vw, 36px); line-height: 1.15; margin: 10px 0 6px; }
+.countdown .where { color: var(--cream-2); font-size: 14.5px; margin: 0; }
+.clock { display: grid; grid-template-columns: repeat(4, minmax(64px, auto)); gap: 10px; }
+.clock div { text-align: center; padding: 14px 10px; border-radius: 14px; background: rgba(13, 11, 14, .55); border: 1px solid var(--line); }
+.clock b { display: block; font-family: var(--display); font-weight: 800; font-size: clamp(28px, 4vw, 44px); line-height: 1; color: var(--gold); font-variant-numeric: tabular-nums; }
+.clock span { display: block; margin-top: 6px; font: 600 10.5px/1 var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--cream-3); }
+@media (max-width: 760px) { .countdown { grid-template-columns: minmax(0, 1fr); } .clock { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tickets { display: grid; gap: 18px; }
+.ticket {
+  --stub: 158px;
+  position: relative; display: grid; grid-template-columns: minmax(0, 1fr) var(--stub);
+  border-radius: 18px;
+  background: linear-gradient(110deg, rgba(212, 175, 55, .12), rgba(245, 239, 230, .03) 45%), var(--ink-2);
+  border: 1px solid var(--line-gold);
+  -webkit-mask: radial-gradient(circle 13px at calc(100% - var(--stub)) 0, transparent 97%, #000) top / 100% 51% no-repeat, radial-gradient(circle 13px at calc(100% - var(--stub)) 100%, transparent 97%, #000) bottom / 100% 51% no-repeat;
+  mask: radial-gradient(circle 13px at calc(100% - var(--stub)) 0, transparent 97%, #000) top / 100% 51% no-repeat, radial-gradient(circle 13px at calc(100% - var(--stub)) 100%, transparent 97%, #000) bottom / 100% 51% no-repeat;
+}
+.ticket.done { background: var(--ink-2); border-color: var(--line); }
+.ticket.done .t-main, .ticket.done .t-stub { opacity: .55; }
+.t-main { padding: 24px 28px; min-width: 0; }
+.t-top { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-bottom: 10px; }
+.badge { font: 700 10.5px/1 var(--sans); letter-spacing: .12em; text-transform: uppercase; padding: 6px 9px; border-radius: 6px; }
+.badge.next { background: var(--gold); color: var(--ink); }
+.badge.done { background: rgba(245, 239, 230, .1); color: var(--cream-2); }
+.t-tour { font: 600 12px/1 var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--cream-3); }
+.t-main h3 { font-family: var(--display); font-weight: 700; font-size: clamp(21px, 2.4vw, 27px); line-height: 1.2; }
+.t-city { color: var(--gold); font-weight: 600; font-size: 14.5px; margin: 4px 0 0; }
+.t-note { color: var(--cream-2); font-size: 13.5px; margin: 10px 0 0; }
+.t-src { color: var(--cream-3); font-size: 12px; margin: 6px 0 0; }
+.t-actions { margin-top: 14px; display: flex; flex-wrap: wrap; gap: 8px; }
+.t-stub { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; padding: 18px 10px; border-left: 2px dashed rgba(245, 239, 230, .22); text-align: center; }
+.t-day { font-family: var(--display); font-weight: 900; font-size: 52px; line-height: .9; color: var(--cream); font-variant-numeric: tabular-nums; }
+.t-mon { font: 700 13px/1 var(--sans); letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+.t-yr { font: 600 12px/1 var(--sans); color: var(--cream-3); }
+.t-time { font: 600 12px/1 var(--sans); color: var(--cream-2); margin-top: 6px; }
+@media (max-width: 560px) { .ticket { --stub: 104px; } .t-main { padding: 20px 18px; } .t-day { font-size: 40px; } }
+
+/* Fuentes */
+.sources { list-style: none; counter-reset: src; margin: 0; padding: 0; display: grid; gap: 2px; }
+.sources li { counter-increment: src; display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; }
+.sources li::before { content: counter(src, decimal-leading-zero); font-family: var(--display); color: var(--gold); font-weight: 600; font-variant-numeric: tabular-nums; }
+.sources a { color: var(--cream); text-decoration-color: var(--line-gold); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.sources a:hover { color: var(--gold); }
+.sources small { display: block; color: var(--cream-3); font-size: 12.5px; }
+.disclaimer { margin-top: 26px; padding: 18px 20px; border-radius: 14px; border: 1px solid var(--line); background: var(--glass-soft); color: var(--cream-2); font-size: 14px; }
+
+footer { padding-block: 40px 56px; border-top: 1px solid var(--line); color: var(--cream-3); font-size: 13px; }
+footer .container { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+footer .brand { font-size: 13px; }
+
+.toast { position: fixed; z-index: 95; left: 50%; bottom: calc(env(safe-area-inset-bottom, 0px) + 24px); transform: translate(-50%, 20px); opacity: 0; pointer-events: none; padding: 12px 18px; border-radius: 999px; background: var(--gold); color: var(--ink); font: 700 13.5px/1.2 var(--sans); box-shadow: 0 12px 30px rgba(0, 0, 0, .5); transition: opacity .3s, transform .3s; max-width: calc(100% - 32px); text-align: center; }
+.toast.show { opacity: 1; transform: translate(-50%, 0); }
+body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px); }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+  html.js .reveal { opacity: 1; transform: none; }
+}
+</style>
+</head>
+<body>
+
+<div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav pulse" id="nav">
+  <a class="brand" href="#inicio">Grupo Niche</a>
+  <nav class="nav-links" aria-label="Secciones">
+    <a href="#historia">Historia</a>
+    <a href="#linea">Línea de tiempo</a>
+    <a href="#discos">Discografía</a>
+    <a href="#canciones">Canciones</a>
+    <a href="#vocalistas">Vocalistas</a>
+    <a href="#gira">Gira</a>
+    <a href="#fuentes">Fuentes</a>
+  </nav>
+  <div class="nav-actions">
+    <button class="ritmo" id="ritmo" type="button" aria-pressed="false" title="Anima el ecualizador y hace pulsar los bordes dorados al compás">
+      <span class="eq" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><span class="lbl-a">Modo </span>Ritmo</span>
+    </button>
+    <button class="btn-listen" type="button" data-play="0">
+      <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg><span class="lbl">Escuchar</span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="inicio" aria-labelledby="hero-title">
+    <canvas id="waves" aria-hidden="true"></canvas>
+    <div class="beams" aria-hidden="true"><i></i><i></i><i></i></div>
+    <div class="container hero-inner">
+      <p class="kicker">Archivo de un hincha · Cali, Colombia</p>
+      <h1 id="hero-title">Grupo<br>Niche</h1>
+      <p class="sub">Salsa caleña desde 1979</p>
+      <p class="lead">La orquesta que Jairo Varela fundó en Bogotá y que desde 1983 suena a Cali. Más de cuatro décadas de discos, un Grammy, un Latin Grammy y una canción que es himno de feria.</p>
+      <div class="ctas">
+        <a class="btn btn-gold" href="#historia">Explorar archivo
+          <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M7 1v12M2 8l5 5 5-5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <button class="btn btn-glass" type="button" data-play="0">
+          <svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Escuchar ahora
+        </button>
+      </div>
+      <div class="kpis">
+        <div class="kpi pulse"><span class="kpi-num" data-to="2" data-from="0" data-suffix=" millones">2<small> millones</small></span><span class="kpi-label">de discos en 40 años, según La República</span></div>
+        <div class="kpi pulse"><span class="kpi-num" data-to="24" data-from="0">24</span><span class="kpi-label">álbumes de estudio, según Wikipedia en inglés</span></div>
+        <div class="kpi pulse"><span class="kpi-num" data-to="3" data-from="0" data-suffix=".º">3<small>.º</small></span><span class="kpi-label">en Tropical Albums de Billboard con Cielo de tambores, 1990</span></div>
+        <div class="kpi pulse"><span class="kpi-num" data-to="1983" data-from="1979">1983</span><span class="kpi-label">año en que Cali se vuelve la casa del grupo</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec glow-r" id="historia" aria-labelledby="h-historia">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Historia</p>
+        <h2 id="h-historia">De Bogotá a la <em>capital de la salsa</em></h2>
+      </div>
+      <div class="story">
+        <div class="prose reveal">
+          <p>Grupo Niche nace en Bogotá en 1979. Lo fundan
+            <span class="person"><button type="button" aria-describedby="tip-jairo" aria-expanded="false">Jairo Varela</button><span class="tip" role="tooltip" id="tip-jairo"><b>Jairo Varela</b>Nació el 9 de diciembre de 1949 en Quibdó. Fundador, director, compositor, arreglista, productor y vocalista. Murió en Cali el 8 de agosto de 2012, a los 62 años.</span></span>
+            y el trombonista y arreglista
+            <span class="person"><button type="button" aria-describedby="tip-alexis" aria-expanded="false">Alexis Lozano</button><span class="tip" role="tooltip" id="tip-alexis"><b>Alexis Lozano</b>Cofundador en 1979. Trombonista y arreglista. Dejó el grupo para formar la Orquesta Guayacán.</span></span>.
+            Ese mismo año sale el primer disco, <strong>Al Pasito</strong>, con el sello Daro.</p>
+          <p>En 1983 la agrupación se establece en Cali. Al año siguiente llega el gran salto: <strong>No hay quinto malo</strong> incluye <strong>Cali pachanguero</strong>, compuesta y producida por Varela, que la Feria de Cali adopta como canción oficial. Con la llegada del cantante puertorriqueño
+            <span class="person"><button type="button" aria-describedby="tip-tito" aria-expanded="false">Tito Gómez</button><span class="tip" role="tooltip" id="tip-tito"><b>Tito Gómez</b>Cantante puertorriqueño. Estuvo en Niche entre 1986 y 1989 y compartió la voz principal con Varela.</span></span>
+            en 1986, el grupo se expande por América Latina.</p>
+          <p>En 1987 Varela despide a parte de la orquesta tras un reclamo por honorarios y graba con músicos nuevos. De ese reto sale <strong>Tapando el hueco</strong> (1988). En 1990, con
+            <span class="person"><button type="button" aria-describedby="tip-charlie" aria-expanded="false">Charlie Cardona</button><span class="tip" role="tooltip" id="tip-charlie"><b>Charlie Cardona</b>Voz de Una aventura y Busca por dentro. Su primera etapa en Niche va de 1990 a 1996.</span></span>
+            y Javier Vásquez en las voces, <strong>Cielo de tambores</strong> llega al tercer puesto de la lista tropical de Billboard y se convierte en el disco más exitoso del grupo.</p>
+          <p>Varela muere el 8 de agosto de 2012. Su hija
+            <span class="person"><button type="button" aria-describedby="tip-yanila" aria-expanded="false">Yanila Varela</button><span class="tip" role="tooltip" id="tip-yanila"><b>Yanila Varela</b>Hija de Jairo Varela. Asumió la dirección del grupo tras la muerte de su padre en 2012.</span></span>
+            toma la dirección, y en agosto de 2015
+            <span class="person"><button type="button" aria-describedby="tip-jose" aria-expanded="false">José Aguirre</button><span class="tip" role="tooltip" id="tip-jose"><b>José Aguirre</b>Director musical de Grupo Niche desde agosto de 2015, en reemplazo de Richie Valdés.</span></span>
+            asume la dirección musical. Siguen el álbum póstumo <strong>Tocando el cielo con las manos</strong> (2013), <strong>40</strong> (2020), ganador del Grammy al mejor álbum latino tropical, y <strong>Niche Sinfónico</strong> (2023), Latin Grammy al mejor álbum de salsa.</p>
+        </div>
+        <aside class="facts" aria-label="Datos destacados">
+          <figure class="fact reveal pulse">
+            <p>Sobre «Un día después», Varela afirmó que era la mejor canción que había escrito en su vida.</p>
+            <cite>Wikipedia en español</cite>
+          </figure>
+          <figure class="fact reveal">
+            <p>Cali pachanguero quedó en el puesto 27 de las 50 canciones más importantes de la música latina.</p>
+            <cite>Billboard, 2018, vía Radio Nacional</cite>
+          </figure>
+          <figure class="fact reveal">
+            <p>El funeral de Varela se prolongó cuatro días ante el clamor de sus admiradores.</p>
+            <cite>Wikipedia en español</cite>
+          </figure>
+          <div class="lineup reveal">
+            <h3>Voces recientes</h3>
+            <ul>
+              <li>Álex Torres <span>desde 2017</span></li>
+              <li>Luis Araque <span>desde 2017</span></li>
+              <li>Alejandro Iñigo <span>desde 2020</span></li>
+              <li>Fito Echeverría <span>desde 2021</span></li>
+            </ul>
+            <p class="note" style="margin:12px 0 0">Según la cronología de Wikipedia en español. Dirección musical: José Aguirre.</p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec glow-l" id="linea" aria-labelledby="h-linea">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Línea de tiempo · 1979 a 2027</p>
+        <h2 id="h-linea">Cuarenta y ocho años <em>en clave</em></h2>
+        <p class="sec-intro">Desliza, arrastra o usa las flechas. Toca un año para ver el detalle completo.</p>
+      </div>
+      <div class="tl-controls">
+        <div class="chips" role="group" aria-label="Filtrar línea de tiempo">
+          <button class="chip" type="button" data-tlf="all" aria-pressed="true">Todo</button>
+          <button class="chip" type="button" data-tlf="hito" aria-pressed="false">Solo hitos</button>
+          <button class="chip" type="button" data-tlf="premio" aria-pressed="false">Premios y récords</button>
+          <button class="chip" type="button" data-tlf="gira" aria-pressed="false">Giras</button>
+        </div>
+        <div class="tl-nav">
+          <button class="icon-btn" type="button" id="tlPrev" aria-label="Años anteriores"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M11 3L5 9l6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <button class="icon-btn" type="button" id="tlNext" aria-label="Años siguientes"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M7 3l6 6-6 6" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        </div>
+      </div>
+      <div class="tl-track" id="tlTrack" tabindex="0" aria-label="Línea de tiempo, desplazable horizontalmente"></div>
+      <div class="tl-progress" aria-hidden="true"><span id="tlFill"></span></div>
+      <div class="tl-scale" aria-hidden="true"><span>1979</span><span id="tlNow">1979</span><span>2027</span></div>
+    </div>
+  </section>
+
+  <section class="sec glow-r" id="discos" aria-labelledby="h-discos">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Discografía</p>
+        <h2 id="h-discos">El estante <em>de vinilos</em></h2>
+        <p class="sec-intro">Lanzamientos que Wikipedia en inglés ubica como álbumes de estudio. Pasa el cursor para sacar el disco y haz clic para ver la ficha. Las carátulas son ilustraciones de esta página, no las portadas originales.</p>
+      </div>
+      <div class="disc-controls">
+        <div class="row">
+          <div class="search-wrap">
+            <svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.8" fill="none"/><path d="M12.5 12.5L16 16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            <label class="visually-hidden" for="discQ">Buscar álbum por título o año</label>
+            <input class="field" id="discQ" type="search" placeholder="Buscar por título o año" autocomplete="off">
+          </div>
+          <span class="note" id="discCount" aria-live="polite"></span>
+        </div>
+        <div class="row">
+          <span class="group-label">Década</span>
+          <div class="chips" role="group" aria-label="Filtrar por década">
+            <button class="chip" type="button" data-dec="all" aria-pressed="true">Todas</button>
+            <button class="chip" type="button" data-dec="70-80" aria-pressed="false">70s y 80s</button>
+            <button class="chip" type="button" data-dec="90" aria-pressed="false">90s</button>
+            <button class="chip" type="button" data-dec="2000" aria-pressed="false">2000s</button>
+            <button class="chip" type="button" data-dec="2010-20" aria-pressed="false">2010s y 2020s</button>
+          </div>
+        </div>
+        <div class="row">
+          <span class="group-label">Etiqueta</span>
+          <div class="chips" role="group" aria-label="Filtrar por etiqueta">
+            <button class="chip" type="button" data-tag="all" aria-pressed="true">Todas</button>
+            <button class="chip" type="button" data-tag="Clave" aria-pressed="false">Clave</button>
+            <button class="chip" type="button" data-tag="Récord" aria-pressed="false">Récord</button>
+            <button class="chip" type="button" data-tag="Grammy" aria-pressed="false">Grammy</button>
+            <button class="chip" type="button" data-tag="Latin Grammy" aria-pressed="false">Latin Grammy</button>
+          </div>
+        </div>
+      </div>
+      <div class="shelf" id="shelf"></div>
+      <p class="shelf-empty" id="shelfEmpty" hidden>No hay discos con esos filtros. Prueba con otra década o borra la búsqueda.</p>
+
+      <details class="acc">
+        <summary>Recopilaciones y en vivo <span class="count" id="compCount"></span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="acc-body"><ul class="comp" id="comp"></ul></div>
+      </details>
+    </div>
+  </section>
+
+  <section class="sec glow-l" id="canciones" aria-labelledby="h-canciones">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Canciones</p>
+        <h2 id="h-canciones">Cancionero <em>cronológico</em></h2>
+        <p class="sec-intro">Explora las grabaciones por año de lanzamiento, vocalista, autor o álbum. El año de escritura no se presupone: si no está documentado, se indica como desconocido. Escucha las versiones disponibles en reproductores autorizados y consulta las letras en Apple Music cuando estén disponibles.</p>
+      </div>
+      <div class="song-filters">
+        <div class="search-wrap"><label class="visually-hidden" for="songSearch">Buscar canción, autor o álbum</label><input class="field" id="songSearch" type="search" placeholder="Buscar canción, autor, álbum…"></div>
+        <div class="sel"><label class="visually-hidden" for="songYear">Año de lanzamiento</label><select class="field" id="songYear"><option value="all">Todos los años</option></select></div>
+        <div class="sel"><label class="visually-hidden" for="songOrder">Orden</label><select class="field" id="songOrder"><option value="asc">Más antiguas primero</option><option value="desc">Más recientes primero</option></select></div>
+        <div class="sel">
+          <label class="visually-hidden" for="voiceSel">Filtrar por vocalista</label>
+          <select class="field" id="voiceSel"><option value="all">Todas las voces</option></select>
+        </div>
+        <div class="chips" role="group" aria-label="Filtrar canciones por década" id="songDec">
+          <button class="chip" type="button" data-sdec="all" aria-pressed="true">Todas</button>
+          <button class="chip" type="button" data-sdec="1970" aria-pressed="false">70s</button>
+          <button class="chip" type="button" data-sdec="1980" aria-pressed="false">80s</button>
+          <button class="chip" type="button" data-sdec="1990" aria-pressed="false">90s</button>
+          <button class="chip" type="button" data-sdec="2000" aria-pressed="false">2000s</button>
+          <button class="chip" type="button" data-sdec="2010" aria-pressed="false">2010s</button>
+          <button class="chip" type="button" data-sdec="2020" aria-pressed="false">2020s</button>
+        </div>
+      </div>
+      <p class="note" id="songCount" role="status"></p><div class="songs" id="songs"></div>
+      <p class="shelf-empty" id="songsEmpty" hidden>No hay canciones que coincidan con los filtros.</p>
+      <p class="note" style="margin-top:22px">Catálogo en ampliación; los créditos no documentados se marcan por confirmar. Los años corresponden a grabaciones o lanzamientos, no necesariamente a la composición.</p>
+    </div>
+  </section>
+
+  <section class="sec glow-r" id="vocalistas" aria-labelledby="h-vocalistas"><div class="container"><div class="sec-head"><p class="eyebrow">Las voces del Niche</p><h2 id="h-vocalistas">Vocalistas <em>a través del tiempo</em></h2><p class="sec-intro">Selección histórica de intérpretes. Los años entre paréntesis indican grabaciones acreditadas, no permanencia completa en la orquesta.</p></div><div class="songs"><article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979–2012</span></div><h3>Jairo Varela</h3><p class="meta">Quibdó, Colombia</p><p>Fundador, compositor, director y cantante; voz de Ana Milé.</p><button class="play" type="button" data-voice="Jairo Varela">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979–1983</span></div><h3>Álvaro del Castillo</h3><p class="meta">Puerto Tejada, Colombia</p><p>Una de las primeras voces; Buenaventura y Caney.</p><button class="play" type="button" data-voice="Álvaro del Castillo">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1984–1986</span></div><h3>Moncho Santana</h3><p class="meta">Cali, Colombia</p><p>Voz emblemática de Cali pachanguero y Del puente pa' allá.</p><button class="play" type="button" data-voice="Moncho Santana">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1986–1989</span></div><h3>Tito Gómez</h3><p class="meta">Juana Díaz, Puerto Rico</p><p>Voz de Nuestro sueño y Tapando el hueco.</p><button class="play" type="button" data-voice="Tito Gómez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1989–2001</span></div><h3>Javier Vásquez</h3><p class="meta">Puerto Tejada, Colombia</p><p>Interpretó Sin sentimiento y Cali ají.</p><button class="play" type="button" data-voice="Javier Vásquez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1990–1996</span></div><h3>Charlie Cardona</h3><p class="meta">Bogotá, Colombia</p><p>Voz de Una aventura y Busca por dentro.</p><button class="play" type="button" data-voice="Charlie Cardona">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1994–2002</span></div><h3>Willy García</h3><p class="meta">Buenaventura, Colombia</p><p>Voz de La magia de tus besos y A prueba de fuego.</p><button class="play" type="button" data-voice="Willy García">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">2004–2009</span></div><h3>Osvaldo Román</h3><p class="meta">Nueva York, Estados Unidos</p><p>Interpretó Culebra y Ni como amiga ni como amante.</p><button class="play" type="button" data-voice="Osvaldo Román">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979 (grabación)</span></div><h3>Saulo «Sali» Sánchez</h3><p class="meta">Por confirmar</p><p>Voz de la primera grabación de Al pasito, según la ficha del disco.</p><button class="play" type="button" data-voice="Saulo «Sali» Sánchez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979 (grabación)</span></div><h3>Héctor Viveros</h3><p class="meta">Por confirmar</p><p>Voz de Va pregonando y Tiempos de ayer.</p><button class="play" type="button" data-voice="Héctor Viveros">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1981 (grabación)</span></div><h3>Omer «Tuto» Jiménez</h3><p class="meta">Por confirmar</p><p>Voz de Homenaje de corazón, Digo yo y Consejo de madre.</p><button class="play" type="button" data-voice="Omer «Tuto» Jiménez">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1981 (grabación)</span></div><h3>Floriza «Cocó» Lozano</h3><p class="meta">Por confirmar</p><p>Voz de Mi mamá me ha dicho y Nicolasa Santos.</p><button class="play" type="button" data-voice="Floriza «Cocó» Lozano">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">1979 (grabación)</span></div><h3>Jorge Bassan</h3><p class="meta">Por confirmar</p><p>Voz de Rosa meneo.</p><button class="play" type="button" data-voice="Jorge Bassan">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">2009 y 2015 (grabaciones)</span></div><h3>Elvis Magno</h3><p class="meta">Por confirmar</p><p>Voz de Un día después y Niche como yo, según el archivo.</p><button class="play" type="button" data-voice="Elvis Magno">Ver canciones</button></article>
+<article class="song"><div class="song-top"><span class="song-year" style="font-size:20px">2020 (grabación)</span></div><h3>Alejandro Iñigo</h3><p class="meta">Por confirmar</p><p>Voz acreditada en Cosas bonitas en el archivo.</p><button class="play" type="button" data-voice="Alejandro Iñigo">Ver canciones</button></article></div><p class="note">Fuentes: <a href="https://www.senalcolombia.tv/cultura/cantantes-grupo-niche" target="_blank" rel="noopener">Señal Colombia</a>, <a href="https://es.wikipedia.org/wiki/Al_pasito" target="_blank" rel="noopener">Al pasito</a> y <a href="https://es.wikipedia.org/wiki/Querer_es_poder" target="_blank" rel="noopener">Querer es poder</a>. Selección no exhaustiva.</p></div></section>
+  <section class="sec glow-r" id="gira" aria-labelledby="h-gira">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Gira y fechas · 2026 y 2027</p>
+        <h2 id="h-gira">Boletos <em>para la próxima noche</em></h2>
+        <p class="sec-intro">Fechas tomadas de notas de prensa. Confirma horarios y entradas en las boleterías oficiales antes de viajar.</p>
+      </div>
+      <div class="countdown pulse reveal" id="countdown">
+        <div>
+          <span class="lbl">Próxima fecha</span>
+          <h3 id="cdTitle">Niche Sinfónico</h3>
+          <p class="where" id="cdWhere"></p>
+        </div>
+        <div class="clock" role="timer" aria-live="off" aria-label="Cuenta regresiva">
+          <div><b id="cdD">0</b><span>días</span></div>
+          <div><b id="cdH">00</b><span>horas</span></div>
+          <div><b id="cdM">00</b><span>min</span></div>
+          <div><b id="cdS">00</b><span>seg</span></div>
+        </div>
+      </div>
+      <div class="tickets" id="tickets"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="fuentes" aria-labelledby="h-fuentes">
+    <div class="container">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Fuentes</p>
+        <h2 id="h-fuentes">De dónde <em>sale cada dato</em></h2>
+      </div>
+      <details class="acc" open>
+        <summary>Fuentes consultadas <span class="count">16 enlaces</span><span class="plus" aria-hidden="true">+</span></summary>
+        <div class="acc-body">
+          <ol class="sources">
+            <li><span><a href="https://gruponiche.com/" target="_blank" rel="noopener">gruponiche.com</a><small>Sitio oficial según Wikipedia</small></span></li>
+            <li><span><a href="https://es.wikipedia.org/wiki/Grupo_Niche" target="_blank" rel="noopener">Grupo Niche, Wikipedia en español</a><small>Historia, integrantes, sellos y cronología de voces</small></span></li>
+            <li><span><a href="https://en.wikipedia.org/wiki/Grupo_Niche" target="_blank" rel="noopener">Grupo Niche, Wikipedia en inglés</a><small>Discografía con años, recopilaciones y premios</small></span></li>
+            <li><span><a href="https://en.wikipedia.org/wiki/Grupo_Niche_discography" target="_blank" rel="noopener">Grupo Niche discography, Wikipedia en inglés</a><small>24 álbumes de estudio y posiciones en listas</small></span></li>
+            <li><span><a href="https://radionacional.co/musica/bandas-colombianas/las-inolvidables-del-grupo-niche" target="_blank" rel="noopener">Las inolvidables del Grupo Niche, Radio Nacional</a><small>Historias de Cali pachanguero, Busca por dentro, Mi Valle del Cauca, El coco y Mi pueblo natal</small></span></li>
+            <li><span><a href="https://buenamusica.com/grupo-niche/biografia" target="_blank" rel="noopener">Biografía, Buena Música</a></span></li>
+            <li><span><a href="https://www.infobae.com/colombia/2025/07/16/el-grupo-niche-celebra-45-anos-de-carrera-con-espectaculo-en-bogota-y-nuevo-album-de-estudio/" target="_blank" rel="noopener">45 años de Grupo Niche, Infobae (2025)</a></span></li>
+            <li><span><a href="https://www.infobae.com/colombia/2026/02/19/grupo-niche-confirmo-fecha-en-el-prestigioso-hollywood-bowl-de-los-angeles-junto-a-natti-natasha/" target="_blank" rel="noopener">Hollywood Bowl, Infobae (2026)</a><small>El titular menciona a Natti Natasha; el evento se anuncia como Salsa Night con Nathy Peluso</small></span></li>
+            <li><span><a href="https://www.publimetro.co/entretenimiento/2026/10/15/niche-sinfonico-anuncia-conciertos-en-bogota-y-medellin-para-2027-fechas-y-cuando-comprar-boletas/" target="_blank" rel="noopener">Niche Sinfónico 2027, Publimetro</a></span></li>
+            <li><span><a href="https://www.noticiasrcn.com/tendencias/grupo-niche-anuncia-conciertos-en-bogota-y-medellin-en-2027-1071789" target="_blank" rel="noopener">Niche Sinfónico 2027, Noticias RCN</a></span></li>
+            <li><span><a href="https://www.elcaribe.com.do/gente/el-grupo-niche-iniciara-su-gira-de-2026-el-21-de-febrero-en-la-rd/" target="_blank" rel="noopener">Inicio de la gira 2026, El Caribe</a></span></li>
+            <li><span><a href="https://www.prensalibre.com/?p=25644797" target="_blank" rel="noopener">Grupo Niche en Guatemala, Prensa Libre</a></span></li>
+            <li><span><a href="https://www.laganzua.net/conciertos/entradas-grupo-niche" target="_blank" rel="noopener">Conciertos de Grupo Niche, La Ganzúa</a><small>Fecha de Madrid, Palacio Vistalegre</small></span></li>
+            <li><span><a href="https://www.larepublica.co/ocio/grupo-niche-ha-vendido-dos-millones-de-discos-en-40-anos-2848249" target="_blank" rel="noopener">Dos millones de discos en 40 años, La República</a></span></li>
+            <li><span><a href="https://www.elheraldo.co/sociedad/2022/08/08/jairo-varela-una-decada-sin-el-gran-genio-del-grupo-niche-928945/" target="_blank" rel="noopener">Una década sin Jairo Varela, El Heraldo (2022)</a></span></li>
+            <li><span><a href="https://www.elpais.com.co/entretenimiento/top-10-las-canciones-del-maestro-jairo-varela-que-se-convirtieron-en-leyenda.html" target="_blank" rel="noopener">Top 10 de canciones de Jairo Varela, El País</a></span></li>
+          </ol>
+          <p class="disclaimer">Página de fan hecha con fuentes públicas. No es un sitio oficial de Grupo Niche ni está afiliada al grupo. Las carátulas son ilustraciones propias y las letras no se reproducen por derechos de autor.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <span class="brand">Grupo Niche Archivo</span>
+    <span>Hecho por un hincha. Datos verificados a diciembre de 2026.</span>
+  </div>
+</footer>
+
+<aside class="player" id="player" hidden aria-label="Ficha del tema">
+  <div class="viz" id="viz" aria-hidden="true"></div>
+  <div class="p-info" aria-live="polite">
+    <div class="p-title" id="pTitle"></div>
+    <div class="p-meta" id="pMeta"></div>
+    <p class="p-story" id="pStory"></p>
+  </div>
+  <div class="links" id="pLinks"></div>
+  <div id="pPreview" hidden style="grid-column:1/-1"></div>
+  <button class="icon-btn" type="button" id="pClose" aria-label="Cerrar ficha del tema"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+</aside>
+
+<dialog class="album" id="albumDlg" aria-labelledby="dlgTitle">
+  <button class="icon-btn dlg-close" type="button" id="dlgClose" aria-label="Cerrar ficha del álbum"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 4l10 10M14 4L4 14" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+  <div class="dlg" id="dlgBody"></div>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  'use strict';
+  const $ = (s, r = document) => r.querySelector(s);
+  const $$ = (s, r = document) => Array.from(r.querySelectorAll(s));
+  const root = document.documentElement;
+  root.classList.add('js');
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const q = (s) => encodeURIComponent('Grupo Niche ' + s);
+  const searchLinks = (s) => [
+    ['Apple Music', 'https://music.apple.com/us/search?term=' + q(s)],
+    ['Spotify', 'https://open.spotify.com/search/' + q(s)],
+    ['YouTube', 'https://www.youtube.com/results?search_query=' + q(s)]
+  ];
+  const pills = (s) => searchLinks(s).map(([n, u]) => `<a class="link-pill" href="${u}" target="_blank" rel="noopener">${n}</a>`).join('');
+
+  /* ---------- Datos verificados ---------- */
+  const TIMELINE = [
+    { y: '1979', c: ['hito'], t: 'Nace la orquesta en Bogotá', s: 'Jairo Varela y Alexis Lozano fundan el grupo.', d: 'El primer disco, Al Pasito, sale ese mismo año con Discos Daro. Varela y Lozano dirigen; Nicolás Cristancho «Macabí» toca el piano y cantan Jorge Bazán, Saulo Sánchez y Héctor Viveros.', src: 'Wikipedia en español' },
+    { y: '1981', c: [], t: 'Querer es poder', s: 'Segundo disco del grupo.', d: 'Incluye Buenaventura y Caney, que junto a Al pasito y Mi negra y la calentura logró una recordación relativa antes de 1984.', src: 'Wikipedia y Radio Nacional' },
+    { y: '1983', c: ['hito'], t: 'Cali se vuelve la casa', s: 'La agrupación se establece en Cali.', d: 'En Cali la orquesta crece hasta volverse una de las más grandes de la salsa. Ese año publica ¡Directo desde New York!.', src: 'Wikipedia en español' },
+    { y: '1984', c: ['hito'], t: 'No hay quinto malo y Cali pachanguero', s: 'El quinto disco trae el tema que lo cambia todo.', d: 'Cali pachanguero abre el lado B con la voz de Moncho Santana y es elegida canción oficial de la Feria de Cali. Lleva al grupo al estrellato nacional e internacional.', src: 'Radio Nacional y Wikipedia' },
+    { y: '1985', c: [], t: 'Triunfo', s: 'Sexta producción del grupo.', d: 'Ana Milé, cantada por el propio Varela, se convierte en éxito radial.', src: 'Wikipedia en español' },
+    { y: '1986', c: [], t: 'Llega Tito Gómez', s: 'El cantante puertorriqueño se une hasta 1989.', d: 'Gómez y Varela comparten la voz principal y el grupo gana fuerza en toda América Latina. Ese año salen Me huele a matrimonio y Con cuerdas.', src: 'Wikipedia en español' },
+    { y: '1988', c: [], t: 'Tapando el hueco', s: 'Un disco que nace de una crisis.', d: 'Tras despedir a varios músicos en 1987, Varela graba con músicos nuevos. El disco trae Nuestro sueño, Cómo podré disimular y Mi Valle del Cauca. Ese año Cali pachanguero suena, en inglés, en la película Salsa.', src: 'Wikipedia y Radio Nacional' },
+    { y: '1990', c: ['hito', 'premio'], t: 'Cielo de tambores', s: 'Tercer puesto en Tropical Albums de Billboard.', d: 'Su producción más exitosa. Charlie Cardona y Javier Vásquez ponen las voces de temas como Una aventura, Busca por dentro, Sin sentimiento y Cali ají.', src: 'Wikipedia' },
+    { y: '1992', c: [], t: 'Mi pueblo natal', s: 'Una canción guardada años en una libreta.', d: 'Llega al disco en la voz de Charlie Cardona dentro de Llegando al 100%. Radio Nacional fecha la grabación en 1992; Wikipedia en inglés fecha el álbum en 1991.', src: 'Radio Nacional' },
+    { y: '1996', c: [], t: 'Etnia', s: 'La canoa ranchá y La magia de tus besos.', d: 'Willy García, Álvaro Granobles y Javier Vásquez se encargan de las voces.', src: 'Wikipedia en español' },
+    { y: '2001', c: ['premio'], t: 'Nominación al Grammy Latino', s: 'Propuesta compite como mejor álbum de salsa.', d: 'El álbum Propuesta, de 2000, es nominado en la categoría de mejor álbum de salsa.', src: 'Wikipedia en español' },
+    { y: '2005', c: ['gira'], t: 'Primera vez en Japón', s: 'El grupo se presenta en Japón.', d: 'Ese mismo año sale el álbum Alive.', src: 'Wikipedia en español' },
+    { y: '2012', c: ['hito'], t: 'Muere Jairo Varela', s: 'El 8 de agosto, en Cali, a los 62 años.', d: 'Muere de un infarto en su apartamento del sur de Cali. Su funeral dura cuatro días. Ese año Cali pachanguero vuelve a ser elegida canción oficial de la Feria como homenaje. Su hija Yanila Varela toma la dirección del grupo.', src: 'Wikipedia y Radio Nacional' },
+    { y: '2013', c: [], t: 'Tocando el cielo con las manos', s: 'Álbum póstumo.', d: 'Reúne composiciones de Varela que habían quedado en demos. Para grabarlo llegan los cantantes chocoanos Yuri Toro y Arnold Moreno.', src: 'Wikipedia en español' },
+    { y: '2015', c: [], t: '35 Aniversario', s: 'Publicado el 2 de octubre.', d: 'Recupera canciones de Varela que no habían sido éxitos, con el sencillo Niche como yo. En agosto, José Aguirre asume la dirección musical.', src: 'Wikipedia en español' },
+    { y: '2018', c: ['premio'], t: 'Cali pachanguero en Billboard', s: 'Puesto 27 entre las 50 canciones latinas más importantes.', d: 'La revista Billboard la incluye en su lista de las 50 canciones más importantes de la historia de la música latina.', src: 'Radio Nacional' },
+    { y: '2020', c: ['hito'], t: 'Disco 40 y los Óscar', s: 'Nuevo álbum el 28 de mayo.', d: 'En febrero, los primeros acordes de Cali pachanguero suenan en la gala de los Óscar. En mayo, una nueva versión de Mi pueblo natal se vuelve himno de la campaña contra el coronavirus en Colombia.', src: 'Wikipedia y Radio Nacional' },
+    { y: '2021', c: ['premio'], t: 'Grammy', s: '40 gana el Grammy al mejor álbum latino tropical.', d: 'Reconocimiento en la entrega de los premios Grammy de 2021.', src: 'Wikipedia en inglés' },
+    { y: '2023', c: ['hito', 'premio'], t: 'Niche Sinfónico', s: 'Latin Grammy al mejor álbum de salsa.', d: 'El formato sinfónico se convierte en uno de los espectáculos centrales del grupo en la década.', src: 'Wikipedia en inglés' },
+    { y: '2025', c: ['gira'], t: '45 años y Legacy Tour', s: 'Celebración con el álbum de reversiones Clásicos 1.0.', d: 'Lleno en el Movistar Arena de Bogotá el 24 de mayo con Niche Sinfónico, fecha en Bucaramanga el 1 de agosto y concierto el 27 de septiembre en el Centro de Eventos Autopista Norte.', src: 'Infobae' },
+    { y: '2026', c: ['gira', 'hito'], t: 'Niche Disco Tour', s: 'Gira por América, Europa y Oceanía.', d: 'Arranca el 21 de febrero en República Dominicana, pasa por Guatemala, el Hollywood Bowl de Los Ángeles el 15 de julio y Madrid el 1 de octubre.', src: 'El Caribe, Prensa Libre, Infobae y La Ganzúa' },
+    { y: '2027', c: ['gira'], t: 'Niche Sinfónico en Colombia', s: 'Bogotá el 16 de abril y Medellín el 24 de abril.', d: 'Bogotá en el Movistar Arena a las 8:00 p. m. Medellín recibe por primera vez el formato sinfónico en el Daviarena. Boletería en Tuboleta.', src: 'Publimetro y Noticias RCN' }
+  ];
+  const CAT = { hito: 'Hito', premio: 'Premio / récord', gira: 'Gira' };
+
+  const ALBUMS = [
+    { y: 1979, t: 'Al Pasito', sello: 'Discos Daro', note: 'Debut grabado en Bogotá, con Jairo Varela y Alexis Lozano como directores.', hits: ['Al pasito'], tags: [] },
+    { y: 1981, t: 'Querer es Poder', sello: 'Por confirmar', note: 'Segundo disco del grupo.', hits: ['Buenaventura y Caney'], tags: [] },
+    { y: 1982, t: 'Prepárate', sello: 'Codiscos', note: 'Tercer disco.', hits: [], tags: [] },
+    { y: 1983, t: '¡Directo desde New York!', sello: 'Codiscos', note: 'Publicado el año de la llegada a Cali.', hits: [], tags: [] },
+    { y: 1984, t: 'No Hay Quinto Malo', sello: 'Codiscos', note: 'El quinto disco. Cali pachanguero abre el lado B con la voz de Moncho Santana. También trae la primera adaptación de El coco.', hits: ['Cali pachanguero', 'El coco'], tags: ['Clave'] },
+    { y: 1985, t: 'Triunfo', sello: 'Codiscos', note: 'Sexta producción del grupo.', hits: ['Ana Milé'], tags: [] },
+    { y: 1986, t: 'Me Huele a Matrimonio', sello: 'Codiscos', note: 'Con Tito Gómez y Jairo Varela en la voz principal.', hits: ['Me huele a matrimonio'], tags: [] },
+    { y: 1986, t: 'Con Cuerdas', sello: 'Codiscos', note: 'Segundo lanzamiento del año.', hits: [], tags: [] },
+    { y: 1987, t: 'Historia Musical', sello: 'Codiscos', note: 'Nuevas versiones de canciones ya publicadas por el grupo.', hits: [], tags: [] },
+    { y: 1988, t: 'Tapando el Hueco', sello: 'Codiscos', note: 'Su nombre viene del reto de rehacer la orquesta. Varela quedó con el trombonista César Monges, Tito Gómez y el pianista Álvaro Cabarcas, caricaturizados en la portada.', hits: ['Nuestro sueño', 'Cómo podré disimular', 'Mi Valle del Cauca'], tags: [] },
+    { y: 1989, t: 'Sutil y Contundente', sello: 'Por confirmar', note: 'Cierra la década de los ochenta.', hits: [], tags: [] },
+    { y: 1990, t: 'Cielo de Tambores', sello: 'Codiscos', note: 'Tercer puesto en Tropical Albums de Billboard. Voces de Charlie Cardona y Javier Vásquez.', hits: ['Una aventura', 'Busca por dentro', 'Sin sentimiento', 'Debiera olvidarla', 'Cali ají'], tags: ['Récord'] },
+    { y: 1991, t: 'Llegando al 100%', sello: 'Codiscos', note: 'Wikipedia en inglés lo fecha en 1991; Radio Nacional ubica la grabación de Mi pueblo natal en 1992.', hits: ['Mi pueblo natal'], tags: [] },
+    { y: 1993, t: 'Un Alto en el Camino', sello: 'Codiscos', note: 'Etapa con Charlie Cardona como voz principal.', hits: ['Un alto en el camino'], tags: [] },
+    { y: 1995, t: 'Huellas del Pasado', sello: 'Codiscos', note: 'Álbum de estudio.', hits: [], tags: [] },
+    { y: 1996, t: 'Etnia', sello: 'Codiscos', note: 'Voces de Willy García, Álvaro Granobles y Javier Vásquez.', hits: ['La canoa ranchá', 'La magia de tus besos'], tags: [] },
+    { y: 1997, t: 'A Prueba de Fuego', sello: 'Por confirmar', note: 'Álbum de estudio.', hits: [], tags: [] },
+    { y: 1998, t: 'Señales de Humo', sello: 'Sony Music', note: 'Álbum de estudio.', hits: [], tags: [] },
+    { y: 1999, t: 'A Golpe de Folklore', sello: 'PPM Records', note: 'Álbum de estudio.', hits: [], tags: [] },
+    { y: 2000, t: 'Propuesta', sello: 'PPM Records', note: 'Nominado al Grammy Latino al mejor álbum de salsa en 2001.', hits: [], tags: [] },
+    { y: 2001, t: 'La Danza de la Chancaca', sello: 'PPM Records', note: 'Álbum de estudio.', hits: [], tags: [] },
+    { y: 2002, t: 'Control Absoluto', sello: 'PPM Records', note: 'Álbum de estudio.', hits: [], tags: [] },
+    { y: 2004, t: 'Imaginación', sello: 'Sony Music', note: 'Algunas fuentes lo fechan en 2000.', hits: [], tags: [] },
+    { y: 2005, t: 'Alive', sello: 'PPM Records y Universal Music Latino', note: 'El año de la primera presentación en Japón.', hits: [], tags: [] },
+    { y: 2013, t: 'Tocando el Cielo con las Manos', sello: 'PPM Records', note: 'Álbum póstumo con composiciones de Varela que quedaron en demos.', hits: ['Tocando el cielo con las manos'], tags: [] },
+    { y: 2015, t: '35 Aniversario', sello: 'PPM Records', note: 'Publicado el 2 de octubre de 2015 con canciones de Varela que no habían sido éxitos.', hits: ['Niche como yo', 'El coco'], tags: [] },
+    { y: 2020, t: '40', sello: 'PPM Records', note: 'Publicado el 28 de mayo de 2020. Grammy 2021 al mejor álbum latino tropical.', hits: ['Cosas bonitas'], tags: ['Grammy'] },
+    { y: 2022, t: 'Rupelto Mena', sello: 'Por confirmar', note: 'Lanzamiento citado por Wikipedia en inglés.', hits: [], tags: [] },
+    { y: 2023, t: 'Niche Sinfónico', sello: 'PPM Records', note: 'Latin Grammy 2023 al mejor álbum de salsa.', hits: [], tags: ['Latin Grammy'] }
+  ];
+  const PAL = [['#7a1f2b', '#D4AF37'], ['#123a3a', '#e0a33b'], ['#2b1b3d', '#D93829'], ['#b8952c', '#3a0f1a'], ['#1d2a44', '#f0c36a'], ['#3d2414', '#D93829'], ['#0f2f24', '#D4AF37'], ['#5a1a1a', '#f1e1c6']];
+
+  const COMPS = [[1988, 'Historia Musical, Vol. 1'], [1988, 'Grandes Éxitos'], [1993, '12 Años'], [1993, 'Historia Musical, Vol. 2'], [1994, 'Brillantes'], [1994, 'The Best'], [1995, 'Brillantes, Vol. 2'], [1995, 'El Único: Best of Grupo Niche, Vol. 3'], [1997, 'Cara a Cara'], [1999, '20th Anniversary'], [2000, 'Siempre una Aventura'], [2000, 'Antología'], [2001, 'Solamente Tú'], [2001, '20 Años: La Danza de la Chancaca'], [2002, '22 Ultimate Hits'], [2005, '20 Éxitos Originales'], [2007, '2 Grandes Voces'], [2007, 'Una Aventura... La Historia'], [2008, '10 de Colección'], [2009, 'Los Clásicos del Grupo Niche'], [2010, 'Mis Favoritas'], [2013, 'Frente a Frente'], [2025, 'Clásicos 1.0 (reversiones)']];
+
+  const SONGS = [
+    { t: 'Cali pachanguero', y: 1984, album: 'No Hay Quinto Malo', voz: 'Moncho Santana', autor: 'Jairo Varela', story: 'Primer corte del lado B de No hay quinto malo. Canción oficial de la Feria de Cali en 1984 y de nuevo en 2012, como homenaje a Varela. En 1988 sonó en inglés en la película Salsa; en 2018 Billboard la puso en el puesto 27 de las 50 canciones más importantes de la música latina, y en febrero de 2020 sus primeros acordes sonaron en la gala de los Óscar.' },
+    { t: 'El coco', y: 1984, album: 'No Hay Quinto Malo', voz: 'Moncho Santana', autor: 'Tradicional, atribuido a Leovigildo Quiñónez; adaptación de Jairo Varela', story: 'Viene del currulao del Pacífico «El coco de la vieja». Varela lo llevó a la salsa al menos cuatro veces: la primera en 1984, luego como «Cocomanía» con Oswaldo Román, y otra en el álbum 35 Aniversario de 2015.' },
+    { t: 'Al pasito', y: 1979, album: 'Al Pasito', voz: 'Saulo «Sali» Sánchez', autor: 'Por confirmar', story: 'El tema que da nombre al primer disco. Antes de 1984 fue de las canciones con relativa recordación del grupo.' },
+    { t: 'Buenaventura y Caney', y: 1981, album: 'Querer es Poder', voz: 'Álvaro del Castillo', autor: 'Por confirmar', story: 'Del segundo disco. Junto a Al pasito y Mi negra y la calentura, fue de los temas que el público ya recordaba antes del gran salto de 1984.' },
+    { t: 'Ana Milé', y: 1985, album: 'Triunfo', voz: 'Jairo Varela', autor: 'Por confirmar', story: 'Cantada por el propio Varela, se convirtió en un éxito radial del disco Triunfo.' },
+    { t: 'Mi Valle del Cauca', y: 1988, album: 'Tapando el Hueco', voz: 'Tito Gómez', autor: 'Jairo Varela', story: 'Para escribirla, Varela compró un mapa del Valle del Cauca y se hizo amigo de un piloto de avioneta que lo dejó ir en la cabina para ubicar los municipios que nombra. El bajo que se escucha es del cubano Israel «Cachao» López.' },
+    { t: 'Nuestro sueño', y: 1988, album: 'Tapando el Hueco', voz: 'Tito Gómez', autor: 'Por confirmar', story: 'Uno de los temas que convirtieron Tapando el hueco en un éxito instantáneo, según Wikipedia.' },
+    { t: 'Cómo podré disimular', y: 1988, album: 'Tapando el Hueco', voz: 'Tito Gómez', autor: 'Por confirmar', story: 'Junto a Nuestro sueño, sostuvo el éxito de Tapando el hueco. Charlie Cardona grabó una versión en 1993.' },
+    { t: 'Una aventura', y: 1990, album: 'Cielo de Tambores', voz: 'Charlie Cardona', autor: 'Por confirmar', story: 'La canción más popular de Cielo de tambores, el disco que llevó al grupo al tercer puesto de la lista tropical de Billboard.' },
+    { t: 'Busca por dentro', y: 1990, album: 'Cielo de Tambores', voz: 'Charlie Cardona', autor: 'Jairo Varela', story: 'Varela la escribió como regalo para su esposa, Gloria Bonilla, que le reclamaba el tiempo que dedicaba al grupo. La empezó en un camerino antes de una presentación en Miami, según el pianista Álvaro Cabarcas. En 2016 Telepacífico tomó su título para un documental sobre Varela.' },
+    { t: 'Cielo de tambores', y: 1990, album: 'Cielo de Tambores', voz: 'Javier Vásquez', autor: 'Por confirmar', story: 'Tema que da nombre al álbum más exitoso del grupo. Wikipedia también acredita una versión con Richie Valdés.' },
+    { t: 'Mi pueblo natal', y: 1992, album: 'Llegando al 100%', voz: 'Charlie Cardona', autor: 'Jairo Varela', story: 'Nació de un viaje por carretera de Medellín a Quibdó, la tierra natal de Varela. Estuvo años guardada en su libreta. Con el tiempo se asoció al reencuentro de víctimas del secuestro con sus familias, y en mayo de 2020 una nueva versión fue himno de la campaña «Colombia cuida a Colombia» contra el coronavirus.' },
+    { t: 'La canoa ranchá', y: 1996, album: 'Etnia', voz: 'Javier Vásquez', autor: 'Por confirmar', story: 'Una cumbia dentro del repertorio salsero, reconocida como uno de los temas centrales de Etnia.' },
+    { t: 'La magia de tus besos', y: 1996, album: 'Etnia', voz: 'Willy García', autor: 'Por confirmar', story: 'Otro de los temas destacados de Etnia, con Willy García en la voz.' },
+    { t: 'Un día después', y: 2009, album: 'Sencillo de 2009', voz: 'Elvis Magno', autor: 'Jairo Varela', story: 'Varela afirmó que era la mejor canción que había escrito en toda su vida.' },
+    { t: 'Tocando el cielo con las manos', y: 2013, album: 'Tocando el Cielo con las Manos', voz: 'Jairo Varela', autor: 'Jairo Varela', story: 'Da nombre al álbum póstumo hecho con composiciones de Varela que quedaron en demos. Wikipedia acredita versiones con Elvis Magno y, en 2022, con Alejandro Iñigo.' },
+    { t: 'Niche como yo', y: 2015, album: '35 Aniversario', voz: 'Elvis Magno', autor: 'Jairo Varela', story: 'Sencillo del álbum 35 Aniversario, que reunió canciones de Varela que no habían llegado a ser éxitos.' },
+    { t: 'Cosas bonitas', y: 2020, album: '40', voz: 'Alejandro Iñigo', autor: 'Por confirmar', story: 'Incluida en 40, el disco ganador del Grammy al mejor álbum latino tropical. Wikipedia acredita una versión anterior con Yuri Toro.' }
+  ];
+
+  const extraSongs = [{"t":"Rosa meneo","y":1979,"album":"Al Pasito","voz":"Jorge Bassan","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Primer mensaje","y":1979,"album":"Al Pasito","voz":"Saulo «Sali» Sánchez / Jairo Varela","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Va pregonando","y":1979,"album":"Al Pasito","voz":"Héctor Viveros","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Pinta pa' que","y":1979,"album":"Al Pasito","voz":"Saulo «Sali» Sánchez","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"A ti, Barranquilla","y":1979,"album":"Al Pasito","voz":"Saulo «Sali» Sánchez","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Tiempos de ayer","y":1979,"album":"Al Pasito","voz":"Héctor Viveros","autor":"Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","story":"Pista del álbum Al Pasito.","src":"https://es.wikipedia.org/wiki/Al_pasito"},{"t":"Homenaje de corazón","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Mi mamá me ha dicho","y":1981,"album":"Querer es Poder","voz":"Floriza «Cocó» Lozano","autor":"Folclore chocoano","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Digo yo","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Enamorado de ti","y":1981,"album":"Querer es Poder","voz":"Álvaro del Castillo","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Consejo de madre","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Nicolasa Santos","y":1981,"album":"Querer es Poder","voz":"Floriza «Cocó» Lozano","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Corazón sin corazón","y":1981,"album":"Querer es Poder","voz":"Omer «Tuto» Jiménez","autor":"Por confirmar","story":"Pista del álbum Querer es Poder.","src":"https://es.wikipedia.org/wiki/Querer_es_poder"},{"t":"Tapando el hueco","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Jairo Varela","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"María Concepción","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"Las mujeres están de moda","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"El amor vendrá","y":1988,"album":"Tapando el Hueco","voz":"Tito Gómez","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"Brilla el sol","y":1988,"album":"Tapando el Hueco","voz":"Jairo Varela","autor":"Por confirmar","story":"Pista del álbum Tapando el Hueco.","src":"https://es.wikipedia.org/wiki/Tapando_el_hueco"},{"t":"Sin sentimiento","y":1990,"album":"Cielo de Tambores","voz":"Javier Vásquez","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"},{"t":"Cali ají","y":1990,"album":"Cielo de Tambores","voz":"Javier Vásquez","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"},{"t":"Debiera olvidarla","y":1990,"album":"Cielo de Tambores","voz":"Por confirmar","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"},{"t":"Se pareció tanto a ti","y":1990,"album":"Cielo de Tambores","voz":"Por confirmar","autor":"Jairo Varela","story":"Pista del álbum Cielo de Tambores.","src":"https://www.qobuz.com/co-es/album/cielo-de-tambores-grupo-niche/nw8qwgxwr1pkb"}];
+  const credits = {"Al pasito":["Jairo Varela (letra); Jairo Varela y Alexis Lozano (música, crédito del álbum)","https://es.wikipedia.org/wiki/Al_pasito"],"Buenaventura y Caney":["Jairo Varela","https://es.wikipedia.org/wiki/Querer_es_poder"],"Ana Milé":["Jairo Varela","https://es.wikipedia.org/wiki/Triunfo_(%C3%A1lbum)"],"Nuestro sueño":["Jairo Varela","https://es.wikipedia.org/wiki/12_a%C3%B1os"],"Cómo podré disimular":["Jairo Varela","https://es.wikipedia.org/wiki/12_a%C3%B1os"],"Una aventura":["Jairo Varela","https://www.qobuz.com/es-es/album/cielo-de-tambores-grupo-niche/eikirqh7ws0v0"],"Cielo de tambores":["Jairo Varela","https://www.qobuz.com/es-es/album/cielo-de-tambores-grupo-niche/eikirqh7ws0v0"]};
+  const appleTracks = {"Cali pachanguero":"1712805812","Buenaventura y Caney":"1712807138","Ana Milé":"1712808062","Una aventura":"1862271669","Cielo de tambores":"321435763","Busca por dentro":"1676310953"};
+  const officialVideos = {"Cali pachanguero":"7KxkMLAZlzw","Ana Milé":"ak8VLf7KnOM","Sin sentimiento":"V0QmB-H8zCQ","Debiera olvidarla":"qg9XZrizRQE"};
+  SONGS.push(...extraSongs);
+  SONGS.forEach(s => {if(credits[s.t]) { [s.autor,s.src] = credits[s.t]; } s.apple=appleTracks[s.t]; s.youtube=officialVideos[s.t];});
+  const GIGS = [
+    { date: '2026-02-21', city: 'Santo Domingo, República Dominicana', venue: 'Teatro La Fiesta', tour: 'Niche Disco Tour', note: 'Arranque de la gira 2026.', src: 'El Caribe' },
+    { date: '2026-07-03', city: 'Guatemala', venue: 'Concierto en Guatemala', tour: 'Niche Disco Tour', note: 'Recinto no especificado en la fuente.', src: 'Prensa Libre' },
+    { date: '2026-07-15', city: 'Los Ángeles, Estados Unidos', venue: 'Hollywood Bowl', tour: 'Salsa Night con Nathy Peluso', note: 'Parte de la temporada de verano 2026 del Hollywood Bowl.', src: 'Infobae' },
+    { date: '2026-10-01', city: 'Madrid, España', venue: 'Palacio Vistalegre', tour: 'Niche Disco Tour', note: 'Fecha listada por La Ganzúa.', src: 'La Ganzúa' },
+    { date: '2027-04-16', time: '20:00', utc: '2027-04-17T01:00:00Z', city: 'Bogotá, Colombia', venue: 'Movistar Arena', tour: 'Niche Sinfónico', note: 'Boletería en Tuboleta. Menores desde 12 años solo en las localidades 206, 214, 306 y 314, con un adulto.', src: 'Publimetro y Noticias RCN' },
+    { date: '2027-04-24', city: 'Medellín, Colombia', venue: 'Daviarena', tour: 'Niche Sinfónico', note: 'Primera vez del formato sinfónico en Medellín. Hora por confirmar. Boletería en Tuboleta.', src: 'Noticias RCN' }
+  ];
+  const MONTHS = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
+
+  /* ---------- Progreso de lectura y navegación activa ---------- */
+  const bar = $('#progressBar');
+  let ticking = false;
+  const onScroll = () => {
+    if (ticking) return;
+    ticking = true;
+    requestAnimationFrame(() => {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      bar.style.transform = `scaleX(${max > 0 ? Math.min(1, window.scrollY / max) : 0})`;
+      ticking = false;
+    });
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  const navLinks = $$('.nav-links a');
+  if ('IntersectionObserver' in window) {
+    const secObs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        navLinks.forEach((a) => a.setAttribute('aria-current', String(a.getAttribute('href') === '#' + e.target.id)));
+        const active = navLinks.find((a) => a.getAttribute('aria-current') === 'true');
+        if (active && active.scrollIntoView && window.innerWidth < 820) {
+          const box = active.parentElement;
+          box.scrollTo({ left: active.offsetLeft - 20, behavior: reduce.matches ? 'auto' : 'smooth' });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    $$('main .sec').forEach((s) => secObs.observe(s));
+  }
+
+  /* ---------- Modo Ritmo ---------- */
+  const ritmoBtn = $('#ritmo');
+  const setRitmo = (on) => {
+    root.classList.toggle('ritmo', on);
+    ritmoBtn.setAttribute('aria-pressed', String(on));
+    try { localStorage.setItem('niche-ritmo', on ? '1' : '0'); } catch (e) { /* sin almacenamiento */ }
+  };
+  try { if (localStorage.getItem('niche-ritmo') === '1') setRitmo(true); } catch (e) { /* sin almacenamiento */ }
+  ritmoBtn.addEventListener('click', () => setRitmo(!root.classList.contains('ritmo')));
+
+  /* ---------- Hero: ondas sonoras en canvas ---------- */
+  const hero = $('#inicio');
+  const cv = $('#waves');
+  const ctx = cv.getContext('2d');
+  let W = 0, H = 0, mx = 0.62, my = 0.5, tx = 0.62, ty = 0.5, raf = 0, heroOn = true;
+  const sizeCanvas = () => {
+    const r = cv.getBoundingClientRect();
+    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    W = r.width; H = r.height;
+    cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr);
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    if (reduce.matches) drawWaves(1800);
+  };
+  const drawWaves = (t) => {
+    ctx.clearRect(0, 0, W, H);
+    const base = H * (W < 700 ? 0.5 : 0.56);
+    const step = W < 600 ? 5 : 6;
+    const n = Math.ceil(W / step);
+    const g = ctx.createLinearGradient(0, 0, W, 0);
+    g.addColorStop(0, 'rgba(212,175,55,0)');
+    g.addColorStop(0.2, 'rgba(212,175,55,.75)');
+    g.addColorStop(0.55, 'rgba(217,56,41,.85)');
+    g.addColorStop(0.85, 'rgba(212,175,55,.75)');
+    g.addColorStop(1, 'rgba(212,175,55,0)');
+    ctx.fillStyle = g;
+    const ritmo = root.classList.contains('ritmo');
+    const beat = ritmo ? Math.pow(1 - ((t % 632) / 632), 3) : 0;
+    const sp = ritmo ? 1.6 : 1;
+    for (let i = 0; i < n; i++) {
+      const u = i / n;
+      const d = u - mx;
+      const env = 0.16 + 0.84 * Math.exp(-d * d * 9);
+      const a = (Math.sin(i * 0.31 + t * 0.0032 * sp) * 0.5 + 0.5) * 0.55
+              + (Math.sin(i * 0.087 - t * 0.0019 * sp) * 0.5 + 0.5) * 0.3
+              + (Math.sin(i * 1.7 + t * 0.006 * sp) * 0.5 + 0.5) * 0.15;
+      const amp = Math.max(1.2, env * a * H * (0.1 + 0.15 * (1 - my)) * (1 + beat * 0.4));
+      ctx.fillRect(i * step, base - amp, Math.max(1.4, step * 0.45), amp * 2);
+    }
+    ctx.strokeStyle = 'rgba(245,239,230,.14)';
+    ctx.lineWidth = 1;
+    ctx.beginPath();
+    for (let x = 0; x <= W; x += 8) {
+      const y = base + Math.sin(x * 0.011 + t * 0.0015 * sp) * H * 0.05 * (0.4 + my);
+      if (x === 0) ctx.moveTo(x, y); else ctx.lineTo(x, y);
+    }
+    ctx.stroke();
+  };
+  const loop = (t) => {
+    mx += (tx - mx) * 0.05; my += (ty - my) * 0.05;
+    drawWaves(t);
+    raf = requestAnimationFrame(loop);
+  };
+  const startWaves = () => { if (!raf && heroOn && !reduce.matches && !document.hidden) raf = requestAnimationFrame(loop); };
+  const stopWaves = () => { if (raf) cancelAnimationFrame(raf); raf = 0; };
+  hero.addEventListener('pointermove', (e) => {
+    const r = cv.getBoundingClientRect();
+    tx = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+    ty = Math.min(1, Math.max(0, (e.clientY - r.top) / r.height));
+  }, { passive: true });
+  let rsz = 0;
+  window.addEventListener('resize', () => { clearTimeout(rsz); rsz = setTimeout(sizeCanvas, 120); });
+  document.addEventListener('visibilitychange', () => (document.hidden ? stopWaves() : startWaves()));
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { heroOn = e.isIntersecting; heroOn ? startWaves() : stopWaves(); }).observe(hero);
+  }
+  sizeCanvas();
+  if (reduce.matches) drawWaves(1800); else startWaves();
+
+  /* ---------- KPIs con conteo progresivo ---------- */
+  const renderNum = (el, v) => {
+    const suf = el.dataset.suffix || '';
+    el.innerHTML = String(v) + (suf ? `<small>${esc(suf)}</small>` : '');
+  };
+  const countUp = (el) => {
+    const to = Number(el.dataset.to), from = Number(el.dataset.from || 0);
+    if (reduce.matches) { renderNum(el, to); return; }
+    const dur = 1500, t0 = performance.now();
+    const step = (now) => {
+      const p = Math.min(1, (now - t0) / dur);
+      const e = 1 - Math.pow(1 - p, 3);
+      renderNum(el, Math.round(from + (to - from) * e));
+      if (p < 1) requestAnimationFrame(step);
+    };
+    requestAnimationFrame(step);
+  };
+  const kpis = $$('.kpi-num');
+  if ('IntersectionObserver' in window && !reduce.matches) {
+    const ko = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { countUp(e.target); ko.unobserve(e.target); } });
+    }, { threshold: 0.6 });
+    kpis.forEach((k) => ko.observe(k));
+  }
+
+  /* ---------- Aparición al hacer scroll ---------- */
+  const reveals = $$('.reveal');
+  if ('IntersectionObserver' in window && !reduce.matches) {
+    const ro = new IntersectionObserver((entries) => {
+      entries.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    reveals.forEach((r) => ro.observe(r));
+  } else {
+    reveals.forEach((r) => r.classList.add('in'));
+  }
+
+  /* ---------- Tooltips de personas ---------- */
+  const people = $$('.person');
+  const placeTip = (w) => {
+    const tip = $('.tip', w);
+    tip.style.setProperty('--dx', '0px');
+    const r = tip.getBoundingClientRect();
+    let dx = 0;
+    if (r.left < 12) dx = 12 - r.left;
+    else if (r.right > window.innerWidth - 12) dx = window.innerWidth - 12 - r.right;
+    tip.style.setProperty('--dx', dx + 'px');
+  };
+  const closeTips = () => people.forEach((p) => { p.classList.remove('open'); $('button', p).setAttribute('aria-expanded', 'false'); });
+  people.forEach((w) => {
+    const btn = $('button', w);
+    w.addEventListener('mouseenter', () => placeTip(w));
+    btn.addEventListener('focus', () => placeTip(w));
+    btn.addEventListener('click', (e) => {
+      e.stopPropagation();
+      const open = !w.classList.contains('open');
+      closeTips();
+      if (open) { w.classList.add('open'); btn.setAttribute('aria-expanded', 'true'); placeTip(w); }
+    });
+  });
+  document.addEventListener('click', closeTips);
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeTips(); });
+
+  /* ---------- Línea de tiempo ---------- */
+  const track = $('#tlTrack');
+  track.innerHTML = TIMELINE.map((e, i) => `
+    <article class="tl-card${e.c.includes('hito') ? ' is-hito' : ''}" data-cats="${e.c.join(' ')}">
+      <span class="tl-dot" aria-hidden="true"></span>
+      <button class="tl-year" type="button" aria-expanded="false" aria-controls="tld-${i}">${e.y}</button>
+      <div class="tl-tags">${e.c.map((c) => `<span class="tag tag-${c}">${CAT[c]}</span>`).join('')}</div>
+      <h3>${esc(e.t)}</h3>
+      <p>${esc(e.s)}</p>
+      <div class="tl-detail" id="tld-${i}"><div><p>${esc(e.d)}</p><p class="src">Fuente: ${esc(e.src)}</p></div></div>
+    </article>`).join('');
+  const tlCards = $$('.tl-card', track);
+  const tlPrev = $('#tlPrev'), tlNext = $('#tlNext'), tlFill = $('#tlFill'), tlNow = $('#tlNow');
+  const updateTl = () => {
+    const max = track.scrollWidth - track.clientWidth;
+    const p = max > 0 ? track.scrollLeft / max : 0;
+    tlFill.style.transform = `scaleX(${p})`;
+    const left = track.getBoundingClientRect().left;
+    const vis = tlCards.filter((c) => !c.hidden);
+    let cur = vis[0];
+    for (const c of vis) { if (c.getBoundingClientRect().right > left + 60) { cur = c; break; } }
+    if (cur) tlNow.textContent = $('.tl-year', cur).textContent;
+    tlPrev.disabled = track.scrollLeft <= 2;
+    tlNext.disabled = track.scrollLeft >= max - 2;
+  };
+  let tlTick = false;
+  track.addEventListener('scroll', () => { if (tlTick) return; tlTick = true; requestAnimationFrame(() => { updateTl(); tlTick = false; }); }, { passive: true });
+  window.addEventListener('resize', updateTl);
+  const scrollTl = (dir) => track.scrollBy({ left: dir * track.clientWidth * 0.8, behavior: reduce.matches ? 'auto' : 'smooth' });
+  tlPrev.addEventListener('click', () => scrollTl(-1));
+  tlNext.addEventListener('click', () => scrollTl(1));
+  track.addEventListener('keydown', (e) => {
+    if (e.target !== track) return;
+    if (e.key === 'ArrowRight') { e.preventDefault(); scrollTl(1); }
+    if (e.key === 'ArrowLeft') { e.preventDefault(); scrollTl(-1); }
+  });
+  const setActive = (card) => {
+    const was = card.classList.contains('active');
+    tlCards.forEach((c) => { c.classList.remove('active'); $('.tl-year', c).setAttribute('aria-expanded', 'false'); });
+    if (!was) {
+      card.classList.add('active');
+      $('.tl-year', card).setAttribute('aria-expanded', 'true');
+      setTimeout(() => {
+        const tr = track.getBoundingClientRect(), cr = card.getBoundingClientRect();
+        track.scrollBy({ left: cr.left - tr.left - (tr.width - cr.width) / 2, behavior: reduce.matches ? 'auto' : 'smooth' });
+      }, 80);
+    }
+  };
+  let drag = null, justDragged = false;
+  track.addEventListener('pointerdown', (e) => {
+    if (e.pointerType !== 'mouse' || e.button !== 0) return;
+    drag = { x: e.clientX, left: track.scrollLeft, moved: false };
+  });
+  window.addEventListener('pointermove', (e) => {
+    if (!drag) return;
+    const dx = e.clientX - drag.x;
+    if (!drag.moved && Math.abs(dx) > 6) { drag.moved = true; track.classList.add('dragging'); }
+    if (drag.moved) track.scrollLeft = drag.left - dx;
+  });
+  window.addEventListener('pointerup', () => {
+    if (!drag) return;
+    if (drag.moved) { justDragged = true; setTimeout(() => { justDragged = false; }, 0); }
+    track.classList.remove('dragging');
+    drag = null;
+  });
+  track.addEventListener('click', (e) => {
+    if (justDragged) { e.preventDefault(); e.stopPropagation(); return; }
+    const card = e.target.closest('.tl-card');
+    if (card) setActive(card);
+  }, true);
+  $$('[data-tlf]').forEach((b) => b.addEventListener('click', () => {
+    const f = b.dataset.tlf;
+    $$('[data-tlf]').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+    tlCards.forEach((c) => { c.hidden = !(f === 'all' || c.dataset.cats.split(' ').includes(f)); });
+    track.scrollTo({ left: 0 });
+    updateTl();
+  }));
+  updateTl();
+
+  /* ---------- Discografía ---------- */
+  const decOf = (y) => (y < 1990 ? '70-80' : y < 2000 ? '90' : y < 2010 ? '2000' : '2010-20');
+  const sleeveHtml = (a, i) => {
+    const p = PAL[i % PAL.length];
+    const m = 'm' + ((i * 3) % 5);
+    const tag = a.tags[0];
+    const tagCls = tag === 'Grammy' || tag === 'Latin Grammy' ? 'cv-tag gold' : 'cv-tag';
+    return `<span class="stack"><span class="disc"><span class="platter"></span></span><span class="sleeve ${m}" style="--a:${p[0]};--b:${p[1]}"><span class="cv-year">${a.y}</span>${tag ? `<span class="${tagCls}">${esc(tag)}</span>` : ''}<span class="cv-title">${esc(a.t)}</span></span></span>`;
+  };
+  const shelf = $('#shelf');
+  shelf.innerHTML = ALBUMS.map((a, i) => `
+    <button class="lp reveal" type="button" data-i="${i}" data-dec="${decOf(a.y)}" data-tags="${esc(a.tags.join('|'))}" data-q="${esc(norm(a.t + ' ' + a.y))}" aria-label="${esc(a.t)}, ${a.y}. Abrir ficha del álbum">
+      ${sleeveHtml(a, i)}
+      <span class="lp-cap"><span class="lp-year">${a.y}${a.tags.length ? ' · ' + esc(a.tags.join(', ')) : ''}</span><span class="lp-title">${esc(a.t)}</span></span>
+    </button>`).join('');
+  $$('.lp.reveal', shelf).forEach((r) => { r.classList.remove('reveal'); });
+  const lps = $$('.lp', shelf);
+  const discQ = $('#discQ');
+  let fDec = 'all', fTag = 'all';
+  const applyDisc = () => {
+    const term = norm(discQ.value.trim());
+    let shown = 0;
+    lps.forEach((b) => {
+      const ok = (!term || b.dataset.q.includes(term))
+        && (fDec === 'all' || b.dataset.dec === fDec)
+        && (fTag === 'all' || b.dataset.tags.split('|').includes(fTag));
+      b.hidden = !ok;
+      if (ok) shown++;
+    });
+    $('#discCount').textContent = `Mostrando ${shown} de ${lps.length} discos`;
+    $('#shelfEmpty').hidden = shown !== 0;
+  };
+  discQ.addEventListener('input', applyDisc);
+  $$('[data-dec]').forEach((b) => b.addEventListener('click', () => { fDec = b.dataset.dec; $$('[data-dec]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); applyDisc(); }));
+  $$('[data-tag]').forEach((b) => b.addEventListener('click', () => { fTag = b.dataset.tag; $$('[data-tag]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); applyDisc(); }));
+  applyDisc();
+
+  const comp = $('#comp');
+  comp.innerHTML = COMPS.map(([y, t]) => `<li><span>${y}</span>${esc(t)}</li>`).join('');
+  $('#compCount').textContent = COMPS.length + ' títulos';
+
+  const dlg = $('#albumDlg');
+  const openAlbum = (i) => {
+    const a = ALBUMS[i];
+    $('#dlgBody').innerHTML = `
+      <div><span class="lp" aria-hidden="true">${sleeveHtml(a, i)}</span></div>
+      <div>
+        <p class="eyebrow" style="margin:0">${a.y}${a.tags.length ? ' · ' + esc(a.tags.join(', ')) : ''}</p>
+        <h3 id="dlgTitle">${esc(a.t)}</h3>
+        <dl><dt>Año</dt><dd>${a.y}</dd><dt>Sello</dt><dd>${esc(a.sello)}</dd><dt>Tipo</dt><dd>Álbum de estudio</dd></dl>
+        <p style="color:var(--cream-2);font-size:14.5px">${esc(a.note)}</p>
+        ${a.hits.length ? `<p class="group-label" style="margin:18px 0 0">Canciones destacadas</p><ul class="hits">${a.hits.map((h) => `<li>${esc(h)}<a href="https://www.youtube.com/results?search_query=${q(h)}" target="_blank" rel="noopener">Buscar</a></li>`).join('')}</ul>` : '<p class="note">Las fuentes consultadas no destacan canciones de este disco.</p>'}
+        <p class="group-label" style="margin:18px 0 10px">Buscar el álbum</p>
+        <div class="links">${pills(a.t)}</div>
+      </div>`;
+    if (typeof dlg.showModal === 'function') dlg.showModal(); else dlg.setAttribute('open', '');
+  };
+  shelf.addEventListener('click', (e) => { const b = e.target.closest('.lp'); if (b) openAlbum(Number(b.dataset.i)); });
+  $('#dlgClose').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+
+  /* ---------- Canciones y reproductor ---------- */
+  const songsBox = $('#songs');
+  const decade = (y) => Math.floor(y / 10) * 10;
+  const decLabel = (y) => (y >= 2000 ? decade(y) + 's' : String(decade(y)).slice(2) + 's');
+  songsBox.innerHTML = SONGS.map((s,i)=>({s,i})).sort((a,b)=>a.s.y-b.s.y || a.s.t.localeCompare(b.s.t,"es")).map(({s,i}) => `
+    <article class="song reveal" data-i="${i}" data-voz="${esc(s.voz)}" data-dec="${decade(s.y)}">
+      <div class="song-top"><span class="song-year">${s.y}</span><span class="song-dec">${decLabel(s.y)}</span></div>
+      <h3>${esc(s.t)}</h3>
+      <p class="meta"><span>Disco:</span> ${esc(s.album)}</p>
+      <p class="meta"><span>Voz:</span> ${esc(s.voz)}</p>
+      <p class="meta"><span>Composición:</span> ${esc(s.autor)}</p>
+      <p class="meta"><span>Año de escritura:</span> No documentado</p>
+      ${s.src ? `<a class="note" href="${esc(s.src)}" target="_blank" rel="noopener">Fuente del crédito / ficha</a>` : ""}
+      <button class="play" type="button" data-play="${i}"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Escuchar / Historia</button>
+    </article>`).join('');
+  const songCards = $$('.song', songsBox);
+  songCards.forEach((c) => { c.classList.remove('reveal'); });
+  const voiceSel = $('#voiceSel');
+  [...new Set(SONGS.map((s) => s.voz))].sort((a, b) => a.localeCompare(b, 'es')).forEach((v) => {
+    const o = document.createElement('option'); o.value = v; o.textContent = v; voiceSel.appendChild(o);
+  });
+  const songYear = $("#songYear"), songSearch = $("#songSearch"), songOrder = $("#songOrder");
+  [...new Set(SONGS.map(s=>s.y))].sort((a,b)=>a-b).forEach(y=>{const o=document.createElement("option");o.value=y;o.textContent=y;songYear.appendChild(o);});
+  let sDec = 'all';
+  const applySongs = () => {
+    const v = voiceSel.value, term=norm(songSearch.value.trim());
+    let shown = 0;
+    [...songCards].sort((a,b)=>{const x=SONGS[Number(a.dataset.i)],y=SONGS[Number(b.dataset.i)];return (songOrder.value==='desc' ? y.y-x.y : x.y-y.y) || x.t.localeCompare(y.t,'es');}).forEach(c=>songsBox.appendChild(c));
+    songCards.forEach((c) => {
+      const s=SONGS[Number(c.dataset.i)];
+      const ok = (v === 'all' || c.dataset.voz === v) && (sDec === 'all' || c.dataset.dec === sDec) && (songYear.value==='all' || Number(songYear.value)===s.y) && (!term || norm([s.t,s.album,s.voz,s.autor].join(' ')).includes(term));
+      c.hidden = !ok; if (ok) shown++;
+    });
+    $('#songsEmpty').hidden = shown !== 0;
+    $('#songCount').textContent = `${shown} de ${SONGS.length} fichas catalogadas`;
+  };
+  voiceSel.addEventListener('change', applySongs);
+  songYear.addEventListener('change',applySongs); songSearch.addEventListener('input',applySongs); songOrder.addEventListener('change',applySongs); applySongs();
+  document.querySelectorAll('[data-voice]').forEach(b=>b.addEventListener('click',()=>{voiceSel.value='all';songYear.value='all';sDec='all';$('[data-sdec]').forEach(x=>x.setAttribute('aria-pressed',String(x.dataset.sdec==='all')));songSearch.value=b.dataset.voice;applySongs();document.getElementById('canciones').scrollIntoView();}));
+  $$('[data-sdec]').forEach((b) => b.addEventListener('click', () => { sDec = b.dataset.sdec; $$('[data-sdec]').forEach((x) => x.setAttribute('aria-pressed', String(x === b))); applySongs(); }));
+
+  const player = $('#player');
+  const viz = $('#viz');
+  viz.innerHTML = Array.from({ length: 16 }, (_, i) => `<i style="--d:${(0.38 + ((i * 37) % 50) / 100).toFixed(2)}s;animation-delay:-${((i * 53) % 70) / 100}s"></i>`).join('');
+  const openPlayer = (i) => {
+    const s = SONGS[i];
+    $('#pTitle').textContent = s.t;
+    $('#pMeta').textContent = `${s.y} · ${s.album} · Voz: ${s.voz} · Autor: ${s.autor}`;
+    $('#pStory').textContent = s.story;
+    const appleUrl = s.apple ? "https://music.apple.com/us/song/"+s.apple : "https://music.apple.com/us/search?term="+q(s.t);
+    $('#pLinks').innerHTML = '<a class="link-pill" target="_blank" rel="noopener" href="'+appleUrl+'">Letra y créditos (Apple Music)</a>'+pills(s.t)+(s.youtube ? '<a class="link-pill" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+s.youtube+'">Grabación autorizada</a>' : '');
+    const preview=$('#pPreview'); preview.replaceChildren(); preview.hidden=false;
+    if(s.youtube || s.apple){const b=document.createElement('button');b.type='button';b.className='link-pill';b.textContent=s.youtube?'Reproducir video autorizado':'Escuchar muestra en Apple Music';b.addEventListener('click',()=>{const frame=document.createElement('iframe');frame.title='Reproductor de '+s.t;frame.height=s.youtube?'220':'160';frame.allow='autoplay; encrypted-media; fullscreen';frame.allowFullscreen=true;frame.src=s.youtube?'https://www.youtube-nocookie.com/embed/'+s.youtube:'https://embed.music.apple.com/us/song/'+s.apple;preview.replaceChildren(frame);});preview.append(b);}
+    const note=document.createElement('p');note.className='note';note.textContent=s.youtube||s.apple?'Reproductor externo; versión y disponibilidad dependen de la plataforma.':'Muestra integrada pendiente de verificar; utiliza los enlaces de escucha.';preview.append(note);
+    player.hidden = false;
+    document.body.classList.add('has-player');
+    songCards.forEach((c) => c.classList.toggle('playing', Number(c.dataset.i) === i));
+  };
+  const closePlayer = () => {
+    player.hidden = true;
+    $('#pPreview').replaceChildren(); $('#pPreview').hidden=true;
+    document.body.classList.remove('has-player');
+    songCards.forEach((c) => c.classList.remove('playing'));
+  };
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-play]');
+    if (b) openPlayer(Number(b.dataset.play));
+  });
+  $('#pClose').addEventListener('click', closePlayer);
+
+  /* ---------- Gira: boletos, cuenta regresiva y .ics ---------- */
+  const startOf = (g) => (g.utc ? new Date(g.utc) : new Date(g.date + 'T00:00:00-05:00'));
+  const endOf = (g) => (g.utc ? new Date(new Date(g.utc).getTime() + 4 * 3600e3) : new Date(g.date + 'T23:59:59-05:00'));
+  const now0 = new Date();
+  const ticketsBox = $('#tickets');
+  ticketsBox.innerHTML = GIGS.map((g, i) => {
+    const done = endOf(g) < now0;
+    const [yy, mm, dd] = g.date.split('-');
+    return `
+    <article class="ticket${done ? ' done' : ''} reveal">
+      <div class="t-main">
+        <div class="t-top"><span class="badge ${done ? 'done' : 'next'}">${done ? 'Realizado' : 'Próximo'}</span><span class="t-tour">${esc(g.tour)}</span></div>
+        <h3>${esc(g.venue)}</h3>
+        <p class="t-city">${esc(g.city)}</p>
+        <p class="t-note">${esc(g.note)}</p>
+        <p class="t-src">Fuente: ${esc(g.src)}</p>
+        ${done ? '' : `<div class="t-actions"><button class="link-pill" type="button" data-ics="${i}">Guardar fecha (.ics)</button><a class="link-pill" href="https://www.tuboleta.com/" target="_blank" rel="noopener">Ir a Tuboleta</a></div>`}
+      </div>
+      <div class="t-stub" aria-label="${Number(dd)} de ${MONTHS[Number(mm) - 1]} de ${yy}">
+        <span class="t-mon">${MONTHS[Number(mm) - 1]}</span>
+        <span class="t-day">${dd}</span>
+        <span class="t-yr">${yy}</span>
+        ${g.time ? `<span class="t-time">${g.time} h</span>` : ''}
+      </div>
+    </article>`;
+  }).join('');
+  $$('.ticket.reveal', ticketsBox).forEach((t) => t.classList.remove('reveal'));
+
+  const nextGig = GIGS.filter((g) => endOf(g) >= now0).sort((a, b) => startOf(a) - startOf(b))[0];
+  const cd = $('#countdown');
+  if (!nextGig) {
+    cd.hidden = true;
+  } else {
+    $('#cdTitle').textContent = `${nextGig.tour} en ${nextGig.venue}`;
+    $('#cdWhere').textContent = `${nextGig.city} · ${Number(nextGig.date.slice(8))} de ${MONTHS[Number(nextGig.date.slice(5, 7)) - 1]} de ${nextGig.date.slice(0, 4)}${nextGig.time ? ', ' + nextGig.time + ' h (hora de Colombia)' : ', hora por confirmar'}`;
+    const target = startOf(nextGig).getTime();
+    const pad = (n) => String(n).padStart(2, '0');
+    const tick = () => {
+      let ms = Math.max(0, target - Date.now());
+      const d = Math.floor(ms / 864e5); ms -= d * 864e5;
+      const h = Math.floor(ms / 36e5); ms -= h * 36e5;
+      const m = Math.floor(ms / 6e4); ms -= m * 6e4;
+      const s = Math.floor(ms / 1e3);
+      $('#cdD').textContent = d; $('#cdH').textContent = pad(h); $('#cdM').textContent = pad(m); $('#cdS').textContent = pad(s);
+    };
+    tick();
+    setInterval(() => { if (!document.hidden) tick(); }, 1000);
+  }
+
+  const toast = $('#toast');
+  let toastT = 0;
+  const showToast = (msg) => { toast.textContent = msg; toast.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => toast.classList.remove('show'), 3200); };
+  const icsText = (s) => String(s).replace(/\\/g, '\\\\').replace(/;/g, '\\;').replace(/,/g, '\\,').replace(/\n/g, '\\n');
+  const stamp = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, '');
+  ticketsBox.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-ics]');
+    if (!b) return;
+    const g = GIGS[Number(b.dataset.ics)];
+    const ymd = g.date.replace(/-/g, '');
+    const next = new Date(g.date + 'T12:00:00Z'); next.setUTCDate(next.getUTCDate() + 1);
+    const lines = [
+      'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Grupo Niche Archivo//ES', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+      'BEGIN:VEVENT',
+      `UID:niche-${ymd}-${g.venue.replace(/\W+/g, '').toLowerCase()}@grupo-niche-archivo`,
+      `DTSTAMP:${stamp(new Date())}`,
+      g.utc ? `DTSTART:${stamp(new Date(g.utc))}` : `DTSTART;VALUE=DATE:${ymd}`,
+      g.utc ? `DTEND:${stamp(endOf(g))}` : `DTEND;VALUE=DATE:${next.toISOString().slice(0, 10).replace(/-/g, '')}`,
+      `SUMMARY:${icsText('Grupo Niche: ' + g.tour)}`,
+      `LOCATION:${icsText(g.venue + ', ' + g.city)}`,
+      `DESCRIPTION:${icsText(g.note + ' Fuente: ' + g.src + '. Confirma horario y boletería en canales oficiales.')}`,
+      'END:VEVENT', 'END:VCALENDAR'
+    ];
+    try {
+      const blob = new Blob([lines.join('\r\n') + '\r\n'], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url; a.download = `grupo-niche-${ymd}.ics`;
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 4000);
+      showToast('Fecha guardada: abre el archivo .ics para añadirla a tu calendario');
+    } catch (err) {
+      showToast('Tu navegador no permitió descargar el archivo .ics');
+    }
+  });
+})();
+</script>
+</body>
+</html>

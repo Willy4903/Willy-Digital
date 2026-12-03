@@ -1,0 +1,65 @@
+name: Publicar Grupo Niche
+
+# Página estática de la carpeta grupo-niche/. Se publica en gh-pages/grupo-niche/ sin tocar el resto de la rama
+# (mismo patrón que Inglés con input en publicar-ingles-input.yml). Solo se publica desde main.
+on:
+  schedule:
+    - cron: '53 */2 * * *'
+  push:
+    branches: [main]
+    paths:
+      - "grupo-niche/**"
+      - ".github/workflows/publicar-grupo-niche.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  publicar:
+    if: ${{ github.ref == 'refs/heads/main' }}
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    concurrency:
+      group: publicar-gh-pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: fuente
+      - uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: sitio
+      - name: Comprobar que existe la página
+        run: |
+          test -s fuente/grupo-niche/index.html
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          p=Path('fuente/grupo-niche/index.html')
+          text=p.read_text()
+          scripts=re.findall(r'<script>(.*?)</script>',text,re.S)
+          assert scripts, 'No hay scripts'
+          Path('/tmp/niche-check.js').write_text('\n'.join(scripts))
+          PY
+          node --check /tmp/niche-check.js
+      - name: Copiar la página a gh-pages/grupo-niche/
+        run: |
+          rm -rf sitio/grupo-niche
+          mkdir -p sitio/grupo-niche
+          cp -r fuente/grupo-niche/. sitio/grupo-niche/
+          touch sitio/.nojekyll
+      - name: Publicar en gh-pages
+        working-directory: sitio
+        run: |
+          git config user.name "grupo-niche-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "gh-pages ya está al día."
+          else
+            git commit -m "Publicar Grupo Niche"
+            git push origin gh-pages
+          fi

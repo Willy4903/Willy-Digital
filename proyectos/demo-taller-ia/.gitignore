@@ -1,0 +1,14 @@
+# Python / demos
+__pycache__/
+*.pyc
+*.pdf
+agendas/
+
+# Simulador Liga 1 (Vite)
+node_modules
+dist
+coverage
+playwright-report
+test-results
+*.local
+.DS_Store

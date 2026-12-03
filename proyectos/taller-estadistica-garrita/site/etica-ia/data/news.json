@@ -1,0 +1,846 @@
+{
+ "updated": "2026-12-03T14:51:02.124972+00:00",
+ "updated_lima": "03/12/2026 09:51",
+ "schedule_lima": [
+  "06:00",
+  "12:00",
+  "16:00",
+  "20:00"
+ ],
+ "keep_days": 21,
+ "sources": [
+  {
+   "id": "gestion",
+   "name": "Gestión",
+   "kind": "Diario de economía y negocios",
+   "site": "https://gestion.pe",
+   "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
+   "region": "Perú",
+   "ok": true,
+   "count": 5
+  },
+  {
+   "id": "gestion-tec",
+   "name": "Gestión · Tecnología",
+   "kind": "Diario de economía y negocios",
+   "site": "https://gestion.pe/tecnologia/",
+   "feed": "https://gestion.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
+   "region": "Perú",
+   "ok": true,
+   "count": 3
+  },
+  {
+   "id": "gestion-gn",
+   "name": "Gestión (búsqueda IA)",
+   "kind": "Diario de economía y negocios",
+   "site": "https://gestion.pe",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Perú",
+   "ok": true,
+   "count": 14
+  },
+  {
+   "id": "elcomercio",
+   "name": "El Comercio · Tecnología",
+   "kind": "Diario nacional",
+   "site": "https://elcomercio.pe/tecnologia/",
+   "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
+   "region": "Perú",
+   "ok": true,
+   "count": 9
+  },
+  {
+   "id": "andina",
+   "name": "Andina (búsqueda IA)",
+   "kind": "Agencia oficial de noticias",
+   "site": "https://andina.pe",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Perú",
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+  },
+  {
+   "id": "elperuano",
+   "name": "El Peruano (búsqueda IA)",
+   "kind": "Diario oficial",
+   "site": "https://elperuano.pe",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Perú",
+   "ok": true,
+   "count": 63
+  },
+  {
+   "id": "gobpe",
+   "name": "Gob.pe: PCM y SGTD (búsqueda IA)",
+   "kind": "Portal del Estado peruano",
+   "site": "https://www.gob.pe",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Perú",
+   "ok": true,
+   "count": 35
+  },
+  {
+   "id": "infobae",
+   "name": "Infobae Perú (búsqueda IA)",
+   "kind": "Medio digital",
+   "site": "https://www.infobae.com/peru/",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Perú",
+   "ok": true,
+   "count": 50
+  },
+  {
+   "id": "cepal",
+   "name": "CEPAL (búsqueda IA)",
+   "kind": "Organismo de Naciones Unidas",
+   "site": "https://www.cepal.org",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Latam",
+   "ok": true,
+   "count": 58
+  },
+  {
+   "id": "unesco",
+   "name": "UNESCO (búsqueda IA)",
+   "kind": "Organismo de Naciones Unidas",
+   "site": "https://www.unesco.org",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Mundo",
+   "ok": true,
+   "count": 47
+  },
+  {
+   "id": "regulacion-pe",
+   "name": "Prensa peruana: regulación de IA",
+   "kind": "Búsqueda temática en medios",
+   "site": "https://news.google.com",
+   "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
+   "region": "Perú",
+   "ok": true,
+   "count": 96
+  }
+ ],
+ "items": [
+  {
+   "t": "ITP capacita a emprendedores de Gamarra en inteligencia artificial para potenciar la industria textil",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUXk1UDZZQjFVWmQwTHJYQWFIbmdRaV9TaF9WTEQ5QndvRExNdUFkelVpVnlSU1BObzRxa2tsZDZhSXk1cTl4Y0kycUUyQ2dYRE14V3YySEtnMW81eE0tQzk3dmotVUJFRFdRREYtTzdDRWZMbzVOV3dYeUxLOXV2b3pHM24yZG1WWDYteG0tc1lGU2ZXaVNiMklVMEFORW03UmhtRVlfNGVLQnZEalhPZWxKVkFRN2hyZFVJb05sN2pSWjlLM284SlJ6QlNmNmJJaGQySkk2c3FpR1BzSnVOSVctRXA4WmZy?oc=5",
+   "d": "2026-12-03T14:43:05+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Recursos Humanos gana poder: 6 de cada 10 empresas peruanas ya le dan voz y voto, ¿y el resto?",
+   "u": "https://gestion.pe/economia/empresas/recursos-humanos-llega-a-los-directorios-pero-el-40-de-empresas-aun-tiene-brechas-noticia/",
+   "d": "2026-12-03T14:25:26+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "El estudio Tendencias de HR 2027 de Buk revela que Perú está entre los países de la región con mayor participación de Recursos Humanos en los espacios de decisión empresarial. Sin embargo, persisten brechas en el uso de indicadores de People Analytics y en la capacitación sobre inteligencia artificial: aunque casi…",
+   "src": "gestion",
+   "c": "misc"
+  },
+  {
+   "t": "La grandes tecnológicas piden medidas de seguridad avanzadas ante el desarrollo de la IA",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/la-grandes-tecnologicas-piden-medidas-de-seguridad-avanzadas-ante-el-desarrollo-de-la-ia-noticia/",
+   "d": "2026-12-03T13:16:25+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "La declaración, que incluye a Anthropic, Apple, Clourflare, Google, Microsoft, OpenAI y Oracle, insta adoptar algoritmos de los estándares de criptografía postcuántica",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "Fenómeno El Niño: desarrollan tecnología con IA para localizar a personas tras huaicos",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQN3FrajFuVFM5dXVzRnJBdGdYV1JBM1FnR0dQVjdBOVVCWHJfM0k3cGQzV3lNenpOWm1nWTNVY0pDSGl6aEdXdnFpbGZZMjFZWmp0SDRKWENHSmxJbWh2bWRxM1NKRFgzTWRxWVIwMDEzdkdMVGVla2N3V3o3OWtnbHFhTDBlUGtMZjRmUTlCVUdsU3lKWWU0MzFSQjhTUVo3S3FwTE1CQUx4WHg2ckhzNUdGZVR2NFhQY1Y2am1JR0JFSUk?oc=5",
+   "d": "2026-12-03T13:07:00+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "La estrategia de Mastercard en Perú: entre la innovación, la experiencia y la IA",
+   "u": "https://gestion.pe/economia/empresas/ia-e-innovacion-los-planes-en-la-estrategia-de-mastercard-en-peru-noticia/",
+   "d": "2026-12-03T12:58:51+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "La empresa global de tecnología en la industria de pagos da detalles sobre los próximos pasos que dará en Perú, mercado donde reporta un crecimiento relevante y busca seguir invirtiendo.",
+   "src": "gestion",
+   "c": "misc"
+  },
+  {
+   "t": "Janet Tello destaca logros de Corte de Lima Norte como el uso de la IA en notificaciones",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjVmaElkclk1WWN0aV93TmdhaEpCVy1laWxDOWVia193WkZhZE9MakdFTms5TXRsSTByUU5UQjM2MnRKeDRfQWdUQkpjTUliZ2V5Q05YTkJjMDhKLURLNjBoSktOOU02WnBDUy14QTRyaS1XLS1UenJEUWJpQW9pWHhQV2ZnTTRTTEN5bU5OXzNIRHNLR0VWSUQ5Nl9EX0JRQS1aVW9RbzhtQ2hRanVxRDEwMF8wSlIxUDRHWA?oc=5",
+   "d": "2026-12-03T11:57:27+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "Cincuenta agentes de inteligencia artificial, una civilización y una lección para las empresas",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOV09ZYkZMRDdJYU9MdFJZdlFUUWh4bzM2bWxxU0lSSERmQzFVTmx4ZGhFdTcxY0pueXpnNnBMRUI5TWFrUkhSbjRrS01kN2Y1a3JXZEpnLUNYWG5zS05ndDhPcmpkMzhaZjBId2ZWZGJneVMwZ3VVUU5aYXBXRWg3Tk80QQ?oc=5",
+   "d": "2026-12-03T06:06:48+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "misc"
+  },
+  {
+   "t": "Los Dots de ChatGPT ya disponibles en todo el mundo para usuarios Plus, Pro y Business",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYk92T0QxUFF1WkxQeHgtQ1dXUm9jaWN1dW5lUzh2bHZ3Q2cyanB3cE9ENk5xMG5IUmZSaVBJbXRobXRDUGYxc0JWbG1CWDZsLTh5a1lHdndIUGdvZ3NTSWRfX3BVMVRJdm5YUUhlVHFKZzNGVjdqUkVVVG01ajQ4RjRqYk1KcjVjYUNwMThlTHp6dThtU3hwWS1fem9UTVNxMS1yWWtDUklpLVZyMmoycERZUFNXVkdCTUdnekFzbHk?oc=5",
+   "d": "2026-12-03T05:15:31+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "Jalisco: evaluación del estado de preparación en inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE16RDlKMkhmdDJudDhWQnBBbzFFdFpubHM5d3RiNTUtTktvM2p2akRQRFI1UkNZNld3a2g0Nmo3SUVwUTBva2FwT1NfN195LVcwZDk4STR2STE0a0VuV2hsT1ZnYldtd25QczctRA?oc=5",
+   "d": "2026-12-03T05:04:09+00:00",
+   "f": "UNESCO Digital Library",
+   "r": "Mundo",
+   "s": "",
+   "src": "unesco",
+   "c": "misc"
+  },
+  {
+   "t": "Cómo los agentes de IA están cambiando las reglas del comercio electrónico",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOUDVsclBNa3JQVnJBelJ0ODFQWng0S0ZZY05rQnNCVW5tMlBaOGNSNjU5YnVOWWhNZDhZNFRWdGhORTV5Wk9Mb2VSSF82SlYtdXBNbUJWaFFBN1JSMTMtY2dsT2RuajBicEZtaHk1TUxZTWc2TnZvalMzenkwRmZFNWRxRldUTV9qWmQtZ2dOZ1k5b1BsTFV5OWFqT3lVWW10dXREMEtUbnB3bHFGb19HZm9Mb2RVaXlqYmfSAdQBQVVfeXFMUEhFNW5sTjhhOHVERWtKTnVUanNWclNhV3FTVzRscG5hbmxZNUMxZU9jSDdFRUxFZXNQdlVZeGZBd2RXdU5Wb0hVb2lqOTh0YU1NN0prVVRvQndfQzZfT1IzUXFEQ1RqQmlSTGN4QTduZ1I2QlFSZkUwdFR3bUN1eTNlSVpZOFVTLVNYcTZ6bG5DdHRraFpOaEdNeUdISGNoZTVoU0JMMFM4d1k3Qmh6NTlVdUFEWDI4ajJLTW56S2tWSEdwWS1xWHFnNk53cW1wNnZnT0E?oc=5",
+   "d": "2026-12-03T03:01:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "Instagram limitará difusión de contenido creado con IA que no esté etiquetado",
+   "u": "https://gestion.pe/tecnologia/instagram-limitara-difusion-de-contenido-creado-con-ia-que-no-este-etiquetado-noticia/",
+   "d": "2026-12-03T01:30:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Instagram, la red social propiedad de Meta, anunció este miércoles que limitará la difusión de audios, imágenes y videos generados con inteligencia artificial (IA) que no cuenten con la etiqueta visible “Creado con IA”. La medida busca que los usuarios puedan reconocer con mayor facilidad el contenido artificial que…",
+   "src": "gestion",
+   "c": "etica"
+  },
+  {
+   "t": "Dengue: plataforma desarrollada con IA busca alertar sobre posibles brotes antes de que ocurran",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdmRPYkxQbkczX0xDQVlUQ2hhRTNkcV9aWjRyWVVlM0ZsWGdKbDlkNTlMLTNtNVNoRzhKNnpZVkg2R0JRZ2F0M1FZbFpINVVwNjAyWU5BRE5fOGNzaDF5amRLSzVsSEJKUDdUY1QzLVlmbjBab1BqM21fd1l6OEFzbmVLWVJyOFppazg3aWR5U2xKZ0tlZ3hNc1dNV0VpbHc0eGRBN1NubVB0RjZFaGRzd0NFYktNdEpWbzd6SnBnZFVTMnM?oc=5",
+   "d": "2026-12-02T23:52:00+00:00",
+   "f": "tvperu.gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Países de la región aprobaron en Brasil la Agenda Digital y de Inteligencia Artificial para América Latina y el Caribe (eLAC2028)",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQeTlJalhrRUVNd0Q4b1ZkNDJCS1Y1X0g5SUJjYi16STFoU3FQTjJkWTNjZkU2cWRNN1dYZXFiNzVsUXRFb29IbmhFOURPU1hjZ3FBREV4aDhuaFVveG9MellHRFJ0RVhCR2dPaVB0NDAwcmhRSURhWFcxci1rYlRHQzdmMmxqR0tERy0zUXZuQVFncUpXY2JIVEo1VDVSTEJYbjVZNFFXT0dvZFl0MWIwa1lvTmQ1UlpFZzVSb09JUnUxZw?oc=5",
+   "d": "2026-12-02T23:46:59+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "misc"
+  },
+  {
+   "t": "Instagram restringirá circulación de audios, fotos y videos creados con IA sin etiquetar",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdFktNXRKWVZEdW5JVHJkT09YSGE3bTRNT3dEVGphOXFUUnNLbGptZWVLSnZ4dC1xbVRHdm1CcTJXVlExV0ZKdDBmVE9nWWdlaFFFM000ME85ZzdEVExEQjYxSFctZERVRGx3ME4wanZjTUF0RjNNeFVXcG9IeXNfdlVNTWNOcXFYT2UxbXlnQnB5c3JJc05Jc3VreXNsc1dxY0MySU1pMXVOUC1URWdZR2ZGb1Q2Q1U1ZExqWEdESTZnYUlv?oc=5",
+   "d": "2026-12-02T22:34:16+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "misc"
+  },
+  {
+   "t": "Comisión de Justicia aprueba por unanimidad proyecto para sancionar la violencia digital con inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jWkFfelNpRFk5NkQ1c0VPNUhRQW53QmlKM2tacExHSlpic0tlR2tDclV1dWVNZ2lVb3ZfQWdLS2ZITTlMZm04UXZ2WTgxVjJpdUE1NFJzUVN6RjRvT0pKbWJ6eHBqWmRWYTZmckJXTkg?oc=5",
+   "d": "2026-12-02T22:20:48+00:00",
+   "f": "Congreso",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica"
+  },
+  {
+   "t": "León XIV pide a los premios Nobel que ayuden a que la IA sea un instrumento de Paz",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/leon-xiv-pide-a-los-premios-nobel-que-ayuden-a-que-la-ia-sea-un-instrumento-de-paz-vaticano-magnifica-humanitas-noticia/",
+   "d": "2026-12-02T21:50:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "El papa señaló que la inteligencia artificial es “una herramienta valiosa que requiere vigilancia”. Su mirada sobre esta tecnología se encuentra en su encíclica Magnifica Humanitas",
+   "src": "elcomercio",
+   "c": "etica"
+  },
+  {
+   "t": "Senace aprobará proyectos con el apoyo de la IA: los 15 ejes en certificación ambiental",
+   "u": "https://gestion.pe/economia/senace-aprobara-proyectos-con-el-apoyo-de-la-ia-los-15-ejes-en-certificacion-ambiental-noticia/",
+   "d": "2026-12-02T21:30:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "Silvia Cuba, presidenta ejecutiva del Senace, dialogó con Gestión. En total, dentro de su propuesta institucional, hay 15 ejes de todos los procesos de validación que tiene la entidad donde la IA ya está operando o lo hará muy pronto.",
+   "src": "gestion",
+   "c": "misc"
+  },
+  {
+   "t": "¿Una inteligencia artificial europea? Ocho gigantes industriales se unen para acelerar su desarrollo",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/una-inteligencia-artificial-europea-ocho-gigantes-industriales-se-unen-para-acelerar-su-desarrollo-union-europea-emmanuel-macron-noticia/",
+   "d": "2026-12-02T21:02:06+00:00",
+   "f": "El Comercio",
+   "r": "Europa",
+   "s": "El presidente francés Emmanuel Macron los ha llamado ‘creadores tecnológicos’. Se apunta a tener capacidades propias en semiconductores, computación avanzada, servicios en la nube e inteligencia artificial.",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "GORE Piura impulsa el emprendimiento con capacitación gratuita en inteligencia artificial para más de 160 jóvenes",
+   "u": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPLW5fak52V3k1MjJNUjBNYWFxVGxfUDB6QUk0dk12STFMTklnWGkzNW9VQlNmSFFMMDBSYUhjcnpWQzF6cnlSY1BxTVRYTFRWVHk4UzBNNVo2QXl0Y2tuQ1JxSkJPcklHeDE3VjV2N3Y2aThpNUZEWWZPeVhwM2VxYWpVbVRnU3R3SGctYnJud2JoUGk5dXVDWVVYMVA0VzNfT1ppaTZ5aU84YTJEUm1uRkhXM1BWWGJibWxaOUpNSThIVTVuYURNRFFNMFJPOU1PU2pDQTJZSk51ZFlTQWNFQ0lkR1Q0amZ4RTJQWWsxTmtUTVlfZ1FpWDB2U1FNeWVPUkZv?oc=5",
+   "d": "2026-12-02T20:56:33+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Deepfakes en Perú: Congreso propone sancionar la difusión de imágenes y videos generados con inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQX1A1ZTU5MzRsNGkzRW9yRW1mRzlDWkpkSkQ0V1pnblFlN1I1dkdXd0NSMEFMTTNJci01eDJfTkZxOFBNSnVyMkItejlwTjNSenBWSHg5N1BFbkRydFJobmRqNjVnU2VnZ0dGdHFNSHpEYXU5LS1lMmRiZjl1WldrOHUyNUZaSXA3aW5MMXljT2NRcVlfUHBKNUpJMEpsVVotX21pdkVqaDRsMDE4Z25ES2NnVXAwQi1mQjZTQUdEdWVadFJ0RDhBSVRYZUtWLXpwc3FyakJHVnRBU3lM?oc=5",
+   "d": "2026-12-02T20:16:00+00:00",
+   "f": "Revista Caretas",
+   "r": "Perú",
+   "s": "",
+   "src": "regulacion-pe",
+   "c": "etica"
+  },
+  {
+   "t": "Poder Judicial destaca uso de inteligencia artificial en la Corte de Lima Norte",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdzVtQzZ2OWVvTHhEWVNFTWo3XzVnWmpwbWhiOXBWMnZzZTJDOVI3WUVNMHJBZnhWV29DREJqcXNYRzkyd1RITmhjVHR3a1lwekh6MXpPZmU4Y3RYZzBzOXgzdWd3bFZ1aWVvaUo4ZmtMa05MN3d5X1RudG9TREZmNG4wbTQ4YTJZeVYwX2R5S1hpUXFCX3Z5U21tZDFoT2ZGdV9ZbjNCRVZKTENkbkFKRklYTUozV0QxdE9qSS1PdXQ?oc=5",
+   "d": "2026-12-02T20:15:00+00:00",
+   "f": "tvperu.gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Alex Alejandro: “los seres humanos no podemos convertirnos en una mesa de partes entre la IA y el usuario”",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxORm4tcGVUeC1tR2x1eGl1ekhuZTVyeXQ0NTFIaWYyUU1ZY1FtS1UxM0k1Y1lGMlFMbWF0T3NvSldVOEJhSzdVbUVNV1A0MlRneksxR0o2Q3hMdDJlSVhZSXdRT1JYaGVhUXN4c1FUbTRpaFhybGVXMWJlWnBSN1k4RV9oNXJhQU9GNlBfM292bWE3RXF1LWdkLWZZWkJ6NzRwTFdkUTNiN3dtNmhPZFVTY3dqNEhOSFJTUlRDV2E0Y25mQ3RLREhUZ3hsTEExLXJfVDR5RDlR?oc=5",
+   "d": "2026-12-02T19:19:00+00:00",
+   "f": "El Peruano",
+   "r": "Perú",
+   "s": "",
+   "src": "elperuano",
+   "c": "misc"
+  },
+  {
+   "t": "Alex Alejandro: “no podemos convertirnos en una mesa de partes entre la IA y el usuario”",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNDJhSTg1aURkb0pidzZwaUlRNjI4WDVwRWcwVG92Q1lqYllNWWhlQzlkWWpiWlFhc3kyVTZ1RXNQektFSlVIWHRFUENyODZVbXRFbnN6VXpDUE81ZHZsOThoQmV1cXZacURXZ1U1NzlQblo2YlZKaENQd3ppLW1aMk5Fb29hYlZxOE5xVTJZazNkZXVGZ3AtbkhnV3Y2MC1xN2tvRmFzeDZ4YzNFUjdNRzZlbVVCbHZJS0VhaA?oc=5",
+   "d": "2026-12-02T19:15:00+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "Pequeños comercios de Reino Unido denuncian reembolsos fraudulentos con fotos generadas por inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNcS1BT05KTVptTS1Tb25rSEFhTWdxTXMzTXNYTVhsV1ZHNjJCWWVtak1zLU1rVVNpMUdWVXlodUZqMWZFODM4WWtnRWlGM3NtRkI0WHFRQl9XR0xDajVuZ04ySGwtR3ZucnRZVmZlQnRfZV9zWDN3aWJtVlo1czNLdm0zMmI1OS1mQktJTzFqYVVkZFhHUFY3R01LVThwN0t4aW1BMm50ek1CSERwdkJPYVF2SHBJMGlHRERhN1FKSjV3dEJvNUZ2WXlndXJNcTZaOGRjTC1KbmdKaWZkZUV0TVlBeUYxSG5SMWpWV1hNS3J1N0hjX3ZtdtIBkwJBVV95cUxQUXRRdnJnTVhobWVZd1U0SERaWHNIS1M1emw3RnVPVEdzTnk0eTdsNVFKRlcwRDZfMXd1czlXblB1NkhKQ2JIVHRrQW83X1hCVXdCblhrVjBfTmwxd1BCRUNOMHFSal9XMGgzWDRNeWhzR3hnZVRLUEZMMzY2YUtrN3pjNEFBMUh0RzNfeWotS1d3TUNIREZKSlg3emQxZkpNQWU2MUM1R3lqMEF4MHpTYVpsY0JIVG9hbDRKT0YzYTd0UGpSU1lqTVlqa1VVTjA1NXRwQlJld1F4S3RSV0NNZ1dWN2ptc0RTVTNMekJVU3U0SC1fcS1VSFYwQnRzeF9zMDQ1dVp1eVVoSTZDNVp4UFhIWQ?oc=5",
+   "d": "2026-12-02T18:41:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "El AI Content Fest 2026 ofrecerá talleres gratuitos de inteligencia artificial para emprendedores en Lima",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTFQ0YmxZOUJta2RNY3NPQW1tY3NzaERmTTF0ZTE3Qm81SFBLaF9kWVBoYi1yNVNLem1JRmVHampicDNSZ2g1MFJ5LV9ZcEIySWtHOURpQ0w0YnpNeS1feGFrMFhQeWZTNHJTTlFWcUxwMGxXTXQzYUJjNXNUTFZTdzh0MF9VcnczRWNfUVVmRDdHa2hqT0VCNU9MZ29TanpMY2ctRWpQRkJqN1o4dzBFSDRyUTV1SnludFJYcFUxS0lUTFZDWGJkSVBPX21YZGtLeS1GSlVpOVpXUC1yQ29z0gH6AUFVX3lxTE84ZXN6c1RxNkhKV2xfYjExVWxIbldTalRxOGRsQjJIaEhGRkdKYnBEeVA2UkZxWllNckhISHNYQUZxMWVlWmxCRm5ZeDU2bGR5SXlEeWpnb0hNWUQxdlJSWlE2UzNqVlRxZlo1ZWg5QnUyVkhEWHBRTl9OcmNORHNHWTVWcFl4VEFwX25IdnlFd2dGLVJXNldsZ2dWckxHeUw2WmtkMG5WVjRNbURWSnlmZHFLOVNpZHYwS0RXZmdsdDZKYllUT2QzaVJWdEhCWDlqNS1CX1RVZ2I5OTlJekNYWklFdWZQQlhJYkRhdWduYUwybi1kQzh6T0E?oc=5",
+   "d": "2026-12-02T18:16:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "Anthropic dice haber encontrado la forma de romper el cifrado que protege al internet actual",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-dice-haber-encontrado-la-forma-de-romper-el-cifrado-que-protege-al-internet-actual-noticia/",
+   "d": "2026-12-02T17:40:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Los hallazgos son teóricos y no representan una amenaza inmediata para la seguridad de internet. Sin embargo, abren camino para construir un encriptado poscuántico",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "Nvidia: Jensen Huang reconoce contrabando de chips de IA a China",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2dnR0wwU08zNUdpMVdfSnhpOUpMNUFzMEQ5ZkRWOGVYMzg2dTA3bTJtN3dwcE8wcFV5NjlQV2RGZUJZaGVscXF3b3B4ZDBJNVg5X096ZHJrTjExMU5wR2xGb0FaY1FHNTJPa3RwNVVMUGduZVhXUWFWLWc4NVh1bmZWS3o4V3BlZV9BZVd3dS1OaFZrbi1hZTlwSWVpV0hPMFRVcG04VlA4TElBQUhkLQ?oc=5",
+   "d": "2026-12-02T16:10:54+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "misc"
+  },
+  {
+   "t": "Notificaciones judiciales más rápidas: inteligencia artificial mejora la eficiencia de la Corte de Lima Norte",
+   "u": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRlVvZENPS1BCLXcyWE8zRWpOSVViX1ZVb3V6aFZvQ09wZjVLR29ZYmp2OTRkem1IT3RHaElVOFhYckZEU2gzNm1zd3pnRlRncUczSF9Xb1dmSkYtOTBTdV8tbW1URUxZZU1Rc2VrYkk2dXViNTFtTkEwSklVM08wSTN3YVpKVUdRZXJpeWI0Q3FXUEUwX1gwT0ZIN0lKYVZXNW9QTWpPRHQxZWQ4LVc3WFJfTGp0ek5HMFEwOFpkNFFVOFdnaVgtQjlTZGJxZXhJRHZOWjNrUk1zb0Z6?oc=5",
+   "d": "2026-12-02T15:41:00+00:00",
+   "f": "El Peruano",
+   "r": "Perú",
+   "s": "",
+   "src": "elperuano",
+   "c": "misc"
+  },
+  {
+   "t": "Janet Tello Gilardi destaca logros de Corte de Lima Norte entre ellos uso de inteligencia artificial en notificaciones",
+   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOSmpFaWlYUHBHbVIwU0RVT09JSVBOekMwX1Y1QnA1VzVuM2JaOXdJdWZpX3g4UDJ4dTlLc1lkZUMyMHNJMFhDWWVSUVVudVdqNmdWaldqREVGNjRLYzZXamdnU0l0aGdoMHVpSEo2czM0amNCTEpBQ0FkbEJkNm5VWEdOd2RBQzNKRndVRkwwTFhyQTB1dlpTTXg3Z1ppZEZmTjg2NFB5cGs4UmU1SGhNeHkyVE9acmZLa0FxWlVzdmFfNENJM1dNU3dWUW9hLW5zdERuZWdyMDRqVTFzV3lmbWJzbHQtaU9FMl9neVhBemVzeURReHpocmJzWHFxZw?oc=5",
+   "d": "2026-12-02T15:17:42+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Ni programar ni análisis de datos: la única habilidad humana que la IA no podrá reemplazar, según Jeff Bezos",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTmVzVE50YjdjMV9FN051dnhUMmNoVklnaEVoRkRIOGw2NjlnYm5EOEpBeExhVjdYa2wwc2JveWh1cmUxT050UXF0M2FjUUtHRzhydWZnUTZ3TTljOEt5QnVSTkpkMS1CRHROb2oxcG50QTZqMWJTbnFXSVVlSWZHcm9mN2Z6MGxjNEpzOUFuWk5oUGhZS2tlc2tLOXpMcmctaS1fcVdFcGx0MC1jY2EwV2MtLUk0VzBzVE1SMjlyMnZ2Q1l2QUVmZTFKbnhFRGdINVQxMUVPVUcyWEN6Q0I4MXNR0gH8AUFVX3lxTE9HVF9ET0s5ZHhJWDFwWGhPUVJQc0hYNlNSRG9wLVpNS0xsWkxnbzhEcUU1UzBLWEdJX21IWVdjWFMwaVFSZ1hQdlU2N1BwSVptdEFaampuNHFESjFsYkJ5ZGZVRGxUcTg1RlZ6aXpMNmtwWnhHQm1PaFpWSTc1ay1nZTJYWXh4dERtcWlMSzNqT0hnaTRqSXlvSFZQbS1NdVJPUTZQVDF5QkdqdXhEV2d3WnJHd29CSnBkejIxTHdLZDVaZ2dqdkswN3RsT25BWXQtMFphcVhubDBPR0Iyc0NWRnh5TU5NZU4zUldZbTNCU3QzWHBqZ1ItV1R0aA?oc=5",
+   "d": "2026-12-02T14:49:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "Inteligencia artificial para fraudes digitales",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNaW5zMW93QUJoT3ZFMXZaX2xoWmlsbVJIT1lrRFBkdFkyUUhLZWtRU0pmYzh4YVBUblF6Vm5JTS1sNGxxMzJzNTd2UV9ITVV5MG9IQ1Mxem5nU3pkeWtPOTN5dG5ySkxEUmRWNnJyQnJRS3laaDBTVU1PVEx1N2FaN1M0aDZyVEF3Qnc?oc=5",
+   "d": "2026-12-02T13:07:00+00:00",
+   "f": "El Peruano",
+   "r": "Perú",
+   "s": "",
+   "src": "elperuano",
+   "c": "etica"
+  },
+  {
+   "t": "Presentan RimAI, inteligencia artificial para la inclusión electoral en quechua",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdm1Wbm9BSDBoT2pGeC0wV0JmUnJjOUdtMnlsY2FqaVBteVJadUxaVzhxUFhSU292RlpBbkRXYWFTbzNFNVNXSm44MVoyRG42RkJ1a3Y4bzRUdVMwNE1VSDZTOWdLcElGUHFKMHloRjhSUm1oazFQX09ZbGE4NDBRdVZvYjlyNE12LUFjSmpPNkxHM0dzTGFjQlNMUGxpd2pqWDhPRDJYc1RQRnRBeDFVazhZRVd1cWhya2dz?oc=5",
+   "d": "2026-12-02T10:56:46+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "Ingenieros peruanos desarrollan plataforma que usa IA para anticipar brotes de dengue",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQy04bVhIRlg2b0xFUEh0dktBQUtmLWs1WWVGSWx6TUVWUjZYZHJ5TFk3eUNBbVlJVFZNU3VUUmVlNGF3NHRPd1NiX1ZFZzMyTVZmRlU0d1duTklZV3h3N0o0Qm15QUk0bDFpRVlyckEzR2pZNjdxeDM0MlZWLWR5Y1daTEM0RnJ0RXM1ZXV4MDVqN1J2NjFVbHhvNnJSWXpnN3lSWElyeGphdlNTWVJKUEJOODItTnpTa1dpZl95V0hmMHM?oc=5",
+   "d": "2026-12-02T10:55:17+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "IA",
+   "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9UR09oeEdzV3N5V0ZTQWxWSVhVTkV1MXFrMENpWGF1SHRrWjBTRkRmaDdVY1pjQWk1dExzblpncXFNazNUekpsQg?oc=5",
+   "d": "2026-12-02T09:04:16+00:00",
+   "f": "tvperu.gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "IA: el vacío legal frente a fotos, videos o audios falsos",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOY0o0MkU5eV9COXd6bDBUWlhtRU41blpkYUdueGMxcmdNNXB4cFhEWEtoUlpPekExc0VYbWFRQW9oY0hDVEQ2UkpjNXJFUURLTUJtbU5vb0RuLUFYdnB3QkktN0VJdjhIZndFY0hQU0I2TG9DeGpxaVd0c3dmSThzZjBjeUc1U3g2TnhGal8yMkJsWEtnM1g1ODItcDMyTGJI0gG7AUFVX3lxTE9fc0R2TWFCY0k2bXozM09mUnRzbDBvdTlidktfd01LY3JHVlBkSW4yeFFSd1YtLWFDd3dkZjhSUjRfemo2RDIxRnAyWFM5bkdZV1dlQkpqV3UzU3lDMERYdFc1WHhFVlRMeU5haFNoZEdpaWw0Y2lpZG1JSVJZNVNXUU9oclNmRlBVYmtrSlJ5YVZoWXhXUkdnUFFvLXgtLUZJbmxGaDloSlEyMXh4NENNMndtV3puckhta3c?oc=5",
+   "d": "2026-12-02T05:56:46+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "¡Atención! Entregarán 40,000 becas en inteligencia artificial para jóvenes de todo el país",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaDNaeDFKZDU4UkpvUUk4aXMtT3gyVVc5c0ltRWpiVWt4S2RLdlBPR2hvdE1lNXM1M1Yyel90Q1Nta2FyZVhwYmpXY2dZMGJtYm5sWlZaMWVXLTRpSjl6OU9acmszXzBhTGQxejFTOG9Lclc0Y2JHYkU0TXFiSkMteFAxZWpQVEdpdVkwWXN6WXo1VXMwUnJXQnY5WVMtaUFQR05lVUs5MzlHVnVDZHpONHZGZWhmZm9aNGNhejYxYXA4STQ?oc=5",
+   "d": "2026-12-02T00:37:00+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "Aprueban dictamen para sancionar la difusión de contenido alterado con inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbVdVd1Rndm9vQnhMaFJPWWZCRTNBXzJ4eWxibGRxaDd4LS0xQ1NVcFZEa1B2bERvYzJsVVhHWjFhdGdnRkU4TzVlZkZCVlFPWmlxNUR6TThIeWpjQ1htWTMzMmctc3p0OURrMkExLUNMVkJVNFpaN0ZzYlJEZmIxNldoRzNsZWRzRldJLW5YOVR0a2xua3pmSGlBM21PVkFlQ0JFQ1ZhZENQUE96eE5rdzAwVmFMRVo5M0dqZXF6emhKT0hwYW14SGtGLWI1NDVzZTdaMmw3OTdZWGc?oc=5",
+   "d": "2026-12-01T22:23:59+00:00",
+   "f": "Congreso",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica"
+  },
+  {
+   "t": "Alanis Morissette y la polémica por usar ChatGPT en la crianza de sus hijos: qué dijo la cantante",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQjFWMTNwVTZJRmtPeE9KWmptN0ptVzJpeW5ERmw1QUkxUkt0MkNpMDZGdWNzWFFKdVZweHlJUUlMUFRLV2RCbXN6ZFFMX00zd1pBcHF5ZDFHXzJGbzlhUlhfSFRmVXJ2LVgxSEVNQWR0NWVOZGVfZ253NG9SN01RcUdjRndfbzVDYlV0RGVXdmZ6TmNERW1OVzNJRGpOXy1HNzNTWGJNcUR6and6eW82djh0bnJhQTBjZnp2RFluNUhreW10Rkd6UVlHang5dXlLNlBoTkxvMF9pLVB0Y1BrM1V30gH8AUFVX3lxTFBCbmZqMVdjTjdMb2JjX2N2M3ROZVNXcnZIWlU4aU1lOXR5VGJrQWYxcmViUkxkcnVGOFAxZUFlU0JlbkFZMGR4Y3NsSVV0a28ycGdfZEJfVEtsQXBHdEh6QU41d2xud1ZYajlpZlV1MWN0TlZpMk51MU1EdVpaSTZTQmJya19SR1N5SnAyS0hWd3k4X09Ydk1tV1VJMkE2cWZDY3BlQVJ0Zmxoc1BvU0VLN2lwMGFzTF8zcF9LUVdoaUgzd2xJS0w2X3VIQnZQOGVUQmhqZEVucG9GdEVIcTFvazVodzdmS2YxLUwyZG8yTTdaQWtJUnIzclo4Wg?oc=5",
+   "d": "2026-12-01T21:16:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "Aprueban predictamen de la propuesta legislativa del diputado Leo De Paz para proteger a los niños y adolescentes frente al uso malicioso de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMixwJBVV95cUxQRWdzeV9kc2d3RmJadTFQdWVwUjNibXk4V0VYTG9ra01xWmZQSjY4MmZmLWpBV25PM3dvamFtWTc2dmh4UnBGb0RLMW00V1BPazhYZk1qR0p6d0JRYlN4NUcxWlNPTUN0STUwUS1HRlNqcEpjUnpKR3BKazlTVG1Ld1JyMGlpQXhXMERhTzJFaGlkbkc1NGVMcXJQN1gycnRkNDRyZERJMjFhRXR6SjFZVm5OeDFUUW9GYzVYdndzZ3hRTzZOWWlra1UyQm4xT0RrZkRmMXF2Y0pBa1FTX2VOdWRpVEplT1dSMHliQWMwMWtoNmFNbFViMWF4M2Y5SkRNSGt5V2NyY0xhekFBQXllUkNReDYzenRMMG1kN3FLbXZhS3drZWFheTVJVFg1STE4bG1jcHphajdZUTF0dDk3NGpvMFJ5TTQ?oc=5",
+   "d": "2026-12-01T20:30:00+00:00",
+   "f": "Congreso",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Las redes sociales y la IA ayudan a expandir la ‘esclavitud del siglo XXI’, advierte la ONU",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/las-redes-sociales-y-la-ia-ayudan-a-expandir-la-esclavitud-del-siglo-xxi-advierte-la-onu-noticia/",
+   "d": "2026-12-01T20:03:17+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Según el Informe Mundial sobre Trata de Personas 2026, criminales utilizan plataformas de internet para localizar y captar víctimas vulnerables,",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "Oxford elige “slopaganda”, sobre el impacto de la IA, como la palabra del año",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/oxford-elige-slopaganda-sobre-el-impacto-de-la-ia-como-la-palabra-del-ano-inteligencia-artificial-redes-sociales-noticia/",
+   "d": "2026-12-01T19:22:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Según la editorial, describe una propaganda generada con inteligencia artificial. El término ya se usó hace un siglo por primera vez y se refería a algo mal elaborado o carente de reflexión",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "No basta con usar la inteligencia artificial: América Latina y el Caribe debe apropiarse de su valor para superar las trampas del desarrollo",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOaGxia2pvWE9lVmcxX1YwV1N6V3J0Q08tbU0wOEJHWklhdG5VeWhnWWVGbkdrZWd0Rm5feGlRWXZrVmQ1dHpOTExuSDQwd3pQbFpwbnB5eDFtUFJIZmUteFdCUVZOaVdhMkRzekphOTlFbzVhcnFqU3cyYVVleEIzdGlFTkN1SHBNLWRlN1VLRm5mbldFNm9oODlIMXZJcEJZTFk2NDhNOXY5eVg5bzhOdUJHXzg5QWJuZWlHd0VR?oc=5",
+   "d": "2026-12-01T19:09:32+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "misc"
+  },
+  {
+   "t": "Canadá detecta un ciberataque con IA contra sus sistemas gubernamentales",
+   "u": "https://gestion.pe/tecnologia/canada-detecta-un-ciberataque-con-ia-contra-sus-sistemas-gubernamentales-noticia/",
+   "d": "2026-12-01T18:10:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "El Gobierno canadiense reveló este lunes que ha detectado un ciberataque contra sus sistemas informáticos, aparentemente realizado mediante herramientas de inteligencia artificial (IA), y advirtió de que podría suspender temporalmente algunos servicios públicos en internet.",
+   "src": "gestion-tec",
+   "c": "misc"
+  },
+  {
+   "t": "Taitronics & AIoT Taiwán 2026: Robots y más prodigios en Taipéi",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/taitronics-aiot-taiwan-2026-robots-y-mas-prodigios-en-taipei-noticia/",
+   "d": "2026-12-01T16:23:00+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Desde Asia. Repasamos algunas novedades tecnológicas expuestas en Taitronics & AIoT Taiwan, evento doble desarrollado en Taipéi donde empresas de todo el mundo presentaron sus últimos avances. Las aplicaciones de IA dominaron los stands.",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "Nvidia y SpaceX presentan la infraestructura que respaldará la informática en el espacio",
+   "u": "https://elcomercio.pe/tecnologia/actualidad/nvidia-y-spacex-presentan-la-infraestructura-que-respaldara-la-informatica-en-el-espacio-inteligencia-artificial-redes-sociales-elon-musk-jensen-huang-noticia/",
+   "d": "2026-12-01T16:14:52+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Se trata del superodenador Vera Rubin NVL72 y la herramienta GeoNeMo. Ambos permitirán llevar los centros de datos al espacio, así como impulsar la capacidad de la inteligencia artificial",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "Inteligencia Artificial. - UNESCO",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYmRENlNDc3hMbG5oVkhBandnUXVHV1VvMklfd0RMLVBhRzhtZE5YR2JBQk1rZVFDR1UzTUFnc04wY2JwMmZ4Y0Vyb0x5MFpCb01zTDNUM1RuUGhQendoVTFXT0ZQaW9mbUVIcDdCTHprSktfOG1VUFlNbUlTaUs2WXVRN1Q2b1p0ak5BN1JBd1A0Q0ZRQnlQYm9namJiRC03eXVLQW5B?oc=5",
+   "d": "2026-12-01T14:00:47+00:00",
+   "f": "UNESCO",
+   "r": "Mundo",
+   "s": "",
+   "src": "unesco",
+   "c": "etica"
+  },
+  {
+   "t": "Anthropic aplaza seis semanas el entrenamiento de su próxima IA avanzada",
+   "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/anthropic-aplaza-seis-semanas-el-entrenamiento-de-su-proxima-ia-avanzada-noticia/",
+   "d": "2026-12-01T13:39:42+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "La empresa indicó que el tiempo adicional les permitirá comprobar más exhaustivamente la seguridad del modelo y su respeto por los mecanismos de protección",
+   "src": "elcomercio",
+   "c": "misc"
+  },
+  {
+   "t": "TikTok lanza nuevas herramientas para detectar videos e imágenes creados con IA",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTWNyQTNGU090V1h2bnVHbWh6QzR2TFFCLTFnNl9jSm5QX01JdjRqdjVDLWZ1M1drajBLVG10UFdnWFZyQkRGVEQzNHVfT1lXeEtUclg1eFBEanJmbG1mTy01ZzZ0bTlXZTg0VG9EanZldU9sZ0t4dEJReDhJVjEzZzFRRU9Jc2I2UWZnUFdZSmNGbmFvaDJUbUxualh1YlQ1VTF4UjJ6bnhYY1c3N1FhQl9aUEJWUmNuQTZtN1R5bw?oc=5",
+   "d": "2026-12-01T04:47:24+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "PCM ofrece 40 000 becas gratuitas para capacitar a jóvenes en inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQd2xnWmpIS0Y0Sl9FYURiek9wMGtVWWhRY0xSODlpVEJhQWR6cHUxTzJKOFNuVjlvOFB6US1VNW4wQXNWd19JZHhPTk9nVkVHdERBcUJlQ25sZ1FoQUFnTjZTNXg0YjhyU21qNzl0dnJIRm1GREFKRTd4cngwRjB4S3cwTDhIdmlmQmJVb3RxQnFScXh2Wmp4UUE0c1VWODVTN3BsQVFhTWlkdjFxNWJGWmJR?oc=5",
+   "d": "2026-12-01T01:42:44+00:00",
+   "f": "tvperu.gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica"
+  },
+  {
+   "t": "PCM pone a disposición 40 mil becas en inteligencia artificial para jóvenes de todo el país",
+   "u": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQY3BnUVNwdm92ZXB5QVRNMUp2X2MtRTVCWmdvOGU2M09IdTFDUFlEYnh1YjVzYWlXeTFlQ0FNblRETFcxTWZEZDB5Tm1KSmctcEt1YjVpVGl0S0JnbzZub1hSNWx5Q2lKN0dIZGZBd3NUN0wwOUlJN2ZtVkJmQ2tPcHIxdnJMN2M5azNrN2MyZGdLNUJtMnhBWl9RUXNZd0hiYkI1NU1XN1IzZHQ3SzBORks4MjJHY1FFU1MtQ1RoSUt1bnhDWTMxa1hXMnF4cEZPSEdIZ0dDRjg2MVU?oc=5",
+   "d": "2026-11-30T23:56:32+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica"
+  },
+  {
+   "t": "¡Atención, emprendedor! lanzan talleres gratuitos para aprender a crear contenido con IA",
+   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxObkFHUHFCNU90UHBZVXlIMEhIWEhHNFd1U2VkaGIzcUdhaHN5b010cnpwTUdNZ1hMNW9rMUl5dW5CZ0VVLXo0eV8yNkRTZnNmdTR5MXNGeVJPcFlVSmZZUFp5ZHV6ZG50T1QteWhfcHpCNFRNYllMM0xPMl8yQUN2RkRhbDJiQktIZkNaSGZHQlU4UGcxSV9VSngzQ0tDMFVvbHhhUXV6aU1adUlMSS1ETjMtRlFfRlRsM09pcl8yT0xFN1Z0QkE0?oc=5",
+   "d": "2026-11-30T23:00:00+00:00",
+   "f": "Agencia Andina",
+   "r": "Perú",
+   "s": "",
+   "src": "andina",
+   "c": "misc"
+  },
+  {
+   "t": "Amazon venderá desde fines de 2027 sus chips de inteligencia artificial a otras empresas",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQTE9qSkhSUkFILV9JZlFZQWNkeVlvRUloVUxwREF1ZXNkbzRheWZaeXVsSm50aVJSMDZUOWRVMTM0LVNqcjlSU2ZGTUNBMnBwQjFhQ09rN1U2WV9tQmRMQ3BVNTh2TFZzRmRfdEdaR3pUYkNRYTRJcS1mWGpIaUwxQmUwWnVpcWZMbGgzX3lPMWljWHd5Z01LQWxzSVZDS3pUcTJLcl91cnlQaE5Cd2JrcThMSWY0eVpRZHdrajhQRkl4cXdyVXB2YmZn0gHkAUFVX3lxTE5GbHR6VlpRMjF3dklpMG4zNWM4eE1kU01PemFITndqQ1lJUUtoemVySkN2azkxUHhjcFdTcGJlTDlHMGx3Wlo2VjJkWUd4UHNLdVBmTXZ1a3pFNHJSTWFuX0JtVkEyXzVfR3lFbVhyUUlCQU1WdF9ZSmtEa1NfbUZXU1l1OGl6Z3kyQUtnVXk0Nk13QlFnc2JkekRKSG93UExRd0RxVlc3MWdQaGsxbENTNXVSc0JxY0k2cDRrTVEyQ0tqQ3BUQXhFMkdhdEZqMHl5NmduSWJzSkRCSEhyY205d2hhRw?oc=5",
+   "d": "2026-11-30T22:22:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "OpenAI y Anthropic piden límites para la IA por riesgo a perder el control",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNa3BZRl9GUjhjSV9tZVVNNi1oX0w3eDNvbEE5dkVNREkwU3ZOZ0dzem8tcW9aay0zcHRTLUlzbzZyOVVuTzFaRDlXOU1JZ3NWa3RYSXNvNVAzUmk2SnBBNUJqengtb3haZkdBSXdNRzZfVEpvajEtRnB6LWhLcnZpTy1lRVRlQmlZYlcxdVp6STBPeVVkNTZHSTJseDFYWjkzTG9nWTh5blNyWGVtTElXZDZBdzgtei1xcEVN?oc=5",
+   "d": "2026-11-30T21:32:55+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "etica"
+  },
+  {
+   "t": "CONSULTORÍA EN POLÍTICAS, ESTRATEGIAS Y DIDÁCTICAS EN EDUCACIÓN, TECNOLOGÍAS DIGITALES E IA",
+   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaDFZSWhCc0loNEF0YlRqa3pKWmtGVXBTZThNUWF0SnZ2ZFR0MnpIUDJ6T0JkZ0FEamcwa0d4Ukhpc3VWaEFFOTcyVEtIN2h5WXVjTjVpVmNXY29jMDR4LV9QUGJsZ2M5OFJVNnNQa2RaU18wMF9rMFFvNlZMaV9VSGM1NTcxOVdxSTR4V1czeWhGb0VsRW5Pd19yS3JhMnR2Mm5lMUJaNVIzNzctb3NCQ1IxdGdZNW5ENHBJRXpCTXA2RzFyc3dvN1NBZldMYTZpUlEyRmlSZm4zZUVHSXhpQkFFdlFuTE40U2h2WmpkbEpubncxMnZLd0JPYjBEX0FUZTZoYURR?oc=5",
+   "d": "2026-11-30T21:06:46+00:00",
+   "f": "UNESCO Careers",
+   "r": "Mundo",
+   "s": "",
+   "src": "unesco",
+   "c": "etica"
+  },
+  {
+   "t": "OpenAI contrademanda a Apple por el robo de secretos comerciales y bloqueo a recursos",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQdHpnT0RWMXpyTGZkZ0N0anRnLTBTamRjaVBvdXlnOE1VMVB0LUV0UVJBZjdFOHc2aC1ZZTh4aTNQeFhyLUJyRHFaTDR5dW1pY0d2VHlVdFFpM2JZX21fRVhBTmplanVNc29pNU01R1BvWGRHRk5YaWVSNk4yQkY0OGRwOE8yLXJEamFnVEdBcm9mVndVeGxzZzliS2ZMUUg4VndlSEYzQVdlZzZKN2NYVmh1MndHcFFlTTNVYlAwSUNjdw?oc=5",
+   "d": "2026-11-30T17:21:16+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "misc"
+  },
+  {
+   "t": "5.000 nombres del cine piden al Gobierno británico leyes que les protejan de imágenes IA",
+   "u": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNTTA3QkVuU3J1S2t5bHh2bVpscnNTMzk2eGg1UHJRa0IwWGdSS29hMlUyVEhQRnZxbEM3UFFKZTkxeEdIXzhybEZSR1I1ak9YdXpnYkJRVGJMQTdqSWNnWkUzV1Rfc2hoTERHcE9GVXBZalVqNDVUOHhiN19vc21oVkF5dU1JakFUYlVJT3kyeGhXQ1ZaSGtKNElLMkExNTczT3BwOGU1R3hNcUZDelJiLUUzM3NMUW11SzF1cnZBV2E4dWJDV3JzRGNDY9IB5gFBVV95cUxQY3FQalNXUVJQWC01TVNrdXFVWGZ1N2VRR3dSZUJpa2RQcmc4SnFSTUNSa1lfQUtwYmVkb3ktQkQzRFJUb29hLVA1cldlYjBYUUZWcldnWjhvaVZ0TGQ1RjBCZE5UQl9OM3pVRGZIQUVXRDJtYkpCM1RWNnlPcGMzR2RwdXFITDdVU2VLeHdobXlGbXozN21iQXFUOHRQenlQMU9CTXQ3cmJJMEFWLVdqQ3Rtb2JLdVN2TEpkVUVUa3ZpMFlvelRoZmRRMWtYVmcxOGE2THE5OVIzVnVSd0c3REItanZ4UQ?oc=5",
+   "d": "2026-11-30T15:33:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica"
+  },
+  {
+   "t": "CURSO DE INTELIGENCIA ARTIFICIAL APLICADO A LA REDACCIÓN CIENTÍFICA Y PROYECTOS DE INVESTIGACIÓN",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaE9xU2o4aXUxLXBFTk1kenZDeVd0TmVXZU1maU55OHlSLU9nTmJtazVqQjBRQmFrRUFlVmphT2RGa1U1XzVnbmpTWHF1dVJ3SmFZQTBjU2tjWFF3ZllaRVp2OUhYODNDSnBGb3F4WXpZWkFQelZjTnhWTjJZV0wxd0Vjcm5pSmM5aWtlR1J0UzA2bk03WVlHNm1rc3JIMVZONE50ZzFqNmFrUnRFbWlrQkNPUFVud052MUFuTkZfVV9VcXVYWE1ERVU3NHFpVHA2?oc=5",
+   "d": "2026-11-30T15:10:40+00:00",
+   "f": "INSN",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Hidrandina capacita a 100 periodistas de su zona de concesión en el uso de Inteligencia Artificial aplicada al periodismo",
+   "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxORHNFVjZMV1JXX01QVVJ0SHlBbE1zaU1zTzgwbkt3OHdxT2FMbUxUU19UOXlSZXI5XzZDVUpWbnI3RkNxc183YjJYVkZqR1gzQ2JpVUxRUzRncGsxUEZXQ3dLdUNCMkExVjJJVkNmT3hUY1hSODZLUF9jekZVd3JnUDBrOVBqcVB6WXJqTG9KdkQ0LWh5VHJoZUE3aFVXYjFDZHVMUEMyUS13U1NydklHTDFUWHpITkJ1VHBxeXBUNTJRT3ZGMmljWGxZejE1VTJLZWJURmQ1V3ZESklock5YMklrcXp5SG9GdFhGT0FOVUlELWZLVU5NeHhXVDZEQTdaeDlGWXBRTWZ3TEM2?oc=5",
+   "d": "2026-11-30T15:00:00+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "LIDZ.ai lleva la IA al sector inmobiliario en Perú y apunta a acelerar la venta de viviendas",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUkljMlRYYlhBc3dVTkJYNjZnUnVaSlNZd012TGQxYWVSdVIyQ24wUm5IdFJlRGxzNEVnTFF3RHh2MDdWdlJBUXVESHNaZmV4MEdpakhfbW1lNlNkRjJjZ0g3N2d6NDdsNXlHOWt2Q1pPNUhiNHBkcFIzM0NYdDYzZFdrb3hxNGt2MEtsa0hPVGlsMVBDVUZmQlY2S3ZTVFA4eE5vcVVKZy1zM2NuWFBpbFFPTkZib2dDVFVBaWloMndVT081SmlFQXp5TDFERElGOFlVWW1ZMGplZw?oc=5",
+   "d": "2026-11-30T14:00:00+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "misc"
+  },
+  {
+   "t": "INGEMMET incorpora nuevos mapas de prospectividad mineral con inteligencia artificial para la exploración de oro y minerales críticos",
+   "u": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPNWVUVGFYWmw0UWdUd0J5WUpjdmZtcjZPWml6cEh5OHBQenczSjN1azJjeDAwelJFV1FGc2ZvcFZCV2V0c2FQTHZMN00zTmRyYWtXbFFFR1k5el9fR2cwQVJuWVdvTnhidENSemxrOTc0VmtaMVRaTl94QmVmZ19QbllfU1podW00LVZoZ1dtNWVmbGpmY002Z3hvUFpzM1Nfb01pVnpxYmhYWUVHZ2V1S3NaQmt1N3dHS0paM2NGRXA3TGFHYlRFN29rM2tITTVESk5XbDFVNXRDeXBsMGVkdWFDc09VT3hZaUhWbFlOWEZYaDh1SG5TU2lhWVJJcFJTc0tSem1rZjhfVUstYTZ0aXJxT1hDZ3VnQmc?oc=5",
+   "d": "2026-11-30T13:03:22+00:00",
+   "f": "Plataforma del Estado Peruano — gob.pe",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "Inteligencia artificial en el transporte por carretera: el desafío de llegar a las pymes",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYU9UWVk5MTg1eGdjM0stQW54a1V2TFJBcEFDX19oS0o0NndPWFVLS2tqcWdRNzNsRkZqTUpBeXVNdUN1eWJNdEhGemRCWWV3cXRxZV9tcXpXV1YzMXZ0cHhBbVpYYTh2eGdOd0VGWk1PandSRVFQM0ZJVmg2TmxFSTRWT2ZsR3lWcEo5NDRIR2R5Y2oyMlFhdmhrYWpHWlBSaFdldjFHNWJkLU5XVXBxRVVSdlVCQXlWOXNReEo0UVdkQWIxVHZGNVZR0gHkAUFVX3lxTE04NHQzSGZUbGdTdnlta09uSURFLW5PYzl4UFVIR2xlMFJ4dnZKcTctWm4xX3pnRkJHd2I2STRtMHNoRmxWeFB3aFgyZE1HWHI4VERFSlpQQ09Hd1ZlX1Q1UWNUUmc5U0dkWGhRWEZuTHA1RUt0TU1SUUM0WHM2NDVfR3BLQUJZbDdzSEZJR2c0RVZOOEVjbEVHMDlsakVHWkxYOUFaVzRmTXhlR1RCS09SeVBZSXdDb0Q4UzlWeC1Ub25EUDNaVW1TX2x6NFlhanJ3S1p1enB1c1huMFV4TlNsZk9oTw?oc=5",
+   "d": "2026-11-30T12:13:09+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "misc"
+  },
+  {
+   "t": "Estudio comparativo de la eficacia del trazado cefalométrico manual, digital y por inteligencia artificial en pacientes de Pasco, 2026",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE03VWRGdlhSX1dBRlUycVh4dnprLUkwVjVKZi1pR2xXc3F4WVZDV2NZU1gzb3FOQU5IX0R6bENsdjdUSjZyMEhfNHFTYzFJNjFjaHZBU0pJZkw1OVZzeHZ4bUhMQUs3VE04V3BYQkVNODNXajZnMFM4TGJn?oc=5",
+   "d": "2026-11-30T01:38:38+00:00",
+   "f": "Renati | Sunedu",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "misc"
+  },
+  {
+   "t": "SAP planea recortar miles de empleos para transformar su negocio en era de IA",
+   "u": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORGVad1VzQTlhRUpwS0N4QlNLTWlNaGFqQ1p2UXNhdmVNRmV4aHpBYkdoRzFUcmZNRlI3aHl5Q2VnWDVHTC14SXpUYm90S1FJQmwxZ3BhNWFNUXpzOHlvWXAyb1VxbXVGbjNtbE5YNkxBUF9BX2RxNnBqOFd5OFFVelVYbGpSUUo3dDVzYS0xWDRrbWdxYmRJRFp6V2FSTk45dUJxOVlnRnFMQXhSSTE0WDlRSU9qd1NpZ2VxMzE4XzhGSkZ3d0pfTmZfMTRDNk0?oc=5",
+   "d": "2026-11-27T15:29:10+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "etica"
+  },
+  {
+   "t": "Hochul firmó una ley que frenará la fabricación y venta de juguetes con IA en Nueva York por 5 años: ¿desde cuándo y qué productos estarán prohibidos?",
+   "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQRFJ2aG5tTFpwdlJjRnpSRGhSay01aWw4M05RcFZEakZ4WGdBeGxwaXp1LWJKdzRWT0hydmRfa3Z4UU80NWlvNE9PdEJ1cHhTdkN0RlhPc284WjdIakdTNWRhNFZGek5UbG5rWXdhRnA1RlB6a1hhdWl6RTE0dDBCVGNZUFRPRTRvRzl6cVhXX0JWRndycEtJWERhaWdzc1lraFduX2JkaGl6aFRoTFZQMmF3b1l1UXFJS1lTeHZ2NnVqbjUwaDN1VmNWQkt6Yzh6czRhWERjWGlJekJnRUN3am00cEsySzVtT3NhTVVsTkgybXdRQlJJYTFCSzRRcUUwOHVsNDN0YzIyZS1UOF85UHpSNGtYRFlvZTZDWDBUaDktQ0QzNHlKZW80SDFxUk8zSk9wckpybnRNT1ZTMzR4NnFHbldQYlJCU1Z5TWxGQXVJM005S1B4X3l3?oc=5",
+   "d": "2026-11-26T18:38:06+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "etica"
+  },
+  {
+   "t": "Keiko Fujimori desea aplicar inteligencia artificial en el Estado: “Queremos darle mucha más velocidad y transparencia”",
+   "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOSEdCVHVTeVlodzdSd0ZDbGhibWhzS2U2bjM2N2IwRWxZaC1iYUtya29ROWg5eDBYbWFSODY5aEluQmFEd2pCYm1nSGFWUk1Eb0NmYklJcWJBRUszWHlYXzVNQndhWEVGdWdCTGQtR0xBdUhMMl83cmJGbHZpcEU1bDVsTkM1cGNFRmdmUTdKVThSSllUZ1RpRDJySFlETnVQc0k0NjJQSzhVenN2am1HZ09lQkdSWTVORmhOLWloSlpyS09Kb0J3eHEzeU1sVS01WGFSNVVhMjZqbmlZWlhEQ3VCSTYyVXFhRjhKRkpn0gGIAkFVX3lxTE5oeURza3R1MXlDTTRMeVQzYTRRc0FPWDgxWUNPNXBpM1JjYm1WcW9Eck1PRjVjTnl0WVFlM2JMdnlUWm1fQ0s3NnFocmEtX1F0OEVvYlY0V3BjbmxLc2JReUhqQnRUc1FEVzR2OFpSQmVBcXI4bEZONHlGcDdyNlA4c3NPc3BSS0hlYlJGaW0tM2ZYZjZGVHdJbmU3M3k0Mlp5Nlp1MWEzcHo0NEQ0N1FIUU13WVI3Z2l0LTNhX0NTeDBfNlZBaW41OHFnanhXcnNUTGNkZk1qczJ1Nk9zNWtNQ3hBcHB6c3BOOFRGdUN0RHpTVVZ1cFIxdS1kTFVhVFVTUVM3ZzRORA?oc=5",
+   "d": "2026-11-21T08:00:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica"
+  },
+  {
+   "t": "Advierten sobre riesgos de la inteligencia artificial y plantea fortalecer la ciberdefensa del país",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPMVk0a0FtQWsxV2JUVE4ta244V3RkYTNFdnRtN0YwZjFkSkVrQnIwMUdUUDZMSGZxdHJ3OGNyXzVidG1NM3BjbHF1bVQ3ekhLR20xSVBrVGxXaTFqb1YzTGJoQndnSmNaZ0V6LUFvY2lQWTlQdUpTZS1IeUVnZE1vTjV1RnlGcV9uQzN6d2ZsSVlwaGZTUEpmaFhiTEFrVjNuT2lBbnV6Y1J3N09kNTdUcjNqWjFKMzhfNGdmSlNxajI4VVBBUWVERHpkWXhQeUQ4TWR2aHp0UlJzVWJLdjJRbm1B?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Congreso",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica"
+  },
+  {
+   "t": "Limeños temen que la inteligencia artificial los engañe, exponga sus datos personales y les haga perder su capacidad de pensar",
+   "u": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdW1GVXhYVVJFWEQ3SDZtXzNlZmptRDdPZ0tFUmF6X21QUkg4R05JM2trYmFiejcwb19xUXZMbWZHUERXLUFQUHJUblRtNUc3U3BPUUdOM05mVFN2REVwYU5PRnpKVnNScjhpUUxVR1NZZ1Z1bHpKd1NSYlROSFhLaGRndHRnamUwenVNY21kUzJvRkNiYm4yaEpQT3pFNXdIa0s3MDBZOHFOelZ1ZkVnZWswS0ZEQ0NscGxGemlBUkFIdHNvckg4cXQ2a0FZU0xkQk5KWGlwQ0dpaUpfcWJqZEJLNXNxVllQdW03c0UyQlpKM3lmaWZIZmxn0gGUAkFVX3lxTE1zN0NsdmVReU5XcDJuaGF5SkxJQjhRSkNkMVdXWnpXUjFLczhQeTc2MGxqbmdQdm9BVDEtZ0hTbGpsS3NERHZtZHlHRk1ZbEJUNTBYOGFSU2VhTEp5QzlxWXJ0OVNiSmZqazkxUWhfOTlaRk1BbHU4SFFTM3hTSFBtV2VMS2VRZnNnVXVDN0FURDFodHNOanpDZVJlMmhDYlVlVkpfckQ3WWdMRzZJTUx2TDVjbm1GMnpxX2VldFY1TFVLNkhzdjU4QllFNEtLSENsWFhSd25aS2tCaE1zQ3l4VnRURXlTQWtteVI1UGRDbF9KZzYzUjFJbE15ODBRdmF0M0Q5QXB6R3dkNWpEZHhvaDZvUw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica"
+  },
+  {
+   "t": "¿Debe el Perú regular la notificación de incidentes graves de inteligencia artificial?",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOeWdKX2hQdmMyVEtnQnZaTGhXUF9JVk15Z1NHYkI4X3h5REM3MGIxZ0tYcHV6R2QwdE9XQTVLMmdBc1lLZGQ5U2tqbU9JOEowNUZpZHViN3lHYTRwS0kxYTJXZmMyWnUyQWM1MzZReWo0bVZnQ0F2R2FXdlFrMkhUaTNvR3N2OGtQbGNLVXU4ZVA2SnRjUURCandkN3FfU2w5eXNSa3hOOEhvZw?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "LP | Pasión por el Derecho",
+   "r": "Perú",
+   "s": "",
+   "src": "regulacion-pe",
+   "c": "etica"
+  },
+  {
+   "t": "Trump rechaza una regulación globalista de la inteligencia artificial: “No permitiremos que eso suceda”",
+   "u": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPd1RrZHRjQlVYejhQQmFhRTVWOXFDd194UnJVMGcyb3ZjM0xfYW9yOHphZHNnYVN2MDVwX1g5WElrX0RXUUlZcXRFYXQxaG40Wk9oaDdPVHFUclotbU91bl8wRGR4dFRtdUtiX0tnTV9pdDJWaVBZS0ZqT3NYdU9Takh5VUxnaXIwMTMxSWY4b2hORW9ORS1KMGZubXdmTzQ0R003SUl3VHpzckZrTHJkdVFsTTh1YWxpR3dNUGFZODV4eXVlRFo2VlNoNFFOYjh3aC1aYkxVM0Q2T1VSUVUycHBXSGxrTHJBZ29QUnB4TGhxQS1WTjRoT1JESXJfQm9YM09XM3Z5NEJZX3cxd2lNM2F4VEZreGxVb3VJQ001VnBya3ZuVlBmZC1ZblBWQXpWbHpYVHJOd9IBywJBVV95cUxQM0tPdnk3ZUZXR3lJVWZra0R5aGstV2lzVlpxZTVDOHZ6WVNWX1Y3VE1PQ2hCZDBEWmRWRktxU1BtQVo0Q2UtQ3VKVFNwOHF3ZThKRUgxSnJRWkpfVFZLRXJCNFI2OHptcVRLaWpOSGl3SnZiT1pMRUlmLWZIMUZsVGxZZDhQaDE3RzFuRU8zT3AzaDd4S3hUU0pXcmJzQTE3aTZHVlNIWDR2VTVyMUQyOW9TRTljN0Z3UHRQeTNaYjVNZ1plc1dlRm5rMDJ5d2JXOHBySl93SEpfRVZmdVJhVFlmVWpLWkl2Qkx4NjhjeU9QbFVFcHJUVjdJUjNpYUlPRWc5TUJ4eXE0NlZtNzdCUTluVFhKRW5CZ3NBUk9OME90SkQ1UzNiUk5wU3B4YzZSbHFmZmIwcUx2Q1hOM3ZZYWJxck95aHVNcVdZ?oc=5",
+   "d": "2026-11-19T08:00:00+00:00",
+   "f": "El Comercio Perú",
+   "r": "Perú",
+   "s": "",
+   "src": "regulacion-pe",
+   "c": "etica"
+  },
+  {
+   "t": "ENCUENTRO NACIONAL DE JEFES DE ODANC Y JUECES DE CONTROL ABORDARÁ EL CONTROL PREVENTIVO, EL RÉGIMEN DISCIPLINARIO Y LA INTELIGENCIA ARTIFICIAL",
+   "u": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBacnF3ZWNLeDQ0d3FVTmEzMThZbDBsZUItYzNTckpsLUFtbTZpdTdpRkVXOW1aNm94d3RGVWVIY09SaDNqcU1rM2ZpYXBPNE91YTNyRVh3T0VQUFFuY0E?oc=5",
+   "d": "2026-11-16T08:00:00+00:00",
+   "f": "Autoridad Nacional de Control",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica"
+  },
+  {
+   "t": "DIRECTIVA PARA EL USO DE LA SOLUCIÓN TECNOLÓGICA BASADA EN INTELIGENCIA ARTIFICIAL DENOMINADA “ELECCIA” EN LA GESTIÓN AUT",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeVNzUW8tOHFfVXEzOWgtUnFvOFBnVXRvcUZSU1czNC1PZXppMzluXy1jT293Wmw4TjBkd2I0Um91YUpfUEtPQWQ5RzcydTZlejRHQjNBSEZqRkpfaFNwUGR1YnZLMGFfY2xrdkNwQ0NUUzZhX21wSmMwQTEyT3hFVkpkNEZpV1djd2g2YVNhek1uMmty?oc=5",
+   "d": "2026-11-15T12:19:21+00:00",
+   "f": "Jurado Nacional de Elecciones",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica"
+  },
+  {
+   "t": "El estado de la gobernanza de la inteligencia artificial en América Latina y el Caribe: análisis integral de los fundamentos conceptuales, los marcos internacionales y los perfiles nacionales de gobernanza de la…",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYzkyMHZnWWRvQkdXdmtsT2JyLUk5czk2ZGRud2xMN0dzVmhxYjQtZ2FQalRIMF84b2JLT2FtUG1NZ1hWRWpEWWtSZ2hlNWpQR3BoQ1JMLTZjMHd0NmlIQ2g4U3Z0WGVKRWZEYVJDZURPeXJEby1LeGkybTVlZ2h2M2QxMFBubGZNNmxNWk9oVmpYNC1Ddm9wT242b2lsV3pxZEdiX2xvYUo2THh0d2d2ZDZLd2RvVXNJeVlOQWdpNEU?oc=5",
+   "d": "2026-11-13T08:00:00+00:00",
+   "f": "Comisión Económica para América Latina y el Caribe",
+   "r": "Latam",
+   "s": "",
+   "src": "cepal",
+   "c": "etica"
+  }
+ ]
+}
