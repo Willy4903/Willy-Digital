@@ -4,7 +4,7 @@ on:
     # Comprobar código y datos cada dos horas, con publicación tras validación.
     # Incluye el monitor de cambios y las fechas de IA Responsable.
     # Incluye el radar temático de uso y normatividad (30 días).
-    - cron: '43 */2 * * *'
+    - cron: '17 1-23/2 * * *' # horas pares de Lima, al minuto 17
   workflow_dispatch:
   push:
     branches: [main]
@@ -19,7 +19,7 @@ concurrency:
 jobs:
   sincronizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 35
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -40,6 +40,26 @@ jobs:
             git -C "$tmp/$repo" archive HEAD | tar -x -C "$tmp/projects/$repo"
             git -C "$tmp/$repo" rev-parse HEAD > "$tmp/projects/$repo/.source-revision"
           done
+          # La copia central puede ser más reciente que el repositorio de origen.
+          # Mantener juntos JSON y JS de noticias para evitar retrocesos de fecha.
+          python - "$tmp/projects" <<'PY'
+          import json, sys
+          from pathlib import Path
+          from datetime import datetime
+          import shutil
+          rel=Path("demo-taller-ia/coyuntura-peru/data")
+          prev=Path("proyectos")/rel
+          incoming=Path(sys.argv[1])/rel
+          def stamp(p):
+              try:
+                  return datetime.fromisoformat(json.loads((p/"noticias.json").read_text())["generado"].replace("Z","+00:00")).timestamp()
+              except (OSError, ValueError, KeyError, TypeError):
+                  return 0
+          if stamp(prev)>stamp(incoming) and (prev/"noticias.js").is_file():
+              for name in ("noticias.json","noticias.js"):
+                  shutil.copy2(prev/name,incoming/name)
+              print("Conservado el corte de noticias central más reciente")
+          PY
           mkdir -p proyectos
           for repo in taller-estadistica-garrita demo-taller-ia observatorio-elnino-peru ml-despliegue-web-enaho; do
             rsync -a --delete "$tmp/projects/$repo/" "proyectos/$repo/"
@@ -52,6 +72,40 @@ jobs:
             git commit -m 'Sincronizar código y datos públicos'
             git pull --rebase origin main
             git push origin HEAD:main
+          fi
+      - name: Actualizar Perú Informado desde Willy Digital
+        shell: bash
+        timeout-minutes: 25
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          trap 'rm -rf "$tmp"' EXIT
+          cp -a proyectos/demo-taller-ia/coyuntura-peru "$tmp/"
+          cd "$tmp/coyuntura-peru"
+          # El portal central adquiere datos de forma autónoma y solo publica un corte válido.
+          if python -m unittest discover -s scripts -p 'test_*.py' && timeout 1000 python scripts/actualizar_noticias.py && python scripts/validar_contenido.py; then
+            python - <<'PY'
+          import json, datetime
+          from pathlib import Path
+          d=json.loads(Path("data/noticias.json").read_text())
+          stamp=datetime.datetime.fromisoformat(d["generado"].replace("Z","+00:00"))
+          age=(datetime.datetime.now(datetime.timezone.utc)-stamp).total_seconds()
+          assert -300 <= age <= 1800, "La adquisición no generó un corte reciente"
+          assert d.get("items") and any(x.get("ok") for x in d.get("estado_fuentes",{}).values()), "No hay fuentes válidas"
+          print("Corte verificado:", d["generado"], len(d["items"]), "noticias")
+          PY
+            cp data/noticias.json data/noticias.js "$GITHUB_WORKSPACE/proyectos/demo-taller-ia/coyuntura-peru/data/"
+            cd "$GITHUB_WORKSPACE"
+            git add proyectos/demo-taller-ia/coyuntura-peru/data/noticias.json proyectos/demo-taller-ia/coyuntura-peru/data/noticias.js
+            if ! git diff --cached --quiet; then
+              git config user.name 'willy-digital-bot'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+              git commit -m 'Actualizar noticias de Perú Informado desde Willy Digital'
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          else
+            echo "::warning::No se obtuvo un corte validado de Perú Informado; se conserva la última información válida."
           fi
       - name: Preparar copia de compilación separada
         run: |
