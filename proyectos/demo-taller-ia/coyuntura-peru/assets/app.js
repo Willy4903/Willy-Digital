@@ -1166,7 +1166,9 @@
       var now = Date.now(), off = -5 * 3600e3, l = new Date(now + off), y = l.getUTCFullYear(), m = l.getUTCMonth(), d = l.getUTCDate();
       var c = proxHora(now, off, y, m, d);
       var mins = Math.round((c - now) / 60000), hh = Math.floor(mins / 60), mm = mins % 60, cl = new Date(c + off), hoy = cl.getUTCDate() === d;
-      $("#status").innerHTML = '<span class="live">Sistema</span><span>Última comprobación: ' + (NOT.generado ? esc(fechaHora(NOT.generado)) : "sin registro") + '</span><span class="nx">Próxima: ' + (hoy ? "hoy" : "mañana") + " " + String(cl.getUTCHours()).padStart(2, "0") + ":17 · horario previsto · en " + (hh ? hh + " h " : "") + mm + " min</span>";
+      var checked = Date.parse(NOT.generado || ""), age = (now - checked) / 3600000;
+      var late = !Number.isFinite(age) || age > 2.5;
+      $("#status").innerHTML = (late ? '<span style="color:#f5b65b;font-weight:700">Actualización retrasada</span>' : '<span class="live">Sistema</span>') + '<span>Última comprobación: ' + (NOT.generado ? esc(fechaHora(NOT.generado)) : "sin registro") + '</span><span class="nx">Próxima: ' + (hoy ? "hoy" : "mañana") + " " + String(cl.getUTCHours()).padStart(2, "0") + ":17 · horario previsto · en " + (hh ? hh + " h " : "") + mm + " min</span>";
     }
     pintar(); setInterval(pintar, 30000);
     $("#f-ult").textContent = NOT.generado ? fmtFecha(NOT.generado, true) : "—";

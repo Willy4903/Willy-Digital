@@ -638,6 +638,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
         <h2 id="h-canciones">Cancionero <em>cronológico</em></h2>
         <p class="sec-intro">Explora las grabaciones por año de lanzamiento, vocalista, autor o álbum. El año de escritura no se presupone: si no está documentado, se indica como desconocido. Escucha las versiones disponibles en reproductores autorizados y consulta las letras en Apple Music cuando estén disponibles.</p>
       </div>
+      <p class="note"><a href="https://www.cancioneros.com/letras/artista/13748/grupo-niche" target="_blank" rel="noopener noreferrer">Consultar letras del Grupo Niche en Cancioneros</a>. Las fichas ofrecen una búsqueda por título; la disponibilidad y los derechos de las letras dependen del sitio externo.</p>
       <div class="song-filters">
         <div class="search-wrap"><label class="visually-hidden" for="songSearch">Buscar canción, autor o álbum</label><input class="field" id="songSearch" type="search" placeholder="Buscar canción, autor, álbum…"></div>
         <div class="sel"><label class="visually-hidden" for="songYear">Año de lanzamiento</label><select class="field" id="songYear"><option value="all">Todos los años</option></select></div>
@@ -778,6 +779,8 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     ['Spotify', 'https://open.spotify.com/search/' + q(s)],
     ['YouTube', 'https://www.youtube.com/results?search_query=' + q(s)]
   ];
+  const letrasNiche = 'https://www.cancioneros.com/letras/artista/13748/grupo-niche';
+  const letraLinks = (s) => '<a class="link-pill" href="'+letrasNiche+'" target="_blank" rel="noopener noreferrer">Letras · Cancioneros</a><a class="link-pill" href="https://www.google.com/search?q='+encodeURIComponent('site:cancioneros.com/letras/ Grupo Niche "'+s+'"')+'" target="_blank" rel="noopener noreferrer">Buscar letra de este tema</a>';
   const pills = (s) => searchLinks(s).map(([n, u]) => `<a class="link-pill" href="${u}" target="_blank" rel="noopener">${n}</a>`).join('');
 
   /* ---------- Datos verificados ---------- */
@@ -1203,6 +1206,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
       <p class="meta"><span>Composición:</span> ${esc(s.autor)}</p>
       <p class="meta"><span>Año de escritura:</span> No documentado</p>
       ${s.src ? `<a class="note" href="${esc(s.src)}" target="_blank" rel="noopener">Fuente del crédito / ficha</a>` : ""}
+      <div class="links">${letraLinks(s.t)}</div>
       <button class="play" type="button" data-play="${i}"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 1l9 5-9 5z" fill="currentColor"/></svg>Escuchar / Historia</button>
     </article>`).join('');
   const songCards = $$('.song', songsBox);
@@ -1240,7 +1244,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     $('#pMeta').textContent = `${s.y} · ${s.album} · Voz: ${s.voz} · Autor: ${s.autor}`;
     $('#pStory').textContent = s.story;
     const appleUrl = s.apple ? "https://music.apple.com/us/song/"+s.apple : "https://music.apple.com/us/search?term="+q(s.t);
-    $('#pLinks').innerHTML = '<a class="link-pill" target="_blank" rel="noopener" href="'+appleUrl+'">Letra y créditos (Apple Music)</a>'+pills(s.t)+(s.youtube ? '<a class="link-pill" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+s.youtube+'">Grabación autorizada</a>' : '');
+    $('#pLinks').innerHTML = '<a class="link-pill" target="_blank" rel="noopener" href="'+appleUrl+'">Letra y créditos (Apple Music)</a>'+letraLinks(s.t)+pills(s.t)+(s.youtube ? '<a class="link-pill" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v='+s.youtube+'">Grabación autorizada</a>' : '');
     const preview=$('#pPreview'); preview.replaceChildren(); preview.hidden=false;
     if(s.youtube || s.apple){const b=document.createElement('button');b.type='button';b.className='link-pill';b.textContent=s.youtube?'Reproducir video autorizado':'Escuchar muestra en Apple Music';b.addEventListener('click',()=>{const frame=document.createElement('iframe');frame.title='Reproductor de '+s.t;frame.height=s.youtube?'220':'160';frame.allow='autoplay; encrypted-media; fullscreen';frame.allowFullscreen=true;frame.src=s.youtube?'https://www.youtube-nocookie.com/embed/'+s.youtube:'https://embed.music.apple.com/us/song/'+s.apple;preview.replaceChildren(frame);});preview.append(b);}
     const note=document.createElement('p');note.className='note';note.textContent=s.youtube||s.apple?'Reproductor externo; versión y disponibilidad dependen de la plataforma.':'Muestra integrada pendiente de verificar; utiliza los enlaces de escucha.';preview.append(note);
@@ -1267,7 +1271,7 @@ body.has-player .toast { bottom: calc(env(safe-area-inset-bottom, 0px) + 150px);
     [...new Set(rows.map(r=>r.year))].sort((a,b)=>a-b).forEach(y=>{const o=document.createElement('option');o.value=y;o.textContent=y;year.appendChild(o);});
     const render=()=>{const term=norm(field.value.trim()), subset=rows.filter(r=>(!year.value||String(r.year)===year.value)&&norm(r.title+' '+r.album).includes(term));
       $('#catalogStatus').textContent=subset.length+' pistas coincidentes · '+data.releases+' ediciones catalogadas · revisión: '+new Date(data.checked_at).toLocaleDateString('es-PE');
-      box.innerHTML=subset.slice(0,limit).map(r=>{const match=SONGS.find(s=>s.y===r.year&&norm(s.t)===norm(r.title)&&norm(s.album)===norm(r.album));const id=/^[a-f0-9-]{36}$/.test(r.recording_id)?r.recording_id:'';return '<article class="song"><span class="song-year">'+esc(r.year)+'</span><h3>'+esc(r.title)+'</h3><p class="meta">Álbum: '+esc(r.album)+'</p><p class="meta">Voz: '+esc(match?match.voz:'Por confirmar')+'</p><p class="meta">Autor: '+esc(match?match.autor:'Por confirmar')+'</p><p class="meta">Año de escritura: No documentado</p><div class="links">'+pills(r.title)+(id?'<a class="link-pill" href="https://musicbrainz.org/recording/'+id+'" target="_blank" rel="noopener">Créditos / ficha</a>':'')+'</div></article>';}).join('');
+      box.innerHTML=subset.slice(0,limit).map(r=>{const match=SONGS.find(s=>s.y===r.year&&norm(s.t)===norm(r.title)&&norm(s.album)===norm(r.album));const id=/^[a-f0-9-]{36}$/.test(r.recording_id)?r.recording_id:'';return '<article class="song"><span class="song-year">'+esc(r.year)+'</span><h3>'+esc(r.title)+'</h3><p class="meta">Álbum: '+esc(r.album)+'</p><p class="meta">Voz: '+esc(match?match.voz:'Por confirmar')+'</p><p class="meta">Autor: '+esc(match?match.autor:'Por confirmar')+'</p><p class="meta">Año de escritura: No documentado</p><div class="links">'+letraLinks(r.title)+pills(r.title)+(id?'<a class="link-pill" href="https://musicbrainz.org/recording/'+id+'" target="_blank" rel="noopener">Créditos / ficha</a>':'')+'</div></article>';}).join('');
       more.hidden=subset.length<=limit;
     };
     [field,year].forEach(el=>el.addEventListener('input',()=>{limit=36;render();}));more.addEventListener('click',()=>{limit+=36;render();});render();

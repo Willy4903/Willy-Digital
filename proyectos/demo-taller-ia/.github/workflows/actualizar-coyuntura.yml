@@ -3,6 +3,7 @@ name: Actualizar PERÚ INFORMADO
 # Hora de Lima = UTC-5. Doce ejecuciones al día (cada 2 horas), al minuto 17
 # para evitar la congestión de GitHub al inicio de cada hora.
 # GitHub puede retrasar las ejecuciones; estos horarios son programados.
+# La fecha de comprobación se actualiza únicamente tras recibir y validar fuentes reales.
 on:
   schedule:
     - cron: "17 1-23/2 * * *"
@@ -28,7 +29,7 @@ concurrency:
 jobs:
   actualizar:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
         with:

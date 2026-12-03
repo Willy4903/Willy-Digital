@@ -94,7 +94,9 @@ function ok(cond, msg) { comprobaciones++; if (!cond) { fallos.push(msg); consol
     // portada
     await p.goto(base + "#/"); await p.waitForTimeout(250);
     ok(await p.locator(".qs .q").count() === 3, `[${w}] portada: deben verse 3 tarjetas de preguntas`);
-    ok(await p.locator(".hero-stats .hero-stat").count() >= 3, `[${w}] portada: faltan indicadores dinámicos`);
+    const freshStats = await p.locator(".hero-stats .hero-stat").count();
+    const refStats = await p.locator(".hero-stats .hero-ref").count();
+    ok(freshStats <= 4 && (freshStats > 0 || refStats === 1) && await p.locator(".hero-stats .hero-stat small").count() === freshStats, `[${w}] portada: indicadores con fecha o referencia explícita`);
     ok(await p.locator(".hero-content h1").innerText() === "PERÚ INFORMADO", `[${w}] portada: título editorial no renderizado`);
     ok(await p.locator(".home-topics a").count() === 4, `[${w}] portada: accesos temáticos incompletos`);
     ok(await p.locator(".hero-updated").count() === 1, `[${w}] portada: no aparece fecha de comprobación`);
