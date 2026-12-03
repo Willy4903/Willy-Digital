@@ -1,0 +1,123 @@
+name: Sincronizar proyectos y publicar Willy Digital
+on:
+  schedule:
+    - cron: '43 */2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['index.html', '.github/workflows/sincronizar.yml']
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: willy-digital-sync
+  cancel-in-progress: false
+jobs:
+  sincronizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Importar código y datos públicos con revisión exacta
+        shell: bash
+        run: |
+          set -euo pipefail
+          tmp="$(mktemp -d)"
+          mkdir -p "$tmp/projects"
+          for repo in taller-estadistica-garrita demo-taller-ia observatorio-elnino-peru ml-despliegue-web-enaho; do
+            git clone --depth 1 --branch main "https://github.com/Willy4903/$repo.git" "$tmp/$repo"
+            mkdir -p "$tmp/projects/$repo"
+            git -C "$tmp/$repo" archive HEAD | tar -x -C "$tmp/projects/$repo"
+            git -C "$tmp/$repo" rev-parse HEAD > "$tmp/projects/$repo/.source-revision"
+          done
+          mkdir -p proyectos
+          for repo in taller-estadistica-garrita demo-taller-ia observatorio-elnino-peru ml-despliegue-web-enaho; do
+            rsync -a --delete "$tmp/projects/$repo/" "proyectos/$repo/"
+          done
+          rm -rf "$tmp"
+          git add proyectos
+          if ! git diff --cached --quiet; then
+            git config user.name 'willy-digital-bot'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Sincronizar código y datos públicos'
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+      - name: Preparar copia de compilación separada
+        run: |
+          mkdir -p "$RUNNER_TEMP/build" _site
+          cp -a proyectos/. "$RUNNER_TEMP/build/"
+          cp index.html _site/
+          touch _site/.nojekyll
+          python - <<'PY'
+          import json, datetime
+          from pathlib import Path
+          data={'synced_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'sources':{p.parent.name:p.read_text().strip() for p in Path('proyectos').glob('*/.source-revision')}}
+          Path('_site/sync-status.json').write_text(json.dumps(data,indent=2))
+          PY
+      - name: Compilar IA Radar, fútbol, Liga 1 y ética
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/build/taller-estadistica-garrita"
+          (cd apps/willy-stats && npm ci && npm test && npm run build)
+          if [ -f site/liga1/img/historia-hero-fondo.jpg.base64 ]; then
+            base64 --decode site/liga1/img/historia-hero-fondo.jpg.base64 > site/liga1/img/historia-hero-fondo.jpg
+          fi
+          python scripts/build_site.py
+          V=$(date +%s)
+          find site -name '*.html' -exec sed -i "s/__V__/$V/g" {} +
+          echo "$V" > site/version.txt
+          cp -a site "$GITHUB_WORKSPACE/_site/taller-estadistica-garrita"
+      - name: Compilar demo y páginas independientes
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/build/demo-taller-ia"
+          npm ci
+          BASE_PATH=/Willy-Digital/demo-taller-ia/ npm run build
+          mkdir -p dist/peru-en-claro
+          cp -a coyuntura-peru/. dist/peru-en-claro/
+          for module in ingles-input grupo-niche shooter-cobertura; do
+            mkdir -p "dist/$module"
+            cp -a "$module/." "dist/$module/"
+          done
+          rm -rf dist/peru-en-claro/scripts dist/peru-en-claro/tests dist/ingles-input/tests dist/ingles-input/docs dist/shooter-cobertura/tests
+          sed -i "s/__V__/$(date +%s)/g" dist/peru-en-claro/index.html
+          cp -a dist "$GITHUB_WORKSPACE/_site/demo-taller-ia"
+      - name: Construir observatorio con los últimos datos conservados
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/build/observatorio-elnino-peru"
+          python -m pip install -r pipeline/requirements.txt
+          python pipeline/build.py
+          cp -a dist "$GITHUB_WORKSPACE/_site/observatorio-elnino-peru"
+      - name: Validar entradas principales
+        shell: bash
+        run: |
+          set -euo pipefail
+          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html observatorio-elnino-peru/index.html; do
+            test -s "_site/$page"
+          done
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+          retention-days: 1
+  publicar:
+    needs: sincronizar
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - id: deploy
+        uses: actions/deploy-pages@v4
