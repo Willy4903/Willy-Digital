@@ -7,6 +7,9 @@ name: Actualizar prensa del día
 on:
   schedule:
     - cron: "47 1-23/2 * * *"
+  push:
+    branches: [main]
+    paths: ['.github/workflows/actualizar-medios.yml']
   workflow_dispatch:
     inputs:
       dias:
