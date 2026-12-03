@@ -85,11 +85,14 @@ jobs:
           BASE_PATH=/Willy-Digital/demo-taller-ia/ npm run build
           mkdir -p dist/peru-en-claro
           cp -a coyuntura-peru/. dist/peru-en-claro/
-          for module in ingles-input grupo-niche shooter-cobertura; do
+          for module in ingles-input grupo-niche; do
             mkdir -p "dist/$module"
             cp -a "$module/." "dist/$module/"
           done
-          rm -rf dist/peru-en-claro/scripts dist/peru-en-claro/tests dist/ingles-input/tests dist/ingles-input/docs dist/shooter-cobertura/tests
+          mkdir -p dist/salar-rojo
+          cp -a shooter-cobertura/. dist/salar-rojo/
+          rm -rf dist/peru-en-claro/scripts dist/peru-en-claro/tests dist/ingles-input/tests dist/ingles-input/docs dist/salar-rojo/tests
+          rm -f dist/grupo-niche/actualizar_catalogo.py dist/salar-rojo/build-standalone.mjs
           sed -i "s/__V__/$(date +%s)/g" dist/peru-en-claro/index.html
           cp -a dist "$GITHUB_WORKSPACE/_site/demo-taller-ia"
       - name: Construir observatorio con los últimos datos conservados
@@ -104,7 +107,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html observatorio-elnino-peru/index.html; do
+          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html; do
             test -s "_site/$page"
           done
       - uses: actions/configure-pages@v5
