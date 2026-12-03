@@ -1,6 +1,7 @@
 name: Sincronizar proyectos y publicar Willy Digital
 on:
   schedule:
+    # Comprobar código y datos cada dos horas, con publicación tras validación.
     - cron: '43 */2 * * *'
   workflow_dispatch:
   push:
