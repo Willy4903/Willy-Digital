@@ -181,7 +181,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html; do
+          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html taller-estadistica-garrita/dengue/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html; do
             test -s "_site/$page"
           done
       - uses: actions/configure-pages@v5
