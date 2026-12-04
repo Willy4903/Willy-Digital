@@ -2,6 +2,7 @@ name: Publicar Inglés con input
 
 # App estática de la carpeta ingles-input/. Se publica en gh-pages/ingles-input/ sin tocar el resto de la rama
 # (mismo patrón que PERÚ INFORMADO en ci-deploy.yml). Solo se publica desde main.
+# Revisión integral solicitada el 03/12/2026; se conserva la frecuencia configurada.
 on:
   schedule:
     - cron: "11 1-23/2 * * *"

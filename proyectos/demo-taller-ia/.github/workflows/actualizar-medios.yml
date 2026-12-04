@@ -4,6 +4,7 @@ name: Actualizar prensa del día
 # (sección «Prensa del día» de #/datos). Hora de Lima = UTC-5.
 # Doce comprobaciones al día (cada dos horas); solo se procesa prensa nueva.
 # Si faltan los secretos de Telegram, el flujo termina sin error y explica qué falta (ver coyuntura-peru/README.md).
+# Revisión integral solicitada el 03/12/2026; se conserva la frecuencia configurada.
 on:
   schedule:
     - cron: "47 1-23/2 * * *"

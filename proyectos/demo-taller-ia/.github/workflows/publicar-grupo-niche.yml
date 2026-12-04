@@ -2,6 +2,7 @@ name: Publicar Grupo Niche
 
 # Página estática de la carpeta grupo-niche/. Se publica en gh-pages/grupo-niche/ sin tocar el resto de la rama
 # (mismo patrón que Inglés con input en publicar-ingles-input.yml). Solo se publica desde main.
+# Revisión integral solicitada el 03/12/2026; se conserva la frecuencia configurada.
 on:
   schedule:
     - cron: '53 */2 * * *'
