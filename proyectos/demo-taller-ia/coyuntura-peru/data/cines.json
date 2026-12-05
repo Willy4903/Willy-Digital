@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-04T04:51:13-05:00",
+ "corte": "2026-12-04T14:31:16-05:00",
  "peliculas": [
   {
    "id": "a song without home",
@@ -99,34 +99,6 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
-     "dias": {
-      "2026-12-16": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-17": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/avengers-doomsday-dob-r",
      "dias": {
@@ -151,6 +123,34 @@
        "Jaén",
        "Lima",
        "Pisco"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
+     "dias": {
+      "2026-12-16": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-17": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
       ]
      }
     },
@@ -249,8 +249,8 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/b25e0e7a-c555-4333-849f-5209e857b848.jpeg",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/b25e0e7a-c555-4333-849f-5209e857b848.jpeg",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-12-02"
   },
   {
@@ -318,6 +318,21 @@
       "2026-12-04": [
        "Lima",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Lima"
       ]
      }
     }
@@ -362,8 +377,26 @@
      "url": "https://www.cinemark-peru.com/pelicula/coquito-la-pelicula",
      "dias": {
       "2026-12-04": [
+       "Arequipa"
+      ],
+      "2026-12-05": [
        "Arequipa",
        "Huancayo",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
        "Lima"
       ]
      }
@@ -427,6 +460,51 @@
      }
     },
     {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
+     "dias": {
+      "2026-12-04": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-05": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-06": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-07": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ]
+     }
+    },
+    {
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
@@ -474,51 +552,6 @@
        "Sullana",
        "Tarapoto",
        "Tingo María"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
-     "dias": {
-      "2026-12-04": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-05": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-06": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-07": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
       ]
      }
     }
@@ -633,43 +666,6 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-3-dob-r",
-     "dias": {
-      "2026-12-15": [
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-16": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-17": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-dob-r",
      "dias": {
@@ -705,10 +701,47 @@
        "Pisco"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-3-dob-r",
+     "dias": {
+      "2026-12-15": [
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-16": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-17": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/6fcb22f7-6e84-4c71-9c22-e7e3ba15a7a7.jpeg",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/6fcb22f7-6e84-4c71-9c22-e7e3ba15a7a7.jpeg",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-12-02"
   },
   {
@@ -723,20 +756,20 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-dos-2024",
-     "dias": {
-      "2026-12-13": [
-       "Lima"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/duna-parte-dos-2024",
      "dias": {
       "2026-12-13": [
        "Iquitos",
+       "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-dos-2024",
+     "dias": {
+      "2026-12-13": [
        "Lima"
       ]
      }
@@ -764,8 +797,8 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/06257bb0-c8bf-434c-b30c-03538a2e7eb8.jpeg",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/06257bb0-c8bf-434c-b30c-03538a2e7eb8.jpeg",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-11-30"
   },
   {
@@ -928,20 +961,20 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-uno-2021",
-     "dias": {
-      "2026-12-12": [
-       "Lima"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/duna-parte-uno-2021",
      "dias": {
       "2026-12-12": [
        "Iquitos",
+       "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-uno-2021",
+     "dias": {
+      "2026-12-12": [
        "Lima"
       ]
      }
@@ -959,8 +992,8 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/598602fa-0439-4a7d-8052-01acafd70388.jpeg",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/598602fa-0439-4a7d-8052-01acafd70388.jpeg",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-11-29"
   },
   {
@@ -997,6 +1030,27 @@
      "url": "https://www.cinemark-peru.com/pelicula/ebenezer-los-fantasmas-de-la-navidad",
      "dias": {
       "2026-12-04": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
        "Arequipa",
        "Lima"
       ]
@@ -1055,7 +1109,8 @@
    "id": "el corazon de la bestia",
    "titulo": "El corazón de la bestia",
    "generos": [
-    "Acción"
+    "Acción",
+    "Drama"
    ],
    "sinopsis": "Un oficial y su perro de combate sobreviven a un accidente aéreo. Aislados en Alaska, los dos dependen el uno del otro para salir con vida.",
    "reparto": [
@@ -1070,6 +1125,15 @@
       "2026-12-04": [
        "Chiclayo",
        "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cinemark",
+     "url": "https://www.cinemark-peru.com/pelicula/el-corazon-de-la-bestia",
+     "dias": {
+      "2026-12-05": [
+       "Huancayo"
       ]
      }
     }
@@ -1130,6 +1194,19 @@
       "2026-12-04": [
        "Huancayo",
        "Lima"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo"
+      ],
+      "2026-12-07": [
+       "Arequipa"
+      ],
+      "2026-12-08": [
+       "Arequipa"
+      ],
+      "2026-12-09": [
+       "Arequipa"
       ]
      }
     }
@@ -1309,6 +1386,12 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
       ]
      }
     },
@@ -1323,6 +1406,29 @@
        "Lima",
        "Piura",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
+       "Lima"
       ]
      }
     },
@@ -1352,11 +1458,59 @@
       ],
       "2026-12-08": [
        "Ilo",
+       "Lima",
        "Tumbes"
       ],
       "2026-12-09": [
        "Ilo",
+       "Lima",
        "Tumbes"
+      ]
+     }
+    },
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/hechizo-bienvenidos-a-hexe-dob",
+     "dias": {
+      "2026-12-04": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-05": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-06": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-07": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
       ]
      }
     },
@@ -1413,52 +1567,6 @@
        "Tingo María"
       ]
      }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/hechizo-bienvenidos-a-hexe-dob",
-     "dias": {
-      "2026-12-04": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-05": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-06": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-07": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ]
-     }
     }
    ],
    "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
@@ -1472,29 +1580,6 @@
    "reparto": [],
    "origen": "",
    "cines": [
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/hechizo-bienvenidos-a-hexe-funcion-matine",
-     "dias": {
-      "2026-12-05": [
-       "Chimbote",
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-06": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-08": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-09": [
-       "Lima",
-       "Tarapoto"
-      ]
-     }
-    },
     {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/hechizo-bienvenidos-a-hexe-funcion-matine",
@@ -1521,10 +1606,32 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/hechizo-bienvenidos-a-hexe-funcion-matine",
+     "dias": {
+      "2026-12-05": [
+       "Chimbote",
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-06": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-08": [
+       "Tarapoto"
+      ],
+      "2026-12-09": [
+       "Lima",
+       "Tarapoto"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/312a0d37-18c7-4f5f-b5d2-d36adf99a260.png",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/312a0d37-18c7-4f5f-b5d2-d36adf99a260.png",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-12-03"
   },
   {
@@ -1706,6 +1813,29 @@
        "Lima",
        "Piura",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
+       "Lima"
       ]
      }
     },
@@ -1730,36 +1860,6 @@
       ],
       "2026-12-09": [
        "Ilo"
-      ]
-     }
-    },
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/la-caja-del-demonio-dob",
-     "dias": {
-      "2026-12-04": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-05": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-06": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-07": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-08": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-09": [
-       "Lima",
-       "Tarapoto"
       ]
      }
     },
@@ -1793,6 +1893,36 @@
       "2026-12-09": [
        "Iquitos",
        "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/la-caja-del-demonio-dob",
+     "dias": {
+      "2026-12-04": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-05": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-06": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-07": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-08": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-09": [
+       "Lima",
+       "Tarapoto"
       ]
      }
     }
@@ -1869,6 +1999,39 @@
    "origen": "Perú",
    "cines": [
     {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
+     "dias": {
+      "2026-12-04": [
+       "Barranca",
+       "Cañete",
+       "Huaral",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-05": [
+       "Huaral",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Iquitos",
+       "Lima"
+      ]
+     }
+    },
+    {
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
      "dias": {
@@ -1902,39 +2065,6 @@
        "Callao",
        "Lima",
        "Sullana"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
-     "dias": {
-      "2026-12-04": [
-       "Barranca",
-       "Cañete",
-       "Huaral",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-05": [
-       "Huaral",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-06": [
-       "Lima"
-      ],
-      "2026-12-07": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Iquitos",
-       "Lima"
       ]
      }
     },
@@ -1986,6 +2116,21 @@
        "Lima",
        "Piura",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Lima"
       ]
      }
     },
@@ -2010,16 +2155,42 @@
        "Tumbes"
       ],
       "2026-12-08": [
+       "Lima",
        "Tumbes"
       ],
       "2026-12-09": [
+       "Lima",
        "Tumbes"
       ]
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/43679337-c6f0-49c3-a5da-29ca1b8f8565.jpeg",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/43679337-c6f0-49c3-a5da-29ca1b8f8565.jpeg",
    "recomendada": "Acción peruana para quienes quieren volver al universo de la serie."
+  },
+  {
+   "id": "la isla olvidada",
+   "titulo": "LA ISLA OLVIDADA",
+   "generos": [
+    "Animación"
+   ],
+   "sinopsis": "La isla olvidada sigue a Jo y Raissa, dos recién graduadas de bachillerato que han sido mejores amigas desde la primaria, pero que ahora están a punto de emprender caminos separados.",
+   "reparto": [],
+   "origen": "",
+   "cines": [
+    {
+     "cadena": "Cinemark",
+     "url": "https://www.cinemark-peru.com/pelicula/la-isla-olvidada",
+     "dias": {
+      "2026-12-05": [
+       "Huancayo"
+      ]
+     }
+    }
+   ],
+   "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009448.jpg",
+   "fuente_sinopsis": "Cinemark",
+   "nueva_desde": "2026-12-04"
   },
   {
    "id": "la mar a marla",
@@ -2126,6 +2297,12 @@
        "Pucallpa",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
       ]
      }
     },
@@ -2139,6 +2316,27 @@
        "Lima",
        "Piura",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
+       "Lima"
       ]
      }
     },
@@ -2163,10 +2361,42 @@
        "Tumbes"
       ],
       "2026-12-08": [
+       "Lima",
        "Tumbes"
       ],
       "2026-12-09": [
+       "Lima",
        "Tumbes"
+      ]
+     }
+    },
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/la-nueva-focker-sub",
+     "dias": {
+      "2026-12-04": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-05": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Iquitos",
+       "Lima"
       ]
      }
     },
@@ -2199,36 +2429,6 @@
       "2026-12-09": [
        "Lima",
        "Tarapoto"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/la-nueva-focker-sub",
-     "dias": {
-      "2026-12-04": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-05": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-06": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-07": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Iquitos",
-       "Lima"
       ]
      }
     }
@@ -2279,15 +2479,6 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/la-posesion-de-la-bruja",
-     "dias": {
-      "2026-12-10": [
-       "Lima"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/la-posesion-de-la-bruja",
      "dias": {
@@ -2295,10 +2486,19 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/la-posesion-de-la-bruja",
+     "dias": {
+      "2026-12-10": [
+       "Lima"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/6cd982bd-fb06-4dee-b8d6-1b0ad1a646a9.jpeg",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/6cd982bd-fb06-4dee-b8d6-1b0ad1a646a9.jpeg",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-12-02"
   },
   {
@@ -2349,6 +2549,29 @@
        "Lima",
        "Piura",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
+       "Lima"
       ]
      }
     },
@@ -2378,10 +2601,12 @@
       ],
       "2026-12-08": [
        "Ilo",
+       "Lima",
        "Tumbes"
       ],
       "2026-12-09": [
        "Ilo",
+       "Lima",
        "Tumbes"
       ]
      }
@@ -2428,6 +2653,57 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
+     "dias": {
+      "2026-12-04": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-05": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-06": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-07": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
       ]
      }
     },
@@ -2483,51 +2759,6 @@
        "Sullana",
        "Tarapoto",
        "Tingo María"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
-     "dias": {
-      "2026-12-04": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-05": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-06": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-07": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
       ]
      }
     }
@@ -2631,6 +2862,12 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
       ]
      }
     },
@@ -2645,6 +2882,29 @@
        "Lima",
        "Piura",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
+       "Lima"
       ]
      }
     },
@@ -2674,11 +2934,58 @@
       ],
       "2026-12-08": [
        "Ilo",
+       "Lima",
        "Tumbes"
       ],
       "2026-12-09": [
        "Ilo",
+       "Lima",
        "Tumbes"
+      ]
+     }
+    },
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/noche-sin-paz-2-dob",
+     "dias": {
+      "2026-12-04": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-05": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-06": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-07": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
       ]
      }
     },
@@ -2734,51 +3041,6 @@
        "Sullana",
        "Tarapoto",
        "Tingo María"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/noche-sin-paz-2-dob",
-     "dias": {
-      "2026-12-04": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-05": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-06": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-07": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
       ]
      }
     }
@@ -2861,6 +3123,12 @@
        "Puno",
        "Tacna",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
       ]
      }
     },
@@ -2875,6 +3143,29 @@
        "Lima",
        "Piura",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Arequipa",
+       "Huancayo",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Arequipa",
+       "Huanuco",
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
+       "Lima"
       ]
      }
     },
@@ -2904,11 +3195,58 @@
       ],
       "2026-12-08": [
        "Ilo",
+       "Lima",
        "Tumbes"
       ],
       "2026-12-09": [
        "Ilo",
+       "Lima",
        "Tumbes"
+      ]
+     }
+    },
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/olaya",
+     "dias": {
+      "2026-12-04": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-05": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-06": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-07": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
       ]
      }
     },
@@ -2959,51 +3297,6 @@
        "Tingo María"
       ]
      }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/olaya",
-     "dias": {
-      "2026-12-04": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-05": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-06": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-07": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ]
-     }
     }
    ],
    "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
@@ -3039,35 +3332,21 @@
       "2026-12-04": [
        "Lima",
        "Trujillo"
-      ]
-     }
-    },
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/one-piece-doble-aventura-dob",
-     "dias": {
-      "2026-12-04": [
-       "Lima",
-       "Tarapoto"
       ],
       "2026-12-05": [
-       "Lima",
-       "Tarapoto"
+       "Lima"
       ],
       "2026-12-06": [
-       "Lima",
-       "Tarapoto"
+       "Lima"
       ],
       "2026-12-07": [
-       "Lima",
-       "Tarapoto"
+       "Lima"
       ],
       "2026-12-08": [
-       "Lima",
-       "Tarapoto"
+       "Lima"
       ],
       "2026-12-09": [
-       "Tarapoto"
+       "Lima"
       ]
      }
     },
@@ -3103,6 +3382,35 @@
        "Cajamarca",
        "Iquitos",
        "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/one-piece-doble-aventura-dob",
+     "dias": {
+      "2026-12-04": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-05": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-06": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-07": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-08": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-09": [
+       "Tarapoto"
       ]
      }
     }
@@ -3217,6 +3525,12 @@
      "dias": {
       "2026-12-04": [
        "Lima"
+      ],
+      "2026-12-05": [
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
       ]
      }
     },
@@ -3234,6 +3548,12 @@
        "Lima"
       ],
       "2026-12-07": [
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Lima"
+      ],
+      "2026-12-09": [
        "Lima"
       ]
      }
@@ -3394,6 +3714,9 @@
      "dias": {
       "2026-12-05": [
        "Lima"
+      ],
+      "2026-12-09": [
+       "Lima"
       ]
      }
     }
@@ -3466,39 +3789,9 @@
       ],
       "2026-12-07": [
        "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/shaun-el-cordero-el-monstruo-de-mossy-bottom-dob",
-     "dias": {
-      "2026-12-04": [
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-05": [
-       "Chimbote",
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-06": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-07": [
-       "Lima",
-       "Tarapoto"
       ],
       "2026-12-08": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-09": [
-       "Lima",
-       "Tarapoto"
+       "Lima"
       ]
      }
     },
@@ -3534,6 +3827,39 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/shaun-el-cordero-el-monstruo-de-mossy-bottom-dob",
+     "dias": {
+      "2026-12-04": [
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-05": [
+       "Chimbote",
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-06": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-07": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-08": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-09": [
+       "Lima",
+       "Tarapoto"
+      ]
+     }
     }
    ],
    "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010095.jpg",
@@ -3548,29 +3874,6 @@
    "reparto": [],
    "origen": "",
    "cines": [
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/shaun-el-cordero-el-monstruo-de-mossy-bottom-funcion-matine",
-     "dias": {
-      "2026-12-05": [
-       "Chimbote",
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-06": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-08": [
-       "Lima",
-       "Tarapoto"
-      ],
-      "2026-12-09": [
-       "Lima",
-       "Tarapoto"
-      ]
-     }
-    },
     {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/shaun-el-cordero-el-monstruo-de-mossy-bottom-funcion-matine",
@@ -3589,10 +3892,32 @@
        "Iquitos"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/shaun-el-cordero-el-monstruo-de-mossy-bottom-funcion-matine",
+     "dias": {
+      "2026-12-05": [
+       "Chimbote",
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-06": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-08": [
+       "Tarapoto"
+      ],
+      "2026-12-09": [
+       "Lima",
+       "Tarapoto"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/11aeb0a8-e546-4b27-981f-c80bd43daef4.png",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/11aeb0a8-e546-4b27-981f-c80bd43daef4.png",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-12-03"
   },
   {
@@ -3699,6 +4024,7 @@
       ],
       "2026-12-05": [
        "Arequipa",
+       "Huancayo",
        "Huanuco",
        "Lima",
        "Piura",
@@ -3709,6 +4035,18 @@
        "Huanuco",
        "Lima",
        "Trujillo"
+      ],
+      "2026-12-07": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Arequipa",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Arequipa",
+       "Lima"
       ]
      }
     },
@@ -3748,6 +4086,51 @@
    "reparto": [],
    "origen": "",
    "cines": [
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/spider-man-un-nuevo-nuevo-dia-bonus-dob",
+     "dias": {
+      "2026-12-04": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-05": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-06": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-07": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ]
+     }
+    },
     {
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/spider-man-un-nuevo-nuevo-dia-bonus-dob",
@@ -3796,55 +4179,10 @@
        "Tarapoto"
       ]
      }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/spider-man-un-nuevo-nuevo-dia-bonus-dob",
-     "dias": {
-      "2026-12-04": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-05": [
-       "Cajamarca",
-       "Huaral",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-06": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima",
-       "Pisco"
-      ],
-      "2026-12-07": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-08": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-09": [
-       "Cajamarca",
-       "Iquitos",
-       "Lima"
-      ]
-     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/75dc044a-ed91-41b4-806a-18bc63d447fb.jpeg",
-   "fuente_sinopsis": "Cine Star"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/75dc044a-ed91-41b4-806a-18bc63d447fb.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
    "id": "spider man un nuevo dia",
@@ -3880,10 +4218,12 @@
       ],
       "2026-12-08": [
        "Ilo",
+       "Lima",
        "Tumbes"
       ],
       "2026-12-09": [
        "Ilo",
+       "Lima",
        "Tumbes"
       ]
      }
@@ -4043,6 +4383,22 @@
        "Huancayo",
        "Lima",
        "Trujillo"
+      ],
+      "2026-12-05": [
+       "Huancayo",
+       "Lima"
+      ],
+      "2026-12-06": [
+       "Lima"
+      ],
+      "2026-12-07": [
+       "Lima"
+      ],
+      "2026-12-08": [
+       "Lima"
+      ],
+      "2026-12-09": [
+       "Lima"
       ]
      }
     },
