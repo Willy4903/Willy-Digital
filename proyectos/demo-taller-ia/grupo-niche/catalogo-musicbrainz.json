@@ -1,7 +1,7 @@
 {
-  "checked_at": "2026-12-08T05:28:45.343081+00:00",
+  "checked_at": "2026-12-09T21:50:32.396767+00:00",
   "artist_id": "5436ce22-af50-4714-addc-afd5d2efc77f",
-  "releases": 121,
+  "releases": 122,
   "rows": [
     {
       "title": "A ti Barranquilla",
@@ -13972,6 +13972,16 @@
       "duration_ms": 262641,
       "recording_id": "e2237aa3-913c-48ae-925e-b1d651d77510",
       "release_id": "7344efb5-c73a-4c90-b781-47c413b8aca2"
+    },
+    {
+      "title": "Loco x Volver",
+      "album": "Loco x Volver",
+      "year": 2026,
+      "edition_date": "2026-12-07",
+      "kind": "Single",
+      "duration_ms": 213000,
+      "recording_id": "43ed6d6f-4032-4acb-b7b2-d12115b7ddbc",
+      "release_id": "f83e7f54-7d68-45aa-bbb4-4eca2c77d941"
     },
     {
       "title": "A Tu Forma",
