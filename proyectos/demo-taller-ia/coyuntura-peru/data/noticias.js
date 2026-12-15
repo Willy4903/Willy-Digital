@@ -1,16 +1,16 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-12-15T16:06:31Z",
+ "generado": "2026-12-15T16:09:33Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 10,
    "ultima_nota": "2026-12-14T23:10:49Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "OjoPúblico": {
    "ok": true,
@@ -18,10 +18,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:ojo-publico.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 5,
    "ultima_nota": "2026-12-14T19:19:10Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Convoca": {
    "ok": true,
@@ -29,10 +29,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 2,
    "ultima_nota": "2026-12-13T17:14:26Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -40,81 +40,82 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T10:17:46Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Wayka": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
-   "comprobado": "2026-12-15T16:06:31Z",
-   "ultimo_ok": "2026-12-15T13:17:47Z",
-   "ultima_nota": "2026-12-07T22:24:05Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://wayka.pe/feed/",
+   "comprobado": "2026-12-15T16:09:33Z",
+   "n": 5,
+   "ultima_nota": "2026-12-07T22:24:05Z",
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T13:43:00Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 12,
    "ultima_nota": "2026-12-14T20:52:00Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T15:25:06Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-15T16:04:22Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultima_nota": "2026-12-15T15:52:27Z",
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T16:04:00Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T16:00:00Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "La República": {
    "ok": true,
@@ -122,28 +123,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-14T21:14:28Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T16:00:20Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T16:02:15Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Expreso": {
    "ok": true,
@@ -151,153 +152,121 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T15:14:34Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T16:03:36Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T13:40:47Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T14:48:00Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T16:01:21Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T15:27:01Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-14T12:00:00Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T15:47:51Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T13:59:12Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T15:48:14Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T14:51:54Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T14:33:07Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-15T16:06:31Z",
+   "comprobado": "2026-12-15T16:09:33Z",
    "n": 15,
    "ultima_nota": "2026-12-15T14:30:23Z",
-   "ultimo_ok": "2026-12-15T16:06:31Z"
+   "ultimo_ok": "2026-12-15T16:09:33Z"
   }
  },
  "items": [
-  {
-   "id": "4f69175443",
-   "sector": "coyuntura",
-   "titulo": "Minem adjudica ocho obras de electrificación rural por 141.6 millones de soles",
-   "resumen": "El Ministerio de Energía y Minas (Minem), a través de la Dirección General de Electrificación Rural (DGER), otorgó un total de ocho buenas pros para el desarrollo de proyectos de electrificación rural por 141.6 millones de soles, como parte de las acciones orientadas a ampliar…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-minem-adjudica-ocho-obras-electrificacion-rural-1416-millones-soles-1103827.aspx",
-   "fecha": "2026-12-15T16:04:22Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/15/001339879W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El Ministerio de Energía y Minas (Minem), a través de la Dirección General de Electrificación Rural (DGER), otorgó un total de ocho buenas pros para el desarrollo de proyectos de electrificación rural por 141.6 millones de soles, como parte de las acciones orientadas a ampliar…",
-   "puntos": [
-    "El Ministerio de Energía y Minas (Minem), a través de la Dirección General de Electrificación Rural (DGER), otorgó un total de ocho buenas pros para el desarrollo de proyectos de electrificación rural por 141.6 millones de soles, como parte de las acciones orientadas a ampliar…"
-   ],
-   "datos": [
-    {
-     "v": "141.6 millones de soles",
-     "t": "escala",
-     "c": "Minem adjudica ocho obras de electrificación rural por 141.6 millones de soles."
-    }
-   ],
-   "acceso": "sin_verificar"
-  },
   {
    "id": "a7cfa2cb39",
    "sector": "coyuntura",
@@ -317,14 +286,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-rusos-y-ucranianos-efectuan-el-mayor-canje-de-prisioneros-de-toda-la-guerra-vladimir-putin-volodymyr-zelensky-ultimas-noticia/",
    "sintesis": "Rusia y Ucrania realizan el mayor canje de prisioneros de la guerra, con más de 1.700 liberaciones por bando y tres treguas navideñas acordadas. Rusos y ucranianos comenzaron este martes el mayor canje de prisioneros de toda la guerra , ya que intercambiarán entre hoy y mañana más de 1.700 hombres por cada bando, según informó el Ministerio de Defensa ruso.",
    "puntos": [
     "Rusia y Ucrania realizan el mayor canje de prisioneros de la guerra, con más de 1.700 liberaciones por bando y tres treguas navideñas acordadas.",
     "Rusos y ucranianos comenzaron este martes el mayor canje de prisioneros de toda la guerra , ya que intercambiarán entre hoy y mañana más de 1.700 hombres por cada bando, según informó el Ministerio de Defensa ruso.",
     "Un total de 22 autobuses, once por cada lado, participan en el canje en el puesto fronterizo de la localidad bielorrusa de Nóvaya Guta, en la región de Gómel, que limita con Rusia y Ucrania ."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mundo/europa/guerra-rusia-ucrania-rusos-y-ucranianos-efectuan-el-mayor-canje-de-prisioneros-de-toda-la-guerra-vladimir-putin-volodymyr-zelensky-ultimas-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "ebf2c9290f",
@@ -345,6 +314,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/mag/respuestas/donde-estan-vacunando-contra-el-dengue-en-lima-centros-de-salud-habilitados-por-el-minsa-y-quienes-pueden-acceder-ministerio-de-salud-fenomeno-el-nino-peru-nnda-nnlt-noticia/",
    "sintesis": "¿Ya te llegó la noticia de la vacuna contra el dengue en Lima? Revisa lo que necesitas saber antes de ir con tus hijos a un centro de salud.",
    "puntos": [
     "¿Ya te llegó la noticia de la vacuna contra el dengue en Lima?",
@@ -363,8 +333,7 @@ window.NOTICIAS = {
      "c": "…toque rebotar en la puerta, a continuación encontrarás los 15 puntos del directorio oficial, con sus ubicaciones y horarios…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/donde-estan-vacunando-contra-el-dengue-en-lima-centros-de-salud-habilitados-por-el-minsa-y-quienes-pueden-acceder-ministerio-de-salud-fenomeno-el-nino-peru-nnda-nnlt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "ff5c6daa2f",
@@ -413,6 +382,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/premios-dt-2026-vota-aqui-hasta-finales-de-diciembre-deporte-total-cumple-40-anos-y-premiamos-a-los-mejores-del-2026-noticia/",
    "sintesis": "Deporte Total de El Comercio cumple 4 décadas de vida y los conmemora en una edición especial de los Premios DT: 33 categorías para elegir a los mejores en fútbol, polideportivo, eventos deportivos y podcast. Las votaciones se extienden hasta finales de diciembre",
    "puntos": [
     "Deporte Total de El Comercio cumple 4 décadas de vida y los conmemora en una edición especial de los Premios DT: 33 categorías para elegir a los mejores en fútbol, polideportivo, eventos deportivos y podcast.",
@@ -431,8 +401,7 @@ window.NOTICIAS = {
      "c": "El espacio de votación inicia desde el 30 de noviembre y culmina a finales de diciembre 2026."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/premios-dt-2026-vota-aqui-hasta-finales-de-diciembre-deporte-total-cumple-40-anos-y-premiamos-a-los-mejores-del-2026-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "f06f7b5b9c",
@@ -453,6 +422,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/la-copa-juvenil-mitsubishi-asia-2027-vuelve-a-la-playa-los-cocos-asi-se-vivira-el-verano-futbolero-en-el-comercio-noticia/",
    "sintesis": "La Copa Juvenil Mitsubishi Asia 2027, en su cuarta edición, vuelve con las expectativas renovadas a la playa Los Cocos. El torneo es organizado por El Comercio e Igma Sports.",
    "puntos": [
     "La Copa Juvenil Mitsubishi Asia 2027, en su cuarta edición, vuelve con las expectativas renovadas a la playa Los Cocos.",
@@ -466,8 +436,7 @@ window.NOTICIAS = {
      "c": "Participantes de más de 40 años pondrán a prueba su habilidad con el balón y lucharán por el título.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/la-copa-juvenil-mitsubishi-asia-2027-vuelve-a-la-playa-los-cocos-asi-se-vivira-el-verano-futbolero-en-el-comercio-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "6a7d5b9a1a",
@@ -488,6 +457,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/respuestas/como/pueden-robar-informacion-de-tu-empresa-las-medidas-que-exige-la-ley-para-proteger-tus-datos-tdpe-noticia/",
    "sintesis": "Trabajadores, exempleados y proveedores con acceso a los sistemas pueden exponer información confidencial. En 2025, la autoridad de protección de datos realizó 760 fiscalizaciones, un 67% más que el año anterior, advierte Bruno Rojas, abogado especialista en Derecho Corporativo del Grupo Fuentes.",
    "puntos": [
     "Trabajadores, exempleados y proveedores con acceso a los sistemas pueden exponer información confidencial.",
@@ -501,8 +471,7 @@ window.NOTICIAS = {
      "c": "…de protección de datos realizó 760 fiscalizaciones, un 67% más que el año anterior, advierte Bruno Rojas, abogado…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/como/pueden-robar-informacion-de-tu-empresa-las-medidas-que-exige-la-ley-para-proteger-tus-datos-tdpe-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "d54fcb5648",
@@ -712,14 +681,14 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/cultura/literatura/un-ribereno-en-el-mundo-jaime-vasquez-presenta-libro-sobre-la-vida-de-chema-salcedo-noticia-1722878",
    "sintesis": "El periodista y escritor Jaime Vásquez Valcárcel reúne en 21 crónicas las vivencias, recuerdos y trayectoria de José María Salcedo. En entrevista con RPP, contó cómo nació el proyecto y recordó algunas de las historias que compartió con el recordado Chema.",
    "puntos": [
     "El periodista y escritor Jaime Vásquez Valcárcel reúne en 21 crónicas las vivencias, recuerdos y trayectoria de José María Salcedo.",
     "En entrevista con RPP, contó cómo nació el proyecto y recordó algunas de las historias que compartió con el recordado Chema.",
     "La vida de José María Salcedo , conocido como Chema Salcedo , estuvo marcada por los viajes, el periodismo y su profundo vínculo con la Amazonía peruana."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/cultura/literatura/un-ribereno-en-el-mundo-jaime-vasquez-presenta-libro-sobre-la-vida-de-chema-salcedo-noticia-1722878"
+   "acceso": "abierto"
   },
   {
    "id": "9ebfe9ca76",
@@ -740,8 +709,8 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "acceso": "restringido",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/30-frases-de-navidad-en-ingles-para-enviar-a-tu-familia-y-amigos-en-estados-unidos-antes-de-ano-nuevo-nnda-nnrt-noticia/"
+   "url_medio": "https://elcomercio.pe/mag/respuestas/30-frases-de-navidad-en-ingles-para-enviar-a-tu-familia-y-amigos-en-estados-unidos-antes-de-ano-nuevo-nnda-nnrt-noticia/",
+   "acceso": "restringido"
   },
   {
    "id": "cb45f63e24",
@@ -1339,6 +1308,7 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "titulo_original": "Daily Cartoon: Tuesday, December 15th",
    "traducido": true,
+   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-15th-your-parents",
    "sintesis": "Olivia Noble’s Daily Cartoon riffs on holiday travel, and visiting parents and in-laws. Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Tuesday, December 15th By Olivia Noble December 15, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
    "puntos": [
     "Olivia Noble’s Daily Cartoon riffs on holiday travel, and visiting parents and in-laws.",
@@ -1352,8 +1322,7 @@ window.NOTICIAS = {
      "c": "Caricatura diaria: martes 15 de diciembre."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/tuesday-december-15th-your-parents"
+   "acceso": "abierto"
   },
   {
    "id": "8dff605836",
@@ -1403,7 +1372,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/15/espanol/estilos-de-vida/deja-vu-que-es.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -1540,6 +1509,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/politica/congreso/daniel-barragan-niega-cambio-en-la-voceria-de-obras-y-asegura-que-versiones-de-ricardo-belmont-son-medias-mentiras-noticia-1722862",
    "sintesis": "El senador rechazó haber sido separado de la secretaría general o de la vocería de la bancada y atribuyó la crisis interna a desacuerdos por las facultades legislativas y al cobro obligatorio del 10 % de sueldo a los trabajadores del Congreso. Barragán sostuvo que mantiene ambos cargos y mencionó que Belmont no cuenta con atribuciones estatutarias para destituirlo unilateralmente .",
    "puntos": [
     "El senador rechazó haber sido separado de la secretaría general o de la vocería de la bancada y atribuyó la crisis interna a desacuerdos por las facultades legislativas y al cobro obligatorio del 10 % de sueldo a los trabajadores del Congreso.",
@@ -1553,8 +1523,7 @@ window.NOTICIAS = {
      "c": "…por las facultades legislativas y al cobro obligatorio del 10 % de sueldo a los trabajadores del Congreso.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/politica/congreso/daniel-barragan-niega-cambio-en-la-voceria-de-obras-y-asegura-que-versiones-de-ricardo-belmont-son-medias-mentiras-noticia-1722862"
+   "acceso": "abierto"
   },
   {
    "id": "54f237b247",
@@ -2283,7 +2252,7 @@ window.NOTICIAS = {
   {
    "id": "d312f02606",
    "sector": "mundo",
-   "titulo": "Brasil, México y Canadá formarán un grupo para tratar sobre comercio y lucha contra la delincuencia",
+   "titulo": "Brasil, México y Canadá formarán un grupo para tratar temas de comercio y luchar contra la delincuencia y el narcotráfico",
    "resumen": "El nuevo grupo responde a los intentos de Donald Trump de aumentar la influencia de Estados Unidos en América Latina",
    "fuente": "El País América",
    "url": "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html",
@@ -2299,6 +2268,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html",
    "sintesis": "El nuevo grupo responde a los intentos de Donald Trump de aumentar la influencia de Estados Unidos en América Latina Brasil, Canadá y México formarán un grupo para abordar cuestiones comerciales y de lucha contra el crimen organizado, como respuesta a los intentos de Estados Unidos de aumentar su influencia en América Latina.",
    "puntos": [
     "El nuevo grupo responde a los intentos de Donald Trump de aumentar la influencia de Estados Unidos en América Latina",
@@ -2312,8 +2282,7 @@ window.NOTICIAS = {
      "c": "…Caribe y el Pacífico oriental y que ya ha matado a más de 250 personas: “la lucha contra las organizaciones delictivas debe…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html"
+   "acceso": "abierto"
   },
   {
    "id": "f8851f6b87",
@@ -3095,6 +3064,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigraci%C3%B3n-en-sajonia-anhalt/a-80230068",
    "sintesis": "El ultraderechista Ulrich Siegmund, jefe de Gobierno del primer Ejecutivo regional del partido Alternativa para Alemania (AfD), anunció la creación de una oficina de coordinación para la \"remigración\" en Sajonia-Anhalt. Esta oficina \"incitará a las personas (...) que cometen infracciones y desean aprovecharse del sistema social a abandonar voluntariamente el país\", afirmó Siegmund, de 36 años, en su primera declaración de Gobierno en el Parlamento regional de Magdeburgo.",
    "puntos": [
     "El ultraderechista Ulrich Siegmund, jefe de Gobierno del primer Ejecutivo regional del partido Alternativa para Alemania (AfD), anunció la creación de una oficina de coordinación para la \"remigración\" en Sajonia-Anhalt.",
@@ -3118,8 +3088,7 @@ window.NOTICIAS = {
      "c": "…Sajonia-Anhalt, en el 'Land' vivían a finales de 2025 unos 192.155 personas de origen migrante, lo que supone un 9,2 % de la…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigraci%C3%B3n-en-sajonia-anhalt/a-80230068"
+   "acceso": "abierto"
   },
   {
    "id": "d77763e5e7",
@@ -3230,6 +3199,33 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "ddc025bbfe",
+   "sector": "coyuntura",
+   "titulo": "Ricardo Montaner regresa al Perú con \"El Último Regreso\"",
+   "resumen": "Ricardo Montaner volverá a encontrarse con el público peruano. Esta vez, Arequipa será escenario de “El Último Regreso”, la gira internacional con la que el reconocido cantautor presenta una nueva etapa de su trayectoria musical y que promete una velada cargada de emociones,…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-ricardo-montaner-regresa-al-peru-con-ultimo-regreso-1103818.aspx",
+   "fecha": "2026-12-15T14:37:41Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2023/05/30/000962509W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Ricardo Montaner volverá a encontrarse con el público peruano. Esta vez, Arequipa será escenario de “El Último Regreso”, la gira internacional con la que el reconocido cantautor presenta una nueva etapa de su trayectoria musical y que promete una velada cargada de emociones,…",
+   "puntos": [
+    "Ricardo Montaner volverá a encontrarse con el público peruano.",
+    "Esta vez, Arequipa será escenario de “El Último Regreso”, la gira internacional con la que el reconocido cantautor presenta una nueva etapa de su trayectoria musical y que promete una velada cargada de emociones,…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-ricardo-montaner-regresa-al-peru-con-ultimo-regreso-1103818.aspx"
+  },
+  {
    "id": "429927c188",
    "sector": "nino",
    "titulo": "Enfen prevé un Niño Costero más intenso que los registrados en 1982 y 1997",
@@ -3239,7 +3235,7 @@ window.NOTICIAS = {
    "fecha": "2026-12-15T14:33:07Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": null,
+   "imagen": "https://macronorte.pe/wp-content/uploads/2026/12/100-24.jpg",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -3249,8 +3245,20 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://macronorte.pe/2026/12/15/enfen-preve-un-nino-costero-mas-intenso-que-los-registrados-en-1982-y-1997/",
-   "imagen_intentos": 2,
-   "acceso": "sin_verificar"
+   "sintesis": "El fenómeno El Niño Costero podría convertirse en uno de los más intensos registrados en el Perú. La Comisión Multisectorial encargada del Estudio Nacional",
+   "puntos": [
+    "El fenómeno El Niño Costero podría convertirse en uno de los más intensos registrados en el Perú.",
+    "La Comisión Multisectorial encargada del Estudio Nacional",
+    "En su comunicado del lunes 14 de diciembre, el organismo señaló que estas condiciones extraordinarias se prolongarían hasta marzo de 2027, debido al persistente calentamiento del mar frente a la costa peruana."
+   ],
+   "datos": [
+    {
+     "v": "14 de diciembre",
+     "t": "fecha",
+     "c": "En su comunicado del lunes 14 de diciembre, el organismo señaló que estas condiciones extraordinarias…"
+    }
+   ],
+   "acceso": "abierto"
   },
   {
    "id": "a7663d4390",
@@ -3420,35 +3428,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "6f93e3d055",
-   "sector": "coyuntura",
-   "titulo": "PNP: ¿Generales de escritorio o de combate? El debate sobre el sistema de ascensos en la Policía",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNektRcExmRnhlemx1Rk9WcExVS25iUHVlZzc0RHdqX2xqaXBLTXppU0pqUnZzR1JQdGltejBWeUREb29vOXZCcnhlcmVyb3BkbEs1OTRPMkh6NV8tdGFRNXRvQjhYeTFvaU9CQ2J0ZlpoSDNXS3RiYnZBbWtfRFNGMmoyRUtMb0g0SE9OQ2VSQkNQZUc5Nnlxc0p5SkZxVjFWUy1fQU1BSlU0NHJkR0x2QUwzWWNRek5EOWsxY2stQmlLa0NlbW4ydlp0QUpFWnFyTV9MdXptWWxGVE1HRllYOU0ycGo5NVo4TV81YlRZNnFNSloxUnNtM1h3QkhfdS1XR2NXd3R3?oc=5",
-   "fecha": "2026-12-15T14:18:48Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/12/n-4.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/en-portada/pnp-generales-operativos-o-de-escritorio-el-debate-sobre-el-sistema-de-ascensos-en-la-policia-cuadro-de-meritos-gobierno-noticia/1339912/",
-   "sintesis": "El proceso de ascensos en la PNP reabre el debate más allá de los oficiales que ocuparán las nuevas plazas de general. Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-   "puntos": [
-    "El proceso de ascensos en la PNP reabre el debate más allá de los oficiales que ocuparán las nuevas plazas de general.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-    "Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est?"
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "df8f37d2ad",
    "sector": "mundo",
    "titulo": "El pueblo kayapó brinda el último adiós al cacique Raoni Metuktire en Brasil",
@@ -3467,19 +3446,26 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "Los restos del cacique Raoni Metuktire son despedidos este martes 15 de diciembre en una aldea familiar en la Amazonía brasileña, donde su pueblo kayapó despedirá a quien fue el mayor defensor de la preservación de la selva. El presidente Lula da Silva decretó tres días de luto…",
+   "sintesis": "Los restos del cacique Raoni Metuktire son despedidos este martes 15 de diciembre en una aldea familiar en la Amazonía brasileña, donde su pueblo kayapó despedirá a quien fue el mayor defensor de la… El presidente Lula da Silva decretó tres días de luto nacional por la muerte del líder indígena y organizaciones ambientalistas piden defender y continuar su legado.",
    "puntos": [
-    "Los restos del cacique Raoni Metuktire son despedidos este martes 15 de diciembre en una aldea familiar en la Amazonía brasileña, donde su pueblo kayapó despedirá a quien fue el mayor defensor de la preservación de la selva.",
-    "El presidente Lula da Silva decretó tres días de luto…"
+    "Los restos del cacique Raoni Metuktire son despedidos este martes 15 de diciembre en una aldea familiar en la Amazonía brasileña, donde su pueblo kayapó despedirá a quien fue el mayor defensor de la…",
+    "El presidente Lula da Silva decretó tres días de luto nacional por la muerte del líder indígena y organizaciones ambientalistas piden defender y continuar su legado.",
+    "Por: FRANCE 24 Fallecido el lunes a los 94 años, Raoni Metuktire , identificado con su gran disco labial, era el líder indígena más conocido mundialmente tras décadas consagradas a denunciar las acciones del \"hombre blanco\" contra la naturaleza."
    ],
    "datos": [
+    {
+     "v": "94 años",
+     "t": "cantidad",
+     "c": "Por: FRANCE 24 Fallecido el lunes a los 94 años, Raoni Metuktire , identificado con su gran disco labial…"
+    },
     {
      "v": "15 de diciembre",
      "t": "fecha",
      "c": "…del cacique Raoni Metuktire son despedidos este martes 15 de diciembre en una aldea familiar en la Amazonía brasileña, donde su…"
     }
    ],
-   "acceso": "sin_verificar"
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-pueblo-kayap%C3%B3-brinda-el-%C3%BAltimo-adi%C3%B3s-al-cacique-raoni-metuktire-en-brasil"
   },
   {
    "id": "35fd8d227e",
@@ -3491,7 +3477,7 @@ window.NOTICIAS = {
    "fecha": "2026-12-15T14:05:53Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": null,
+   "imagen": "https://www.agroperu.pe/wp-content/uploads/2026/12/agroperu-informa_intensas-lluvias-costa-peruana-fenomeno-el-nino.jpg",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -3501,8 +3487,13 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://www.agroperu.pe/enfen-preve-que-el-nino-costero-se-mantenga-hasta-mediados-de-2027/",
-   "imagen_intentos": 2,
-   "acceso": "sin_verificar"
+   "sintesis": "El pronóstico advierte lluvias superiores a lo normal en la costa norte y condiciones de déficit hídrico en algunas zonas de la sierra sur y la vertiente del Titicaca La Comisión Multisectorial encargada del Estudio Nacional del Fenómeno El Niño (Enfen) informó que el calentamiento del mar continúa por encima de los registros históricos, especialmente frente a la costa peruana.",
+   "puntos": [
+    "El pronóstico advierte lluvias superiores a lo normal en la costa norte y condiciones de déficit hídrico en algunas zonas de la sierra sur y la vertiente del Titicaca",
+    "La Comisión Multisectorial encargada del Estudio Nacional del Fenómeno El Niño (Enfen) informó que el calentamiento del mar continúa por encima de los registros históricos, especialmente frente a la costa peruana.",
+    "Según sus proyecciones, El Niño Costero (región Niño 1+2) alcanzaría una intensidad extraordinaria durante el verano de 2027."
+   ],
+   "acceso": "abierto"
   },
   {
    "id": "cc5295aa47",
@@ -3673,7 +3664,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://www.tvperu.gob.pe/noticias/nacionales/enfen-magnitud-extraordinaria-sin-precedentes-de-el-nino-costero-podria",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -3875,6 +3866,51 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "b7697c8eb6",
+   "sector": "coyuntura",
+   "titulo": "Chorrillos: colegio público permanece abarrotado de basura pese a compromiso de la municipalidad",
+   "resumen": "RPP llegó hasta los exteriores de la Institución Educativa 7038 Corazón de Jesús de Armatambo, donde se constató la presencia de grandes cantidades de residuos sólidos en sus ingresos.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/lima/actualidad/chorrillos-colegio-publico-permanece-abarrotado-de-basura-pese-a-compromiso-de-la-municipalidad-noticia-1722847",
+   "fecha": "2026-12-15T13:12:12Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/15/26-12-15-07-30-50-28191-1939581mp3_1939582.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "RPP llegó hasta los exteriores de la Institución Educativa 7038 Corazón de Jesús de Armatambo, donde se constató la presencia de grandes cantidades de residuos sólidos en sus ingresos. Esta situación también afecta las vías de tránsito vehicular cercanas, pues ocupan parte de uno de los carriles de circulación.",
+   "puntos": [
+    "RPP llegó hasta los exteriores de la Institución Educativa 7038 Corazón de Jesús de Armatambo, donde se constató la presencia de grandes cantidades de residuos sólidos en sus ingresos.",
+    "Esta situación también afecta las vías de tránsito vehicular cercanas, pues ocupan parte de uno de los carriles de circulación.",
+    "La acumulación de residuos también se observa a dos cuadras del colegio, en los alrededores de la huaca Cruz de Armatambo , donde se hallaron desechos orgánicos, colchones y otros desperdicios."
+   ],
+   "datos": [
+    {
+     "v": "152 puntos",
+     "t": "cantidad",
+     "c": "…Ambiental (OEFA) , Chorrillos registra actualmente 152 puntos de acumulación de basura, más del doble de los 72 puntos…"
+    },
+    {
+     "v": "72 puntos",
+     "t": "cantidad",
+     "c": "…152 puntos de acumulación de basura, más del doble de los 72 puntos identificados en el reporte del pasado 9 de diciembre.."
+    },
+    {
+     "v": "9 de diciembre",
+     "t": "fecha",
+     "c": "…de los 72 puntos identificados en el reporte del pasado 9 de diciembre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/lima/actualidad/chorrillos-colegio-publico-permanece-abarrotado-de-basura-pese-a-compromiso-de-la-municipalidad-noticia-1722847"
   },
   {
    "id": "ffc3a16f13",
@@ -4487,34 +4523,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "1e6f6a5b0d",
-   "sector": "salud",
-   "titulo": "Chofer de combi fue baleado en SJM: malherido, condujo hasta Surco para pedir ayuda",
-   "resumen": "El conductor fue trasladado de emergencia al Hospital Casimiro Ulloa, donde permanece con pronóstico reservado.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/lima/policiales/chofer-de-combi-fue-baleado-en-sjm-malherido-condujo-hasta-surco-para-pedir-ayuda-noticia-1722843",
-   "fecha": "2026-12-15T11:45:48Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/15/305030_1939572.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El conductor fue trasladado de emergencia al Hospital Casimiro Ulloa, donde permanece con pronóstico reservado. Esta vez, el chofer de una combi de la empresa San Judas Tadeo fue balaceado en el paradero Atocongo , en el distrito limeño de San Juan de Miraflores ( SJM ), al sur de la capital.",
-   "puntos": [
-    "El conductor fue trasladado de emergencia al Hospital Casimiro Ulloa, donde permanece con pronóstico reservado.",
-    "Esta vez, el chofer de una combi de la empresa San Judas Tadeo fue balaceado en el paradero Atocongo , en el distrito limeño de San Juan de Miraflores ( SJM ), al sur de la capital.",
-    "Según testimonios recabados por RPP , el conductor se encontraba en el citado paradero esperando pasajeros, cuando de pronto apareció un sujeto desconocido , que se aproximó caminando."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/lima/policiales/chofer-de-combi-fue-baleado-en-sjm-malherido-condujo-hasta-surco-para-pedir-ayuda-noticia-1722843"
-  },
-  {
    "id": "c1393a665a",
    "sector": "mundo",
    "titulo": "Cómo la nueva serie de \"Orgullo y prejuicio\" reinventa la obra clásica y por qué divide a los fans",
@@ -4567,6 +4575,35 @@ window.NOTICIAS = {
     "Ante el escándalo que involucra a Keiko Fujimori, Mirtha Vásquez exigió formalmente a la Cámara de Diputados armar una comisión investigadora",
     "¡El fantasma del fraude le respira en la nuca a la presi!",
     "Keiko Fujimori anda de lo más fresca paseándose por el país, ignorando lo que sería el mayor escándalo de Latinoamérica, cortesía del cuestionado estratega digital argentino Fernando Cerimedo."
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "4662140ded",
+   "sector": "mundo",
+   "titulo": "El resurgimiento de la política de “ama a tu prójimo”",
+   "resumen": "En un momento en que la empatía se ha convertido en objeto de sospecha en los círculos cristianos conservadores, los demócratas ganaron elecciones en estados profundamente rojos con un mensaje arraigado en las enseñanzas de Jesús sobre el amor.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/news/the-lede/the-resurgence-of-love-thy-neighbor-politics",
+   "fecha": "2026-12-15T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b2059aaf68766d2eb843e6c/master/pass/wiseman%20-%20dove%20-%20final%20(1)_bleed.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "The Resurgence of “Love Thy Neighbor” Politics",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/news/the-lede/the-resurgence-of-love-thy-neighbor-politics",
+   "sintesis": "At a moment when empathy has become an object of suspicion in conservative Christian circles, Democrats won races in deep-red states with a message rooted in Jesus’ teachings on love, Michael Luo writes. By Michael Luo December 15, 2026 Illustration by Ben Wiseman Save this story Save this story Save this story Save this story In the final days of his ministry, Jesus was teaching in the courtyards of the Temple in Jerusalem when a scholar of Jewish law approached him with a question: Of all God’s commandments, which was the greatest?",
+   "puntos": [
+    "At a moment when empathy has become an object of suspicion in conservative Christian circles, Democrats won races in deep-red states with a message rooted in Jesus’ teachings on love, Michael Luo writes.",
+    "By Michael Luo December 15, 2026 Illustration by Ben Wiseman Save this story Save this story Save this story Save this story In the final days of his ministry, Jesus was teaching in the courtyards of the Temple in Jerusalem when a scholar of Jewish law approached him with a question: Of all God’s commandments, which was the greatest?"
    ],
    "acceso": "abierto"
   },
@@ -4661,35 +4698,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "4662140ded",
-   "sector": "mundo",
-   "titulo": "El resurgimiento de la política de “ama a tu prójimo”",
-   "resumen": "En un momento en que la empatía se ha convertido en objeto de sospecha en los círculos cristianos conservadores, los demócratas ganaron elecciones en estados profundamente rojos con un mensaje arraigado en las enseñanzas de Jesús sobre el amor.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/news/the-lede/the-resurgence-of-love-thy-neighbor-politics",
-   "fecha": "2026-12-15T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b2059aaf68766d2eb843e6c/master/pass/wiseman%20-%20dove%20-%20final%20(1)_bleed.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "The Resurgence of “Love Thy Neighbor” Politics",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/news/the-lede/the-resurgence-of-love-thy-neighbor-politics",
-   "sintesis": "At a moment when empathy has become an object of suspicion in conservative Christian circles, Democrats won races in deep-red states with a message rooted in Jesus’ teachings on love, Michael Luo writes. By Michael Luo December 15, 2026 Illustration by Ben Wiseman Save this story Save this story Save this story Save this story In the final days of his ministry, Jesus was teaching in the courtyards of the Temple in Jerusalem when a scholar of Jewish law approached him with a question: Of all God’s commandments, which was the greatest?",
-   "puntos": [
-    "At a moment when empathy has become an object of suspicion in conservative Christian circles, Democrats won races in deep-red states with a message rooted in Jesus’ teachings on love, Michael Luo writes.",
-    "By Michael Luo December 15, 2026 Illustration by Ben Wiseman Save this story Save this story Save this story Save this story In the final days of his ministry, Jesus was teaching in the courtyards of the Temple in Jerusalem when a scholar of Jewish law approached him with a question: Of all God’s commandments, which was the greatest?"
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "234f1d745a",
    "sector": "mundo",
    "titulo": "Renuncia toda la policía de un pueblo de EE.UU. tras el violento arresto de una mujer de 70 años con una pistola táser",
@@ -4749,7 +4757,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://mx.advfn.com/noticias-de-mercado/article/10904/nvidia-amplia-los-plazos-de-pago-para-chips-de-inteligencia-artificial-de-amazon-y-meta-segun-financial-times",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -4819,14 +4827,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/america/2026-12-15/noche-de-abrazos-en-las-plazas-de-caracas-tras-la-liberacion-de-presos-politicos-dicen-que-me-dan-un-perdon-pero-yo-no-cometi-ningun-delito.html",
    "sintesis": "Los primeros excarcelados por el indulto masivo en Venezuela fueron trasladados en autobuses desde las prisiones a las calles de distintas ciudades. El abogado de María Corina Machado y varios militares están entre los beneficiados",
    "puntos": [
     "Los primeros excarcelados por el indulto masivo en Venezuela fueron trasladados en autobuses desde las prisiones a las calles de distintas ciudades.",
     "El abogado de María Corina Machado y varios militares están entre los beneficiados",
     "Al anuncio del “indulto más grande de la historia de Venezuela”, realizado el lunes por la presidenta encargada, Delcy Rodríguez y dirigido a un millar de presos políticos, ha seguido una noche de abrazos en plazas de Caracas y ciudades cercanas a la capital, adonde han sido trasladados en autobuses los primeros excarcelados."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/america/2026-12-15/noche-de-abrazos-en-las-plazas-de-caracas-tras-la-liberacion-de-presos-politicos-dicen-que-me-dan-un-perdon-pero-yo-no-cometi-ningun-delito.html"
+   "acceso": "abierto"
   },
   {
    "id": "ded98ecdce",
@@ -5666,7 +5674,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/14/espanol/coles-bruselas-saludables-recetas.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -6481,7 +6489,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://radiorsd.pe/noticias/el-nino-costero-enfen-extiende-hasta-marzo-de-2027-la-prevision-de-intensidad",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -6504,7 +6512,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://peru21.pe/peru/enfen-el-nino-costero-sin-precedentes-podria-extenderse-video/",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -6791,7 +6799,8 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 3,
+   "url_medio": "https://www.idl-reporteros.pe/el-venezolano-que-dejo-un-rastro-de-transacciones-sospechosas-en-banesco-panama/",
+   "imagen_intentos": 4,
    "sintesis": "A la luz de la oleada de sanciones financieras que, a partir de 2017, la primera administración de Donald Trump Los banqueros alemanes quisieron saber más de ese cliente, Alejandro Arroyo Pérez, quien entonces apenas despuntaba en el estado Bolívar luego de ser presidente de un equipo del fútbol profesional venezolano.",
    "puntos": [
     "A la luz de la oleada de sanciones financieras que, a partir de 2017, la primera administración de Donald Trump",
@@ -6810,8 +6819,7 @@ window.NOTICIAS = {
      "c": "…de documentos que forman parte de una filtración de más de 15 millones de archivos confidenciales del banco alemán, que dio origen a la…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.idl-reporteros.pe/el-venezolano-que-dejo-un-rastro-de-transacciones-sospechosas-en-banesco-panama/"
+   "acceso": "abierto"
   },
   {
    "id": "8fa0c8735a",
@@ -6833,7 +6841,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://www.facebook.com/login",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -7023,6 +7031,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://redaccion.lamula.pe/2026/12/14/el-quiosco-mulero-gobierno-nombra-a-nuevo-jefe-del-comando-conjunto-y-declara-emergencia-sanitaria-por-el-nino/redaccionmulera/",
    "sintesis": "El general Oswaldo Calle Talledo asumirá el mando el 1 de enero de 2027. El Minsa declaró la emergencia sanitaria nacional por 90 días y el Midis anunció para esta semana la consulta con DNI del bono de S/200 por El Niño.",
    "puntos": [
     "El general Oswaldo Calle Talledo asumirá el mando el 1 de enero de 2027.",
@@ -7056,8 +7065,7 @@ window.NOTICIAS = {
      "c": "El general Oswaldo Calle Talledo asumirá el mando el 1 de enero de 2027."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://redaccion.lamula.pe/2026/12/14/el-quiosco-mulero-gobierno-nombra-a-nuevo-jefe-del-comando-conjunto-y-declara-emergencia-sanitaria-por-el-nino/redaccionmulera/"
+   "acceso": "abierto"
   },
   {
    "id": "376885152a",
@@ -7572,7 +7580,7 @@ window.NOTICIAS = {
    "procedencia": "agregador",
    "via": "Google Noticias",
    "url_medio": "https://larepublica.pe/economia/2026/12/14/exportaciones-peruanas-caen-98-en-octubre-pese-al-alza-de-precios-de-los-metales-hnews-1002568",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "datos": [
     {
      "v": "9,8%",
@@ -7820,7 +7828,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/11/espanol/negocios/netflix-mundial-2030.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "datos": [
     {
      "v": "3500 millones de dólares",
@@ -8068,14 +8076,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542298",
    "sintesis": "La violencia de los grupos armados está arrebatando la infancia a miles de menores en la región. El fondo para la infancia alerta de que también están expuestos al reclutamiento, la explotación sexual, las amenazas y el desplazamiento forzado.",
    "puntos": [
     "La violencia de los grupos armados está arrebatando la infancia a miles de menores en la región.",
     "El fondo para la infancia alerta de que también están expuestos al reclutamiento, la explotación sexual, las amenazas y el desplazamiento forzado.",
     "La tasa de homicidios de niños y adolescentes en América Latina y el Caribe supera en más de tres veces la media mundial."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://news.un.org/es/story/2026/12/1542298"
+   "acceso": "abierto"
   },
   {
    "id": "2b6f5de1d4",
@@ -8299,6 +8307,36 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "1946b6971c",
+   "sector": "mundo",
+   "titulo": "El verdadero punto del liberalismo",
+   "resumen": "La pensadora política Judith Shklar vio cuánto se deriva de un simple imperativo: proteger a los débiles de la crueldad de los poderosos.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
+   "fecha": "2026-12-14T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b1c1ef629b75257b4b4faae/master/pass/r50333.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "The Real Point of Liberalism",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
+   "sintesis": "Adam Gopnik on “The Liberalism of Fear,” by Judith Shklar. Search Search Open Navigation Menu Menu The New Yorker Books The Real Point of Liberalism The political thinker Judith Shklar saw how much follows from one simple imperative: protect the weak from the cruelty of the powerful.",
+   "puntos": [
+    "Adam Gopnik on “The Liberalism of Fear,” by Judith Shklar.",
+    "Search Search Open Navigation Menu Menu The New Yorker Books The Real Point of Liberalism The political thinker Judith Shklar saw how much follows from one simple imperative: protect the weak from the cruelty of the powerful.",
+    "By Adam Gopnik December 14, 2026 For Shklar, the state was both our chief protection against cruelty and the most formidable potential perpetrator of it."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "3b5651904a",
    "sector": "mundo",
    "titulo": "Si “Buenas noches Luna” se escribiera hoy",
@@ -8385,36 +8423,6 @@ window.NOTICIAS = {
     "One of London’s busiest shopping streets is now vehicle-free.",
     "On a stroll down the block, two of its pedestrianization designers admire their canvas—and discuss more changes.",
     "By Anna Russell December 14, 2026 Illustration by João Fazenda Save this story Save this story Save this story Save this story You’re reading The Talk of the Town : fun, fizzy dispatches from the city and beyond."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "1946b6971c",
-   "sector": "mundo",
-   "titulo": "El verdadero punto del liberalismo",
-   "resumen": "La pensadora política Judith Shklar vio cuánto se deriva de un simple imperativo: proteger a los débiles de la crueldad de los poderosos.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
-   "fecha": "2026-12-14T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b1c1ef629b75257b4b4faae/master/pass/r50333.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "The Real Point of Liberalism",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/magazine/2026/12/21/the-liberalism-of-fear-judith-n-shklar-book-review",
-   "sintesis": "Adam Gopnik on “The Liberalism of Fear,” by Judith Shklar. Search Search Open Navigation Menu Menu The New Yorker Books The Real Point of Liberalism The political thinker Judith Shklar saw how much follows from one simple imperative: protect the weak from the cruelty of the powerful.",
-   "puntos": [
-    "Adam Gopnik on “The Liberalism of Fear,” by Judith Shklar.",
-    "Search Search Open Navigation Menu Menu The New Yorker Books The Real Point of Liberalism The political thinker Judith Shklar saw how much follows from one simple imperative: protect the weak from the cruelty of the powerful.",
-    "By Adam Gopnik December 14, 2026 For Shklar, the state was both our chief protection against cruelty and the most formidable potential perpetrator of it."
    ],
    "acceso": "abierto"
   },
@@ -8623,7 +8631,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://www.elnuevoherald.com/noticias/tecnologia/article318542630.html",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "acceso": "sin_verificar"
   },
   {
@@ -9005,38 +9013,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/-publicidad-la-seguridad-evoluciona-con-inteligencia-artificialmiraflores-es-pio/920741704461593/",
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "a3223a7f6e",
-   "sector": "economia",
-   "titulo": "Agroexportaciones pierden impulso: envíos apenas crecen 0,5% hasta octubre por efectos de El Niño",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdXpfUGZiUVE1Y1JET0Jfalh1UDlPb1VtSlh0ajFCYTlKN1dONTdLVHpzUTh3YW95ekFwMDdIUDlNSmg2bENGMDN2ZzhjQjBDaXBfa1FPT1poZ2JoLXR1VUF1NWpTZ0tzWi1jS1JEXzNRQ0RyOC1ZMmdJOFFSWVppRm0wNEV6bDh3QlVjaXNka1FLMDVGZlNxdHpZMDB0VEFTajhSWHBGalpyZ2c0SkRLTXVqbllEYU1XYWlveTI2N280MkRrSml3MFJhQzJWc0ZoOVdkbXNYQ1E5SlVWRWNQNS05TzgwQdIB6wFBVV95cUxNSDFyelJ2d1kxcHNzWG00MnNEN3ZyNFhDenVRT1ZMSnBrN1NXT2Z0Y212M0Jsb1ZJZktFYXI1RU9hcEJZa1NBeWx1aVVha1Q0QURSejVyekJlSjNGWDJrQm5jRWNibFlWODN1LVdmdmJaTG1PbGR3RVc5YTZZc2xDRy00aVJuNGJnTHdiTWhJNjlCUlpnWmxqQngtNE1EazlCQUlkZVRScGZtQktUNDNvdGRVSHVQcTlQSGN4d1hvdE9WM2FEdmRiVnE1WHMtdVZveGRoUlZaTWxDV3VpaDAwMTN1Mk85NGVFdnNV?oc=5",
-   "fecha": "2026-12-13T17:33:46Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/economia/2026/12/13/agroexportaciones-pierden-impulso-envios-apenas-crecen-05-hasta-octubre-por-efectos-de-el-nino-hnews-1273012",
-   "imagen_intentos": 2,
-   "datos": [
-    {
-     "v": "0,5%",
-     "t": "porcentaje",
-     "c": "Agroexportaciones pierden impulso: envíos apenas crecen 0,5% hasta octubre por efectos de El Niño."
-    }
-   ],
+   "url_medio": "https://www.facebook.com/reel/920741704461593/",
    "acceso": "sin_verificar"
   },
   {
@@ -9592,7 +9569,7 @@ window.NOTICIAS = {
    "procedencia": "agregador",
    "via": "Google Noticias",
    "url_medio": "https://larepublica.pe/opinion/2026/12/11/una-censura-negociada-en-la-sombra-editorial-781726",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -10443,6 +10420,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.idl-reporteros.pe/el-silencioso-aliado-aleman-de-odebrecht-durante-el-lava-jato/",
    "sintesis": "Cuando en diciembre de 2016, Marcelo Odebrecht confesó haber repartido sobornos millonarios en América Latina para garantizarse obras que en Documentos internos revelan que el banco monitoreó las investigaciones judiciales, pero mantuvo las cuentas abiertas durante años, aún cuando sabían el riesgo reputacional que corrían.",
    "puntos": [
     "Cuando en diciembre de 2016, Marcelo Odebrecht confesó haber repartido sobornos millonarios en América Latina para garantizarse obras que en",
@@ -10466,8 +10444,7 @@ window.NOTICIAS = {
      "c": "La información se desprende de 15 millones de archivos confidenciales de la filtración Inside Deutsche Bank…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.idl-reporteros.pe/el-silencioso-aliado-aleman-de-odebrecht-durante-el-lava-jato/"
+   "acceso": "abierto"
   },
   {
    "id": "6c44438406",
@@ -10570,6 +10547,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.idl-reporteros.pe/la-unica-regla-es-la-trampa/",
    "sintesis": "En estos tiempos de desinformación y eufemismo hipócrita, las palabras caminan inseguras. No las pueden matar, como a la gente, pero sí secuestrarles el alma: su significado.",
    "puntos": [
     "En estos tiempos de desinformación y eufemismo hipócrita, las palabras caminan inseguras.",
@@ -10588,8 +10566,62 @@ window.NOTICIAS = {
      "c": "…04 DE diciembre, 2026 A LAS 17:23 ACTUALIZADO sábado 05 DE diciembre, 2026 A LAS 20:45 En estos tiempos de desinformación y…"
     }
    ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "bb64d4e174",
+   "sector": "economia",
+   "titulo": "¿Quién manda sobre la riqueza natural de América Latina?",
+   "resumen": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...",
+   "fuente": "Wayka",
+   "url": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/",
+   "fecha": "2026-12-04T21:41:15Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://wayka.pe/wp-content/uploads/2026/12/portadarecursos.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones... Así lo muestra el informe que el Departamento de Estado de Estados Unidos publicó sobre la administración de esos fondos.",
+   "puntos": [
+    "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...",
+    "Así lo muestra el informe que el Departamento de Estado de Estados Unidos publicó sobre la administración de esos fondos.",
+    "El informe guarda un silencio elocuente: no nombra a sus 20 depositantes."
+   ],
+   "datos": [
+    {
+     "v": "61%",
+     "t": "porcentaje",
+     "c": "Según The New York Times , dos comercializadoras, Trafigura y Vitol, aportaron el 61% de los ingresos ."
+    },
+    {
+     "v": "12,260 millones",
+     "t": "escala",
+     "c": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...."
+    },
+    {
+     "v": "111.4 millones de dólares",
+     "t": "escala",
+     "c": "…Cotopaxi, financiada por Trafigura mediante un acuerdo de 111.4 millones de dólares: una línea de crédito de 95 millones para construir y…"
+    },
+    {
+     "v": "95 millones",
+     "t": "escala",
+     "c": "…de 111.4 millones de dólares: una línea de crédito de 95 millones para construir y desarrollar la mina, y 16.4 millones en…"
+    },
+    {
+     "v": "16.4 millones",
+     "t": "escala",
+     "c": "…de 95 millones para construir y desarrollar la mina, y 16.4 millones en deuda convertible en acciones.."
+    }
+   ],
    "acceso": "abierto",
-   "url_medio": "https://www.idl-reporteros.pe/la-unica-regla-es-la-trampa/"
+   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/"
   },
   {
    "id": "b13c1fa3c3",
@@ -10682,6 +10714,34 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "3bba1baaa2",
+   "sector": "investigacion",
+   "titulo": "Investigación global advierte precariedad, estigma y falta de atención intercultural para mujeres indígenas con VIH en el Perú",
+   "resumen": "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a...",
+   "fuente": "Wayka",
+   "url": "https://wayka.pe/investigacion-global-advierte-precariedad-estigma-y-falta-de-atencion-intercultural-para-mujeres-indigenas-con-vih-en-el-peru/",
+   "fecha": "2026-12-02T21:53:39Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://wayka.pe/wp-content/uploads/2026/12/portadafemucarinap-1024x576.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a... En el Perú, el VIH afecta de manera creciente a jóvenes de pueblos quechuas, aymaras y amazónicos; sin embargo, las mujeres, niñas y diversidades sexuales indígenas continúan invisibilizadas dentro de las políticas públicas de salud.",
+   "puntos": [
+    "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a...",
+    "En el Perú, el VIH afecta de manera creciente a jóvenes de pueblos quechuas, aymaras y amazónicos; sin embargo, las mujeres, niñas y diversidades sexuales indígenas continúan invisibilizadas dentro de las políticas públicas de salud.",
+    "Así lo advierte el proyecto de investigación participativa “Midiendo los Derechos a la Salud Sexual y Reproductiva (DSSR): respondiendo a las necesidades de las mujeres y niñas indígenas en el Perú” , cuyos hallazgos revelan barreras estructurales, ausencia de confidencialidad y carencia de atención en salud mental en los establecimientos estatales."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://wayka.pe/investigacion-global-advierte-precariedad-estigma-y-falta-de-atencion-intercultural-para-mujeres-indigenas-con-vih-en-el-peru/"
+  },
+  {
    "id": "f30a4ae8c4",
    "sector": "salud",
    "titulo": "Dos gestantes fallecidas y 54 hospitalizadas por dengue: urge atender a los pacientes antes de que lleguen a UCI",
@@ -10730,6 +10790,61 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "10acd7e19f",
+   "sector": "salud",
+   "titulo": "Dengue en Perú: aumento de contagios desborda hospitales regionales ya deja 184 víctimas mortales",
+   "resumen": "Por: Silvia Bardales Q. El avance sostenido del dengue en diversas regiones del Perú y...",
+   "fuente": "Wayka",
+   "url": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/",
+   "fecha": "2026-11-26T20:42:55Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://wayka.pe/wp-content/uploads/2026/11/portada-1.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El avance sostenido del dengue en diversas regiones del Perú y... Lejos de tratarse de brotes aislados, los especialistas en salud pública señalan que el virus transmitido por el zancudo Aedes aegypti está poniendo a prueba la capacidad de respuesta del primer nivel de atención y de los hospitales de referencia en el norte y la costa del país, donde la demanda de camas y personal médico supera…",
+   "puntos": [
+    "El avance sostenido del dengue en diversas regiones del Perú y...",
+    "Lejos de tratarse de brotes aislados, los especialistas en salud pública señalan que el virus transmitido por el zancudo Aedes aegypti está poniendo a prueba la capacidad de respuesta del primer nivel de atención y de los hospitales de referencia en el norte y la costa del país, donde la demanda de camas y personal médico supera…",
+    "De acuerdo con los reportes epidemiológicos del Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC Perú) del Ministerio de Salud (Minsa), la curva de contagios mantiene una tendencia ascendente en los departamentos con mayor vulnerabilidad climática e hídrica."
+   ],
+   "datos": [
+    {
+     "v": "62.0 %",
+     "t": "porcentaje",
+     "c": "…con un promedio de 3.1 decesos diarios) se concentra el 62.0 % de todas las víctimas fatales del año (114 casos)."
+    },
+    {
+     "v": "184 víctimas",
+     "t": "cantidad",
+     "c": "Dengue en Perú: aumento de contagios desborda hospitales regionales ya deja 184 víctimas mortales."
+    },
+    {
+     "v": "21.000 casos",
+     "t": "cantidad",
+     "c": "Según el reporte del Minsa, hay más de 21.000 casos registrados hasta la fecha."
+    },
+    {
+     "v": "184 fallecidos",
+     "t": "cantidad",
+     "c": "…(CDC-Minsa) al 25 de noviembre de 2026, el Perú acumula 184 fallecidos por dengue, 124 confirmados y 60 en investigación, tras…"
+    },
+    {
+     "v": "25 días",
+     "t": "cantidad",
+     "c": "…trimestre: solo entre octubre (36 muertes) y los primeros 25 días de noviembre (78 muertes, con un promedio de 3.1 decesos…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/"
   },
   {
    "id": "711ba9d3f4",
@@ -10853,6 +10968,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.idl-reporteros.pe/deutsche-bank-la-alerta-interna-sobre-los-negocios-del-empresario-eric-wong/",
    "sintesis": "Esta historia se remonta a inicios del año 2017. Entonces el banco alemán Deutsche Bank (DB) tenía ciertas reservas sobre",
    "puntos": [
     "Esta historia se remonta a inicios del año 2017.",
@@ -10881,58 +10997,7 @@ window.NOTICIAS = {
      "c": "…de un reporte de riesgo sobre el empresario elaborado el 11 de enero de 2017.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.idl-reporteros.pe/deutsche-bank-la-alerta-interna-sobre-los-negocios-del-empresario-eric-wong/"
-  },
-  {
-   "id": "c2722c931c",
-   "sector": "investigacion",
-   "titulo": "Los pagos a la industria del sexo virtual en Colombia que el Deutsche Bank no vigiló",
-   "resumen": "El Deutsche Bank dejó pasar millonarias transacciones hacia Colombia sin alertar a las autoridades, lo que según su propia investigación interna implica que podría haber sido instrumental para permitir lavado de activos, trata de personas y explotación, entre otros delitos.",
-   "fuente": "IDL-Reporteros",
-   "url": "https://www.idl-reporteros.pe/los-pagos-a-la-industria-del-sexo-virtual-en-colombia-que-el-deutsche-bank-no-vigilo/",
-   "fecha": "2026-11-21T15:02:48Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/11/Portada-proyecto-Cali-Alejandra-Saavedra.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Cuando en 2020 los abogados estadounidenses Lee Wolosky y Dawn Smalls comenzaron su tarea de monitorear el comportamiento del Deutsche Bank (DB), Los monitores externos del banco hicieron ver que el gigante alemán estaba repitiendo los errores del caso Epstein, por el que fue multado y debió indemnizar a víctimas.",
-   "puntos": [
-    "Cuando en 2020 los abogados estadounidenses Lee Wolosky y Dawn Smalls comenzaron su tarea de monitorear el comportamiento del Deutsche Bank (DB),",
-    "Los monitores externos del banco hicieron ver que el gigante alemán estaba repitiendo los errores del caso Epstein, por el que fue multado y debió indemnizar a víctimas.",
-    "En Colombia, las mujeres que trabajan como modelos…"
-   ],
-   "datos": [
-    {
-     "v": "60%",
-     "t": "porcentaje",
-     "c": "El DB descubrió que tenía entre el 60% y el 80% del mercado de transferencias de euros en Colombia."
-    },
-    {
-     "v": "80%",
-     "t": "porcentaje",
-     "c": "El DB descubrió que tenía entre el 60% y el 80% del mercado de transferencias de euros en Colombia."
-    },
-    {
-     "v": "5,4%",
-     "t": "porcentaje",
-     "c": "…Acción Financiera de Latinoamérica (GAFILAT) de 2018, el 5,4% del PIB colombiano provenía del lavado de dinero, fruto de…"
-    },
-    {
-     "v": "20 mil millones de euros",
-     "t": "escala",
-     "c": "…hacia 9 bancos colombianos por una suma superior a los 20 mil millones de euros.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.idl-reporteros.pe/los-pagos-a-la-industria-del-sexo-virtual-en-colombia-que-el-deutsche-bank-no-vigilo/"
+   "acceso": "abierto"
   },
   {
    "id": "f6931aedef",
@@ -11047,9 +11112,9 @@ window.NOTICIAS = {
    "enlace": "https://news.bgov.com/bloomberg-government-news/ai-regulation-chip-exports-data-centers-form-2026-tech-fights"
   },
   "deporte": {
-   "url": "https://www.infobae.com/resizer/v2/W6XQTQ5TXRAFRCAAPQUSMH2EOE.png?auth=a6d1474aa5efde4b988e04e13a9177f91f5a8ce0e815d138b9ce80329746b2df&smart=true&width=1024&height=512&quality=85",
-   "fuente": "Infobae",
-   "enlace": "https://www.infobae.com/peru/deportes/2026/08/15/tabla-de-posiciones-liga-1-peru-2026-en-vivo-hoy-partidos-fecha-5-torneo-clausura-acumulada-alianza-lima-universitario-sporting-cristal-melgar-cienciano-sport-boys/"
+   "url": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/10/08/6ac7c909f6daf0dda50fdcf4.jpg",
+   "fuente": "La República",
+   "enlace": "https://larepublica.pe/deportes/2026/10/08/tabla-de-posiciones-torneo-clausura-y-acumulado-de-la-liga-1-2026-683392"
   },
   "investigacion": {
    "url": "https://cpj.org/wp-content/uploads/2021/11/000_14M7IR.jpg?resize=1200,814&strip=all&quality=80",
@@ -11710,28 +11775,10 @@ window.NOTICIAS = {
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-15T16:07:51Z",
+  "comprobado": "2026-12-15T16:10:49Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-02T06:51:27Z",
-   "fuentes_ok": 27,
-   "fuentes": 28,
-   "nuevas": 364,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "ONU Noticias"
-   ]
-  },
   {
    "t": "2026-12-02T14:25:07Z",
    "fuentes_ok": 27,
@@ -12226,6 +12273,22 @@ window.NOTICIAS = {
    "sin_datos": [
     "Wayka"
    ]
+  },
+  {
+   "t": "2026-12-15T16:09:33Z",
+   "fuentes_ok": 28,
+   "fuentes": 28,
+   "nuevas": 379,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": []
   }
  ]
 };
