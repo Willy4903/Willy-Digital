@@ -1,11 +1,18 @@
 name: Sincronizar proyectos y publicar Willy Digital
 on:
   schedule:
-    # Comprobar código y datos cada dos horas, con publicación tras validación.
-    # Incluye el monitor de cambios y las fechas de IA Responsable.
-    # Incluye el radar temático de uso y normatividad (30 días).
-    - cron: '17 1-23/2 * * *' # horas pares de Lima, al minuto 17
+    # GitHub no garantiza los horarios: con carga alta retrasa o descarta disparos.
+    # Por eso se programa cada 30 minutos (minutos 7 y 37, lejos de la hora en punto)
+    # y el job "decidir" solo publica si el último corte tiene 105 minutos o más.
+    # Resultado: una publicación cada ~2 horas aunque GitHub pierda varios disparos.
+    # Incluye el monitor de cambios, las fechas de IA Responsable y el radar temático.
+    - cron: '7,37 * * * *'
   workflow_dispatch:
+    inputs:
+      forzar:
+        description: 'Publicar aunque el último corte sea reciente'
+        type: boolean
+        default: true
   push:
     branches: [main]
     paths: ['index.html', '.github/workflows/sincronizar.yml']
@@ -13,11 +20,34 @@ permissions:
   contents: write
   pages: write
   id-token: write
-concurrency:
-  group: willy-digital-sync
-  cancel-in-progress: false
 jobs:
+  decidir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      publicar: ${{ steps.edad.outputs.publicar }}
+    steps:
+      - id: edad
+        shell: bash
+        env:
+          EVENTO: ${{ github.event_name }}
+          FORZAR: ${{ github.event.inputs.forzar }}
+        run: |
+          set -uo pipefail
+          if [ "$EVENTO" = push ] || { [ "$EVENTO" = workflow_dispatch ] && [ "$FORZAR" != false ]; }; then
+            echo "publicar=true" >> "$GITHUB_OUTPUT"; echo "Ejecución forzada ($EVENTO)"; exit 0
+          fi
+          # Edad del último corte publicado; si no se puede leer, se publica.
+          edad=$(curl -fsS --max-time 20 "https://willy4903.github.io/Willy-Digital/sync-status.json?v=$(date +%s)" \
+            | python3 -c 'import json,sys,datetime as d; t=d.datetime.fromisoformat(json.load(sys.stdin)["synced_at"]); print(int((d.datetime.now(d.timezone.utc)-t).total_seconds()//60))' || echo 9999)
+          echo "Último corte publicado hace $edad minutos"
+          if [ "$edad" -ge 105 ]; then echo "publicar=true" >> "$GITHUB_OUTPUT"; else echo "publicar=false" >> "$GITHUB_OUTPUT"; fi
   sincronizar:
+    needs: decidir
+    if: needs.decidir.outputs.publicar == 'true'
+    concurrency:
+      group: willy-digital-sync
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 50
     steps:
