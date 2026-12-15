@@ -4,7 +4,8 @@ on:
     # GitHub no garantiza los horarios: con carga alta retrasa o descarta disparos.
     # Por eso se programa cada 30 minutos (minutos 7 y 37, lejos de la hora en punto)
     # y el job "decidir" solo publica si el último corte tiene 105 minutos o más.
-    # Resultado: una publicación cada ~2 horas aunque GitHub pierda varios disparos.
+    # En la práctica GitHub dispara estos cron una vez cada 15-20 horas; la cadencia
+    # de 2 horas la garantiza reloj.yml (workflow_dispatch encadenado). Esto queda de respaldo.
     # Incluye el monitor de cambios, las fechas de IA Responsable y el radar temático.
     - cron: '7,37 * * * *'
   workflow_dispatch:

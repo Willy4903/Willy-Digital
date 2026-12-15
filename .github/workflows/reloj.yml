@@ -1,0 +1,59 @@
+name: Reloj de sincronización cada 2 horas
+# GitHub limita los disparos "schedule" de esta cuenta: aunque el cron diga cada
+# 5, 30 o 120 minutos, en la práctica corren una vez cada 15-20 horas.
+# Este reloj no depende de ellos: espera al próximo horario, dispara
+# sincronizar.yml y se vuelve a disparar a sí mismo (workflow_dispatch con
+# GITHUB_TOKEN sí está permitido y no sufre ese límite).
+# Horario: horas pares de Lima, minuto 17 (00:17, 02:17, ... 22:17).
+on:
+  workflow_dispatch:
+    inputs:
+      ahora:
+        description: 'Disparar la sincronización ya, sin esperar al próximo horario'
+        type: boolean
+        default: false
+  push:
+    # Al fusionar este archivo en main se arranca la cadena.
+    branches: [main]
+    paths: ['.github/workflows/reloj.yml']
+  schedule:
+    # Solo para reiniciar la cadena si alguna vez se corta.
+    - cron: '47 */6 * * *'
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  # Una sola cadena viva: un disparo nuevo queda en cola y, si la cadena sigue
+  # activa, el siguiente eslabón lo reemplaza.
+  group: willy-digital-reloj
+  cancel-in-progress: false
+jobs:
+  reloj:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - name: Esperar al próximo horario
+        if: ${{ github.event_name != 'workflow_dispatch' || !inputs.ahora }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          espera=$(python3 - <<'PY'
+          import datetime as d
+          ahora = d.datetime.now(d.timezone.utc)
+          t = ahora.replace(minute=17, second=0, microsecond=0)
+          # Horas pares de Lima (UTC-5) = horas impares UTC.
+          while t <= ahora + d.timedelta(minutes=1) or t.hour % 2 == 0:
+              t += d.timedelta(hours=1)
+          print(int((t - ahora).total_seconds()))
+          PY
+          )
+          echo "Próximo disparo en $((espera / 60)) minutos ($(date -u -d "+$espera seconds" '+%H:%M UTC'))"
+          sleep "$espera"
+      - name: Disparar sincronización
+        run: gh workflow run sincronizar.yml --ref main -f forzar=false
+      - name: Programar el siguiente ciclo
+        if: ${{ !cancelled() }}
+        run: gh workflow run reloj.yml --ref main
