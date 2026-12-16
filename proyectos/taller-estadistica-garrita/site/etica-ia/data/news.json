@@ -1,49 +1,36 @@
 {
- "checked": "2026-12-16T16:19:14.580223+00:00",
+ "checked": "2026-12-16T18:19:14.725791+00:00",
  "changes": {
-  "checked": "2026-12-16T16:19:14.580223+00:00",
-  "baseline": "2026-12-16T16:07:12.230068+00:00",
+  "checked": "2026-12-16T18:19:14.725791+00:00",
+  "baseline": "2026-12-16T18:07:08.447265+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas…",
-    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
-    "d": "2026-12-16T16:07:45+00:00",
-    "f": "Facebook",
-    "r": "Perú",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
-  "checked": "2026-12-16T16:19:14.580223+00:00",
-  "baseline": "2026-12-16T16:07:12.230068+00:00",
+  "checked": "2026-12-16T18:07:08.447265+00:00",
+  "baseline": "2026-12-16T16:19:14.580223+00:00",
   "comparable": true,
   "added_count": 1,
   "revised_count": 0,
   "items": [
    {
-    "t": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas…",
-    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
-    "d": "2026-12-16T16:07:45+00:00",
-    "f": "Facebook",
-    "r": "Perú",
+    "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmlsYUI1ck45YVRFQWtELUlVMFlMN3Y3amlISXNqbi1Ea3MydGVxN0FXMUVyVV9Cd2JSb0k3aTZxbkJPdHFzc3kzWVRFaUJwLXRJSUFHaXJGTDVOZTlxeE4xQTg1SjRfQWdjNGRGaDdNNkllbUllTzVCTUMtazVzZDdvTzNZTlBiMnVjY1FITFZyVGZCRUYteW5mZkttS1VFakhlNm5FSEplWnQxcmh1dDhjNTFDc3NSLXJVMGVrT3ItUQ?oc=5",
+    "d": "2026-12-16T17:03:45+00:00",
+    "f": "Ahora Tabasco Noticias",
+    "r": "Latam",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
     "change": "new"
    }
   ]
  },
- "updated": "2026-12-16T16:19:14.580223+00:00",
- "updated_lima": "16/12/2026 11:19",
+ "updated": "2026-12-16T18:19:14.725791+00:00",
+ "updated_lima": "16/12/2026 13:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 61
+   "count": 60
   },
   {
    "id": "uso-pe",
@@ -213,6 +200,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Sheinbaum y Meloni respaldan regulación internacional de la inteligencia artificial durante el G20",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVmlsYUI1ck45YVRFQWtELUlVMFlMN3Y3amlISXNqbi1Ea3MydGVxN0FXMUVyVV9Cd2JSb0k3aTZxbkJPdHFzc3kzWVRFaUJwLXRJSUFHaXJGTDVOZTlxeE4xQTg1SjRfQWdjNGRGaDdNNkllbUllTzVCTUMtazVzZDdvTzNZTlBiMnVjY1FITFZyVGZCRUYteW5mZkttS1VFakhlNm5FSEplWnQxcmh1dDhjNTFDc3NSLXJVMGVrT3ItUQ?oc=5",
+   "d": "2026-12-16T17:03:45+00:00",
+   "f": "Ahora Tabasco Noticias",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "🔵⚪️ El diputado Carlos Yalta Sotelo propuso incorporar la inteligencia artificial y la robótica al currículo escolar, especialmente en la Secundaria con Formación Técnica, para preparar a los jóvenes ante las nuevas…",
    "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPZi1oRGJaTDdvOHJrMmwwUTh2a29RREhEbVREcGluc0FBVmxuLUt0TUFkTjNzdDZHUndqYk1CUkVUS3lBUnNLR2RLUUgzRjF6dEpKX3BaazB6NXpSanNXajlHTS1odmRBQmkyUlFOY21XaVhkQTVBTmM3eVB2eHowaEw1ck9lQXA0YXlqLTdVOVp2VERCVk1DSHpiNXV6NFBjd3llQ0VqQ2JTWTdKc1lMdi1YRTJNaktHUTZkYkk4MjVGX0I2MF90SEtOVmJkTjZxdmwzTEdITlF1MS1vQ004S3p3U1JEeU9R?oc=5",
@@ -737,7 +735,7 @@
    "f": "El Sol de México",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
