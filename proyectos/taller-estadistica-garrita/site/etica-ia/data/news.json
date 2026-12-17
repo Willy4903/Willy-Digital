@@ -1,48 +1,36 @@
 {
- "checked": "2026-12-17T04:19:23.621492+00:00",
+ "checked": "2026-12-17T06:19:26.560913+00:00",
  "changes": {
-  "checked": "2026-12-17T04:19:23.621492+00:00",
-  "baseline": "2026-12-17T04:07:08.217714+00:00",
+  "checked": "2026-12-17T06:19:26.560913+00:00",
+  "baseline": "2026-12-17T06:07:08.104758+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
   "items": []
  },
  "last_changes": {
-  "checked": "2026-12-17T04:07:08.217714+00:00",
-  "baseline": "2026-12-17T02:22:30.585217+00:00",
+  "checked": "2026-12-17T06:07:08.104758+00:00",
+  "baseline": "2026-12-17T05:39:33.733909+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Programa de Capacitación Especializada en Agricultura de Precisión con Inteligencia Artificial: Detección de Enfermedades Foliares en Cultivos de Exportación",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPeVhMaXJPZ2FFOTdGaFZfVTVMZXdJcW9RU0lFOElDaldGQkhfWVFXdUQwTW5PU1NkWUtuaG1fTktqUHBId1JMUEFBTVM0ejFvbF80WXV4WXZOUWFaXzlZcC1qeDFFaXF3cklKWDgxV3BST3p3M1VQUHhSbXRJQWJ6R2p0TDNPVHRrWm1F?oc=5",
-    "d": "2026-12-01T03:25:02+00:00",
-    "f": "Prociencia",
-    "r": "Perú",
+    "t": "Chile busca flexibilizar regulación de la IA para atraer mayor inversión",
+    "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaG5Pc1pGMWJLRlJ4V3c0V0R3LUctV1pVcmV6ZngyM21GWG85Vm84RmJweFF1eGJyUXJqNzl2QmJ0YXMwTmt1UlJRTi1GYjltM083ejYwNWJMRkY1R3dYUGN4MlZ1ZElSOHFESk9wazFTbExLZ3h1Z09fc3VrRHozTmN3VmprM2dtRnU1OVJ0ZGtxQko0Tkh4Y0J4cTRLX0pJX3g5Wlg1ZEdSTDIyc0I0UnkyZ0RsTUxIdzFUTUtkMU3SAcYBQVVfeXFMT1dGX0ZSVUZwU3d0U18zNXFqVGYyS1dRR2Z3WXNGVmE2WnlKMUh6ZzBXRjBQM0U5Ul9VbldRa2FuTzZfVHVIY21PZzlwakY0Vk1WancyRmR2cVJfaWd3VGw1RjZQMVVkRDMyS3RKZVJ3OXI1amZON29ka1NYbmNTUWtmUlN4Ri1LdG5xUTFadFhETlJFZjRZbEk5ZzNTajgzdWc1ejF5MUNzZl9GemQwSG9Zbk1la3VuNnVwOUxnSllVNjdKNG5R?oc=5",
+    "d": "2026-12-17T05:48:38+00:00",
+    "f": "El Economista",
+    "r": "Latam",
     "s": "",
-    "src": "gobpe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
     "change": "new"
-   },
-   {
-    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGdQMU9XWWpnZkVTVVpYRVoyUGk4Zk8tWGVoeWM1YlJCNWdYaDhELWhzMUZDU3FkVEtMQXFBM3JIcG5lWWh0UFFHLXZmSjRmSDZwU2R6X29zb1NZaWtPZG5nQnZoUkRWajdrZVFMVldTUmRlQk9hMUNEX2owc2xEaEhOLWtCS1pqYVlTYnB5MG11aUhKY2ptYzB2dUwzZVRCWkVlVFpiMnFqSlJUYlVyV0VrSW1WdHFFemhkbA?oc=5",
-    "d": "2026-12-17T03:26:29+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
-    "s": "",
-    "src": "andina",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-17T04:19:23.621492+00:00",
- "updated_lima": "16/12/2026 23:19",
+ "updated": "2026-12-17T06:19:26.560913+00:00",
+ "updated_lima": "17/12/2026 01:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -118,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -138,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "cepal",
@@ -148,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
@@ -168,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 60
+   "count": 58
   },
   {
    "id": "uso-pe",
@@ -212,6 +200,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Chile busca flexibilizar regulación de la IA para atraer mayor inversión",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQaG5Pc1pGMWJLRlJ4V3c0V0R3LUctV1pVcmV6ZngyM21GWG85Vm84RmJweFF1eGJyUXJqNzl2QmJ0YXMwTmt1UlJRTi1GYjltM083ejYwNWJMRkY1R3dYUGN4MlZ1ZElSOHFESk9wazFTbExLZ3h1Z09fc3VrRHozTmN3VmprM2dtRnU1OVJ0ZGtxQko0Tkh4Y0J4cTRLX0pJX3g5Wlg1ZEdSTDIyc0I0UnkyZ0RsTUxIdzFUTUtkMU3SAcYBQVVfeXFMT1dGX0ZSVUZwU3d0U18zNXFqVGYyS1dRR2Z3WXNGVmE2WnlKMUh6ZzBXRjBQM0U5Ul9VbldRa2FuTzZfVHVIY21PZzlwakY0Vk1WancyRmR2cVJfaWd3VGw1RjZQMVVkRDMyS3RKZVJ3OXI1amZON29ka1NYbmNTUWtmUlN4Ri1LdG5xUTFadFhETlJFZjRZbEk5ZzNTajgzdWc1ejF5MUNzZl9GemQwSG9Zbk1la3VuNnVwOUxnSllVNjdKNG5R?oc=5",
+   "d": "2026-12-17T05:48:38+00:00",
+   "f": "El Economista",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "La ciencia frente al dengue: aplicaciones y plataformas con IA hechas por peruanos",
    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVGdQMU9XWWpnZkVTVVpYRVoyUGk4Zk8tWGVoeWM1YlJCNWdYaDhELWhzMUZDU3FkVEtMQXFBM3JIcG5lWWh0UFFHLXZmSjRmSDZwU2R6X29zb1NZaWtPZG5nQnZoUkRWajdrZVFMVldTUmRlQk9hMUNEX2owc2xEaEhOLWtCS1pqYVlTYnB5MG11aUhKY2ptYzB2dUwzZVRCWkVlVFpiMnFqSlJUYlVyV0VrSW1WdHFFemhkbA?oc=5",
@@ -1924,7 +1923,7 @@
    "f": "Revista Caretas",
    "r": "Perú",
    "s": "",
-   "src": "regulacion-pe",
+   "src": "privacidad-pe",
    "c": "etica",
    "topic": "normativa"
   },
