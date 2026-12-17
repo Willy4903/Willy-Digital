@@ -140,6 +140,21 @@ jobs:
           else
             echo "::warning::No se obtuvo un corte validado de Perú Informado; se conserva la última información válida."
           fi
+          # Publicaciones recientes del INEI para #/datos (si el proyecto ya trae el lector).
+          cd "$tmp/coyuntura-peru"
+          if [ -f scripts/actualizar_inei.py ] && python scripts/actualizar_inei.py; then
+            cp data/inei.json data/inei.js "$GITHUB_WORKSPACE/proyectos/demo-taller-ia/coyuntura-peru/data/"
+            cd "$GITHUB_WORKSPACE"
+            git add proyectos/demo-taller-ia/coyuntura-peru/data/inei.json proyectos/demo-taller-ia/coyuntura-peru/data/inei.js
+            if ! git diff --cached --quiet; then
+              git config user.name 'willy-digital-bot'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+              git commit -m 'Actualizar publicaciones del INEI en Perú Informado'
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
+          cd "$GITHUB_WORKSPACE"
       - name: Preparar copia de compilación separada
         id: prep
         run: |
