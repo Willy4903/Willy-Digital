@@ -1,36 +1,36 @@
 {
- "checked": "2026-12-18T02:19:50.473884+00:00",
+ "checked": "2026-12-18T05:04:48.356212+00:00",
  "changes": {
-  "checked": "2026-12-18T02:19:50.473884+00:00",
-  "baseline": "2026-12-18T02:07:36.433652+00:00",
+  "checked": "2026-12-18T05:04:48.356212+00:00",
+  "baseline": "2026-12-18T04:20:21.529203+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
   "items": []
  },
  "last_changes": {
-  "checked": "2026-12-17T23:32:14.038811+00:00",
-  "baseline": "2026-12-17T22:20:26.201463+00:00",
+  "checked": "2026-12-18T04:20:21.529203+00:00",
+  "baseline": "2026-12-18T04:07:35.174620+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
+  "added_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Unión Europea afirma que no debe permitirse que las empresas utilicen la IA para despedir a trabajadores",
-    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/union-europea-afirma-que-no-debe-permitirse-que-las-empresas-utilicen-la-ia-para-despedir-a-trabajadores-trabajo-mercado-laboral-noticia/",
-    "d": "2026-12-17T23:21:00+00:00",
-    "f": "El Comercio",
-    "r": "Europa",
-    "s": "“Las decisiones sobre el empleo de las personas deben seguir en manos humanas”, afirmaron desde un comunicado. Habría 48 millones de trabajadores sujetos a “gestión algorítmica intensiva”",
-    "src": "elcomercio",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "t": "La ausencia de habilitación para el uso de inteligencia artificial (IA) para la generación y valoración de pruebas en el procedimiento administrativo sancionador",
+    "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tMElUX0I5cjRSZzlPUkJxb1lYUHoxYXBsX3p0NEYtWGhGT2hMMDMwZk9VZ3Z0MlRFcGo3YUFKYTVXX25FVjVNZ0VkYjNhU1ZVY21iMC1SY0NTYWFRZjA4V1BuNkhBTkZmNDFTdUttSnZXZw?oc=5",
+    "d": "2026-12-17T22:07:07+00:00",
+    "f": "Revista Peruana de Derecho Constitucional",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-18T02:19:50.473884+00:00",
- "updated_lima": "17/12/2026 21:19",
+ "updated": "2026-12-18T05:04:48.356212+00:00",
+ "updated_lima": "18/12/2026 00:04",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -146,7 +146,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 62
+   "count": 63
   },
   {
    "id": "regulacion-pe",
@@ -156,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 60
   },
   {
    "id": "uso-pe",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 47
   },
   {
    "id": "privacidad-pe",
@@ -210,6 +210,17 @@
    "src": "elcomercio",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "La ausencia de habilitación para el uso de inteligencia artificial (IA) para la generación y valoración de pruebas en el procedimiento administrativo sancionador",
+   "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tMElUX0I5cjRSZzlPUkJxb1lYUHoxYXBsX3p0NEYtWGhGT2hMMDMwZk9VZ3Z0MlRFcGo3YUFKYTVXX25FVjVNZ0VkYjNhU1ZVY21iMC1SY0NTYWFRZjA4V1BuNkhBTkZmNDFTdUttSnZXZw?oc=5",
+   "d": "2026-12-17T22:07:07+00:00",
+   "f": "Revista Peruana de Derecho Constitucional",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
