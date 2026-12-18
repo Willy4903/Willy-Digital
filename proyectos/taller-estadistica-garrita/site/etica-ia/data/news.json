@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-18T15:01:50.687466+00:00",
+ "checked": "2026-12-18T16:20:19.560277+00:00",
  "changes": {
-  "checked": "2026-12-18T15:01:50.687466+00:00",
-  "baseline": "2026-12-18T14:20:23.787700+00:00",
+  "checked": "2026-12-18T16:20:19.560277+00:00",
+  "baseline": "2026-12-18T16:07:12.150367+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-18T14:20:23.787700+00:00",
-  "baseline": "2026-12-18T14:07:13.279314+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
-    "d": "2026-12-16T02:47:17+00:00",
-    "f": "24-horas",
-    "r": "Latam",
+    "t": "Trump se pronunció en contra de la regulación global de la IA y planteó la posibilidad de un acuerdo con China",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcng2bEloT2dxWDBVcTJicFVlV2tWeGR5SUpXaGNJRDl3R0IwUjhSbFpaQWROTVVMT1FYNzN0WWxvc0xnTGx4dXNnTXVtMjhCWG9PY1FjN01qYUpQM0ZEVXhidG15Y0xGYXlta1l6UjlpU2pDc2RZb0pwdmtyT2RiX05SMkFFaWh6cjBnOWFma0dEQjFKdXBrYXd5RWo0ZUxCY19nTkJ6ekwyS3RNVTBoekxHMDNaLWF1Q29RdVl0Wnk5UkhzZDJyTHBVX24xWjVDRnc?oc=5",
+    "d": "2026-12-16T10:02:46+00:00",
+    "f": "Incrypted",
+    "r": "Mundo",
     "s": "",
-    "src": "normas-latam",
+    "src": "normas-mundo",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-18T15:01:50.687466+00:00",
- "updated_lima": "18/12/2026 10:01",
+ "last_changes": {
+  "checked": "2026-12-18T16:20:19.560277+00:00",
+  "baseline": "2026-12-18T16:07:12.150367+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Trump se pronunció en contra de la regulación global de la IA y planteó la posibilidad de un acuerdo con China",
+    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcng2bEloT2dxWDBVcTJicFVlV2tWeGR5SUpXaGNJRDl3R0IwUjhSbFpaQWROTVVMT1FYNzN0WWxvc0xnTGx4dXNnTXVtMjhCWG9PY1FjN01qYUpQM0ZEVXhidG15Y0xGYXlta1l6UjlpU2pDc2RZb0pwdmtyT2RiX05SMkFFaWh6cjBnOWFma0dEQjFKdXBrYXd5RWo0ZUxCY19nTkJ6ekwyS3RNVTBoekxHMDNaLWF1Q29RdVl0Wnk5UkhzZDJyTHBVX24xWjVDRnc?oc=5",
+    "d": "2026-12-16T10:02:46+00:00",
+    "f": "Incrypted",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-18T16:20:19.560277+00:00",
+ "updated_lima": "18/12/2026 11:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -56,7 +69,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "gestion-tec",
@@ -96,7 +109,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 16
+   "count": 19
   },
   {
    "id": "elperuano",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "id": "infobae",
@@ -126,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "cepal",
@@ -155,9 +168,8 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -196,12 +208,22 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "RoboThink, franquicia internacional de robótica educativa, amplía su presencia en seis distritos de Lima",
+   "u": "https://gestion.pe/empresasg/robothink-peru-franquicia-de-robotica-educativa-y-programacion-para-ninos-anuncia-su-expansion-en-lima-noticia/",
+   "d": "2026-12-18T15:15:39+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "RoboThink Perú amplía su presencia en Lima con nuevos espacios de formación en robótica, programación e inteligencia artificial para niños.",
+   "src": "gestion",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "Unión Europea afirma que no debe permitirse que las empresas utilicen la IA para despedir a trabajadores",
    "u": "https://elcomercio.pe/tecnologia/inteligencia-artificial/union-europea-afirma-que-no-debe-permitirse-que-las-empresas-utilicen-la-ia-para-despedir-a-trabajadores-trabajo-mercado-laboral-noticia/",
@@ -434,10 +456,32 @@
    "topic": "normativa"
   },
   {
+   "t": "Trump rechazó en el G20 una regulación global de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQZ1lvRDVoeXlqakZqdkxOdnhUaW5DZEk0dWVuQUpQblVVOEdvaW8zcnhCTThwMU91b2ZJamE5OGVXSnp0S0wzLUVYSVk3Z0Mtcy0wY2VRUHJNUk02TkJBLWhUQ295OHZPZzg5d29wS0lIRjAyXzI0eDQ5QmdabGp4ZkFQcDZWbjEzTEFyOE1GbWFTVHY0djVfWTA4QmZyblByOWxUdzlUbVI5S1BWU3pQRVhQR3VyNTdDalIxZnVreENLZlBhT09zSFlyTE0?oc=5",
+   "d": "2026-12-16T12:37:51+00:00",
+   "f": "El Argentino Diario",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump condiciona la regulación de la IA a que China también adopte controles",
    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdGxxWHc3YW9NcFFDek1SdEpFanp0eDRLNHE3NGVZSC1majVWTTRjeFpuaGhTaFRYR0ItbXNXdW5VaUF1Z3NxdWNMcUpKbHI0T2tmN2hhZEhPV0JaV3ZIa19weUpVdHJtTGNGR1BWcm5fQnBpYUtnVE5SXzNBaEZDTlZHS0paN1E1TFdnY3loVGRIbUxYWUUxOWhvdkFIQmNoMTdoNEVRUjZJV0ExOW9HR2ZsLVNxNlFUNUU3QW01QTQ5d9IBxwFBVV95cUxNRkdhZmVBNzZ3VURLUWY0dE5GMl9lZEl5S0ZDYXhOV0pvYlVuaWxPNlQweTJxeENvWEMzd0tHZGNTemVVTUswRTZDNDFuUEZjNUs5eHBqbEtNd1padElYSFR0RUFlYlNZd0Ric0NpaXJzVWR4RXIzTlEzaTIzQlJxOF9oRnB0R1pDRDBlc05raEdzS0JFSVVybGU0THVDSllLbFNoWXNIZExpdHNpRklmNWlESVU3OWZvSzVwTHplM3ZldHBobG5n?oc=5",
    "d": "2026-12-16T11:49:00+00:00",
    "f": "www.ecotvpanama.com",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump se pronunció en contra de la regulación global de la IA y planteó la posibilidad de un acuerdo con China",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcng2bEloT2dxWDBVcTJicFVlV2tWeGR5SUpXaGNJRDl3R0IwUjhSbFpaQWROTVVMT1FYNzN0WWxvc0xnTGx4dXNnTXVtMjhCWG9PY1FjN01qYUpQM0ZEVXhidG15Y0xGYXlta1l6UjlpU2pDc2RZb0pwdmtyT2RiX05SMkFFaWh6cjBnOWFma0dEQjFKdXBrYXd5RWo0ZUxCY19nTkJ6ekwyS3RNVTBoekxHMDNaLWF1Q29RdVl0Wnk5UkhzZDJyTHBVX24xWjVDRnc?oc=5",
+   "d": "2026-12-16T10:02:46+00:00",
+   "f": "Incrypted",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -991,6 +1035,17 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "La IA centrará el debate del G20 entre demandas de regulación y el impulso a la inversión",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNa2RGeGtUU2h5VThIR082emRhVFNKVGtBaWpPNU1RLUo2Ry1WMWRBallkdFpnclZFNy1PNlh4TkhYRm5TUU0yRXJvSUNJeEozLWdubGtYNmtERDNEclNYVlp3S0hMTkJBS2Q4REVoaG1hWS0zVEs4V2xFWkRiYzdaMVFUQ1ZFN2JYN3ZwODkza1AtX29PNDdLakE2MHBmZWFrNUstT05yS3U5ZzZMeEFKalNRZkNCbWVfVWdLa0VOb0c2bWZ50gHKAUFVX3lxTE9RX1Y2aTZBbWZVQXFqMzl0ZlV5ajRmckVCd243VnVTdUliVW9Qdk9MelZPWUdXRGxxRklwenU5WE9aaUd6OWtaTTJheERjd1RRUkZQcmtscWlzbFVOdTB6b1dlRFl0S2YwVGgxYWNIMWltaXBnYWVHWmtFeFktTHNtM1VuYThXRVIwQVZpQWhGa19FTWZTbTZRbE9WbVc0anZXVl92d1VaX0FyVDR2MUhBcnRKdGZjQzdrdTdHRFNYZE9leFpHdWdJWWc?oc=5",
+   "d": "2026-12-12T15:47:22+00:00",
+   "f": "La Vanguardia",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
