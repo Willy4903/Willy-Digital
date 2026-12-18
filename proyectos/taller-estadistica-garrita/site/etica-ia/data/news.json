@@ -1,38 +1,37 @@
 {
- "checked": "2026-12-18T16:20:19.560277+00:00",
+ "checked": "2026-12-18T18:47:25.773323+00:00",
  "changes": {
-  "checked": "2026-12-18T16:20:19.560277+00:00",
-  "baseline": "2026-12-18T16:07:12.150367+00:00",
+  "checked": "2026-12-18T18:47:25.773323+00:00",
+  "baseline": "2026-12-18T18:19:49.453690+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 0,
   "revised_count": 0,
-  "items": [
-   {
-    "t": "Trump se pronunció en contra de la regulación global de la IA y planteó la posibilidad de un acuerdo con China",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcng2bEloT2dxWDBVcTJicFVlV2tWeGR5SUpXaGNJRDl3R0IwUjhSbFpaQWROTVVMT1FYNzN0WWxvc0xnTGx4dXNnTXVtMjhCWG9PY1FjN01qYUpQM0ZEVXhidG15Y0xGYXlta1l6UjlpU2pDc2RZb0pwdmtyT2RiX05SMkFFaWh6cjBnOWFma0dEQjFKdXBrYXd5RWo0ZUxCY19nTkJ6ekwyS3RNVTBoekxHMDNaLWF1Q29RdVl0Wnk5UkhzZDJyTHBVX24xWjVDRnc?oc=5",
-    "d": "2026-12-16T10:02:46+00:00",
-    "f": "Incrypted",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "new"
-   }
-  ]
+  "items": []
  },
  "last_changes": {
-  "checked": "2026-12-18T16:20:19.560277+00:00",
-  "baseline": "2026-12-18T16:07:12.150367+00:00",
+  "checked": "2026-12-18T18:07:12.852844+00:00",
+  "baseline": "2026-12-18T16:20:19.560277+00:00",
   "comparable": true,
-  "added_count": 1,
+  "added_count": 2,
   "revised_count": 0,
   "items": [
    {
-    "t": "Trump se pronunció en contra de la regulación global de la IA y planteó la posibilidad de un acuerdo con China",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcng2bEloT2dxWDBVcTJicFVlV2tWeGR5SUpXaGNJRDl3R0IwUjhSbFpaQWROTVVMT1FYNzN0WWxvc0xnTGx4dXNnTXVtMjhCWG9PY1FjN01qYUpQM0ZEVXhidG15Y0xGYXlta1l6UjlpU2pDc2RZb0pwdmtyT2RiX05SMkFFaWh6cjBnOWFma0dEQjFKdXBrYXd5RWo0ZUxCY19nTkJ6ekwyS3RNVTBoekxHMDNaLWF1Q29RdVl0Wnk5UkhzZDJyTHBVX24xWjVDRnc?oc=5",
-    "d": "2026-12-16T10:02:46+00:00",
-    "f": "Incrypted",
+    "t": "Adultos mayores de Pueblo Libre aprenden a identificar estafas con inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk5QYlFIcm1ueExZY0twMHhmYUlwSWdlUFR5Ni1oR0l0X18xMEJJQXM0c1ctRUlqQkxHWnk0WnZQb2RwOHExbnlZenJsYVZuLS01dHIxQmkzX2cydE50R3R4Rzd6QmRvMDFhY2ZuRVJfTDFRZTBycjdMTWZ3ckdoOW5IaGVFaXAtd3VFaWR5RDRWU28wNGM1ZTAtaVVCRVJUWFhfcF9lUGhqTzYzdnlhMmlqcDFUaVZIc0tpcmJUbw?oc=5",
+    "d": "2026-12-18T17:00:03+00:00",
+    "f": "Serperuano",
+    "r": "Perú",
+    "s": "",
+    "src": "privacidad-pe",
+    "c": "etica",
+    "topic": "seguridad",
+    "change": "new"
+   },
+   {
+    "t": "La batalla global por la regulación de la inteligencia artificial",
+    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFU4U2pva1NmSmMtS0p0VV9QVmdJa2JmVzllYVU1dFBRS2pkdHFuUUg5bEFuTS1rdV9BcUVHVWpCUjdORDRNc2E3Y1ZJaDFRbnJ5MUdaeDJNUXUzcWZjdkJhbDRtek5OQUNzazdQcEdqWGhuWllOcnJHZGhKZXJ1OFI0bE9MUHNDTkJYdjdRWk1qR0hOXzFGQUl4S2NRR0l2bVBaaENjUGhmVWotRi1VN2hhd1VjM21HZ19r?oc=5",
+    "d": "2026-12-18T13:29:21+00:00",
+    "f": "El Siglo de Durango",
     "r": "Mundo",
     "s": "",
     "src": "normas-mundo",
@@ -42,8 +41,8 @@
    }
   ]
  },
- "updated": "2026-12-18T16:20:19.560277+00:00",
- "updated_lima": "18/12/2026 11:20",
+ "updated": "2026-12-18T18:47:25.773323+00:00",
+ "updated_lima": "18/12/2026 13:47",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -119,7 +118,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -129,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "id": "infobae",
@@ -139,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 7
+   "count": 9
   },
   {
    "id": "cepal",
@@ -149,7 +148,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "id": "unesco",
@@ -169,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 59
+   "count": 60
   },
   {
    "id": "uso-pe",
@@ -179,7 +178,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 46
   },
   {
    "id": "privacidad-pe",
@@ -199,7 +198,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 72
+   "count": 71
   },
   {
    "id": "normas-mundo",
@@ -209,10 +208,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 92
+   "count": 93
   }
  ],
  "items": [
+  {
+   "t": "Adultos mayores de Pueblo Libre aprenden a identificar estafas con inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbk5QYlFIcm1ueExZY0twMHhmYUlwSWdlUFR5Ni1oR0l0X18xMEJJQXM0c1ctRUlqQkxHWnk0WnZQb2RwOHExbnlZenJsYVZuLS01dHIxQmkzX2cydE50R3R4Rzd6QmRvMDFhY2ZuRVJfTDFRZTBycjdMTWZ3ckdoOW5IaGVFaXAtd3VFaWR5RDRWU28wNGM1ZTAtaVVCRVJUWFhfcF9lUGhqTzYzdnlhMmlqcDFUaVZIc0tpcmJUbw?oc=5",
+   "d": "2026-12-18T17:00:03+00:00",
+   "f": "Serperuano",
+   "r": "Perú",
+   "s": "",
+   "src": "privacidad-pe",
+   "c": "etica",
+   "topic": "seguridad"
+  },
   {
    "t": "RoboThink, franquicia internacional de robótica educativa, amplía su presencia en seis distritos de Lima",
    "u": "https://gestion.pe/empresasg/robothink-peru-franquicia-de-robotica-educativa-y-programacion-para-ninos-anuncia-su-expansion-en-lima-noticia/",
@@ -223,6 +233,17 @@
    "src": "gestion",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "La batalla global por la regulación de la inteligencia artificial",
+   "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFU4U2pva1NmSmMtS0p0VV9QVmdJa2JmVzllYVU1dFBRS2pkdHFuUUg5bEFuTS1rdV9BcUVHVWpCUjdORDRNc2E3Y1ZJaDFRbnJ5MUdaeDJNUXUzcWZjdkJhbDRtek5OQUNzazdQcEdqWGhuWllOcnJHZGhKZXJ1OFI0bE9MUHNDTkJYdjdRWk1qR0hOXzFGQUl4S2NRR0l2bVBaaENjUGhmVWotRi1VN2hhd1VjM21HZ19r?oc=5",
+   "d": "2026-12-18T13:29:21+00:00",
+   "f": "El Siglo de Durango",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "Unión Europea afirma que no debe permitirse que las empresas utilicen la IA para despedir a trabajadores",
