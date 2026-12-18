@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-17T12:00:04-05:00",
+ "corte": "2026-12-17T17:37:33-05:00",
  "peliculas": [
   {
    "id": "avengers doomsday 3d",
@@ -73,89 +73,6 @@
    "reparto": [],
    "origen": "",
    "cines": [
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
-     "dias": {
-      "2026-12-17": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-18": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-19": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-20": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-21": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-22": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-23": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ]
-     }
-    },
     {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/avengers-doomsday-dob-r",
@@ -240,6 +157,89 @@
      }
     },
     {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
+     "dias": {
+      "2026-12-17": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-18": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-19": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-20": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-21": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-22": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-23": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ]
+     }
+    },
+    {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
@@ -300,7 +300,8 @@
        "Piura",
        "Pucallpa",
        "Puno",
-       "Tacna"
+       "Tacna",
+       "Trujillo"
       ],
       "2026-12-18": [
        "Arequipa",
@@ -457,8 +458,8 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/b25e0e7a-c555-4333-849f-5209e857b848.jpeg",
-   "fuente_sinopsis": "Cine Star"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/b25e0e7a-c555-4333-849f-5209e857b848.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
    "id": "avengers doomsday infinity vision",
@@ -637,15 +638,6 @@
    "origen": "Perú",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/coquito-la-pelicula",
-     "dias": {
-      "2026-12-17": [
-       "Lima"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
@@ -671,9 +663,28 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/coquito-la-pelicula",
+     "dias": {
+      "2026-12-17": [
+       "Lima",
+       "Tarapoto"
+      ],
+      "2026-12-18": [
+       "Tarapoto"
+      ],
+      "2026-12-19": [
+       "Tarapoto"
+      ],
+      "2026-12-20": [
+       "Tarapoto"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/8f3cdda6-f9ce-4246-9b1e-23685d98b5b7.jpeg"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/8f3cdda6-f9ce-4246-9b1e-23685d98b5b7.jpeg"
   },
   {
    "id": "duna parte 3",
@@ -683,55 +694,6 @@
    "reparto": [],
    "origen": "",
    "cines": [
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-3-dob-r",
-     "dias": {
-      "2026-12-17": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2026-12-18": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Lima"
-      ],
-      "2026-12-19": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Lima"
-      ],
-      "2026-12-20": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Lima"
-      ],
-      "2026-12-21": [
-       "Ayacucho",
-       "Chimbote",
-       "Lima"
-      ],
-      "2026-12-22": [
-       "Ayacucho",
-       "Chimbote",
-       "Lima"
-      ],
-      "2026-12-23": [
-       "Ayacucho",
-       "Chimbote",
-       "Lima"
-      ]
-     }
-    },
     {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-dob-r",
@@ -770,10 +732,65 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-3-dob-r",
+     "dias": {
+      "2026-12-17": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-18": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-19": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-20": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2026-12-21": [
+       "Ayacucho",
+       "Chimbote",
+       "Lima"
+      ],
+      "2026-12-22": [
+       "Ayacucho",
+       "Chimbote",
+       "Lima"
+      ],
+      "2026-12-23": [
+       "Ayacucho",
+       "Chimbote",
+       "Lima"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/6fcb22f7-6e84-4c71-9c22-e7e3ba15a7a7.jpeg",
-   "fuente_sinopsis": "Cine Star"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/6fcb22f7-6e84-4c71-9c22-e7e3ba15a7a7.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
    "id": "duna parte tres",
@@ -801,7 +818,8 @@
        "Piura",
        "Pucallpa",
        "Puno",
-       "Tacna"
+       "Tacna",
+       "Trujillo"
       ],
       "2026-12-18": [
        "Arequipa",
@@ -884,7 +902,6 @@
       "2026-12-17": [
        "Arequipa",
        "Huancayo",
-       "Huanuco",
        "Lima",
        "Piura",
        "Trujillo"
@@ -1045,9 +1062,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-17": [
-       "Lima"
-      ],
       "2026-12-18": [
        "Lima"
       ],
@@ -1196,6 +1210,15 @@
    "origen": "Perú",
    "cines": [
     {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
+     "dias": {
+      "2026-12-17": [
+       "Lima"
+      ]
+     }
+    },
+    {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
@@ -1223,6 +1246,7 @@
      }
     }
    ],
+   "poster": "https://www.cinestar.com.pe/bucket/images/cine/43679337-c6f0-49c3-a5da-29ca1b8f8565.jpeg",
    "recomendada": "Acción peruana para quienes quieren volver al universo de la serie."
   },
   {
@@ -1241,9 +1265,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-17": [
-       "Lima"
-      ],
       "2026-12-18": [
        "Lima"
       ],
@@ -1343,15 +1364,6 @@
      }
     },
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
-     "dias": {
-      "2026-12-17": [
-       "Lima"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
      "dias": {
@@ -1377,9 +1389,18 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
+     "dias": {
+      "2026-12-17": [
+       "Lima"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/140890c1-a443-4c8f-874d-badd49aeaae5.jpeg",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/140890c1-a443-4c8f-874d-badd49aeaae5.jpeg",
    "recomendada": "Para seguir la historia de Panem desde la perspectiva del joven Haymitch."
   },
   {
@@ -1530,9 +1551,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-17": [
-       "Lima"
-      ],
       "2026-12-18": [
        "Lima"
       ],
