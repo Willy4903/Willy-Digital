@@ -16,7 +16,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: ['index.html', '.github/workflows/sincronizar.yml']
+    paths: ['index.html', 'scripts/**', '.github/workflows/sincronizar.yml']
 permissions:
   contents: write
   pages: write
@@ -51,6 +51,8 @@ jobs:
       cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 50
+    outputs:
+      corte: ${{ steps.prep.outputs.corte }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -138,7 +140,23 @@ jobs:
           else
             echo "::warning::No se obtuvo un corte validado de Perú Informado; se conserva la última información válida."
           fi
+          # Publicaciones recientes del INEI para #/datos (si el proyecto ya trae el lector).
+          cd "$tmp/coyuntura-peru"
+          if [ -f scripts/actualizar_inei.py ] && python scripts/actualizar_inei.py; then
+            cp data/inei.json data/inei.js "$GITHUB_WORKSPACE/proyectos/demo-taller-ia/coyuntura-peru/data/"
+            cd "$GITHUB_WORKSPACE"
+            git add proyectos/demo-taller-ia/coyuntura-peru/data/inei.json proyectos/demo-taller-ia/coyuntura-peru/data/inei.js
+            if ! git diff --cached --quiet; then
+              git config user.name 'willy-digital-bot'
+              git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+              git commit -m 'Actualizar publicaciones del INEI en Perú Informado'
+              git pull --rebase origin main
+              git push origin HEAD:main
+            fi
+          fi
+          cd "$GITHUB_WORKSPACE"
       - name: Preparar copia de compilación separada
+        id: prep
         run: |
           mkdir -p "$RUNNER_TEMP/build" _site
           cp -a proyectos/. "$RUNNER_TEMP/build/"
@@ -149,6 +167,8 @@ jobs:
           from pathlib import Path
           data={'synced_at':datetime.datetime.now(datetime.timezone.utc).isoformat(),'sources':{p.parent.name:p.read_text().strip() for p in Path('proyectos').glob('*/.source-revision')}}
           Path('_site/sync-status.json').write_text(json.dumps(data,indent=2))
+          import os
+          with open(os.environ['GITHUB_OUTPUT'],'a') as f: f.write(f"corte={data['synced_at']}\n")
           PY
       - name: Compilar IA Radar, fútbol, Liga 1 y ética
         shell: bash
@@ -208,13 +228,19 @@ jobs:
           python -m pip install -r pipeline/requirements.txt
           python pipeline/build.py
           cp -a dist "$GITHUB_WORKSPACE/_site/observatorio-elnino-peru"
+      - name: Sellar día y hora de actualización en cada página
+        # Inserta "Actualizado dd/mm/aaaa hh:mm (Lima)" en cada módulo y genera
+        # estado-paginas.json (lo leen el portal y el job "verificar").
+        run: python scripts/estado_paginas.py _site
       - name: Validar entradas principales
         shell: bash
         run: |
           set -euo pipefail
           for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html taller-estadistica-garrita/dengue/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html; do
             test -s "_site/$page"
+            grep -q 'id="wd-actualizado"' "_site/$page" || { echo "::error::$page sin fecha de actualización"; exit 1; }
           done
+          test -s _site/estado-paginas.json
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -229,3 +255,67 @@ jobs:
     steps:
       - id: deploy
         uses: actions/deploy-pages@v4
+  verificar:
+    # Supervisión: comprueba en el sitio publicado que cada página lleva el corte
+    # nuevo y que sus datos no están atrasados. Si algo falla abre (o actualiza)
+    # un issue de alerta; cuando todo vuelve a estar bien, lo cierra.
+    needs: [decidir, sincronizar, publicar]
+    if: ${{ always() && needs.decidir.outputs.publicar == 'true' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      issues: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TITULO: 'Alerta: páginas de Willy Digital sin actualizar'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: scripts
+      - name: Verificar páginas publicadas
+        id: ver
+        shell: bash
+        env:
+          SINCRONIZAR: ${{ needs.sincronizar.result }}
+          PUBLICAR: ${{ needs.publicar.result }}
+          CORTE: ${{ needs.sincronizar.outputs.corte }}
+        run: |
+          set -uo pipefail
+          if [ "$SINCRONIZAR" != success ] || [ "$PUBLICAR" != success ]; then
+            printf '## La publicación falló\n\nsincronizar: %s · publicar: %s\n' "$SINCRONIZAR" "$PUBLICAR" | tee verificacion.md >> "$GITHUB_STEP_SUMMARY"
+            echo "ok=false" >> "$GITHUB_OUTPUT"; exit 1
+          fi
+          if python3 scripts/verificar_publicacion.py "https://willy4903.github.io/Willy-Digital/" "$CORTE"; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"; exit 1
+          fi
+      - name: Abrir, actualizar o cerrar la alerta
+        if: ${{ always() && steps.ver.outputs.ok != '' }}
+        shell: bash
+        env:
+          OK: ${{ steps.ver.outputs.ok }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          num=$(gh api "repos/$GH_REPO/issues?state=open&per_page=100" --jq ".[] | select(.title == \"$TITULO\") | .number" | head -n1)
+          cuando=$(TZ=America/Lima date '+%d/%m/%Y %H:%M')
+          if [ "$OK" = true ]; then
+            if [ -n "$num" ]; then
+              gh api "repos/$GH_REPO/issues/$num/comments" -f body="Resuelto el $cuando (Lima): todas las páginas se publicaron con el corte nuevo y datos al día. $RUN_URL" >/dev/null
+              gh api -X PATCH "repos/$GH_REPO/issues/$num" -f state=closed >/dev/null
+            fi
+            exit 0
+          fi
+          cuerpo="$(cat verificacion.md 2>/dev/null || echo 'Sin detalle.')
+
+          Última revisión: $cuando (Lima) · $RUN_URL
+
+          Este issue se cierra solo cuando una ejecución posterior verifica todas las páginas."
+          if [ -n "$num" ]; then
+            gh api -X PATCH "repos/$GH_REPO/issues/$num" -f body="$cuerpo" >/dev/null
+          else
+            gh api "repos/$GH_REPO/issues" -f title="$TITULO" -f body="$cuerpo" >/dev/null
+          fi
