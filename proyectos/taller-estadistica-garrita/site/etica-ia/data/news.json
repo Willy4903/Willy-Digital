@@ -1,48 +1,49 @@
 {
- "checked": "2026-12-19T12:19:55.432170+00:00",
+ "checked": "2026-12-19T14:24:05.666658+00:00",
  "changes": {
-  "checked": "2026-12-19T12:19:55.432170+00:00",
-  "baseline": "2026-12-19T12:07:14.224949+00:00",
+  "checked": "2026-12-19T14:24:05.666658+00:00",
+  "baseline": "2026-12-19T14:10:52.571052+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-19T04:07:15.901660+00:00",
-  "baseline": "2026-12-19T02:20:19.085430+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 2,
   "items": [
    {
-    "t": "Estafas en Perú superarían las 40,000 denuncias en 2026: ¿cómo opera el fraude con IA?",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRU5VN3B3WTF4ODlaOEw1M25ZUTJzNFFCak5fVDlkSGdwZ2l1QmNSU0NxYWRyMW5OZEZySlRFcGtrN0V2Zm91REFoRTY5NWo3TFNaWS14bkZqTzlzeXNXekZCTmN2Q3RhRmc2RlN0N24tUmFTYl8wanpGalhkblQ5V2c4a084bGY0a09uaFpUQmdiZUFYMDgtc1g0Z2V5bHhnZVo1ZkhsRnoxNmoyMThxX0Q1VzVoTS0xTEEzcA?oc=5",
-    "d": "2026-12-17T21:09:31+00:00",
-    "f": "Gestión",
+    "t": "“Están por encima de la ley”, la critica de Dario Amodei, CEO de Anthropic, a la reincorporación de Jensen Huang a Nvidia",
+    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzJvRXowbmhjd2hCTVIxcmRLQkt6SS1KY25pWGVWalB5Rnk1ZFVEd1NzQTlCQ2JjMmZyYTl0bjJlSkp5S195S1BIZUF5eVk1aWhITFplWFR2Yld3WE81dlZlRDhUVUVFZ0tpak92eEdYTEo1N2g4eW82dTc5cDNXUlNwTE1jTnBzd21kQ2lvblQzUy0zalRxQzNESU9SYThDVkQxSGpBcWM3QUxFaXdkUUhsNDBibng3bklHc0dOeFY0cTFENWZiWnRzOFQ4NjdSRExQVUh0SE82OXlZbzBRQzJVVnhRWGc5eHZuN3FOb9IBigJBVV95cUxQWEFRTFdXMUpTNzVEZ3BtNnpPU3QzQ2FBZFdZYUg2Q0xZM3daV2JTaHI0TlBsRm84NnRRQzZoSlZRbE9McEZjcmNhNFBsMVV3SHFlNmhMQzZVSWcwYVluNXgwb3hybWJkazBIZUhKUzJ4X2dVdVNZdzZ0MGR4N2RMWG1GZ2xiYjJGWXpkWUEyRmFYYzFMSV9vSWhQazRpTnFZOFVPc2Q4RXpPZnNkZ0ViUnF1amlJNlBQT0pTZlNYNDhLRTdMUnI2UkxoRW9STXBUZlBmcHFJZ2VvUFlGOWVyR0sxVkt2V3ZOWk1QaldtSHFRRDBUUk5KcEVkcGJaU2RHWGtjNkl5c2xlUQ?oc=5",
+    "d": "2026-12-19T12:02:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
     "s": "",
-    "src": "gestion-gn",
-    "c": "etica",
-    "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "Regulación de la inteligencia artificial: ONU advierte",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTVlCVWFqdFk2NExBZWNNcU9kRlR4bUFLQUVpTEJ0WDVYTV9DTVNxM0U0MWR3a2hnNWppSmJPVk1HejkzMk5LME90MmpmWEU1RUhCbThZS21BT0ZKUF9NZXE0TlBqNjljOUFuU05ISDI4clJyUE0tSVJ1VW9VNmtyeDJYN25NYVhzSWkza25IN2FhM2t1NFMwWVl3Um9KRjJYRUFlLUIxZ3I3Z1dvSXfSAbgBQVVfeXFMTVVPNDZPVDdQa0RjS1VrWFVpQUFYR3JwYTdpd1E1dnJXWU1YUkZHQ1l4NG05SDQzUFhhbGZPWThlMkZuTm9iWGVwc3RyeGU1YmxTYUZ6WlVNbU9wZUYwZ0ZuT252RWliSXp0aU9sLURMUW5TYjBWQnR2NXdiakY0Q3l2TkxBQWczVkVJUlB3WUdSWF9GTVNydGQxdTBxZldBNHBoV2FyZThDSEZra0E5NEVnSGFCbTlvZw?oc=5",
-    "d": "2026-12-16T19:01:00+00:00",
-    "f": "Diario Occidente",
-    "r": "Mundo",
-    "s": "",
-    "src": "normas-mundo",
+    "src": "infobae",
     "c": "etica",
     "topic": "normativa",
-    "change": "revised"
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-19T12:19:55.432170+00:00",
- "updated_lima": "19/12/2026 07:19",
+ "last_changes": {
+  "checked": "2026-12-19T14:24:05.666658+00:00",
+  "baseline": "2026-12-19T14:10:52.571052+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "“Están por encima de la ley”, la critica de Dario Amodei, CEO de Anthropic, a la reincorporación de Jensen Huang a Nvidia",
+    "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzJvRXowbmhjd2hCTVIxcmRLQkt6SS1KY25pWGVWalB5Rnk1ZFVEd1NzQTlCQ2JjMmZyYTl0bjJlSkp5S195S1BIZUF5eVk1aWhITFplWFR2Yld3WE81dlZlRDhUVUVFZ0tpak92eEdYTEo1N2g4eW82dTc5cDNXUlNwTE1jTnBzd21kQ2lvblQzUy0zalRxQzNESU9SYThDVkQxSGpBcWM3QUxFaXdkUUhsNDBibng3bklHc0dOeFY0cTFENWZiWnRzOFQ4NjdSRExQVUh0SE82OXlZbzBRQzJVVnhRWGc5eHZuN3FOb9IBigJBVV95cUxQWEFRTFdXMUpTNzVEZ3BtNnpPU3QzQ2FBZFdZYUg2Q0xZM3daV2JTaHI0TlBsRm84NnRRQzZoSlZRbE9McEZjcmNhNFBsMVV3SHFlNmhMQzZVSWcwYVluNXgwb3hybWJkazBIZUhKUzJ4X2dVdVNZdzZ0MGR4N2RMWG1GZ2xiYjJGWXpkWUEyRmFYYzFMSV9vSWhQazRpTnFZOFVPc2Q4RXpPZnNkZ0ViUnF1amlJNlBQT0pTZlNYNDhLRTdMUnI2UkxoRW9STXBUZlBmcHFJZ2VvUFlGOWVyR0sxVkt2V3ZOWk1QaldtSHFRRDBUUk5KcEVkcGJaU2RHWGtjNkl5c2xlUQ?oc=5",
+    "d": "2026-12-19T12:02:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-19T14:24:05.666658+00:00",
+ "updated_lima": "19/12/2026 09:24",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -118,7 +119,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "gobpe",
@@ -138,7 +139,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "id": "cepal",
@@ -188,7 +189,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 52
+   "count": 53
   },
   {
    "id": "normas-latam",
@@ -198,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 76
+   "count": 75
   },
   {
    "id": "normas-mundo",
@@ -207,11 +208,23 @@
    "site": "https://news.google.com",
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
-   "ok": true,
-   "count": 93
+   "ok": false,
+   "count": 0,
+   "error": "HTTPError: HTTP Error 429: Too Many Requests"
   }
  ],
  "items": [
+  {
+   "t": "“Están por encima de la ley”, la critica de Dario Amodei, CEO de Anthropic, a la reincorporación de Jensen Huang a Nvidia",
+   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSzJvRXowbmhjd2hCTVIxcmRLQkt6SS1KY25pWGVWalB5Rnk1ZFVEd1NzQTlCQ2JjMmZyYTl0bjJlSkp5S195S1BIZUF5eVk1aWhITFplWFR2Yld3WE81dlZlRDhUVUVFZ0tpak92eEdYTEo1N2g4eW82dTc5cDNXUlNwTE1jTnBzd21kQ2lvblQzUy0zalRxQzNESU9SYThDVkQxSGpBcWM3QUxFaXdkUUhsNDBibng3bklHc0dOeFY0cTFENWZiWnRzOFQ4NjdSRExQVUh0SE82OXlZbzBRQzJVVnhRWGc5eHZuN3FOb9IBigJBVV95cUxQWEFRTFdXMUpTNzVEZ3BtNnpPU3QzQ2FBZFdZYUg2Q0xZM3daV2JTaHI0TlBsRm84NnRRQzZoSlZRbE9McEZjcmNhNFBsMVV3SHFlNmhMQzZVSWcwYVluNXgwb3hybWJkazBIZUhKUzJ4X2dVdVNZdzZ0MGR4N2RMWG1GZ2xiYjJGWXpkWUEyRmFYYzFMSV9vSWhQazRpTnFZOFVPc2Q4RXpPZnNkZ0ViUnF1amlJNlBQT0pTZlNYNDhLRTdMUnI2UkxoRW9STXBUZlBmcHFJZ2VvUFlGOWVyR0sxVkt2V3ZOWk1QaldtSHFRRDBUUk5KcEVkcGJaU2RHWGtjNkl5c2xlUQ?oc=5",
+   "d": "2026-12-19T12:02:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Los seis desafíos que marcan el futuro de la educación en el Perú: de la inteligencia artificial al bienestar estudiantil",
    "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPMlg2aTVRUEtsQjlpMll3ODkycnc4M2NpQkZvYmktNmUyWk9xd1BSSERMaDBLVkpiU0p0ODdYeE9Tbk54Sm1pREsza1ZJTERVNy1NUVQ5Zk1qUjc0cWJuelg0SFB4b1RjTlZzM1Q3NzRUd19ib0JhVm9TUG16VmNGMnUydWJock03aVpsWnVtWWx0WnlpSVZGUHc4YlZKYVBRM25reHMtdnZqakI5SHZLdE1mZmNkY3BLVkZtcy1oVFZhQVlpT3ZMeXFlM0I1ZWZveXEzZFJTWXJEOVpKeUN4azR5NUZPdjQwaE0tZ3czbWROT1l1R0V3TUhQYw?oc=5",
