@@ -1,16 +1,16 @@
 {
- "checked": "2026-12-19T18:24:59.437968+00:00",
+ "checked": "2026-12-19T21:10:02.058844+00:00",
  "changes": {
-  "checked": "2026-12-19T18:24:59.437968+00:00",
-  "baseline": "2026-12-19T18:19:47.217684+00:00",
+  "checked": "2026-12-19T21:10:02.058844+00:00",
+  "baseline": "2026-12-19T20:19:51.636392+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
   "items": []
  },
  "last_changes": {
-  "checked": "2026-12-19T18:19:47.217684+00:00",
-  "baseline": "2026-12-19T18:07:12.871993+00:00",
+  "checked": "2026-12-19T20:07:29.336279+00:00",
+  "baseline": "2026-12-19T18:24:59.437968+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
@@ -20,17 +20,17 @@
     "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzRjZklmMHM2RXRJRVRMc0NadjdwaDB1dTdGMENteHREbV8yUEhCSGV6cWJQdUZEdzdSemlsT0VvXzZjbnZZaTVBR04zTDU0SFI2NGY1SlVzTmREN0RJV1ZTVlVyRW0ta0NWdmtwRW5TcVlPUUE5UDFKd0JWY2FnM1JMQ2FOemFvYmJNSHpjOU51Y0R4VEgzWkMwZ1A5M0hZWnlMd2hENXdrX3Q1QlprbUZpTHNPOHpJc2c?oc=5",
     "d": "2026-12-02T19:37:04+00:00",
     "f": "Gaceta UNAM",
-    "r": "Mundo",
+    "r": "Latam",
     "s": "",
-    "src": "normas-mundo",
+    "src": "normas-latam",
     "c": "etica",
     "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-19T18:24:59.437968+00:00",
- "updated_lima": "19/12/2026 13:24",
+ "updated": "2026-12-19T21:10:02.058844+00:00",
+ "updated_lima": "19/12/2026 16:10",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -106,7 +106,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "gobpe",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 15
+   "count": 8
   },
   {
    "id": "cepal",
@@ -176,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 53
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -2185,9 +2185,9 @@
    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbzRjZklmMHM2RXRJRVRMc0NadjdwaDB1dTdGMENteHREbV8yUEhCSGV6cWJQdUZEdzdSemlsT0VvXzZjbnZZaTVBR04zTDU0SFI2NGY1SlVzTmREN0RJV1ZTVlVyRW0ta0NWdmtwRW5TcVlPUUE5UDFKd0JWY2FnM1JMQ2FOemFvYmJNSHpjOU51Y0R4VEgzWkMwZ1A5M0hZWnlMd2hENXdrX3Q1QlprbUZpTHNPOHpJc2c?oc=5",
    "d": "2026-12-02T19:37:04+00:00",
    "f": "Gaceta UNAM",
-   "r": "Mundo",
+   "r": "Latam",
    "s": "",
-   "src": "normas-mundo",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
