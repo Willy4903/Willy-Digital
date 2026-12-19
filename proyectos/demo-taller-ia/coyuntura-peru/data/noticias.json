@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-19T07:17:35Z",
+ "generado": "2026-12-19T09:17:33Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 10,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "OjoPúblico": {
    "ok": true,
@@ -17,10 +17,10 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:ojo-publico.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 6,
    "ultima_nota": "2026-12-18T17:40:47Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Convoca": {
    "ok": true,
@@ -28,10 +28,10 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 3,
    "ultima_nota": "2026-12-18T05:00:35Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -39,82 +39,82 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T07:23:21Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 5,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T22:42:00Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 14,
    "ultima_nota": "2026-12-18T17:00:00Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T01:15:00Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-19T04:50:41Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultima_nota": "2026-12-19T08:00:01Z",
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-19T06:09:52Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultima_nota": "2026-12-19T08:30:26Z",
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-19T06:19:01Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultima_nota": "2026-12-19T07:28:19Z",
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "La República": {
    "ok": true,
@@ -122,28 +122,28 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T04:03:33Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-19T06:39:38Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultima_nota": "2026-12-19T09:09:42Z",
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T05:46:03Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Expreso": {
    "ok": true,
@@ -151,121 +151,654 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-18T21:56:47Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultima_nota": "2026-12-19T09:03:46Z",
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T22:56:13Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T05:00:42Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T02:28:00Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T23:33:06Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T02:41:15Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T12:00:00Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-18T07:00:04Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultima_nota": "2026-12-18T09:00:05Z",
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T06:49:56Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T20:46:12Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T16:33:58Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-17T12:57:47Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-19T07:17:35Z",
+   "comprobado": "2026-12-19T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T05:02:30Z",
-   "ultimo_ok": "2026-12-19T07:17:35Z"
+   "ultimo_ok": "2026-12-19T09:17:33Z"
   }
  },
  "items": [
+  {
+   "id": "828aebded8",
+   "sector": "politica",
+   "titulo": "Premier League: Crystal Palace se enfrenta ante Sunderland con la ilusión de salir del fondo la tabla",
+   "resumen": "Sunderland y Crystal Palace se enfrentan en el Stadium of Light, con el arbitraje de Andrew Madley. El duelo se jugará el domingo 20 de diciembre desde las 09:00 horas.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-crystal-palace-se-enfrenta-ante-sunderland-con-la-ilusion-de-salir-del-fondo-la-tabla-noticia-1723520",
+   "fecha": "2026-12-19T09:09:42Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/19/1941015.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Sunderland y Crystal Palace se enfrentan en el Stadium of Light, con el arbitraje de Andrew Madley. El duelo se jugará el domingo 20 de diciembre desde las 09:00 horas.",
+   "puntos": [
+    "Sunderland y Crystal Palace se enfrentan en el Stadium of Light, con el arbitraje de Andrew Madley.",
+    "El duelo se jugará el domingo 20 de diciembre desde las 09:00 horas.",
+    "Mientras que la visita se encuentra exultante por su victoria en la jornada anterior, el equipo local viene de empatar su último partido en el torneo y se espera un partido lleno de acciones en ambas porterías."
+   ],
+   "datos": [
+    {
+     "v": "13 puntos",
+     "t": "cantidad",
+     "c": "El local está en el décimo séptimo puesto y alcanzó 13 puntos (3 PG - 4 PE - 8 PP), mientras que el visitante ha logrado…"
+    },
+    {
+     "v": "2-1",
+     "t": "marcador",
+     "c": "En la jornada anterior, Crystal Palace derrotó 2-1 a Manchester United."
+    },
+    {
+     "v": "20 de diciembre",
+     "t": "fecha",
+     "c": "El duelo se jugará el domingo 20 de diciembre desde las 09:00 horas.."
+    },
+    {
+     "v": "17 de enero",
+     "t": "fecha",
+     "c": "…competencia, el último duelo entre ambos equipos fue el 17 de enero, en el torneo Inglaterra - Premier League 2025-2026, y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/premier-league-crystal-palace-se-enfrenta-ante-sunderland-con-la-ilusion-de-salir-del-fondo-la-tabla-noticia-1723520"
+  },
+  {
+   "id": "e363d690c9",
+   "sector": "politica",
+   "titulo": "Premier League: Ipswich Town quiere volver a ganar ante Brighton and Hove",
+   "resumen": "En la previa de Brighton and Hove vs Ipswich Town, todo lo que tienes que saber de la cita que está prevista para este domingo 20 de diciembre desde las 09:00 horas en The Amex. El árbitro designado será Adam Herczeg.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-ipswich-town-quiere-volver-a-ganar-ante-brighton-and-hove-noticia-1723519",
+   "fecha": "2026-12-19T09:09:41Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/19/1941013.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "En la previa de Brighton and Hove vs Ipswich Town, todo lo que tienes que saber de la cita que está prevista para este domingo 20 de diciembre desde las 09:00 horas en The Amex. El próximo domingo 20 de diciembre, a partir de las 09:00 horas, Ipswich Town enfrenta a Brighton and Hove en The Amex, por el duelo correspondiente a la fecha 16 de la Premier League.",
+   "puntos": [
+    "En la previa de Brighton and Hove vs Ipswich Town, todo lo que tienes que saber de la cita que está prevista para este domingo 20 de diciembre desde las 09:00 horas en The Amex.",
+    "El próximo domingo 20 de diciembre, a partir de las 09:00 horas, Ipswich Town enfrenta a Brighton and Hove en The Amex, por el duelo correspondiente a la fecha 16 de la Premier League.",
+    "El local llega a este partido con ansias de otra victoria, después de haber ganado en la jornada anterior."
+   ],
+   "datos": [
+    {
+     "v": "27 puntos",
+     "t": "cantidad",
+     "c": "El anfitrión está en el tercer puesto con 27 puntos (8 PG - 3 PE - 4 PP), mientras que la visita acumula 12…"
+    },
+    {
+     "v": "20 de diciembre",
+     "t": "fecha",
+     "c": "…que saber de la cita que está prevista para este domingo 20 de diciembre desde las 09:00 horas en The Amex."
+    },
+    {
+     "v": "16 de enero",
+     "t": "fecha",
+     "c": "La última vez que jugaron en contra en este torneo fue el 16 de enero, en el torneo Inglaterra - Premier League 2024-2025, y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/premier-league-ipswich-town-quiere-volver-a-ganar-ante-brighton-and-hove-noticia-1723519"
+  },
+  {
+   "id": "808960c6b9",
+   "sector": "coyuntura",
+   "titulo": "Serie A: Monza visita a Venezia por la fecha 16",
+   "resumen": "La previa del choque de Venezia ante Monza, a disputarse en el estadio Stadio Pierluigi Penzo el domingo 20 de diciembre desde las 09:00 horas. El árbitro será Michael Fabbri.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-monza-visita-a-venezia-por-la-fecha-16-noticia-1723518",
+   "fecha": "2026-12-19T09:09:39Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/19/1941011.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La previa del choque de Venezia ante Monza, a disputarse en el estadio Stadio Pierluigi Penzo el domingo 20 de diciembre desde las 09:00 horas. El equipo visitante espera tener una buena presentación como en la última jornada y volver a quedarse con los tres puntos.",
+   "puntos": [
+    "La previa del choque de Venezia ante Monza, a disputarse en el estadio Stadio Pierluigi Penzo el domingo 20 de diciembre desde las 09:00 horas.",
+    "El equipo visitante espera tener una buena presentación como en la última jornada y volver a quedarse con los tres puntos.",
+    "Por su parte, el anfitrión del duelo viene de igualar su partido anterior y buscará una victoria como local."
+   ],
+   "datos": [
+    {
+     "v": "11 puntos",
+     "t": "cantidad",
+     "c": "El local se ubica en el décimo noveno puesto con 11 puntos (3 PG - 2 PE - 10 PP), mientras que el visitante tiene 16…"
+    },
+    {
+     "v": "1-0",
+     "t": "marcador",
+     "c": "…y el marcador favoreció a Venezia con un marcador de 1-0.."
+    },
+    {
+     "v": "20 de diciembre",
+     "t": "fecha",
+     "c": "…disputarse en el estadio Stadio Pierluigi Penzo el domingo 20 de diciembre desde las 09:00 horas."
+    },
+    {
+     "v": "12 de abril",
+     "t": "fecha",
+     "c": "Jugaron por última vez en esta competencia el 12 de abril, en el torneo Italia - Serie A 2024-2025, y el marcador…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/serie-a-monza-visita-a-venezia-por-la-fecha-16-noticia-1723518"
+  },
+  {
+   "id": "3c84220559",
+   "sector": "politica",
+   "titulo": "Serie A: Por la fecha 16 se enfrentarán Torino y Cagliari",
+   "resumen": "Todos los detalles de la previa del partido entre Torino y Cagliari, que se jugará el domingo 20 de diciembre desde las 09:00 horas en el estadio Stadio Olimpico Grande Torino. Dirige Davide Di Marco.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/serie-a-por-la-fecha-16-se-enfrentaran-torino-y-cagliari-noticia-1723517",
+   "fecha": "2026-12-19T09:09:38Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/19/1941009.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Todos los detalles de la previa del partido entre Torino y Cagliari, que se jugará el domingo 20 de diciembre desde las 09:00 horas en el estadio Stadio Olimpico Grande Torino. Se espera un partido reñido para esta jornada entre dos equipos que buscarán la victoria que les fue esquiva en la fecha pasada (sólo rescataron un empate), para seguir vivos en la temporada actual.",
+   "puntos": [
+    "Todos los detalles de la previa del partido entre Torino y Cagliari, que se jugará el domingo 20 de diciembre desde las 09:00 horas en el estadio Stadio Olimpico Grande Torino.",
+    "Se espera un partido reñido para esta jornada entre dos equipos que buscarán la victoria que les fue esquiva en la fecha pasada (sólo rescataron un empate), para seguir vivos en la temporada actual.",
+    "Su desempeño en las recientes fechas de la temporada actual es irregular: obtuvo 2 derrotas y 2 empates."
+   ],
+   "datos": [
+    {
+     "v": "16 puntos",
+     "t": "cantidad",
+     "c": "…de casa se encuentra en el décimo tercer puesto y tiene 16 puntos (4 PG - 4 PE - 7 PP), mientras que la visita sumó 17…"
+    },
+    {
+     "v": "3-3",
+     "t": "marcador",
+     "c": "Torino igualó 3-3 frente a Inter."
+    },
+    {
+     "v": "0-0",
+     "t": "marcador",
+     "c": "Cagliari igualó 0-0 ante Venezia en la jornada anterior."
+    },
+    {
+     "v": "20 de diciembre",
+     "t": "fecha",
+     "c": "…partido entre Torino y Cagliari, que se jugará el domingo 20 de diciembre desde las 09:00 horas en el estadio Stadio Olimpico Grande…"
+    },
+    {
+     "v": "17 de mayo",
+     "t": "fecha",
+     "c": "El último mano a mano en este certamen fue el 17 de mayo, en el torneo Italia - Serie A 2025-2026, y Cagliari se…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/serie-a-por-la-fecha-16-se-enfrentaran-torino-y-cagliari-noticia-1723517"
+  },
+  {
+   "id": "a0605e6ab6",
+   "sector": "coyuntura",
+   "titulo": "La infernal factura de la irresponsabilidad",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQTzRzeDB1T2lDT3pqd2lNWUxodlFJdWR0cnRtRHl6dmN2UHRkaDF1cDBOYUxPN2ptbnpqQ3E1NThpdmEzb1d0SHB4U0hGSjlseGtEY3Zpd3BZUUN4VFBidEo2Q0ZrRThibmR2cXFYRVN6Y0VJV0h1SG5MUGxXRDZNN2ZOTG9GQQ?oc=5",
+   "fecha": "2026-12-19T09:03:46Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Luis-Garcia-Miro.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/la-infernal-factura-de-la-irresponsabilidad/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "26794f97a9",
+   "sector": "coyuntura",
+   "titulo": "SENAMHI: Pronóstico del clima hoy sábado 19 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-sabado-19-de-diciembre-2026-noticia-1723516",
+   "fecha": "2026-12-19T09:00:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2025/12/03/543554_1818092.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado. El SENAMHI</a, que actualiza pronósticos diariamente para cada ciudad del país.",
+   "puntos": [
+    "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+    "El SENAMHI</a, que actualiza pronósticos diariamente para cada ciudad del país.",
+    "Estas proyecciones incluyen datos sobre temperatura, probabilidad de lluvias, radiación solar y condiciones del viento, lo que permite anticipar si el día será soleado, nublado o con precipitaciones."
+   ],
+   "datos": [
+    {
+     "v": "87%",
+     "t": "porcentaje",
+     "c": "30°/25° Humedad 87% Índice UV 0 / Bajo Viento 16 km/h Arequipa Actualizado 4:00 am hora Perú 15° Despejado Día 23° • Noche 18°."
+    },
+    {
+     "v": "48%",
+     "t": "porcentaje",
+     "c": "25°/15° Humedad 48% Índice UV 0 / Bajo Viento 5 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "16 km",
+     "t": "cantidad",
+     "c": "30°/25° Humedad 87% Índice UV 0 / Bajo Viento 16 km/h Arequipa Actualizado 4:00 am hora Perú 15° Despejado Día 23° • Noche 18°."
+    },
+    {
+     "v": "5 km",
+     "t": "cantidad",
+     "c": "25°/15° Humedad 48% Índice UV 0 / Bajo Viento 5 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "19 de diciembre",
+     "t": "fecha",
+     "c": "SENAMHI: Pronóstico del clima hoy sábado 19 de diciembre 2026."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-sabado-19-de-diciembre-2026-noticia-1723516"
+  },
+  {
+   "id": "2173514f93",
+   "sector": "coyuntura",
+   "titulo": "¿Puede ICE usar tus datos de viaje? La ley que busca impedir que TSA los comparta",
+   "resumen": "ICE solo podría operar en un aeropuerto con una orden judicial relacionada con una condena penal grave.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/el-plan-para-frenar-al-ice-en-los-aeropuertos-que-propone-la-ley-viajar-sin-miedo-y-en-que-etapa-esta-estados-unidos-nnda-nnlt-noticia/",
+   "fecha": "2026-12-19T08:30:26Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/ADKSODEECVDYXDSE66INK4EYQE.jpg?auth=c4b5656965457f59f810761a26c0437e9dfce4f0f85abbef9a4cb16ab6972dd9&smart=true&width=1200&height=810",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "ICE solo podría operar en un aeropuerto con una orden judicial relacionada con una condena penal grave. Si viajas en avión por Estados Unidos , tus datos de pasajero no solo sirven para abordar.",
+   "puntos": [
+    "ICE solo podría operar en un aeropuerto con una orden judicial relacionada con una condena penal grave.",
+    "Si viajas en avión por Estados Unidos , tus datos de pasajero no solo sirven para abordar.",
+    "También pueden compartirse entre agencias federales."
+   ],
+   "datos": [
+    {
+     "v": "15 años",
+     "t": "cantidad",
+     "c": "Periodista con más de 15 años de experiencia, redacto información de interés general…"
+    },
+    {
+     "v": "18 de noviembre de 2026",
+     "t": "fecha",
+     "c": "5753 el 18 de noviembre de 2026."
+    },
+    {
+     "v": "16 de diciembre",
+     "t": "fecha",
+     "c": "11492 el 16 de diciembre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/el-plan-para-frenar-al-ice-en-los-aeropuertos-que-propone-la-ley-viajar-sin-miedo-y-en-que-etapa-esta-estados-unidos-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "a836ec9b65",
+   "sector": "ia",
+   "titulo": "¿Cansado de teclear? Claude ahora escribe por ti en tu correo, tus chats y tus documentos",
+   "resumen": "Habla, suelta la tecla y listo. La nueva función funciona en casi cualquier aplicación de escritorio.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/data/cansado-de-teclear-claude-ahora-escribe-por-ti-en-tu-correo-tus-chats-y-tus-documentos-nnda-nnna-noticia/",
+   "fecha": "2026-12-19T08:20:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/C6ICKISU3FENHDUKIINH2UBCPM.jpg?auth=70e2950c9b0f13f181d01ca90bbbdbde91f7d99070fbfb05073381d8dcddbf4a&smart=true&width=3600&height=2430",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La nueva función funciona en casi cualquier aplicación de escritorio.",
+   "puntos": [
+    "La nueva función funciona en casi cualquier aplicación de escritorio."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://elcomercio.pe/mag/data/cansado-de-teclear-claude-ahora-escribe-por-ti-en-tu-correo-tus-chats-y-tus-documentos-nnda-nnna-noticia/"
+  },
+  {
+   "id": "ea29f44c47",
+   "sector": "coyuntura",
+   "titulo": "LaLiga EA Sports: Málaga busca cortar su racha negativa ante Rayo Vallecano",
+   "resumen": "Palpitamos la previa del choque entre Rayo Vallecano y Málaga. Cuándo, dónde y a qué hora juegan.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-malaga-busca-cortar-su-racha-negativa-ante-rayo-vallecano-noticia-1723515",
+   "fecha": "2026-12-19T08:09:38Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/19/1941007.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Palpitamos la previa del choque entre Rayo Vallecano y Málaga. El cotejo entre Rayo Vallecano y Málaga, por la fecha 17 de La Liga, se jugará el próximo domingo 20 de diciembre, a partir de las 08:00 horas, en el Estadio de Vallecas.",
+   "puntos": [
+    "Palpitamos la previa del choque entre Rayo Vallecano y Málaga.",
+    "El cotejo entre Rayo Vallecano y Málaga, por la fecha 17 de La Liga, se jugará el próximo domingo 20 de diciembre, a partir de las 08:00 horas, en el Estadio de Vallecas.",
+    "Los dos equipos llegan al partido tras haber caído derrotados en la última jornada de la temporada actual, por lo que los puntos en juego tienen aún más valor para ambos."
+   ],
+   "datos": [
+    {
+     "v": "18 puntos",
+     "t": "cantidad",
+     "c": "El local está en el décimo cuarto puesto y alcanzó 18 puntos (5 PG - 3 PE - 8 PP), mientras que el visitante ha logrado…"
+    },
+    {
+     "v": "20 de diciembre",
+     "t": "fecha",
+     "c": "…por la fecha 17 de La Liga, se jugará el próximo domingo 20 de diciembre, a partir de las 08:00 horas, en el Estadio de Vallecas.."
+    },
+    {
+     "v": "20 de abril",
+     "t": "fecha",
+     "c": "La última vez que chocaron en esta competencia fue el 20 de abril, en el torneo España - Liga BBVA 2015-2016, y no se…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/laliga-ea-sports-malaga-busca-cortar-su-racha-negativa-ante-rayo-vallecano-noticia-1723515"
+  },
+  {
+   "id": "b7b32db9b2",
+   "sector": "coyuntura",
+   "titulo": "Tormentas severas, inundaciones y nieve: el mapa del clima en EE.UU. antes de Navidad",
+   "resumen": "Habrá lluvia en el Sur y la costa este, y nieve en las Llanuras, el Medio Oeste y posiblemente los Grandes Lagos.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/poderosa-tormenta-en-la-semana-de-navidad-lluvia-nieve-y-viajes-complicados-en-35-estados-de-eeuu-nnda-nnlt-noticia/",
+   "fecha": "2026-12-19T08:03:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/KQVB6AMU4ZC7BNMURH7YUKNWOY.jpg?auth=c454f69dd41c004671e406833e59ea47dc76c914fe81c33901bc86f1fb2b576a&smart=true&width=1200&height=811",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Habrá lluvia en el Sur y la costa este, y nieve en las Llanuras, el Medio Oeste y posiblemente los Grandes Lagos. ¿Planeas viajar o tienes actividades al aire libre durante la semana de Navidad?",
+   "puntos": [
+    "Habrá lluvia en el Sur y la costa este, y nieve en las Llanuras, el Medio Oeste y posiblemente los Grandes Lagos.",
+    "¿Planeas viajar o tienes actividades al aire libre durante la semana de Navidad?",
+    "Conviene que revises el pronóstico con tiempo ."
+   ],
+   "datos": [
+    {
+     "v": "8 °C",
+     "t": "temperatura",
+     "c": "El día de Navidad llegará una masa de aire frío al Este, y las temperaturas caerán 15 °F o más (unos 8 °C)."
+    },
+    {
+     "v": "15 años",
+     "t": "cantidad",
+     "c": "Periodista con más de 15 años de experiencia, redacto información de interés general…"
+    },
+    {
+     "v": "22 de diciembre",
+     "t": "fecha",
+     "c": "Un sistema de tormentas se formará el martes 22 de diciembre y avanzará hacia el este hasta Nochebuena."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/poderosa-tormenta-en-la-semana-de-navidad-lluvia-nieve-y-viajes-complicados-en-35-estados-de-eeuu-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "f476b9af51",
+   "sector": "economia",
+   "titulo": "Bono FEN benefició a 32,705 pescadores artesanales en sus tres primeros días",
+   "resumen": "Al tercer día de pago de la subvención económica “Para ti, pescador”, un total de 32 705 pescadores de todo el país ya cobraron la primera armada de 750 soles, lo que representa un avance del 58.55 % de los 55 860 beneficiarios registrados.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-bono-fen-beneficio-a-32705-pescadores-artesanales-sus-tres-primeros-dias-1104355.aspx",
+   "fecha": "2026-12-19T08:00:01Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/18/001340998W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Al tercer día de pago de la subvención económica “Para ti, pescador”, un total de 32 705 pescadores de todo el país ya cobraron la primera armada de 750 soles, lo que representa un avance del 58.55 % de los 55 860 beneficiarios registrados.",
+   "puntos": [
+    "Al tercer día de pago de la subvención económica “Para ti, pescador”, un total de 32 705 pescadores de todo el país ya cobraron la primera armada de 750 soles, lo que representa un avance del 58.55 % de los 55 860 beneficiarios registrados."
+   ],
+   "datos": [
+    {
+     "v": "58.55 %",
+     "t": "porcentaje",
+     "c": "…armada de 750 soles, lo que representa un avance del 58.55 % de los 55 860 beneficiarios registrados."
+    },
+    {
+     "v": "750 soles",
+     "t": "cantidad",
+     "c": "…de todo el país ya cobraron la primera armada de 750 soles, lo que representa un avance del 58.55 % de los 55 860…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-bono-fen-beneficio-a-32705-pescadores-artesanales-sus-tres-primeros-dias-1104355.aspx"
+  },
+  {
+   "id": "cf34937411",
+   "sector": "economia",
+   "titulo": "¿Bancos y correos abiertos en Nochebuena y Navidad? Lo que debes saber antes de salir de casa",
+   "resumen": "Antes de salir a hacer un trámite en Nochebuena y/o Navidad, confirma si estará abierta la agencia bancaria o de correo a la que te dirigirás.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/usa/bancos-y-correos-abiertos-en-nochebuena-y-navidad-lo-que-debes-saber-antes-de-salir-de-casa-en-eeuu-nnda-nnlt-noticia/",
+   "fecha": "2026-12-19T07:28:19Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/RSBUB65TBZFTFP7COWN36UQSF4.jpg?auth=5aeac5569ada7f49f103278dfa9e2aaaa5d4aa49d7d3fbe78cd607775d07d676&smart=true&width=1740&height=991",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Antes de salir a hacer un trámite en Nochebuena y/o Navidad, confirma si estará abierta la agencia bancaria o de correo a la que te dirigirás. Si debes hacer una gestión en el banco o enviar un paquete, lo mejor es organizarte con anticipación.",
+   "puntos": [
+    "Antes de salir a hacer un trámite en Nochebuena y/o Navidad, confirma si estará abierta la agencia bancaria o de correo a la que te dirigirás.",
+    "Si debes hacer una gestión en el banco o enviar un paquete, lo mejor es organizarte con anticipación.",
+    "Durante las fiestas de fin de año, los horarios de los bancos y de las oficinas de correos en Estados Unidos pueden variar."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/usa/bancos-y-correos-abiertos-en-nochebuena-y-navidad-lo-que-debes-saber-antes-de-salir-de-casa-en-eeuu-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "fbbf28b335",
+   "sector": "economia",
+   "titulo": "Nochebuena y Navidad en EE.UU.: así será el horario de bancos y correos",
+   "resumen": "Si tienes que enviar un paquete o hacer un trámite bancario en estas fiestas navideñas, lo mejor es saber si funcionarán con normalidad.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/nochebuena-y-navidad-en-eeuu-asi-sera-el-horario-de-bancos-y-correos-y-que-dia-cierran-del-todo-nnda-nnlt-noticia/",
+   "fecha": "2026-12-19T07:22:56Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/IEAXTM34UFC5PKREX4EQZTXXN4.jpg?auth=7fede89514d8a9fcc6003029b20c8c7f6e49bfe070014f1c3bc24f21bed069fd&smart=true&width=1200&height=810",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Si tienes que enviar un paquete o hacer un trámite bancario en estas fiestas navideñas, lo mejor es saber si funcionarán con normalidad. Si tienes un trámite pendiente en el banco o un paquete por enviar, conviene que lo planees con tiempo.",
+   "puntos": [
+    "Si tienes que enviar un paquete o hacer un trámite bancario en estas fiestas navideñas, lo mejor es saber si funcionarán con normalidad.",
+    "Si tienes un trámite pendiente en el banco o un paquete por enviar, conviene que lo planees con tiempo.",
+    "Con las fiestas de fin de año , los horarios de bancos y oficinas de correos en Estados Unidos pueden cambiar."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/nochebuena-y-navidad-en-eeuu-asi-sera-el-horario-de-bancos-y-correos-y-que-dia-cierran-del-todo-nnda-nnlt-noticia/"
+  },
   {
    "id": "17cdd019e5",
    "sector": "mundo",
@@ -322,6 +855,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/serie-a-fiorentina-y-bologna-se-miden-por-la-fecha-16-noticia-1723514",
    "sintesis": "Palpitamos la previa del choque entre Fiorentina y Bologna. Cuándo, dónde y a qué hora juegan, con el arbitraje de Daniele Chiffi.",
    "puntos": [
     "Palpitamos la previa del choque entre Fiorentina y Bologna.",
@@ -345,8 +879,7 @@
      "c": "La última vez que chocaron en esta competencia fue el 18 de enero, en el torneo Italia - Serie A 2025-2026, y fue Fiorentina…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/serie-a-fiorentina-y-bologna-se-miden-por-la-fecha-16-noticia-1723514"
+   "acceso": "abierto"
   },
   {
    "id": "8b2a5b1976",
@@ -367,6 +900,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/tu-techo-esta-listo-para-el-nino-como-reforzar-tu-casa-ante-las-lluvias-peru-nnda-nnlt-noticia/",
    "sintesis": "El Enfen mantiene la alerta por El Niño costero y advirtió que el evento podría durar hasta marzo de 2027. Si tu vivienda está en una zona expuesta a lluvias intensas, o en un área donde el Senamhi prevé precipitaciones , es buen momento para empezar a prepararte.",
    "puntos": [
     "El Enfen mantiene la alerta por El Niño costero y advirtió que el evento podría durar hasta marzo de 2027.",
@@ -380,8 +914,7 @@
      "c": "En su comunicado del 14 de diciembre advirtió que el evento podría alcanzar una magnitud…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/tu-techo-esta-listo-para-el-nino-como-reforzar-tu-casa-ante-las-lluvias-peru-nnda-nnlt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "b5849928e5",
@@ -402,6 +935,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/mag/respuestas/como-preparar-tu-vivienda-ante-el-fenomeno-el-nino-reforzar-impermeabilizar-y-lo-que-debes-hacer-con-el-techo-peru-lluvias-nnda-nnlt-noticia/",
    "sintesis": "También debes identificar las zonas seguras y las rutas de evacuación de tu comunidad antes de que empiecen las lluvias. Si vives en una zona expuesta a lluvias intensas, o en una de las áreas donde el Senamhi prevé precipitaciones , conviene que empieces a prepararte desde ahora.",
    "puntos": [
     "También debes identificar las zonas seguras y las rutas de evacuación de tu comunidad antes de que empiecen las lluvias.",
@@ -415,8 +949,7 @@
      "c": "…por El Niño costero y advirtió , en su comunicado del 14 de diciembre, que el evento podría alcanzar una magnitud extraordinaria…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/como-preparar-tu-vivienda-ante-el-fenomeno-el-nino-reforzar-impermeabilizar-y-lo-que-debes-hacer-con-el-techo-peru-lluvias-nnda-nnlt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "ef0b3479a8",
@@ -874,176 +1407,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "0dcf8b2934",
-   "sector": "politica",
-   "titulo": "¿Ley MAPE o Reinfo 2.0?",
-   "resumen": "El Senado aprobó la ley MAPE, que promete superar las limitaciones del Reinfo y brindar trazabilidad efectiva a los minerales que exporta el Perú. No funcionará. La iniciativa descansa sobre el mismo supuesto que ha condenado al fracaso a todos los esfuerzos de formalización…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/colaboradores/ley-mape-o-reinfo-60-por-gissle-vila-benites-noticia/",
-   "fecha": "2026-12-19T05:20:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/XFZ6J6BHN5DLFD7ZJHNWGETYT4.jpg?auth=340fceed2752fcbb2c764952c1a006194b413a63ac772981ff0e3238a59592e6&smart=true&width=800&height=632",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/opinion/colaboradores/ley-mape-o-reinfo-60-por-gissle-vila-benites-noticia/",
-   "sintesis": "El Senado aprobó la ley MAPE, que promete superar las limitaciones del Reinfo y brindar trazabilidad efectiva a los minerales que exporta el Perú. La iniciativa descansa sobre el mismo supuesto que ha condenado al fracaso a todos los esfuerzos de formalización desde el 2002: que formalizarse es responsabilidad exclusiva del minero.",
-   "puntos": [
-    "El Senado aprobó la ley MAPE, que promete superar las limitaciones del Reinfo y brindar trazabilidad efectiva a los minerales que exporta el Perú.",
-    "La iniciativa descansa sobre el mismo supuesto que ha condenado al fracaso a todos los esfuerzos de formalización desde el 2002: que formalizarse es responsabilidad exclusiva del minero.",
-    "En cambio, entenderlo como una responsabilidad compartida entre los mineros y el Estado pone de relieve problemas de fondo que la legislación deja sin cuestionar."
-   ],
-   "datos": [
-    {
-     "v": "207 días",
-     "t": "cantidad",
-     "c": "…esto le deja al Ministerio de Energía y Minas (Minem) 207 días hábiles para resolver las 22.500 inscripciones vigentes en…"
-    },
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "La ley MAPE fija como plazo final el 31 de diciembre del 2027 (tiempo límite para la adecuación a la norma de…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "ea97f2a9fb",
-   "sector": "coyuntura",
-   "titulo": "Temblor en México EN VIVO hoy, sábado 19 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SSN",
-   "resumen": "Consulta el reporte oficial del Servicio Sismológico Nacional (SSN) EN VIVO y ONLINE sobre los últimos sismos registrados en México este sábado 19 de diciembre, desde CDMX, Michoacán, Oaxaca, Jalisco, Guerrero, Chiapas, entre otros estados.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-sabado-19-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-epicentro-del-ultimo-sismo-segun-ssn-guerrero-cdmx-nnda-nnrt-noticia/",
-   "fecha": "2026-12-19T05:10:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/UMQ2NO6XWNASHIUA673CZC43KQ.jpg?auth=9a45a05f7dc67b5f3a440598c497f1e890d3ffd7a331c5b8a0feae6f55f8a071&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-sabado-19-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-epicentro-del-ultimo-sismo-segun-ssn-guerrero-cdmx-nnda-nnrt-noticia/",
-   "sintesis": "Consulta el reporte oficial del Servicio Sismológico Nacional (SSN) EN VIVO y ONLINE sobre los últimos sismos registrados en México este sábado 19 de diciembre, desde CDMX, Michoacán, Oaxaca, Jalisco, Guerrero, Chiapas, entre otros estados. México registra actividad sísmica de manera recurrente debido a la interacción de distintas placas tectónicas en su territorio y sus alrededores.",
-   "puntos": [
-    "Consulta el reporte oficial del Servicio Sismológico Nacional (SSN) EN VIVO y ONLINE sobre los últimos sismos registrados en México este sábado 19 de diciembre, desde CDMX, Michoacán, Oaxaca, Jalisco, Guerrero, Chiapas, entre otros estados.",
-    "México registra actividad sísmica de manera recurrente debido a la interacción de distintas placas tectónicas en su territorio y sus alrededores.",
-    "Este sábado 19 de diciembre de 2026 , el Servicio Sismológico Nacional (SSN) mantiene el monitoreo de los movimientos telúricos que se producen en el país y publica los reportes de los eventos detectados por su red de estaciones."
-   ],
-   "datos": [
-    {
-     "v": "19 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en México EN VIVO hoy, sábado 19 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SSN."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "eb83cd8e54",
-   "sector": "politica",
-   "titulo": "Dilatar para no responder",
-   "resumen": "Ayer, al comenzar la audiencia del juicio contra Roberto Sánchez por presunta falsa declaración de aportes a la ONPE, el juez Hugo Jara Palomino, del Décimo Juzgado Penal Unipersonal de Lima, declaró fundado el pedido del excandidato presidencial de Juntos por el Perú para…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/editorial/roberto-sanchez-dilatar-para-no-responder-noticia/",
-   "fecha": "2026-12-19T05:10:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/TDRSOL65FREXREHFKTHMMRJRVY.jpg?auth=194ebe1756de7435e3495587de9af6050c7d107e27fb169c1072d5f63b4912f3&smart=true&width=2000&height=1333",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/opinion/editorial/roberto-sanchez-dilatar-para-no-responder-noticia/",
-   "sintesis": "Ayer, al comenzar la audiencia del juicio contra Roberto Sánchez por presunta falsa declaración de aportes a la ONPE, el juez Hugo Jara Palomino, del Décimo Juzgado Penal Unipersonal de Lima, declaró fundado el pedido del excandidato presidencial de Juntos por el Perú para suspender su inicio y ordenó devolver el auto de enjuiciamiento. Lo que el excongresista evita responder no es menor.",
-   "puntos": [
-    "Ayer, al comenzar la audiencia del juicio contra Roberto Sánchez por presunta falsa declaración de aportes a la ONPE, el juez Hugo Jara Palomino, del Décimo Juzgado Penal Unipersonal de Lima, declaró fundado el pedido del excandidato presidencial de Juntos por el Perú para suspender su inicio y ordenó devolver el auto de enjuiciamiento.",
-    "Lo que el excongresista evita responder no es menor.",
-    "La fiscalía le atribuye haber declarado ante la ONPE “cero soles” de ingresos en algunos períodos, y montos inexactos en otros, entre el 2018 y el 2020, pese a que dos cuentas del partido, según el levantamiento del secreto bancario, recibieron más de S/204.000 y S/75.750."
-   ],
-   "datos": [
-    {
-     "v": "S/204.000",
-     "t": "monto",
-     "c": "…el levantamiento del secreto bancario, recibieron más de S/204.000 y S/75.750."
-    },
-    {
-     "v": "S/75.750",
-     "t": "monto",
-     "c": "…del secreto bancario, recibieron más de S/204.000 y S/75.750."
-    },
-    {
-     "v": "S/280.000",
-     "t": "monto",
-     "c": "…fidedigna que justifique cómo se administraron esos S/280.000 y solicita cinco años y cuatro meses de pena privativa de…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "d0659381ba",
-   "sector": "coyuntura",
-   "titulo": "Mininter: Sucamec destruye más de 65 toneladas de pirotécnicos ilegales a nivel nacional",
-   "resumen": "Sucamec destruyó más de 65 toneladas de pirotécnicos ilegales en 2026 y decomisó 2,6 toneladas entre noviembre y diciembre.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/mininter-sucamec-destruye-mas-de-65-toneladas-de-pirotecnicos-ilegales-a-nivel-nacional-ultimas-noticia/",
-   "fecha": "2026-12-19T05:09:53Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/IUEF3DJ5LBEDPJA6G64BVU3ZQE.jpg?auth=4b56d8dc3e7cf128d53665965ee170f6457edb56728db185758b210883f0a607&smart=true&width=1418&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/mininter-sucamec-destruye-mas-de-65-toneladas-de-pirotecnicos-ilegales-a-nivel-nacional-ultimas-noticia/",
-   "sintesis": "Sucamec destruyó más de 65 toneladas de pirotécnicos ilegales en 2026 y decomisó 2,6 toneladas entre noviembre y diciembre. El Ministerio del Interior (Mininter) , a través de la Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Uso Civil (Sucamec) , destruyó más de 65 toneladas de material pirotécnico ilegal a nivel nacional durante el 2026.",
-   "puntos": [
-    "Sucamec destruyó más de 65 toneladas de pirotécnicos ilegales en 2026 y decomisó 2,6 toneladas entre noviembre y diciembre.",
-    "El Ministerio del Interior (Mininter) , a través de la Superintendencia Nacional de Control de Servicios de Seguridad, Armas, Municiones y Explosivos de Uso Civil (Sucamec) , destruyó más de 65 toneladas de material pirotécnico ilegal a nivel nacional durante el 2026.",
-    "La medida responde a las acciones de control y fiscalización ejecutadas para combatir la fabricación, almacenamiento y comercialización clandestina de estos productos."
-   ],
-   "datos": [
-    {
-     "v": "65 toneladas",
-     "t": "cantidad",
-     "c": "Mininter: Sucamec destruye más de 65 toneladas de pirotécnicos ilegales a nivel nacional."
-    },
-    {
-     "v": "2,6 toneladas",
-     "t": "cantidad",
-     "c": "Sucamec destruyó más de 65 toneladas de pirotécnicos ilegales en 2026 y decomisó 2,6 toneladas entre noviembre y diciembre.."
-    },
-    {
-     "v": "29 toneladas",
-     "t": "cantidad",
-     "c": "A esta cifra se suman 29 toneladas de material pirotécnico inmovilizado y otras 13,5…"
-    },
-    {
-     "v": "13,5 toneladas",
-     "t": "cantidad",
-     "c": "…29 toneladas de material pirotécnico inmovilizado y otras 13,5 toneladas decomisadas , como resultado de intervenciones coordinadas…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "710ea109c2",
    "sector": "ia",
    "titulo": "¿Hasta cuándo seremos capaces de seguirle el ritmo a la inteligencia artificial? Enlace en los comentarios 👇",
@@ -1063,7 +1426,7 @@
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://www.facebook.com/login",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -1359,89 +1722,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "78c58b14a7",
-   "sector": "coyuntura",
-   "titulo": "Poder sin resultados",
-   "resumen": "El gobierno de Keiko Fujimori atraviesa sus primeros meses con una caída sostenida en su aprobación, mientras enfrenta problemas de inseguridad, aumento del costo de vida y emergencias climáticas y sanitarias ¿Qué explica este desgaste y qué escenarios se abren para los…",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/columnistas/alonso_cardenas/poder-sin-resultados-noticia-1723509",
-   "fecha": "2026-12-19T04:24:41Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://f.rpp-noticias.io/2026/12/18/392839_1940998.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/columnistas/alonso_cardenas/poder-sin-resultados-noticia-1723509",
-   "sintesis": "El gobierno de Keiko Fujimori atraviesa sus primeros meses con una caída sostenida en su aprobación, mientras enfrenta problemas de inseguridad, aumento del costo de vida y emergencias climáticas y sanitarias ¿Qué explica este desgaste y qué escenarios se abren para los próximos meses? Keiko Fujimori termina sus primeros cuatro meses de gobierno con una señal de alarma imposible de disimular.",
-   "puntos": [
-    "El gobierno de Keiko Fujimori atraviesa sus primeros meses con una caída sostenida en su aprobación, mientras enfrenta problemas de inseguridad, aumento del costo de vida y emergencias climáticas y sanitarias ¿Qué explica este desgaste y qué escenarios se abren para los próximos meses?",
-    "Keiko Fujimori termina sus primeros cuatro meses de gobierno con una señal de alarma imposible de disimular.",
-    "Ipsos registra una caída de 57% de aprobación en agosto a 33% en diciembre."
-   ],
-   "datos": [
-    {
-     "v": "57%",
-     "t": "porcentaje",
-     "c": "Ipsos registra una caída de 57% de aprobación en agosto a 33% en diciembre."
-    },
-    {
-     "v": "33%",
-     "t": "porcentaje",
-     "c": "Ipsos registra una caída de 57% de aprobación en agosto a 33% en diciembre."
-    },
-    {
-     "v": "37%",
-     "t": "porcentaje",
-     "c": "Datum ofrece una fotografía algo menos severa: 37% de aprobación y 55% de rechazo."
-    },
-    {
-     "v": "55%",
-     "t": "porcentaje",
-     "c": "Datum ofrece una fotografía algo menos severa: 37% de aprobación y 55% de rechazo."
-    },
-    {
-     "v": "36%",
-     "t": "porcentaje",
-     "c": "Según Ipsos, Castillo tenía 36% de aprobación en diciembre de 2021, tres puntos más que Fujimori hoy."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "20ea766721",
-   "sector": "investigacion",
-   "titulo": "Carlos Paredes acusó a Marita Barreto de incluirlo en un \"club de periodistas\" que recibían información exclusiva de la Fiscalía",
-   "resumen": "El periodista manifestó que la destituida fiscal es una \"mentirosa compulsiva\" y aseveró que se ella se ha dedicado a inventar historias.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/lima/judiciales/carlos-paredes-acuso-a-marita-barreto-de-incluirlo-en-un-grupo-de-periodistas-que-recibian-informacion-exclusiva-de-la-fiscalia-noticia-1723505",
-   "fecha": "2026-12-19T04:15:24Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/18/rlos-paredes-2026-12-18-23-00-30-8282-1940990mp4_1940991.jpg?width=860&quality=80",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/lima/judiciales/carlos-paredes-acuso-a-marita-barreto-de-incluirlo-en-un-grupo-de-periodistas-que-recibian-informacion-exclusiva-de-la-fiscalia-noticia-1723505",
-   "sintesis": "El periodista manifestó que la destituida fiscal es una \"mentirosa compulsiva\" y aseveró que se ella se ha dedicado a inventar historias. El periodista y director de televisión, Carlos Paredes , dijo este viernes que Marita Barreto sí fue su fuente de información para reportajes periodísticos, rechazando la versión que dio anoche la hoy destituida fiscal, quien negó que le entregara al hombre de prensa un UBS con información sobre el caso del excongresista Guillermo Bermejo.",
-   "puntos": [
-    "El periodista manifestó que la destituida fiscal es una \"mentirosa compulsiva\" y aseveró que se ella se ha dedicado a inventar historias.",
-    "El periodista y director de televisión, Carlos Paredes , dijo este viernes que Marita Barreto sí fue su fuente de información para reportajes periodísticos, rechazando la versión que dio anoche la hoy destituida fiscal, quien negó que le entregara al hombre de prensa un UBS con información sobre el caso del excongresista Guillermo Bermejo.",
-    "Paredes, en una entrevista al programa Prueba de fuego de RPP TV, manifestó que Barreto es una mentirosa compulsiva y señaló que fue ella quien lo incluyó en un grupo de periodistas que recibían información exclusiva de la Fiscalía."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "4d6811251d",
    "sector": "economia",
    "titulo": "Sunarp: conoce qué vehículos figuran a tu nombre y evita problemas legales o económicos",
@@ -1516,7 +1796,7 @@
    "procedencia": "agregador",
    "via": "Google Noticias",
    "url_medio": "https://larepublica.pe/espectaculos/2026/12/18/murio-el-medico-jose-mendoza-arredondo-novio-de-carla-garcia-de-casi-10-anos-dias-despues-de-presentarlo-en-redes-1275534",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "datos": [
     {
      "v": "10 años",
@@ -1637,41 +1917,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "1f6f064391",
-   "sector": "coyuntura",
-   "titulo": "Áncash: COER advierte sobre lluvias intensas en 18 provincias de la región",
-   "resumen": "De acuerdo con el aviso de corto plazo, las precipitaciones estarán acompañadas de ráfagas de viento y descargas eléctricas.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/actualidad/ancash-coer-advierte-sobre-lluvias-intensas-en-18-provincias-de-la-region-noticia-1723506",
-   "fecha": "2026-12-19T03:48:04Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/18/205720_1940989.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/peru/actualidad/ancash-coer-advierte-sobre-lluvias-intensas-en-18-provincias-de-la-region-noticia-1723506",
-   "sintesis": "De acuerdo con el aviso de corto plazo, las precipitaciones estarán acompañadas de ráfagas de viento y descargas eléctricas. El Centro de Operaciones de Emergencia Regional ( COER ) Áncash alertó sobre la ocurrencia de lluvias de ligera a fuerte intensidad en 18 provincias de la región para este viernes 18 y sábado 19 de diciembre.",
-   "puntos": [
-    "De acuerdo con el aviso de corto plazo, las precipitaciones estarán acompañadas de ráfagas de viento y descargas eléctricas.",
-    "El Centro de Operaciones de Emergencia Regional ( COER ) Áncash alertó sobre la ocurrencia de lluvias de ligera a fuerte intensidad en 18 provincias de la región para este viernes 18 y sábado 19 de diciembre.",
-    "Las provincias comprendidas en la alerta son Aija, Asunción, Bolognesi, Carhuaz, Carlos Fermín Fitzcarrald, Corongo, Huaraz, Huari, Huarmey, Huaylas, Mariscal Luzuriaga, Ocros, Pallasca, Pomabamba, Recuay, Sihuas, Yungay y del Santa."
-   ],
-   "datos": [
-    {
-     "v": "19 de diciembre",
-     "t": "fecha",
-     "c": "…18 provincias de la región para este viernes 18 y sábado 19 de diciembre.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "6c648a4e12",
    "sector": "coyuntura",
    "titulo": "Ministerio de Vivienda refuerza evacuación de lluvias y recupera vías afectadas en Piura",
@@ -1696,34 +1941,6 @@
     "El Ministerio de Vivienda, Construcción y Saneamiento intensifica los trabajos para mejorar la evacuación de aguas pluviales y recuperar progresivamente la transitabilidad en Piura, mediante acciones coordinadas con el Ejército para reubicar las mangas de bombeo en el cruce de…"
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "de4c48675b",
-   "sector": "coyuntura",
-   "titulo": "De Britney Spears y Janet Jackson a una confesión de abuso sexual: Fisher Stevens contó qué lo motivó a realizar la docuserie sobre Justin Timberlake",
-   "resumen": "RPP conversó con Fisher Stevens, director de Timberlake, durante una conferencia de prensa virtual. El cineasta explicó qué despertó su interés por contar la historia del cantante, con quien había coincidido previamente en la película Palmer, y por qué consideró que su vida…",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/famosos/celebridades/fisher-stevens-conto-que-lo-motivo-a-realizar-la-docuserie-sobre-justin-timberlake-noticia-1723503",
-   "fecha": "2026-12-19T03:40:57Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/18/142414_1940985.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/famosos/celebridades/fisher-stevens-conto-que-lo-motivo-a-realizar-la-docuserie-sobre-justin-timberlake-noticia-1723503",
-   "sintesis": "RPP conversó con Fisher Stevens, director de Timberlake, durante una conferencia de prensa virtual. El cineasta explicó qué despertó su interés por contar la historia del cantante, con quien había coincidido previamente en la película Palmer, y por qué consideró que su vida ofrecía un relato interesante para llevar a la pantalla.",
-   "puntos": [
-    "RPP conversó con Fisher Stevens, director de Timberlake, durante una conferencia de prensa virtual.",
-    "El cineasta explicó qué despertó su interés por contar la historia del cantante, con quien había coincidido previamente en la película Palmer, y por qué consideró que su vida ofrecía un relato interesante para llevar a la pantalla.",
-    "Justin Timberlake no necesita presentación."
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "4bbf558622",
@@ -1837,7 +2054,7 @@
    "procedencia": "agregador",
    "via": "Google Noticias",
    "url_medio": "https://larepublica.pe/espectaculos/2026/12/18/naldy-saldana-indignada-por-rechazo-de-prision-preventiva-contra-cesar-sanchez-exdirector-musical-de-la-bella-luz-esperaba-mas-de-la-justicia-1784916",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -1872,41 +2089,6 @@
     }
    ],
    "acceso": "restringido"
-  },
-  {
-   "id": "65c81fbc79",
-   "sector": "coyuntura",
-   "titulo": "Huancavelica: sobreviviente del deslizamiento que perdió a sus padres pide ayuda para sepultarlos",
-   "resumen": "El lodo arrasó con los ahorros de Soraida Anccasi Poma y con el pequeño negocio ambulatorio que sostenía a la familia. En medio del duelo y sin ningún sustento, su mayor urgencia ahora es cómo alimentar a su hijo de 9 años.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/actualidad/huancavelica-sobreviviente-del-deslizamiento-que-perdio-a-sus-padres-pide-ayuda-para-sepultarlos-noticia-1723502",
-   "fecha": "2026-12-19T03:02:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/18/454245_1940984.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/peru/actualidad/huancavelica-sobreviviente-del-deslizamiento-que-perdio-a-sus-padres-pide-ayuda-para-sepultarlos-noticia-1723502",
-   "sintesis": "El lodo arrasó con los ahorros de Soraida Anccasi Poma y con el pequeño negocio ambulatorio que sostenía a la familia. En medio del duelo y sin ningún sustento, su mayor urgencia ahora es cómo alimentar a su hijo de 9 años.",
-   "puntos": [
-    "El lodo arrasó con los ahorros de Soraida Anccasi Poma y con el pequeño negocio ambulatorio que sostenía a la familia.",
-    "En medio del duelo y sin ningún sustento, su mayor urgencia ahora es cómo alimentar a su hijo de 9 años.",
-    "Soraida Anccasi Poma, de 29 años, clama apoyo urgente para cubrir los gastos de sepelio de sus padres y conseguir una silla de ruedas que le permita acompañarlos hasta el cementerio."
-   ],
-   "datos": [
-    {
-     "v": "9 años",
-     "t": "cantidad",
-     "c": "En medio del duelo y sin ningún sustento, su mayor urgencia ahora es cómo alimentar a su hijo de 9 años.."
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "9cd53ed9e8",
@@ -3128,34 +3310,6 @@
    "url_medio": "https://andina.pe/agencia/noticia-normas-legales-oficializan-ley-de-pequena-mineria-y-mineria-artesanal-1104331.aspx"
   },
   {
-   "id": "2d4b30b139",
-   "sector": "economia",
-   "titulo": "\"Como Harry Kane\": Pablo Guede elogió la función de Paolo Guerrero en el campo y lo comparó con el actual Balón de Oro",
-   "resumen": "El técnico campeón de la Liga1 2026 llenó de elogios la nueva función de Paolo Guerrero en la cancha, más allá del gol y llevó la comparativa hacia uno de los mejores jugadores del mundo.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/descentralizado/como-harry-kane-pablo-guede-elogio-la-funcion-de-paolo-guerrero-en-el-campo-y-lo-comparo-con-el-actual-balon-de-oro-noticia-1723484",
-   "fecha": "2026-12-19T00:09:52Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/18/053505_1940950.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El técnico campeón de la Liga1 2026 llenó de elogios la nueva función de Paolo Guerrero en la cancha, más allá del gol y llevó la comparativa hacia uno de los mejores jugadores del mundo. Seis goles anotó Paolo Guerrero en la temporada 2026 con Alianza Lima .",
-   "puntos": [
-    "El técnico campeón de la Liga1 2026 llenó de elogios la nueva función de Paolo Guerrero en la cancha, más allá del gol y llevó la comparativa hacia uno de los mejores jugadores del mundo.",
-    "Seis goles anotó Paolo Guerrero en la temporada 2026 con Alianza Lima .",
-    "El delantero recibió críticas durante el año por su falta de efectividad frente al arco, pero Pablo Guede tenía otra lectura de su rendimiento ."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/como-harry-kane-pablo-guede-elogio-la-funcion-de-paolo-guerrero-en-el-campo-y-lo-comparo-con-el-actual-balon-de-oro-noticia-1723484"
-  },
-  {
    "id": "c2ce881e7d",
    "sector": "deporte",
    "titulo": "Edison Flores pasa página de la final perdida con Universitario y pone el foco en la siguiente temporada: “Nos vamos a reforzar bien”",
@@ -3445,7 +3599,7 @@
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://www.idl-reporteros.pe/juego-de-destronos-2/",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "sintesis": "El tiempo de los años ocurre de diferentes formas. Hay años intrascendentes que pasan como una modorra de tarde; y",
    "puntos": [
     "El tiempo de los años ocurre de diferentes formas.",
@@ -3890,32 +4044,6 @@
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "951a6848d1",
-   "sector": "economia",
-   "titulo": "¿Más competencia para KFC y Popeyes? La marca estadounidense de pollo frito que mira al Perú",
-   "resumen": "La cadena estadounidense supera los 4,150 locales y ha desarrollado un modelo de expansión en tiendas de conveniencia y gasolineras, además de haber operado en mercados como México.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/ni-kfc-ni-popeyes-la-cadena-estadounidense-de-pollo-frito-que-podria-llegar-al-peru-noticia/",
-   "fecha": "2026-12-18T22:18:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/CJFR5MLZC5HH3C6UYUCL6N5SIA.jpeg?auth=040fd56a61de2f45ac910e8f7b8db4c95b6abd30d6e7f53042640790eb9a8e95&smart=true&width=1536&height=1024",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/empresas/ni-kfc-ni-popeyes-la-cadena-estadounidense-de-pollo-frito-que-podria-llegar-al-peru-noticia/",
-   "sintesis": "La cadena estadounidense supera los 4,150 locales y ha desarrollado un modelo de expansión en tiendas de conveniencia y gasolineras, además de haber operado en mercados como México.",
-   "puntos": [
-    "La cadena estadounidense supera los 4,150 locales y ha desarrollado un modelo de expansión en tiendas de conveniencia y gasolineras, además de haber operado en mercados como México."
-   ],
-   "acceso": "restringido"
   },
   {
    "id": "d5db1c7ac7",
@@ -7084,36 +7212,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "4f0c61f392",
-   "sector": "mundo",
-   "titulo": "Qué hacer en Nochevieja en Nueva York",
-   "resumen": "Además: Megan Hilty y Tituss Burgess en Broadway, los bailarines de Les Ballets Trockadero, Rachel Syme en un vintage exquisito y más.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/culture/goings-on/what-to-do-for-new-years-eve-in-nyc",
-   "fecha": "2026-12-18T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b2197bbd0f9e24e1a64ddbe/master/pass/Nicholas%20Payton_by%20Kevin%20Scanlon%20web.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "What to Do for New Year’s Eve in N.Y.C.",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/culture/goings-on/what-to-do-for-new-years-eve-in-nyc",
-   "sintesis": "Also: Megan Hilty and Tituss Burgess on Broadway, the ballerinos of Les Ballets Trockadero, Rachel Syme on exquisite vintage, and more. Seeking a different brand of improvisation?",
-   "puntos": [
-    "Also: Megan Hilty and Tituss Burgess on Broadway, the ballerinos of Les Ballets Trockadero, Rachel Syme on exquisite vintage, and more.",
-    "Seeking a different brand of improvisation?",
-    "In the run-up to a major milestone, a hundred shows played at Madison Square Garden, the legendary jam band Phish transitions into the New Year in its natural state: performing sprawling gigs for its cult following from Dec."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "0d917b5112",
    "sector": "mundo",
    "titulo": "Ann Patchett y Louise Erdrich hablan con Deborah Treisman",
@@ -7144,6 +7242,36 @@
    "acceso": "abierto"
   },
   {
+   "id": "4f0c61f392",
+   "sector": "mundo",
+   "titulo": "Qué hacer en Nochevieja en Nueva York",
+   "resumen": "Además: Megan Hilty y Tituss Burgess en Broadway, los bailarines de Les Ballets Trockadero, Rachel Syme en un vintage exquisito y más.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/culture/goings-on/what-to-do-for-new-years-eve-in-nyc",
+   "fecha": "2026-12-18T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b2197bbd0f9e24e1a64ddbe/master/pass/Nicholas%20Payton_by%20Kevin%20Scanlon%20web.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "What to Do for New Year’s Eve in N.Y.C.",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/culture/goings-on/what-to-do-for-new-years-eve-in-nyc",
+   "sintesis": "Also: Megan Hilty and Tituss Burgess on Broadway, the ballerinos of Les Ballets Trockadero, Rachel Syme on exquisite vintage, and more. Seeking a different brand of improvisation?",
+   "puntos": [
+    "Also: Megan Hilty and Tituss Burgess on Broadway, the ballerinos of Les Ballets Trockadero, Rachel Syme on exquisite vintage, and more.",
+    "Seeking a different brand of improvisation?",
+    "In the run-up to a major milestone, a hundred shows played at Madison Square Garden, the legendary jam band Phish transitions into the New Year in its natural state: performing sprawling gigs for its cult following from Dec."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "ca6cc1795f",
    "sector": "mundo",
    "titulo": "El drama castrado de lo “artificial”",
@@ -7170,36 +7298,6 @@
     "Richard Brody reviews “Artificial,” Luca Guadagnino’s new film about OpenAI, starring Andrew Garfield, Yura Borisov, and Monica Barbaro as Sam Altman, Ilya Sutskever, and Mira Murati, respectively.",
     "Search Search Open Navigation Menu Menu The New Yorker The Current Cinema The Neutered Drama of “Artificial” Luca Guadagnino’s depiction of the rise of OpenAI reduces people to bundles of attributes, and gives the movie’s pivotal concept—that of making A.I.",
     "By Richard Brody December 18, 2026 Save this story Save this story Save this story Save this story For as long as modern media have existed, modern art has reckoned with abuses of their power."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "050cd12e1d",
-   "sector": "mundo",
-   "titulo": "La estrategia de marca súper inteligente y totalmente estadounidense de Trump",
-   "resumen": "La Administración Trump ha intentado cambiar el nombre de todo, desde el Golfo de México, al de fuego amigo. ¿Es tan mala idea?",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/news/the-lede/trumps-all-american-super-intelligent-branding-strategy",
-   "fecha": "2026-12-18T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b243815a2c0fbe32fa90d8c/master/pass/TheNewYorker_Dec26_rt_bleed_2.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Trump’s All-American, Super-Intelligent Branding Strategy",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/news/the-lede/trumps-all-american-super-intelligent-branding-strategy",
-   "sintesis": "The Trump Administration has attempted to rename everything from the Gulf of Mexico to friendly fire. By Jon Allsop December 18, 2026 Illustration by Ricardo Tomas Save this story Save this story Save this story Save this story Recently, a U.S.",
-   "puntos": [
-    "The Trump Administration has attempted to rename everything from the Gulf of Mexico to friendly fire.",
-    "By Jon Allsop December 18, 2026 Illustration by Ricardo Tomas Save this story Save this story Save this story Save this story Recently, a U.S.",
-    "Air Force pilot had to bail out of his plane near the Strait of Hormuz."
    ],
    "acceso": "abierto"
   },
@@ -7260,6 +7358,36 @@
     "Joshua Rothman interviews Daniel Rockmore about how artificial intelligence is transforming the field—but not necessarily in the ways we might think.",
     "Search Search Open Navigation Menu Menu The New Yorker Q. & A.",
     "By Joshua Rothman December 18, 2026 Illustration by Josie Norton Save this story Save this story Save this story Save this story Here’s a pattern that’s already familiar in the A.I. era: artificial intelligence changes something, and then we humans realize that we didn’t really know what that something was."
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "050cd12e1d",
+   "sector": "mundo",
+   "titulo": "La estrategia de marca súper inteligente y totalmente estadounidense de Trump",
+   "resumen": "La Administración Trump ha intentado cambiar el nombre de todo, desde el Golfo de México, al de fuego amigo. ¿Es tan mala idea?",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/news/the-lede/trumps-all-american-super-intelligent-branding-strategy",
+   "fecha": "2026-12-18T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b243815a2c0fbe32fa90d8c/master/pass/TheNewYorker_Dec26_rt_bleed_2.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Trump’s All-American, Super-Intelligent Branding Strategy",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/news/the-lede/trumps-all-american-super-intelligent-branding-strategy",
+   "sintesis": "The Trump Administration has attempted to rename everything from the Gulf of Mexico to friendly fire. By Jon Allsop December 18, 2026 Illustration by Ricardo Tomas Save this story Save this story Save this story Save this story Recently, a U.S.",
+   "puntos": [
+    "The Trump Administration has attempted to rename everything from the Gulf of Mexico to friendly fire.",
+    "By Jon Allsop December 18, 2026 Illustration by Ricardo Tomas Save this story Save this story Save this story Save this story Recently, a U.S.",
+    "Air Force pilot had to bail out of his plane near the Strait of Hormuz."
    ],
    "acceso": "abierto"
   },
@@ -7376,6 +7504,33 @@
    "acceso": "restringido"
   },
   {
+   "id": "ff96b0452b",
+   "sector": "mundo",
+   "titulo": "La inmigración en EE. UU. cae con claridad por primera vez desde la década de 1930 - The New York Times",
+   "resumen": "La inmigración en EE. UU. cae con claridad por primera vez desde la década de 1930 The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxONEFua2VuVEUzazVuS2x2YnZFVGVuZDZZdjVmd2FPVk9Bak1IYjdCOG1aTXMtek9DUzNjYWZPeUtCQXVFc0Z6ZjZoUjBDSnAzNzh3VWtheUFSbHBJREM2NjJyQWxYRmhvZ2NmSTNNVmRmRExaUWM4V3B3NDlXTUVUOERQWVk3VlZNTENKc29nTUh0SXRoSnk0?oc=5",
+   "fecha": "2026-12-18T09:00:05Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/18/espanol/estados-unidos/migracion-cae-estadisticas.html",
+   "sintesis": "UU. cae con claridad por primera vez desde la década de 1930 The New York Times",
+   "puntos": [
+    "UU. cae con claridad por primera vez desde la década de 1930 The New York Times"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
    "id": "ec15fb4cf4",
    "sector": "ia",
    "titulo": "La IA ya puede clonar tu voz para estafar esta Navidad",
@@ -7464,7 +7619,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/18/espanol/terapia-consejos.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -7487,7 +7642,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/18/espanol/mundo/guerra-rusia-ucrania-trump.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -7850,7 +8005,7 @@
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://peru21.pe/opinion/antes-de-matricular-preguntemos-por-la-ia-por-sandro-marcone/",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -8405,34 +8560,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "c70c15675c",
-   "sector": "ia",
-   "titulo": "Google da marcha atrás: las escuelas podrán usar el buscador sin la IA de Gemini",
-   "resumen": "Tras las críticas de educadores, padres y legisladores, la compañía lanza una Búsqueda escolar sin AI Overviews, Modo IA ni Lens. Es así que la nueva versión solo mostrará las pestañas Web, Imágenes, Vídeos, Noticias y Libros. También llegará a los hogares con Family Link.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/data/google-da-marcha-atras-las-escuelas-podran-usar-el-buscador-sin-la-ia-de-gemini-nnda-nnni-noticia/",
-   "fecha": "2026-12-17T16:55:21Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/WJZQL5YGHJB6BCSQOBFVHVD3HE.jpg?auth=b1a0b3df035817c44b73b3661b356a977b78d8ae4368279c6339228f9a397612&smart=true&width=3600&height=2430",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Tras las críticas de educadores, padres y legisladores, la compañía lanza una Búsqueda escolar sin AI Overviews, Modo IA ni Lens. Es así que la nueva versión solo mostrará las pestañas Web, Imágenes, Vídeos, Noticias y Libros.",
-   "puntos": [
-    "Tras las críticas de educadores, padres y legisladores, la compañía lanza una Búsqueda escolar sin AI Overviews, Modo IA ni Lens.",
-    "Es así que la nueva versión solo mostrará las pestañas Web, Imágenes, Vídeos, Noticias y Libros.",
-    "También llegará a los hogares con Family Link."
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elcomercio.pe/mag/data/google-da-marcha-atras-las-escuelas-podran-usar-el-buscador-sin-la-ia-de-gemini-nnda-nnni-noticia/"
-  },
-  {
    "id": "f3aeef73e1",
    "sector": "salud",
    "titulo": "Dengue en Madre de Dios: \"Me estoy enterando hoy\", admite ministro Luis Dyer ante reclamos por falta de control vectorial",
@@ -8718,80 +8845,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "d4ba532c81",
-   "sector": "mundo",
-   "titulo": "Golán sirio: la muerte de cuatro cascos azules reaviva las tensiones por la presencia militar israelí",
-   "resumen": "Un día después de la muerte de cuatro cascos azules nepalíes por disparos del Ejército israelí, el Consejo de Seguridad de la ONU prorroga por unanimidad el mandato de su misión en los Altos del Golán sirio. Desde la caída del régimen de Bashar al Assad, hace dos años, la…",
-   "fuente": "ONU Noticias",
-   "url": "https://news.un.org/feed/view/es/story/2026/12/1542310",
-   "fecha": "2026-12-17T12:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/16-01-2026-UNDOF-patrol.jpg/image560x340cropped.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://news.un.org/es/story/2026/12/1542310",
-   "sintesis": "Un día después de la muerte de cuatro cascos azules nepalíes por disparos del Ejército israelí, el Consejo de Seguridad de la ONU prorroga por unanimidad el mandato de su misión en los Altos del Golán sirio. Desde la caída del régimen de Bashar al Assad, hace dos años, la presencia militar israelí en la zona se ha expandido.",
-   "puntos": [
-    "Un día después de la muerte de cuatro cascos azules nepalíes por disparos del Ejército israelí, el Consejo de Seguridad de la ONU prorroga por unanimidad el mandato de su misión en los Altos del Golán sirio.",
-    "Desde la caída del régimen de Bashar al Assad, hace dos años, la presencia militar israelí en la zona se ha expandido.",
-    "El Consejo de Seguridad necesitó menos de dos minutos para prorrogar el jueves el mandato de una misión de mantenimiento de la paz que lleva 52 años desplegada."
-   ],
-   "datos": [
-    {
-     "v": "52 años",
-     "t": "cantidad",
-     "c": "…mandato de una misión de mantenimiento de la paz que lleva 52 años desplegada.."
-    },
-    {
-     "v": "30 de junio de 2027",
-     "t": "fecha",
-     "c": "…Estados Unidos y Rusia, extiende por seis meses, hasta el 30 de junio de 2027, la presencia de la Fuerza de las Naciones Unidas de…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "88ef439be0",
-   "sector": "economia",
-   "titulo": "Luz del Sur estima ahorros de US$950,000 con su flota eléctrica y proyecta nuevas estaciones de carga",
-   "resumen": "Luz del Sur sumará hasta 80 vehículos eléctricos en 2027 y proyecta alcanzar 800 unidades en cinco años. Conoce sus planes de expansión y nuevos puntos de carga.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/vehiculos-electricos-en-peru-los-planes-de-luz-del-sur-para-ampliar-su-flota-y-red-de-carga-noticia/",
-   "fecha": "2026-12-17T11:00:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/IJYRYXNHGVGMXE6KHPVTF4ZAQU.png?auth=ef07dade5e5a0e2c0ca13a2b14390c807bd84eefaec687ddbec9efd1e96af9a7&smart=true&width=3840&height=2160",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/empresas/vehiculos-electricos-en-peru-los-planes-de-luz-del-sur-para-ampliar-su-flota-y-red-de-carga-noticia/",
-   "sintesis": "Luz del Sur sumará hasta 80 vehículos eléctricos en 2027 y proyecta alcanzar 800 unidades en cinco años. Conoce sus planes de expansión y nuevos puntos de carga.",
-   "puntos": [
-    "Luz del Sur sumará hasta 80 vehículos eléctricos en 2027 y proyecta alcanzar 800 unidades en cinco años.",
-    "Conoce sus planes de expansión y nuevos puntos de carga."
-   ],
-   "datos": [
-    {
-     "v": "US$950,000",
-     "t": "monto",
-     "c": "Luz del Sur estima ahorros de US$950,000 con su flota eléctrica y proyecta nuevas estaciones de carga."
-    }
-   ],
-   "acceso": "restringido"
-  },
-  {
    "id": "9e988e476b",
    "sector": "ia",
    "titulo": "¿Regulará el G20 la IA?",
@@ -8927,34 +8980,6 @@
    ],
    "acceso": "abierto",
    "url_medio": "https://elcomercio.pe/respuestas/tramites/consulta-link-del-bono-fen-de-200-soles-en-peru-requisitos-y-como-saber-si-soy-beneficiario-con-dni-tdpe-noticia/"
-  },
-  {
-   "id": "acfb1114e6",
-   "sector": "ia",
-   "titulo": "Google permitirá a las escuelas desactivar sus funciones de inteligencia artificial tras una demanda",
-   "resumen": "",
-   "fuente": "Univision",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOVTJzWkxDcjFCd09GN1dMcjhCUkFoN0Y5UFZrUVkxQ3hKeGZFYUlZcjJqNW1rVVplWFRDdmV0S09kM3dFXzNaeHBQX2ZwbzFzc3FNYXczM1M5Q1h3TkN2X1Jod3lRMG5wVlhIVG9UWk5sb1JKT3dFc3o3cFJjcUVPeGwwM2R4alBEZ2lJTnhzQ1BtbS10ZTRSRXNjUkFBQjdWWEt0aVZDVDdzclJEc21YNVlfVmFUZFRhRGtORnhLUVJoWndzX0M3QWFzWVZWYlBZY29OYnhKWEd3cjdldF9rWFc0Rm4?oc=5",
-   "fecha": "2026-12-17T04:51:58Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://www.univision.com/api/image/og/us/noticias/estados-unidos/google-permitira-a-las-escuelas-desactivar-sus-funciones-de-inteligencia-artificial-tras-una-demanda",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.univision.com/noticias/estados-unidos/google-permitira-a-las-escuelas-desactivar-sus-funciones-de-inteligencia-artificial-tras-una-demanda",
-   "sintesis": "Google tomó la decisión a partir de una demanda que alegaba que la compañía había integrado de forma engañosa e injusta funciones de inteligencia artificial en la Búsqueda de Google para niños, sin ofrecer a los padres la posibilidad de desactivarlas. | N+ Univision Estados Unidos | Univision Esto supone un importante revés para Google, que se ha enfrentado a una creciente reacción negativa por su empeño en integrar la IA en sus herramientas educativas.",
-   "puntos": [
-    "Google tomó la decisión a partir de una demanda que alegaba que la compañía había integrado de forma engañosa e injusta funciones de inteligencia artificial en la Búsqueda de Google para niños, sin ofrecer a los padres la posibilidad de desactivarlas. | N+ Univision Estados Unidos | Univision",
-    "Esto supone un importante revés para Google, que se ha enfrentado a una creciente reacción negativa por su empeño en integrar la IA en sus herramientas educativas.",
-    "Padres preocupados por los atajos de la IA que perjudican la educación de sus hijos presentaron una demanda colectiva y los legisladores han solicitado una investigación sobre la empresa."
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "1046dd91d2",
@@ -9230,44 +9255,26 @@
    "acceso": "abierto"
   },
   {
-   "id": "818a9936d5",
-   "sector": "politica",
-   "titulo": "Digesa recomendó levantar la suspensión del glifosato cuatro días después de reunirse con dos ministros",
-   "resumen": "Documentos obtenidos por Salud con lupa revelan que el Senasa había concluido la reevaluación técnica de cinco plaguicidas por orden del Tribunal Constitucional cuando Digesa cambió su recomendación sobre el glifosato. La autoridad sanitaria pasó de recomendar que siguiera…",
-   "fuente": "Salud con Lupa",
-   "url": "https://saludconlupa.com/noticias/digesa-recomendo-levantar-la-suspension-del-glifosato-cuatro-dias-despues-de-reunirse-con-dos-ministros/",
-   "fecha": "2026-12-16T19:00:00Z",
-   "tipo": "independiente",
+   "id": "5b7cd3e787",
+   "sector": "ia",
+   "titulo": "Fiscales estatales demandan a Google, Meta y OpenAI para frenar inteligencia artificial de alto riesgo",
+   "resumen": "",
+   "fuente": "Univision",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMVJqWTZkSU9KNEt2MG5vQktVcWdRc3dLeDVDcE5CeEVlbXJtNHF4UTd2MjdDY053Wm9NWW1oTHZHRGtST0o1eC1GWDM4OTRraTNhNHJUeFgzVTRDTzMyQUF6cGh3WFNIMzIxZXAxMWw5Z1lEbl85QndYY19sLUYxX2hQWnhkRkdFdVJ2bF8xN0ZBSkl2STg4RzJ2clNKc3k4VmtNU05kT3Zjci1pMHItSmxpSlJkZTlQQlowX2pLV05Ua292bjhWM3NDQkdzaGdKTGtwcm9sUlMwZw?oc=5",
+   "fecha": "2026-12-16T19:27:33Z",
+   "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://saludconlupa.com/media/images/v9_scl_glifosato_portada_16x9_fra.2e16d0ba.fill-1800x945.png",
+   "imagen": "https://www.univision.com/api/image/og/us/noticias/fiscales-estatales-demandan-a-google-meta-y-openai-para-frenar-inteligencia-artificial-de-alto-riesgo-video",
    "geografia": {
     "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
    },
-   "ambito": "peru",
+   "ambito": "pendiente",
    "procedencia": "directa",
-   "url_medio": "https://saludconlupa.com/noticias/digesa-recomendo-levantar-la-suspension-del-glifosato-cuatro-dias-despues-de-reunirse-con-dos-ministros/",
-   "sintesis": "Documentos obtenidos por Salud con lupa revelan que el Senasa había concluido la reevaluación técnica de cinco plaguicidas por orden del Tribunal… La autoridad sanitaria pasó de recomendar que siguiera suspendido por precaución a considerar aceptables sus riesgos para la salud.",
-   "puntos": [
-    "Documentos obtenidos por Salud con lupa revelan que el Senasa había concluido la reevaluación técnica de cinco plaguicidas por orden del Tribunal…",
-    "La autoridad sanitaria pasó de recomendar que siguiera suspendido por precaución a considerar aceptables sus riesgos para la salud.",
-    "El 24 de noviembre, Digesa, la oficina del Ministerio de Salud encargada de evaluar los riesgos de los plaguicidas para las personas, había recomendado que el glifosato siguiera suspendido ."
-   ],
-   "datos": [
-    {
-     "v": "24 de noviembre",
-     "t": "fecha",
-     "c": "El 24 de noviembre, Digesa, la oficina del Ministerio de Salud encargada de…"
-    },
-    {
-     "v": "7 de diciembre",
-     "t": "fecha",
-     "c": "El 7 de diciembre, en un informe «complementario», concluyó lo contrario :…"
-    }
-   ],
-   "acceso": "abierto"
+   "url_medio": "https://www.univision.com/noticias/fiscales-estatales-demandan-a-google-meta-y-openai-para-frenar-inteligencia-artificial-de-alto-riesgo-video",
+   "acceso": "sin_verificar"
   },
   {
    "id": "7ee7b56538",
@@ -10558,7 +10565,7 @@
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://www.facebook.com/login",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "acceso": "sin_verificar"
   },
   {
@@ -11697,14 +11704,64 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/una-guia-para-conocer-tus-derechos-durante-el-parto-ante-un-aborto-o-el-duelo-perinatal/",
    "sintesis": "Elaborada por la organización Proyecta Igualdad, Parir, decidir, despedir explica qué atención puedes exigir, cómo identificar posibles vulneraciones y dónde… También ofrece información práctica sobre los procedimientos y las vías para reclamar o denunciar en el Perú.",
    "puntos": [
     "Elaborada por la organización Proyecta Igualdad, Parir, decidir, despedir explica qué atención puedes exigir, cómo identificar posibles vulneraciones y dónde…",
     "También ofrece información práctica sobre los procedimientos y las vías para reclamar o denunciar en el Perú.",
     "-Por Fabiola Torres 23 noviembre, 2026 Q ue te realicen un procedimiento médico sin tu consentimiento, ignoren tu dolor, te humillen durante la atención o te comuniquen de manera insensible la muerte de tu bebé son situaciones que pueden vulnerar tus derechos."
    ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "16310cb631",
+   "sector": "investigacion",
+   "titulo": "Deutsche Bank: la alerta interna sobre los negocios del empresario Eric Wong",
+   "resumen": "Una investigación periodística global sobre las malas prácticas del banco alemán revela que sus ejecutivos analizaron y discutieron la conveniencia de mantener como cliente al empresario Eric Wong Lu Vega, al mismo tiempo que la fiscalía lo investigaba, junto a sus cuatro…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/deutsche-bank-la-alerta-interna-sobre-los-negocios-del-empresario-eric-wong/",
+   "fecha": "2026-11-21T15:48:55Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/11/Portada-1.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Esta historia se remonta a inicios del año 2017. Entonces el banco alemán Deutsche Bank (DB) tenía ciertas reservas sobre",
+   "puntos": [
+    "Esta historia se remonta a inicios del año 2017.",
+    "Entonces el banco alemán Deutsche Bank (DB) tenía ciertas reservas sobre",
+    "ALIANZA INVESTIGATIVA: INSIDE DEUTSCHE BANK por Romina Mella PUBLICADO sábado 21 DE noviembre, 2026 A LAS 10:48 ACTUALIZADO sábado 21 DE noviembre, 2026 A LAS 11:37 Esta…"
+   ],
+   "datos": [
+    {
+     "v": "15 millones de documentos",
+     "t": "escala",
+     "c": "…que nació a partir de la filtración de más de 15 millones de documentos del banco , liderada por Barracuda Media y coordinada en…"
+    },
+    {
+     "v": "50 millones de acciones",
+     "t": "escala",
+     "c": "…con los que los hermanos Wong compraron, en 2009, cerca de 50 millones de acciones de la azucarera Andahuasi."
+    },
+    {
+     "v": "21 DE noviembre",
+     "t": "fecha",
+     "c": "…INSIDE DEUTSCHE BANK por Romina Mella PUBLICADO sábado 21 DE noviembre, 2026 A LAS 10:48 ACTUALIZADO sábado 21 DE noviembre, 2026…"
+    },
+    {
+     "v": "11 de enero de 2017",
+     "t": "fecha",
+     "c": "…de un reporte de riesgo sobre el empresario elaborado el 11 de enero de 2017.."
+    }
+   ],
    "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/una-guia-para-conocer-tus-derechos-durante-el-parto-ante-un-aborto-o-el-duelo-perinatal/"
+   "url_medio": "https://www.idl-reporteros.pe/deutsche-bank-la-alerta-interna-sobre-los-negocios-del-empresario-eric-wong/"
   },
   {
    "id": "a896997f9e",
@@ -12505,26 +12562,10 @@
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-19T07:18:24Z",
+  "comprobado": "2026-12-19T09:18:26Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-06T08:50:22Z",
-   "fuentes_ok": 28,
-   "fuentes": 28,
-   "nuevas": 383,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": []
-  },
   {
    "t": "2026-12-06T17:50:08Z",
    "fuentes_ok": 28,
@@ -13014,6 +13055,22 @@
    "fuentes_ok": 28,
    "fuentes": 28,
    "nuevas": 383,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": []
+  },
+  {
+   "t": "2026-12-19T09:17:33Z",
+   "fuentes_ok": 28,
+   "fuentes": 28,
+   "nuevas": 377,
    "notas": 322,
    "descartes": {},
    "agregador": [
