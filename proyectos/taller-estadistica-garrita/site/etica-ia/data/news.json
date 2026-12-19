@@ -1,36 +1,36 @@
 {
- "checked": "2026-12-18T22:19:56.352577+00:00",
+ "checked": "2026-12-19T00:19:41.745247+00:00",
  "changes": {
-  "checked": "2026-12-18T22:19:56.352577+00:00",
-  "baseline": "2026-12-18T22:07:24.959145+00:00",
+  "checked": "2026-12-19T00:19:41.745247+00:00",
+  "baseline": "2026-12-19T00:07:10.191035+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
   "items": []
  },
  "last_changes": {
-  "checked": "2026-12-18T22:07:24.959145+00:00",
-  "baseline": "2026-12-18T20:32:19.703489+00:00",
+  "checked": "2026-12-19T00:07:10.191035+00:00",
+  "baseline": "2026-12-18T23:35:21.853012+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Educación e inteligencia artificial hacia el 2027: “Hay que evaluar la forma como evaluamos”",
-    "u": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON09sNUFqaEgteklpTTEwRnNkcDZsTEEzdG03OHZRMmI3REJMdlhZVUdwSElXeVh2cEFUYUdNVFk4dzMxZXVET25pZTNXNDBySXNxWmxQOEVPWktRUGlIdHlzNE5DelpEam1ucDF0ZjlERXE0d1p0ejY4MGVWOWNyYktfMDJCWXd1bmlyazZVWlB1U2JUNkQ1emlfR3U0b3o2Q2hfZ2JDOUNUMk1Oak14enVFaEl2TVVaQWNnTEMtX256NTg1NGpRa00yRHgxdE95TzBPMjNNWVBWNV9yMDhsSTEyQUFNQkQ5Z2JJ0gH_AUFVX3lxTE9fbnFFQXZVeXVyN3BCb2twaHJ0X2ZXUWFuMzBvOTkwMDBYR3lGZnllTkxFZG5DTVlRY0t0bmZLa0VYSmxtNlVuZ1RBSDVKZlJwbnNtVWpuNFlXanZ4R2VYQ3FJMjFUSDVNY0VJUkcxd0ZVNkp3a25FX0d0V0ZrWkhyM21pakdIZGRnbndJVXdYSHFaNkEyQXNFTXdsQUlZSE1mbktqQk9EUjI0SnAyV1E3aTlsZFNsMnJIeWkwaTh5bXUtRzN3ZXZFSWQ4YjFiUDd4VHJvMl9EZUpmRGk4MGI2a2tQU3d3MFV3NmhJZVRCeUZjZlJXbnFhT05scUVRaw?oc=5",
-    "d": "2026-12-16T20:45:00+00:00",
-    "f": "El Comercio Perú",
-    "r": "Perú",
+    "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+    "d": "2026-12-18T11:58:53+00:00",
+    "f": "Blogthinkbig.com",
+    "r": "Mundo",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-18T22:19:56.352577+00:00",
- "updated_lima": "18/12/2026 17:19",
+ "updated": "2026-12-19T00:19:41.745247+00:00",
+ "updated_lima": "18/12/2026 19:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -55,9 +55,8 @@
    "site": "https://gestion.pe",
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
-   "ok": false,
-   "count": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "ok": true,
+   "count": 2
   },
   {
    "id": "gestion-tec",
@@ -77,7 +76,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 2
   },
   {
    "id": "elcomercio",
@@ -97,7 +96,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "id": "elperuano",
@@ -127,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 14
+   "count": 12
   },
   {
    "id": "cepal",
@@ -137,7 +136,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 31
+   "count": 32
   },
   {
    "id": "unesco",
@@ -167,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 45
+   "count": 44
   },
   {
    "id": "privacidad-pe",
@@ -177,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 52
   },
   {
    "id": "normas-latam",
@@ -250,6 +249,17 @@
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFU4U2pva1NmSmMtS0p0VV9QVmdJa2JmVzllYVU1dFBRS2pkdHFuUUg5bEFuTS1rdV9BcUVHVWpCUjdORDRNc2E3Y1ZJaDFRbnJ5MUdaeDJNUXUzcWZjdkJhbDRtek5OQUNzazdQcEdqWGhuWllOcnJHZGhKZXJ1OFI0bE9MUHNDTkJYdjdRWk1qR0hOXzFGQUl4S2NRR0l2bVBaaENjUGhmVWotRi1VN2hhd1VjM21HZ19r?oc=5",
    "d": "2026-12-18T13:29:21+00:00",
    "f": "El Siglo de Durango",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+   "d": "2026-12-18T11:58:53+00:00",
+   "f": "Blogthinkbig.com",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -1306,17 +1316,6 @@
    "u": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQV2xZM1BFMFY4Sy1hZVBOU0RiOWliS0hzQVp5TTd3c2hiaHAtQ251ZHJONkxHNGV1NFRWVU9rbWdqVzFIcWdmMTVQbTV5UWlqZHVQamt1OUxkbjN4bDV1RVptdU04NFpMdG5GaE1lQXFDeHJuMjI0VmdLb1g4Z0JLMzlyNGtsc0oyRG1YNEtBMDdYVV9ZVTJHTUptREtRMUQwMDQ1SFhOb0JHdTdKTmw0bGlxLUpfM3pPODBSMUFRdHZpYW92V2pGY2RMRnloOHc2U1Z4RDhsVENpcGdVVXlHOVdqMWQ2MUN6N0U0VdIBhwJBVV95cUxNcDJ2NjZlZkhoYkNCdTNPdGdaaVZKUVBIZm91TFdrMUV5UmdTbExyMTgxal93Mmt4MHl2Y3otV0V6U3lMX1M3M2UtdGJBRFh4d0MwNjd6VkRVejJQeFdiNWt6SmpCWHZRR0p5TTB3dFlJekd2M3Y2dHBxNE5NVWhCdmhmVDlJU2dQeEx5d2pzc3pQVDFEUTBGdmNSX0I4TEx2SlFYbkpEQjZGdUdodjc0TVowMV9HaGRpTkxTRVVsU2YxWHF1eWlocUdSbzEwU2ZoYlF4aUNUMGpneFVlb1hraGZwN01GejRoUFdtRFI2cEU2aDc5TUs5cU4xMlFyMDhIRHdyUTNHMA?oc=5",
    "d": "2026-12-09T10:13:00+00:00",
    "f": "Infobae",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-   "d": "2026-12-09T08:47:00+00:00",
-   "f": "Blogthinkbig.com",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
