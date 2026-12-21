@@ -1,17 +1,17 @@
 {
- "checked": "2026-12-20T22:19:59.045113+00:00",
+ "checked": "2026-12-21T01:16:41.508935+00:00",
  "changes": {
-  "checked": "2026-12-20T22:19:59.045113+00:00",
-  "baseline": "2026-12-20T22:07:20.182618+00:00",
+  "checked": "2026-12-21T01:16:41.508935+00:00",
+  "baseline": "2026-12-21T00:20:00.105602+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
     "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
     "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro México",
+    "f": "Publimetro",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
@@ -22,17 +22,17 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-20T22:19:59.045113+00:00",
-  "baseline": "2026-12-20T22:07:20.182618+00:00",
+  "checked": "2026-12-21T01:16:41.508935+00:00",
+  "baseline": "2026-12-21T00:20:00.105602+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
     "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-    "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
+    "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
     "d": "2026-12-14T21:45:27+00:00",
-    "f": "Publimetro México",
+    "f": "Publimetro",
     "r": "Latam",
     "s": "",
     "src": "normas-latam",
@@ -42,8 +42,8 @@
    }
   ]
  },
- "updated": "2026-12-20T22:19:59.045113+00:00",
- "updated_lima": "20/12/2026 17:19",
+ "updated": "2026-12-21T01:16:41.508935+00:00",
+ "updated_lima": "20/12/2026 20:16",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -89,7 +89,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 2
+   "count": 1
   },
   {
    "id": "elcomercio",
@@ -129,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 26
+   "count": 25
   },
   {
    "id": "infobae",
@@ -159,7 +159,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%C3%A9tica%20site%3Aunesco.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 60
+   "count": 61
   },
   {
    "id": "regulacion-pe",
@@ -169,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 55
   },
   {
    "id": "uso-pe",
@@ -179,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -199,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 75
+   "count": 74
   },
   {
    "id": "normas-mundo",
@@ -243,6 +243,17 @@
    "r": "Perú",
    "s": "",
    "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Inteligencia artificial generativa y desigualdad en la educación superior peruana: ventaja acumulativa, mitigación de riesgos y oportunidades de política pública",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNU4zUWtJanFJOXd3UmQ3OHZfNmF4cEVDOU42NXZ5TUoxWDVDREVlVjJQQXkxZUh3SkNDMWF1LXR2RnA1RkJfZW13RXprWE1lWW0tZldJSnpFS3Z4VTN1ZnhhSVp0V19URHRENzlzbHdpdFpiUU1XSkRvQjdaWkVyN3Q2SEFXWWcybGFr?oc=5",
+   "d": "2026-12-20T05:11:34+00:00",
+   "f": "Prociencia",
+   "r": "Perú",
+   "s": "",
+   "src": "gobpe",
    "c": "uso",
    "topic": "uso"
   },
@@ -1006,6 +1017,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Trump \"rechaza totalmente\" en el G20 cualquier regulación global sobre la IA",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR3FjYXhFalFCVnZzMUFFbmNLZllDOThNVzlmUDNoQmlkZnFDcDJOT2tiaVJ1QmJOTFVvMk9hQzczdUh4UnU5d2xUZ3ktMm40ZjV0V0xwN2w1c29QR3BBc3g3eTZ2dWhyRE4wSTFGNmMzMXJxMkVIeGE5Wi1yTHJ1aTNMM3BDaWhyNDRXZS0wZ3ZzMTJiT0poWTljTktVZm9aRkl1ZmxFWTdmVFdWSnhvNnFtdWU2dmFpOWtKTWdReUd2UdIBxwFBVV95cUxQS2gxWXVfck1LbFM1cnZJZlM5UTJiWDZEWUIwV2dqbE12N3lIMHFVdWpaR3NHM2RISGZGUEFlOEg5ZTZNUzRyTlpsWFNibFR3TklONHVtSXRFYTNLU2Zab25SNjRrZmk2cWJjUXcxVmk2cWQtYVZLZkQyeUVuVC1YaTNHSEJ4WE1XUTlwNnRwMjhJZU42MUx4R184eU42OGVGT2ZLS2lKdkVtVmx3NG50Z1JHZS1fZ19ZaGpaQVFvUF9aQUUzOE13?oc=5",
+   "d": "2026-12-15T17:58:15+00:00",
+   "f": "El Economista",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Chile busca flexibilizar la regulación de inteligencia artificial para atraer inversión",
    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbF8xYmtJdDVhWk1PQjVMVWhaQjdVcFdzV3B3eUtucFFJYUJJUE1fZ0VzQUZXWmMzbGU0NVhEN0JuYnVaSERxcmlvMmNXTWFqcmN6c2ZreFl0bk54MEdCaXMxd3RuSmxEY3I2emlQTUtDY2cxREE4aEp6RlFYSFZnekVac2o5Z01GakJpY1JSYkU0M3JVVzdldGVJSVBfS2h5RWRkUTJOWVU5Zw?oc=5",
    "d": "2026-12-15T17:37:52+00:00",
@@ -1062,9 +1084,9 @@
   },
   {
    "t": "Foro de Gobernanza de Internet 2026: el mundo debate en Kenia el futuro de la inteligencia artificial",
-   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPaGRZaFVlUU9YWl95WW5QVDc3WTdnZ1RHSi1IejZvUGZIN3RSNmhCNzB2YUlKMTh4VU9MZFh0RkxGZUU2ZnZKVm1PRTBmblBSaU85b1lSc1MwMnJrNG1HcHU2ZzlDbGZndjhTaUMxN0UyWmtyUkZfdDBEUXBDbEhqOURLTGlSUUJ4REtmanJLVklUeDJaeXE4a3o0bVVyR0xoS1NIeGtQdURZdFJLY3FlbTBfdWs4NnFVT1RueGZ4eUpNZ3ZGRTRjc3d6Z0Q2SWJYU2JWQ0RwalVQdXhFb01aVWJqWXlmQQ?oc=5",
+   "u": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVS1vamU5SzFJVTdURnFISVJCaXZIUVYzSTc1OWwyMndCWTRDQTltWUVsYmtDR0VCNmxXYWJYRXBoZ016MDlNMGRpZUpUUVlpcFBvcV9lUFRuMWNobE01QUU1YzNjZDlDcnZId1RrejZGUWNMcWRXc0tRUmM4VndvZWMyVllfQk5uNkhMTTFhM2t6NF9lNkNKejBiTnFzUWhlT3NlSWd4X1VSam1DVmt2NnhnaVE0YUc0NHkwVlF3cXlKN21TWEhMNFBuNzFKR1Ffa2JNNTZEQXFJQllob0VNYg?oc=5",
    "d": "2026-12-14T21:45:27+00:00",
-   "f": "Publimetro México",
+   "f": "Publimetro",
    "r": "Latam",
    "s": "",
    "src": "normas-latam",
