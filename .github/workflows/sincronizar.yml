@@ -16,7 +16,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: ['index.html', '.github/workflows/sincronizar.yml']
+    paths: ['index.html', 'auto-actualizar.js', 'img/**', '.github/workflows/sincronizar.yml']
 permissions:
   contents: write
   pages: write
@@ -142,7 +142,8 @@ jobs:
         run: |
           mkdir -p "$RUNNER_TEMP/build" _site
           cp -a proyectos/. "$RUNNER_TEMP/build/"
-          cp index.html _site/
+          cp index.html auto-actualizar.js _site/
+          cp -a img _site/img
           cp -a proyectos/caene-propuesta _site/caene-propuesta
           touch _site/.nojekyll
           python - <<'PY'
@@ -209,6 +210,26 @@ jobs:
           python -m pip install -r pipeline/requirements.txt
           python pipeline/build.py
           cp -a dist "$GITHUB_WORKSPACE/_site/observatorio-elnino-peru"
+      - name: Recarga automática en las páginas publicadas
+        shell: bash
+        run: |
+          set -euo pipefail
+          # Cada página abierta revisa sync-status.json y se recarga cuando hay un corte nuevo (cada 2 horas).
+          # Salar Rojo es un juego: se excluye para no interrumpir una partida.
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          tag='<script src="/Willy-Digital/auto-actualizar.js" defer></script>'
+          n=0
+          for p in Path('_site').rglob('*.html'):
+              if 'salar-rojo' in p.parts: continue
+              try: s=p.read_text(encoding='utf-8')
+              except UnicodeDecodeError: continue
+              if 'auto-actualizar.js' in s: continue
+              s2,k=re.subn(r'</head>',tag+'</head>',s,count=1,flags=re.I)
+              if k: p.write_text(s2,encoding='utf-8'); n+=1
+          print(f'Recarga automática agregada a {n} páginas')
+          PY
       - name: Validar entradas principales
         shell: bash
         run: |
@@ -216,6 +237,8 @@ jobs:
           for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html taller-estadistica-garrita/dengue/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html caene-propuesta/index.html; do
             test -s "_site/$page"
           done
+          test -s _site/auto-actualizar.js
+          for img in $(grep -o 'img/[a-z0-9-]*\.webp' _site/index.html); do test -s "_site/$img"; done
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
