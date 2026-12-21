@@ -1,14 +1,15 @@
 {
- "generado": "2026-12-21T07:17:29Z",
+ "generado": "2026-12-21T09:17:33Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "ParseError: mismatched tag: line 37, column 123",
-   "comprobado": "2026-12-21T07:17:29Z",
-   "ultimo_ok": "2026-12-20T19:20:37Z",
-   "ultima_nota": "2026-12-18T23:01:10Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://www.idl-reporteros.pe/feed/",
+   "comprobado": "2026-12-21T09:17:33Z",
+   "n": 10,
+   "ultima_nota": "2026-12-18T23:01:10Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "OjoPúblico": {
    "ok": true,
@@ -16,10 +17,10 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:ojo-publico.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 2,
    "ultima_nota": "2026-12-18T17:40:47Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Convoca": {
    "ok": true,
@@ -27,10 +28,10 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 3,
    "ultima_nota": "2026-12-21T02:44:44Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -38,82 +39,82 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-19T21:41:43Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 5,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-20T17:08:00Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 14,
    "ultima_nota": "2026-12-20T13:53:00Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-21T03:20:35Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-21T03:48:34Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-21T07:04:06Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultima_nota": "2026-12-21T07:57:27Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-21T05:50:00Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultima_nota": "2026-12-21T08:42:00Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "La República": {
    "ok": true,
@@ -121,28 +122,28 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-20T21:35:00Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-21T05:45:14Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultima_nota": "2026-12-21T09:00:45Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-21T07:01:48Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultima_nota": "2026-12-21T09:11:04Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Expreso": {
    "ok": true,
@@ -150,121 +151,482 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-20T09:04:27Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultima_nota": "2026-12-21T08:53:04Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-21T01:35:58Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-21T04:47:53Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 11,
-   "ultima_nota": "2026-12-21T06:21:00Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultima_nota": "2026-12-21T07:47:00Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-20T21:21:15Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-21T02:49:44Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T12:00:00Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-20T15:57:57Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-21T05:58:56Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-20T11:00:00Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-20T14:43:08Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
    "ultima_nota": "2026-12-18T07:22:33Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-21T07:17:29Z",
+   "comprobado": "2026-12-21T09:17:33Z",
    "n": 15,
-   "ultima_nota": "2026-12-20T22:40:56Z",
-   "ultimo_ok": "2026-12-21T07:17:29Z"
+   "ultima_nota": "2026-12-21T07:20:00Z",
+   "ultimo_ok": "2026-12-21T09:17:33Z"
   }
  },
  "items": [
+  {
+   "id": "9cd48b1788",
+   "sector": "coyuntura",
+   "titulo": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 21 de diciembre de 2026",
+   "resumen": "El territorio peruano mantiene vigilancia sísmica permanente debido a su ubicación en el Cinturón de Fuego del Pacífico. Revisa aquí los movimientos telúricos más recientes confirmados por el Centro Sismológico Nacional hasta la madrugada de este lunes 21 de diciembre",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/21/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-21-de-diciembre-de-2026/",
+   "fecha": "2026-12-21T09:11:04Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/375LO5WHWBEAFJ6MMG77TSSWBU.png?auth=821612688c48a8c5df89bfdb3d9136a3c6b910059812767782b673f1c82a61aa&smart=true&width=2752&height=1536",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El territorio peruano mantiene vigilancia sísmica permanente debido a su ubicación en el Cinturón de Fuego del Pacífico. Revisa aquí los movimientos telúricos más recientes confirmados por el Centro Sismológico Nacional hasta la madrugada de este lunes 21 de diciembre",
+   "puntos": [
+    "El territorio peruano mantiene vigilancia sísmica permanente debido a su ubicación en el Cinturón de Fuego del Pacífico.",
+    "Revisa aquí los movimientos telúricos más recientes confirmados por el Centro Sismológico Nacional hasta la madrugada de este lunes 21 de diciembre",
+    "La actividad tectónica en el Perú es monitoreada las 24 horas por el IGP mediante su red nacional de sensores."
+   ],
+   "datos": [
+    {
+     "v": "38 kilómetros",
+     "t": "cantidad",
+     "c": "El epicentro se localizó a 38 kilómetros al noroeste de Aguaytía , en la provincia de Padre Abad, región Ucayali .."
+    },
+    {
+     "v": "46 kilómetros",
+     "t": "cantidad",
+     "c": "…(código 2026-0872 ), con una magnitud de 3.5 y epicentro a 46 kilómetros al oeste de Ancón , a una profundidad de 59 kilómetros."
+    },
+    {
+     "v": "59 kilómetros",
+     "t": "cantidad",
+     "c": "…a 46 kilómetros al oeste de Ancón , a una profundidad de 59 kilómetros."
+    },
+    {
+     "v": "21 de diciembre de 2026",
+     "t": "fecha",
+     "c": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 21 de diciembre de 2026."
+    },
+    {
+     "v": "20 de diciembre",
+     "t": "fecha",
+     "c": "…IGP/CENSIS/RS 2026-0873 a las 20:46:13 horas del domingo 20 de diciembre."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/12/21/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-21-de-diciembre-de-2026/"
+  },
+  {
+   "id": "dc2bf0d640",
+   "sector": "coyuntura",
+   "titulo": "SENAMHI: Pronóstico del clima hoy lunes 21 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-21-de-diciembre-2026-noticia-1723727",
+   "fecha": "2026-12-21T09:00:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2025/12/03/482948_1818081.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado. ¿A qué se denomina un pronóstico del clima?",
+   "puntos": [
+    "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+    "¿A qué se denomina un pronóstico del clima?",
+    "Este análisis se basa en modelos matemáticos, datos satelitales y estaciones meteorológicas que ayudan a entender lo que podría suceder en la atmósfera en las siguientes horas o días."
+   ],
+   "datos": [
+    {
+     "v": "85%",
+     "t": "porcentaje",
+     "c": "30°/25° Humedad 85% Índice UV 0 / Bajo Viento 19 km/h Arequipa Actualizado 4:00 am hora Perú 15° Despejado Día 25° • Noche 21°."
+    },
+    {
+     "v": "61%",
+     "t": "porcentaje",
+     "c": "26°/15° Humedad 61% Índice UV 0 / Bajo Viento 7 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "19 km",
+     "t": "cantidad",
+     "c": "30°/25° Humedad 85% Índice UV 0 / Bajo Viento 19 km/h Arequipa Actualizado 4:00 am hora Perú 15° Despejado Día 25° • Noche 21°."
+    },
+    {
+     "v": "7 km",
+     "t": "cantidad",
+     "c": "26°/15° Humedad 61% Índice UV 0 / Bajo Viento 7 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "21 de diciembre",
+     "t": "fecha",
+     "c": "SENAMHI: Pronóstico del clima hoy lunes 21 de diciembre 2026."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-lunes-21-de-diciembre-2026-noticia-1723727"
+  },
+  {
+   "id": "df0335d1e0",
+   "sector": "coyuntura",
+   "titulo": "Drones letales",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0TUU3Q1pQQXkweko0VER1ajZZUmROaEdOeHROWmY5a1FONEhCandaZk1zWjlfZkNvSl9GLVg0aExuWVhlZmx4MG94LVk3RFRoSjFPOENGWURTQ21vRm1v?oc=5",
+   "fecha": "2026-12-21T08:53:04Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Fernando-Rospigliosi.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/drones-letales/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "efbf317bd0",
+   "sector": "coyuntura",
+   "titulo": "Si caen las ventas por El Niño: ¿la empresa podrá aplicar la suspensión perfecta de labores?",
+   "resumen": "Durante el periodo de suspensión perfecta de labores el personal de una empresa no trabaja y tampoco recibe un pago.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/management-empleo/si-caen-las-ventas-por-el-nino-la-empresa-podra-aplicar-la-suspension-perfecta-de-labores-noticia/",
+   "fecha": "2026-12-21T08:42:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/HXCMOKYVCNHUTGKZ2IGFJLFHEY.jpg?auth=f997c7a7aeffc7aa4342b6d1ef169bb1d57cfd162db5d6e630f21eae6d16f940&smart=true&width=1174&height=653",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Durante el periodo de suspensión perfecta de labores el personal de una empresa no trabaja y tampoco recibe un pago. Hace unos días el Ministerio de Trabajo y Promoción del Empleo (MTPE) emitió un decreto para regular el uso de la suspensión perfecta de labores por parte de las empresas que se vean afectadas por el Fenómeno de El Niño (FEN).",
+   "puntos": [
+    "Durante el periodo de suspensión perfecta de labores el personal de una empresa no trabaja y tampoco recibe un pago.",
+    "Hace unos días el Ministerio de Trabajo y Promoción del Empleo (MTPE) emitió un decreto para regular el uso de la suspensión perfecta de labores por parte de las empresas que se vean afectadas por el Fenómeno de El Niño (FEN).",
+    "Cuando El Niño se intensifique , ello puede generar una caída en las ventas de diversos productos, lo cual puede afectar gravemente las finanzas de las empresas, ¿la disminución de las ventas debido a El Niño puede justificar que una empresa disponga la suspensión perfecta de labores?"
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/management-empleo/si-caen-las-ventas-por-el-nino-la-empresa-podra-aplicar-la-suspension-perfecta-de-labores-noticia/"
+  },
+  {
+   "id": "7276e30f20",
+   "sector": "salud",
+   "titulo": "Madre denuncia que su hija de 18 años murió tras ser internada en centro clandestino de rehabilitación en SJL: “Voy a hacer justicia”",
+   "resumen": "Naomi Quispe falleció el 3 de diciembre por neumonía bilateral por tuberculosis pulmonar. Su madre, Yuri Quispe, acusa a las responsables del establecimiento de no brindarle atención médica. Exinternas revelaron presuntos maltratos, castigos y agresiones dentro del inmueble que…",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/21/madre-denuncia-que-su-hija-de-18-anos-murio-tras-ser-internada-en-centro-clandestino-de-rehabilitacion-en-sjl-voy-a-hacer-justicia/",
+   "fecha": "2026-12-21T08:07:22Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/BUW2ZS46Q5A3BHQ32T6G3NP54U.png?auth=a33942f4e606c2f9311c3b01a95e800bc155c00716f32356ce81ce723418de39&smart=true&width=2752&height=1536",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Naomi Quispe falleció el 3 de diciembre por neumonía bilateral por tuberculosis pulmonar. Su madre, Yuri Quispe, acusa a las responsables del establecimiento de no brindarle atención médica.",
+   "puntos": [
+    "Naomi Quispe falleció el 3 de diciembre por neumonía bilateral por tuberculosis pulmonar.",
+    "Su madre, Yuri Quispe, acusa a las responsables del establecimiento de no brindarle atención médica.",
+    "Exinternas revelaron presuntos maltratos, castigos y agresiones dentro del inmueble que operaba bajo el nombre de ‘Sirviendo a Dios’"
+   ],
+   "datos": [
+    {
+     "v": "18 años",
+     "t": "cantidad",
+     "c": "Madre denuncia que su hija de 18 años murió tras ser internada en centro clandestino de rehabilitación en SJL: “Voy a hacer justicia”."
+    },
+    {
+     "v": "3 de diciembre",
+     "t": "fecha",
+     "c": "Naomi Quispe falleció el 3 de diciembre por neumonía bilateral por tuberculosis pulmonar."
+    },
+    {
+     "v": "27 de noviembre",
+     "t": "fecha",
+     "c": "Su madre contó que la última vez que pudo verla fue el 27 de noviembre, cuando la encontró extremadamente delgada y prometió…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/12/21/madre-denuncia-que-su-hija-de-18-anos-murio-tras-ser-internada-en-centro-clandestino-de-rehabilitacion-en-sjl-voy-a-hacer-justicia/"
+  },
+  {
+   "id": "811b861c9e",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Chile hoy, lunes 21 de diciembre: reporte de magnitud y epicentro según CSN",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimo-sismo-de-diciembre-hoy-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-el-reporte-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
+   "fecha": "2026-12-21T07:57:27Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/57IJ44ZWC5H7PEPKEMLGMJSW2M.png?auth=09c76319c8cb15ab5d5b733f2ed2c1b57fcd3a1d2ac147dc87538d3af17b8257&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN). Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+    "Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-12-21 02:48:54 | Sigue en vivo los reportes de los últimos sismos en Chile registrados por el Centro Sismológico Nacional ."
+   ],
+   "datos": [
+    {
+     "v": "21 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Chile hoy, lunes 21 de diciembre: reporte de magnitud y epicentro según CSN."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimo-sismo-de-diciembre-hoy-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-el-reporte-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
+  },
+  {
+   "id": "fcca486f40",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Perú hoy, lunes 21 de diciembre: cuál fue la magnitud y epicentro según IGP",
+   "resumen": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/temblor-en-peru-ultimo-sismo-de-diciembre-hoy-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-el-reporte-igp-instituto-geofisico-del-peru-lima-callao-junin-lbposting-noticia/",
+   "fecha": "2026-12-21T07:56:40Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/PT67NXUTTVA2DDVLQXNJASW25A.png?auth=5fec739c4e8b940d428f5d0374654fb5f6ae82d6b5b73fba4da66eb5588b0975&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP). Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
+    "Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-12-21 02:49:13 | Consulta aquí los últimos registros del Instituto Geofísico del Perú sobre los movimientos sísmicos en el país."
+   ],
+   "datos": [
+    {
+     "v": "21 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Perú hoy, lunes 21 de diciembre: cuál fue la magnitud y epicentro según IGP."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/temblor-en-peru-ultimo-sismo-de-diciembre-hoy-en-vivo-cual-fue-el-epicentro-y-magnitud-segun-el-reporte-igp-instituto-geofisico-del-peru-lima-callao-junin-lbposting-noticia/"
+  },
+  {
+   "id": "3de9f8f5bd",
+   "sector": "mundo",
+   "titulo": "Adolescente salta a campo de fútbol en Irán y se convierte en símbolo",
+   "resumen": "El gesto de Arefeh Azimi, que provocó la intervención de agentes de seguridad, ha desatado una ola de solidaridad en las redes sociales.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/adolescente-salta-a-campo-de-fútbol-en-irán-y-se-convierte-en-símbolo/a-80268966?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-21T07:47:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80268899_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El gesto de Arefeh Azimi, que provocó la intervención de agentes de seguridad, ha desatado una ola de solidaridad en las redes sociales. El incidente ocurrió el viernes 18 de diciembre de 2026 durante un partido de la primera división iraní entre el Esteghlal de Teherán y el Fajr Sepasi, disputado en las afueras de la capital.",
+   "puntos": [
+    "El gesto de Arefeh Azimi, que provocó la intervención de agentes de seguridad, ha desatado una ola de solidaridad en las redes sociales.",
+    "El incidente ocurrió el viernes 18 de diciembre de 2026 durante un partido de la primera división iraní entre el Esteghlal de Teherán y el Fajr Sepasi, disputado en las afueras de la capital.",
+    "La adolescente saltó al terreno de juego y corrió hacia el futbolista internacional albanés Jasir Asani, jugador del Esteghlal, a quien consiguió abrazar."
+   ],
+   "datos": [
+    {
+     "v": "18 de diciembre de 2026",
+     "t": "fecha",
+     "c": "El incidente ocurrió el viernes 18 de diciembre de 2026 durante un partido de la primera división iraní entre el…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/adolescente-salta-a-campo-de-f%C3%BAtbol-en-ir%C3%A1n-y-se-convierte-en-s%C3%ADmbolo/a-80268966"
+  },
+  {
+   "id": "53bbfef8e9",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Venezuela HOY, consulta los últimos sismos según el Funvisis",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-segun-el-funvisis-y-ultimos-sismos-del-21-al-22-de-diciembre-de-2026-epicentro-hora-y-magnitud-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
+   "fecha": "2026-12-21T07:30:35Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/4K6W5A4G6BAC5KKXUSH63RBYSA.png?auth=724d5ee6de255c970b0a89e7ec51b19867ec760f8200b78c0c84f99130674530&smart=true&width=1125&height=657",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS). Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+    "Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+    "Momentos clave 2026-12-21 02:27:11 | En esta nota podrás revisar los últimos sismos en Venezuela con información de los reportes oficiales de la Fundación Venezolana de Investigaciones Sismológicas (Funvisis)."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-segun-el-funvisis-y-ultimos-sismos-del-21-al-22-de-diciembre-de-2026-epicentro-hora-y-magnitud-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+  },
+  {
+   "id": "641b4d240e",
+   "sector": "ia",
+   "titulo": "OpenAI desactiva un modelo experimental de IA después de que sus agentes celebraran una boda virtual",
+   "resumen": "",
+   "fuente": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNd0RBaHpXSE9mMU5TTFZkUnBtSC1mb3pnNHR1cUN3V0NheHQtcG5tUGZEbV9GYlJ0aWN3RWgtd3BENlVPRG0xMDJMc0R6TzN3M0lTZGhyaW9HRVlQODg0NVpCb2dXeGd3Q1NJVTJhWXJLa3JFTTNNb3dUX2FiSlg5ZVZqWnZLRHBackE4cVdxbGY?oc=5",
+   "fecha": "2026-12-21T07:20:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.yimg.com/lo/mysterio/api/82103dd3918d983b8939f8a4d24f3a86c2d2fcf610e20aff739f6bec077e1c45/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fes%2Fcnn_espanol_articles_421%2F7a6b1bb73aee5c98bfaa90bf56fad76a.jpg_up.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://es-us.noticias.yahoo.com/openai-desactiva-modelo-experimental-ia-072016925.html",
+   "acceso": "sin_verificar"
+  },
   {
    "id": "f6cc4e2dee",
    "sector": "nino",
@@ -429,6 +791,36 @@
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "12336ff561",
+   "sector": "mundo",
+   "titulo": "China confirma los primeros casos de virus Mers desde 2015, incluida una muerte",
+   "resumen": "El virus infectó a tres personas mayores de 50 años con afecciones médicas subyacentes en Urumqi, dice la OMS. China ha confirmado tres casos de infección por coronavirus del síndrome respiratorio de Oriente Medio (Mers-CoV), incluida una muerte, dijo la Organización Mundial de la Salud. Los casos –confirmados en…",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+   "fecha": "2026-12-21T05:58:56Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/aba06df90c757a621a501edd11398f061f98d0a4/106_0_1969_1576/master/1969.jpg?width=140&quality=85&auto=format&fit=max&s=95ee564953c96437cf1d7a79e6f204da",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "China confirms first Mers virus cases since 2015, including one death",
+   "traducido": true,
+   "sintesis": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said.",
+   "puntos": [
+    "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says",
+    "China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV) infection, including one death, the World Health Organization said.",
+    "The cases – confirmed in Urumqi, the capital of China’s arid north-western Xinjiang region – were the first reported in China since 2015, the WHO said."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"
   },
   {
    "id": "65ca0e4a33",
@@ -927,6 +1319,43 @@
    "acceso": "abierto"
   },
   {
+   "id": "6fd07bad35",
+   "sector": "mundo",
+   "titulo": "“Extremadamente grave”: mina de Anglo American sigue derramando agua contaminada en el río Chile, dice funcionario",
+   "resumen": "Las autoridades declaran alerta sanitaria en la región metropolitana de Santiago, hogar de 7,8 millones de personas El gigante minero Anglo American, con sede en Londres, todavía estaba derramando agua contaminada en un río en Chile el domingo, dijo el ministro de Minería del país, un día después de que las autoridades...",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+   "fecha": "2026-12-21T04:51:16Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/31fa772d331f6d368b919fb7f6dbe6bf3e1767f2/1060_0_7200_5760/master/7200.jpg?width=140&quality=85&auto=format&fit=max&s=b9511ba2b77b15cfb5af8dd6c1d971ba",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+   "traducido": true,
+   "sintesis": "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site.",
+   "puntos": [
+    "Authorities declare health alert in the Santiago metropolitan region, home to 7.8 million people",
+    "The London-based mining giant Anglo American was still spilling contaminated water into a river in Chile on Sunday, the country’s mining minister said, a day after authorities ordered a 10-day temporary suspension of operations at the site.",
+    "The spill was first reported on Saturday by Chile’s National Disaster Prevention and Response Service, the latest in a series of events over the past few days that have affected a tributary of the Mapocho River."
+   ],
+   "datos": [
+    {
+     "v": "2%",
+     "t": "porcentaje",
+     "c": "…of copper, and the Los Bronces mine accounts for more than 2% of globally known copper resources, according to Anglo…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile"
+  },
+  {
    "id": "fd1900a4c6",
    "sector": "coyuntura",
    "titulo": "Mesa Redonda: Comerciantes ofrecen globos inflados con hidrógeno inflamable en vez de helio",
@@ -1235,41 +1664,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "e70c86ce40",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Colombia hoy, lunes 21 de diciembre: sismos recientes reportados por el SGC",
-   "resumen": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-hoy-ultimos-sismos-21-y-22-de-diciembre-hora-exacta-epicentro-y-magnitud-segun-el-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
-   "fecha": "2026-12-21T04:08:15Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/ZWT4OQPMG5C2NB6O33R5RF7XWA.jpg?auth=8ec9727d76f958ac92083f35f789a3c519e417c5e88fbd88730206d820e10873&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-en-vivo-hoy-ultimos-sismos-21-y-22-de-diciembre-hora-exacta-epicentro-y-magnitud-segun-el-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
-   "sintesis": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC). Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-20 23:07:39 | ¿De qué magnitud y en dónde fue el último temblor ?",
-   "puntos": [
-    "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-    "Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-20 23:07:39 | ¿De qué magnitud y en dónde fue el último temblor ?",
-    "Mira aquí los reportes del Servicio Geológico Colombiano (SGC) sobre los últimos sismos en el país."
-   ],
-   "datos": [
-    {
-     "v": "21 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Colombia hoy, lunes 21 de diciembre: sismos recientes reportados por el SGC."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "9b8dd3d661",
    "sector": "economia",
    "titulo": "Si aporté años en la ONP y luego migré a una AFP, ¿el dinero del primero se pierde?",
@@ -1385,86 +1779,6 @@
     }
    ],
    "acceso": "restringido"
-  },
-  {
-   "id": "072ee2620b",
-   "sector": "coyuntura",
-   "titulo": "Temblor en México EN VIVO hoy, 21 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía SSN",
-   "resumen": "Reporte del temblor en México hoy, 21 de diciembre de 2026. Consulte la hora exacta, magnitud y epicentro del último sismo o microsismo en CDMX vía SSN.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-21-y-22-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-ssn-microsismo-cdmx-nnda-nnrt-noticia/",
-   "fecha": "2026-12-21T04:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/EC2ARURJUJCY5OGRXSPRVLIWEI.png?auth=cb7360ddce14868a0c1b85b393e4b907dfb00496f1920ba23a6c1f02fb6fb653&smart=true&width=3600&height=2430",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-21-y-22-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-ssn-microsismo-cdmx-nnda-nnrt-noticia/",
-   "sintesis": "Reporte del temblor en México hoy, 21 de diciembre de 2026. Consulte la hora exacta, magnitud y epicentro del último sismo o microsismo en CDMX vía SSN.",
-   "puntos": [
-    "Reporte del temblor en México hoy, 21 de diciembre de 2026.",
-    "Consulte la hora exacta, magnitud y epicentro del último sismo o microsismo en CDMX vía SSN.",
-    "La red de monitoreo del Servicio Sismológico Nacional (SSN) mantiene el seguimiento en tiempo real de la actividad telúrica registrada en territorio mexicano durante este lunes 21 de diciembre de 2026 ."
-   ],
-   "datos": [
-    {
-     "v": "21 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en México EN VIVO hoy, 21 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía SSN."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "0c44202aac",
-   "sector": "coyuntura",
-   "titulo": "La Tinka del domingo 20 de diciembre: mira los números ganadores del último sorteo",
-   "resumen": "La Tinka EN VIVO: Conoce aquí los resultados y números del sorteo de La Tinka del domingo 20 de diciembre, que tiene un Pozo Millonario de S/14,028,910. Además, revisa los resultados y ganadores del Sí o Sí.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/loterias/la-tinka-hoy-domingo-20-de-diciembre-2026-en-vivo-resultados-del-ultimo-sorteo-numeros-y-jugada-ganadora-pozo-millonario-loteria-resultado-si-o-si-boliyapa-intralot-lbposting-noticia/",
-   "fecha": "2026-12-21T03:59:13Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/4SEQQC274ZBLVKCIYON3JATKKE.png?auth=e348d76753277bb65455c402dec6c094d0c3260f33d339e4a8cc827267984e24&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/loterias/la-tinka-hoy-domingo-20-de-diciembre-2026-en-vivo-resultados-del-ultimo-sorteo-numeros-y-jugada-ganadora-pozo-millonario-loteria-resultado-si-o-si-boliyapa-intralot-lbposting-noticia/",
-   "sintesis": "La Tinka EN VIVO: Conoce aquí los resultados y números del sorteo de La Tinka del domingo 20 de diciembre, que tiene un Pozo Millonario de S/14,028,910. Además, revisa los resultados y ganadores del Sí o Sí.",
-   "puntos": [
-    "La Tinka EN VIVO: Conoce aquí los resultados y números del sorteo de La Tinka del domingo 20 de diciembre, que tiene un Pozo Millonario de S/14,028,910.",
-    "Además, revisa los resultados y ganadores del Sí o Sí.",
-    "Disfruta de todos los sorteos EN VIVO todos los miércoles y domingos a las 10:50 PM por América TV desde tu televisión y en Facebook o YouTube en tu celular o laptop."
-   ],
-   "datos": [
-    {
-     "v": "S/14,028",
-     "t": "monto",
-     "c": "…domingo 20 de diciembre, que tiene un Pozo Millonario de S/14,028,910."
-    },
-    {
-     "v": "20 de diciembre",
-     "t": "fecha",
-     "c": "Sorteo de La Tinka: conoce el Pozo Millonario de hoy, domingo 20 de diciembre y cómo jugar."
-    },
-    {
-     "v": "19 de diciembre",
-     "t": "fecha",
-     "c": "…diciembr e 08:33 • Kábala: revisar resultados del sábado 19 de diciembre Seguir temas Tinka La Tinka Intralot Ver Más Pregúntale a…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "252898e3e9",
@@ -2539,41 +2853,6 @@
    "acceso": "sin_verificar"
   },
   {
-   "id": "1ba528419b",
-   "sector": "coyuntura",
-   "titulo": "▶ 50 felicitaciones navideñas para hermanos, hijos y otros familiares: frases para dedicar",
-   "resumen": "Desde palabras llenas de ternura para los hijos hasta dedicatorias cómplices para los hermanos, esta selección reúne alternativas para demostrar cuánto valoras a tus seres queridos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/sports/50-felicitaciones-navidenas-para-hermanos-hijos-y-otros-familiares-frases-para-dedicar-nnda-nnrt-noticia/",
-   "fecha": "2026-12-21T02:20:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/PCXPT6L52RCMRECPLFCKJLKSAA.jpg?auth=787f15ea76c5c0f09e147f32f9b8aca474215102caab9c4a020d1aaf7a3eb6f9&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/sports/50-felicitaciones-navidenas-para-hermanos-hijos-y-otros-familiares-frases-para-dedicar-nnda-nnrt-noticia/",
-   "sintesis": "Desde palabras llenas de ternura para los hijos hasta dedicatorias cómplices para los hermanos, esta selección reúne alternativas para demostrar cuánto valoras a tus seres queridos. Encontrar las palabras adecuadas para felicitar a cada integrante de la familia puede convertir un saludo navideño en un detalle memorable .",
-   "puntos": [
-    "Desde palabras llenas de ternura para los hijos hasta dedicatorias cómplices para los hermanos, esta selección reúne alternativas para demostrar cuánto valoras a tus seres queridos.",
-    "Encontrar las palabras adecuadas para felicitar a cada integrante de la familia puede convertir un saludo navideño en un detalle memorable .",
-    "En esta nota reunimos 50 felicitaciones navideñas para hermanos, hijos y otros familiares, con frases pensadas para expresar afecto, reconocimiento y buenos deseos a esas personas que forman parte de nuestra historia."
-   ],
-   "datos": [
-    {
-     "v": "10 años",
-     "t": "cantidad",
-     "c": "Tengo casi 10 años de experiencia en investigación, análisis y coberturas en…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "ff69c6b068",
    "sector": "politica",
    "titulo": "Suspensión de diputado Heber López por manejar ebrio se verá este lunes 21 en el Pleno del Congreso",
@@ -2831,34 +3110,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "eb5e139960",
-   "sector": "coyuntura",
-   "titulo": "Lluvias en Lima podrían inundar calles y viviendas: identifican puntos críticos en Comas, Surco y la Vía Expresa",
-   "resumen": "La ausencia de un sistema de drenaje pluvial capaz de evacuar grandes volúmenes de agua incrementa la exposición de Lima ante lluvias intensas. Un reporte identificó avenidas, viviendas y establecimientos de salud que requieren medidas de prevención",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/21/lluvias-en-lima-podrian-inundar-calles-y-viviendas-identifican-puntos-criticos-en-comas-surco-y-la-via-expresa/",
-   "fecha": "2026-12-21T01:57:32Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/AYLN6T4DDRAT5DQO36GTR7ZK4E.jpg?auth=00cec84ee8be6fc4beb4ccdcbfb7cce18cbc089ae0e3e843a3f6d888ffbfe271&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/21/lluvias-en-lima-podrian-inundar-calles-y-viviendas-identifican-puntos-criticos-en-comas-surco-y-la-via-expresa/",
-   "sintesis": "La ausencia de un sistema de drenaje pluvial capaz de evacuar grandes volúmenes de agua incrementa la exposición de Lima ante lluvias intensas. Un reporte identificó avenidas, viviendas y establecimientos de salud que requieren medidas de prevención",
-   "puntos": [
-    "La ausencia de un sistema de drenaje pluvial capaz de evacuar grandes volúmenes de agua incrementa la exposición de Lima ante lluvias intensas.",
-    "Un reporte identificó avenidas, viviendas y establecimientos de salud que requieren medidas de prevención",
-    "Puente Piedra, San Juan de Lurigancho y Santiago de Surco figuran entre los sectores expuestos a inundaciones por las lluvias previstas para el verano."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "447420e59d",
    "sector": "deporte",
    "titulo": "Alianza Lima derrotó 3 set a 0 a Olva Latino en la Liga Peruana de Vóley",
@@ -3015,34 +3266,6 @@
    "acceso": "sin_verificar"
   },
   {
-   "id": "293ba0d860",
-   "sector": "coyuntura",
-   "titulo": "Historias de Arequipa: Nino, de amor peregrino, puso el restaurante más fino y lo llamó Chez Nino",
-   "resumen": "Su carta era extensa y variada, más o menos la componían unos ochenta platos de la comida internacional, peruana y arequipeña, entre entradas, sopas y consomés, platos de fondo y postres",
-   "fuente": "El Búho",
-   "url": "https://elbuho.pe/2026/12/historias-de-arequipa-nino-de-amor-peregrino-puso-el-restaurante-mas-fino-y-lo-llamo-chez-nino/",
-   "fecha": "2026-12-21T01:06:02Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elbuho.pe/wp-content/uploads/2026/12/chez-nino.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elbuho.pe/2026/12/historias-de-arequipa-nino-de-amor-peregrino-puso-el-restaurante-mas-fino-y-lo-llamo-chez-nino/",
-   "sintesis": "Por lejos, el mejor restaurante que ha tenido la ciudad de Arequipa en toda la segunda mitad del siglo pasado fue el Chez Nino. Hoy el Chez Nino no existe, pero ninguno de los múltiples restaurantes que en la actualidad existen, supera, ni siquiera iguala al memorable Chez Nino.",
-   "puntos": [
-    "Por lejos, el mejor restaurante que ha tenido la ciudad de Arequipa en toda la segunda mitad del siglo pasado fue el Chez Nino.",
-    "Hoy el Chez Nino no existe, pero ninguno de los múltiples restaurantes que en la actualidad existen, supera, ni siquiera iguala al memorable Chez Nino.",
-    "Este célebre restaurante se ubicaba en la primera cuadra de San Francisco."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "ae913bbe3e",
    "sector": "mundo",
    "titulo": "Arie Kacowicz: \"El problema esencial es que Netanyahu no acepta la legitimidad del Gobierno\"",
@@ -3069,32 +3292,6 @@
     "Para poder ver este contenido, debes desactivarla en este sitio."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "7451dccc54",
-   "sector": "coyuntura",
-   "titulo": "Entre lo heredado y lo construido: exposición de fotografía",
-   "resumen": "Corriente Alterna presentó “Entre lo heredado y lo Construido”, muestra de la penúltima promoción del Centro de la Imagen que reúne los…",
-   "fuente": "Caretas",
-   "url": "https://caretas.pe/cultura/entre-lo-heredado-y-lo-construido-exposicion-de-fotografia/",
-   "fecha": "2026-12-21T01:04:28Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/Leonardo_Vasquez-Piezas_001-1.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://caretas.pe/cultura/entre-lo-heredado-y-lo-construido-exposicion-de-fotografia/",
-   "sintesis": "Corriente Alterna presentó “Entre lo heredado y lo Construido”, muestra de la penúltima promoción del Centro de la Imagen que reúne los…",
-   "puntos": [
-    "Corriente Alterna presentó “Entre lo heredado y lo Construido”, muestra de la penúltima promoción del Centro de la Imagen que reúne los…"
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "f3bf1be898",
@@ -3245,6 +3442,36 @@
     }
    ],
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "fcedd58368",
+   "sector": "mundo",
+   "titulo": "El Senado de EE.UU. aprueba un proyecto de ley de control de exportaciones en medio de preocupaciones sobre Nvidia",
+   "resumen": "Los legisladores envían legislación a la Cámara a medida que aumenta la presión para tomar medidas drásticas contra el acceso chino a chips estadounidenses avanzados El Senado de los Estados Unidos aprobó una legislación de control de exportaciones temprano el domingo después de que aumentara la presión sobre los legisladores para tomar medidas enérgicas contra el acceso chino a la tecnología estadounidense sensible como...",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia",
+   "fecha": "2026-12-21T00:19:42Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/ad3ba3a683f5fbb4b9e6cc29e5bddcace08680ac/205_0_4655_3724/master/4655.jpg?width=140&quality=85&auto=format&fit=max&s=7102d49f307366955474cc6e67f33602",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "US Senate passes export-control bill amid Nvidia concerns",
+   "traducido": true,
+   "sintesis": "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.",
+   "puntos": [
+    "Lawmakers send legislation to House as pressure mounts to clamp down on Chinese access to advanced US chips",
+    "The US Senate passed export-control legislation early ⁠on Sunday after pressure mounted on ​lawmakers to crack down on Chinese access to sensitive American technology as a scandal engulfs chipmaker Nvidia and its CEO.",
+    "The Senate-passed bill – which is expected to be considered by the US House of Representatives on Monday – would give ⁠Congress power over advanced chip exports, impose new requirements for businesses to track their chips to combat smuggling , and require US allies to restrict more sales of chipmaking equipment to China, including ASML’s DUV immersion chipmaking machines."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/us-news/2026/dec/20/senate-passes-chip-export-control-bill-nvidia"
   },
   {
    "id": "fee6460040",
@@ -4801,6 +5028,35 @@
    "acceso": "abierto"
   },
   {
+   "id": "94188fe9a7",
+   "sector": "investigacion",
+   "titulo": "Mario Hart deja en shock al detener concierto en Arequipa para denunciar estafa y confronta a productora: \"Nos engañó\"",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNMHEwT2ZMSmNKNXUzeU1HcVlhLWwyZmJrQkNqNXNyV0tOUzk2LWt1YmozY2cxT1BfVkRRN3I3cU9kckMyelN4XzF5dldwSU9FT1lRS0FuMnJCZXRqbVV3dmJUNHFBSmVYSGZSVjk5OVNweTVpeW5IWFhkbHRnbGZhVkd5Wlh1SXFFRVNRcUdvYXdadF8zQnBXNTE4NVBtMEFnZnJoNHZJdzhKVHgzVEFlREZLWHFUanZTYUtIZVdGMV9uSlI5QmNibXdHcThkbENHVmFhQms1cU9nYkR2M095TnpFQlFHMU1uWWlTZDBCTW9XcndkN2NuMEwyaXhKRm_SAYQCQVVfeXFMT1VRVzk5YTdvbWJEMzdjNzlFT0kxZ25vM0hGWDBFVUZlUmRwYUx3Mk9ybW41TDU3N09oZXhTbGg2TTFidk5XWlgxOHBmM0Y3VEppR0tZLXYwTDlLRW1QVVk1VnhmNnAxczdKM1U3UGMyS182RmZoQ0NpdnBSOGltNEgxYlhVZjEzTmxIUGZrS080dXVVRmNuaG5HMG5qdGpWTFdCUTJCZ1hmSVJJRndCZW9tdDZOcjU3QkU3bHlIaHphcjFZMXppTXpiZ3pyYUM4RnlkR2NubzVLanJIZlFVMDdzRzdrMERqTXhqNklzSVVLNlJkbE9qdDFXM3pHUUxlX3pncmk?oc=5",
+   "fecha": "2026-12-20T17:56:22Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/12/20/6b281287c9527374850324f6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://larepublica.pe/espectaculos/2026/12/20/mario-hart-deja-en-shock-al-detener-concierto-en-arequipa-para-denunciar-estafa-y-confronta-a-productora-nos-engano-1722300",
+   "sintesis": "Mario Hart sorprendió al público de Arequipa al comunicar que no realizaría su presentación debido a un presunto incumplimiento de pagos por parte de la productora encargada del evento. La situación generó malestar entre las personas que acudieron al evento con la intención de disfrutar de su presentación.",
+   "puntos": [
+    "Mario Hart sorprendió al público de Arequipa al comunicar que no realizaría su presentación debido a un presunto incumplimiento de pagos por parte de la productora encargada del evento.",
+    "La situación generó malestar entre las personas que acudieron al evento con la intención de disfrutar de su presentación.",
+    "A través de Instagram, el también conductor explicó los motivos de su ausencia y aseguró que su equipo había cumplido con las condiciones establecidas."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "2dce638520",
    "sector": "mundo",
    "titulo": "OpenAI anuncia la resolución del tercer problema matemático del milenio en apenas tres meses",
@@ -5068,7 +5324,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/20/espanol/estilos-de-vida/muerte-asistida-cancer.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -5268,34 +5524,6 @@
    ],
    "acceso": "abierto",
    "url_medio": "https://elcomercio.pe/tecnologia/ciberseguridad/la-ia-no-inventa-nuevos-ciberataques-pero-los-hace-mas-rapidos-y-accesibles-para-cualquiera-advierte-trendai-inteligencia-artificial-internet-noticia/"
-  },
-  {
-   "id": "4a84499683",
-   "sector": "mundo",
-   "titulo": "Explosión de vehículo deja dos muertos en las afueras de Teherán",
-   "resumen": "En la acción perdieron la vida el director de una empresa no identificada y su chofer. Fuentes aseguraron que el incidente fue un asesinato con implicaciones en la seguridad del país.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/explosión-de-vehículo-deja-dos-muertos-en-las-afueras-de-teherán/a-80268096?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-20T14:45:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/79246787_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/explosi%C3%B3n-de-veh%C3%ADculo-deja-dos-muertos-en-las-afueras-de-teher%C3%A1n/a-80268096",
-   "sintesis": "En la acción perdieron la vida el director de una empresa no identificada y su chofer. Fuentes aseguraron que el incidente fue un asesinato con implicaciones en la seguridad del país.",
-   "puntos": [
-    "En la acción perdieron la vida el director de una empresa no identificada y su chofer.",
-    "Fuentes aseguraron que el incidente fue un asesinato con implicaciones en la seguridad del país.",
-    "El Departamento de Bomberos de Safadasht explicó que sus efectivos fueron enviados al lugar para apagar el incendio provocado por los estallidos de los coches."
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "58294b4aba",
@@ -5564,32 +5792,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "4110ce111c",
-   "sector": "investigacion",
-   "titulo": "La lucha contra lavado de activos demanda célere coordinación interna e internacional",
-   "resumen": "La lucha contra el lavado de activos y el financiamiento del terrorismo requiere no solo la coordinación entre todas las autoridades de un país vinculadas al combate de estas actividades ilícitas, sino también cooperación con sus pares de otras naciones.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-la-lucha-contra-lavado-activos-demanda-celere-coordinacion-interna-e-internacional-1104337.aspx",
-   "fecha": "2026-12-20T13:25:08Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/18/001340975W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La lucha contra el lavado de activos y el financiamiento del terrorismo requiere no solo la coordinación entre todas las autoridades de un país vinculadas al combate de estas actividades ilícitas, sino también cooperación con sus pares de otras naciones.",
-   "puntos": [
-    "La lucha contra el lavado de activos y el financiamiento del terrorismo requiere no solo la coordinación entre todas las autoridades de un país vinculadas al combate de estas actividades ilícitas, sino también cooperación con sus pares de otras naciones."
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-la-lucha-contra-lavado-activos-demanda-celere-coordinacion-interna-e-internacional-1104337.aspx"
-  },
-  {
    "id": "23c5d8afd7",
    "sector": "politica",
    "titulo": "Yuri Vásquez presenta Antología ecléctica, los relatos rescatados de un escritor secreto",
@@ -5756,6 +5958,66 @@
    "acceso": "abierto"
   },
   {
+   "id": "c3a41ec7cf",
+   "sector": "mundo",
+   "titulo": "¿Podrán los líderes mundiales dominar la IA?",
+   "resumen": "Durante gran parte del año, se han pedido algún tipo de directrices globales sobre la IA. Y todas las personas que podrían imponer tales reglas estaban en el G-20 en Miami.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai",
+   "fecha": "2026-12-20T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b25fedbe3036c4840b91dbe/master/pass/r50947.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Can World Leaders Get a Grip on A.I.?",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai",
+   "sintesis": "During much of the year, there have been calls for some sort of global guidelines on A.I., Benjamin Wallace-Wells writes. And the people who might impose such rules were at the G-20 in Miami.",
+   "puntos": [
+    "During much of the year, there have been calls for some sort of global guidelines on A.I., Benjamin Wallace-Wells writes.",
+    "And the people who might impose such rules were at the G-20 in Miami.",
+    "Search Search Open Navigation Menu Menu The New Yorker Comment Can World Leaders Get a Grip on A.I.?"
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "1b8530fd44",
+   "sector": "mundo",
+   "titulo": "Jonathan Lethem sobre la iconografía del detective duro",
+   "resumen": "El autor analiza su cuento “Detective privado contratado por niños”.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/books/this-week-in-fiction/jonathan-lethem-12-28-26",
+   "fecha": "2026-12-20T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b231a304430de206b79058b/master/pass/TNY_This_Week_In_Fiction_Jonathan-A-Lethem.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Jonathan Lethem on the Iconography of the Hardboiled Detective",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/books/this-week-in-fiction/jonathan-lethem-12-28-26",
+   "sintesis": "Cressida Leyshon interviews the writer Jonathan Lethem about “Private Detective Hired By Children,” his story from the December 28, 2026, issue of The New Yorker. The story began with an image from the opening of “ The Underground Man ,” one of the last, and best, of Ross Macdonald’s eighteen novels featuring his private detective, Lew Archer.",
+   "puntos": [
+    "Cressida Leyshon interviews the writer Jonathan Lethem about “Private Detective Hired By Children,” his story from the December 28, 2026, issue of The New Yorker.",
+    "The story began with an image from the opening of “ The Underground Man ,” one of the last, and best, of Ross Macdonald’s eighteen novels featuring his private detective, Lew Archer.",
+    "Macdonald’s book opens with a morning scene: Archer, having been awoken by birds, goes outside to feed the scrub jays peanuts."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "7033848839",
    "sector": "mundo",
    "titulo": "Jonathan Lethem lee “Detective privado contratado por niños”",
@@ -5812,66 +6074,6 @@
     "Michael Luo, an executive editor at The New Yorker, lists twenty-five top-performing stories from the magazine in 2026.",
     "Search Search Open Navigation Menu Menu The New Yorker 2026 in Review The Top Twenty-five New Yorker Stories of 2026 The year’s most absorbing pieces, according to our readers.",
     "By Michael Luo December 20, 2026 Play/Pause Button Pause Illustration by Jam Dong Save this story Save this story Save this story Save this story “Artisanal” is an apt way to characterize The New Yorker ’s editorial process."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "1b8530fd44",
-   "sector": "mundo",
-   "titulo": "Jonathan Lethem sobre la iconografía del detective duro",
-   "resumen": "El autor analiza su cuento “Detective privado contratado por niños”.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/books/this-week-in-fiction/jonathan-lethem-12-28-26",
-   "fecha": "2026-12-20T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b231a304430de206b79058b/master/pass/TNY_This_Week_In_Fiction_Jonathan-A-Lethem.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "Jonathan Lethem on the Iconography of the Hardboiled Detective",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/books/this-week-in-fiction/jonathan-lethem-12-28-26",
-   "sintesis": "Cressida Leyshon interviews the writer Jonathan Lethem about “Private Detective Hired By Children,” his story from the December 28, 2026, issue of The New Yorker. The story began with an image from the opening of “ The Underground Man ,” one of the last, and best, of Ross Macdonald’s eighteen novels featuring his private detective, Lew Archer.",
-   "puntos": [
-    "Cressida Leyshon interviews the writer Jonathan Lethem about “Private Detective Hired By Children,” his story from the December 28, 2026, issue of The New Yorker.",
-    "The story began with an image from the opening of “ The Underground Man ,” one of the last, and best, of Ross Macdonald’s eighteen novels featuring his private detective, Lew Archer.",
-    "Macdonald’s book opens with a morning scene: Archer, having been awoken by birds, goes outside to feed the scrub jays peanuts."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "c3a41ec7cf",
-   "sector": "mundo",
-   "titulo": "¿Podrán los líderes mundiales dominar la IA?",
-   "resumen": "Durante gran parte del año, se han pedido algún tipo de directrices globales sobre la IA. Y todas las personas que podrían imponer tales reglas estaban en el G-20 en Miami.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai",
-   "fecha": "2026-12-20T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b25fedbe3036c4840b91dbe/master/pass/r50947.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Can World Leaders Get a Grip on A.I.?",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/magazine/2026/12/28/can-world-leaders-get-a-grip-on-ai",
-   "sintesis": "During much of the year, there have been calls for some sort of global guidelines on A.I., Benjamin Wallace-Wells writes. And the people who might impose such rules were at the G-20 in Miami.",
-   "puntos": [
-    "During much of the year, there have been calls for some sort of global guidelines on A.I., Benjamin Wallace-Wells writes.",
-    "And the people who might impose such rules were at the G-20 in Miami.",
-    "Search Search Open Navigation Menu Menu The New Yorker Comment Can World Leaders Get a Grip on A.I.?"
    ],
    "acceso": "abierto"
   },
@@ -5985,7 +6187,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/20/espanol/negocios/trump-petroleo-venezuela-acuerdo.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -6197,35 +6399,6 @@
    "acceso": "sin_verificar"
   },
   {
-   "id": "20500f8291",
-   "sector": "politica",
-   "titulo": "José Antonio Chang, ministro de Educación, anuncia cambios radicales: “Debemos recuperar la autoridad de los maestros”",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNZ21IcGpzTkZIdW5IN3YtaGxnVEZaY05SbkxBVURuaWMxOG9GQllGWE5HaWh6TDVpUUJkRGhVR2ljM1dqREUwRzdvTFdOMHJWSHNqaXFCUU9BazZzeGt4ZkQ2alZIR3EzcGlIcFBHWFhmMzRaaDJ0bXhaenk3Mi1MOFhrajFoUzlBd1V2WjVOQTZzYjVSaEZ0YVcxQjg1MHh0NDhGVjRxMHpUZXpOZTlEZWtSSVA1WEc5NGlRNWROR0F2dnRRWEt3bEszbVFUV0Z4YWFmazlQOHZzTU9uVEhJUEwybU42WUs3SWhRRDBNVm0xSmdCcW5BTE81WWRvaGFVbnp1MDJyU3g5WWc?oc=5",
-   "fecha": "2026-12-20T09:04:08Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/12/G-6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/en-portada/jose-antonio-chang-ministro-de-educacion-anuncia-cambios-radicales-debemos-recuperar-la-autoridad-de-los-maestros-terrorismo-noticia/1341150/",
-   "sintesis": "Escolares que ingresen con armas u objetos peligrosos podrán ser expulsados y estudiar virtualmente, anunció el ministro de Educación. Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-   "puntos": [
-    "Escolares que ingresen con armas u objetos peligrosos podrán ser expulsados y estudiar virtualmente, anunció el ministro de Educación.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-    "Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est?"
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "d0722efa5a",
    "sector": "mundo",
    "titulo": "Esta chica ganó 120 millones de dólares en OnlyFans. ¿La IA le quitará su trabajo? - The New York Times",
@@ -6256,34 +6429,6 @@
    "acceso": "sin_verificar"
   },
   {
-   "id": "e97f6290a6",
-   "sector": "investigacion",
-   "titulo": "Diego Quispe Tito: la historia del pintor indígena que firmaba como “don” y las claves del primer gran estudio sobre su legado",
-   "resumen": "En la primera investigación en su tipo, el historiador de arte Luis Eduardo Wuffarden reconstruye la vida de Diego Quispe Tito, uno de los nombres más célebres en la tradición de la pintura colonial del Cusco.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/eldominical/actualidad/luis-eduardo-wuffarden-se-sumerge-en-la-vida-de-diego-quispe-tito-en-nuevo-libro-noticia/",
-   "fecha": "2026-12-20T09:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/Z2X2OQTH75ARDKHYUR5SVSS6CU.jpg?auth=db77e5c09fc8692f987bb5c95e12ac90fe936b05d1d034607a0caee388827d90&smart=true&width=1200&height=628",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "En la primera investigación en su tipo, el historiador de arte Luis Eduardo Wuffarden reconstruye la vida de Diego Quispe Tito, uno de los nombres más célebres en la tradición de la pintura colonial del Cusco. En los últimos años es innegable el florecimiento tanto de las investigaciones sobre la pintura cusqueña como de su proyección internacional.",
-   "puntos": [
-    "En la primera investigación en su tipo, el historiador de arte Luis Eduardo Wuffarden reconstruye la vida de Diego Quispe Tito, uno de los nombres más célebres en la tradición de la pintura colonial del Cusco.",
-    "En los últimos años es innegable el florecimiento tanto de las investigaciones sobre la pintura cusqueña como de su proyección internacional.",
-    "Exposiciones en el Perú o en España dan cuenta de la renovada fascinación por un corpus pictórico que, hasta hace relativamente poco tiempo, era considerado epigonal de las producciones del barroco europeo."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/eldominical/actualidad/luis-eduardo-wuffarden-se-sumerge-en-la-vida-de-diego-quispe-tito-en-nuevo-libro-noticia/"
-  },
-  {
    "id": "8697323b2b",
    "sector": "mundo",
    "titulo": "Cómo bromear sobre el fin del mundo - The New York Times",
@@ -6303,7 +6448,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/20/espanol/estilos-de-vida/fin-mundo-humor.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "sintesis": "Cómo bromear sobre el fin del mundo The New York Times",
    "puntos": [
     "Cómo bromear sobre el fin del mundo The New York Times"
@@ -6330,53 +6475,8 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/20/espanol/pruebas-deterioro-cognitivo.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "592ace9903",
-   "sector": "investigacion",
-   "titulo": "TPS de los venezolanos sigue en suspenso: lo que debes saber tras el plazo de la Corte Suprema de EE.UU.",
-   "resumen": "Venció el plazo para los demandantes, pero el caso no terminó. Esto es lo que debes saber si tienes o tenías TPS.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/usa/local-us/tps-de-los-venezolanos-sigue-en-suspenso-lo-que-debes-saber-tras-el-plazo-de-la-corte-suprema-de-eeuu-nnda-nnlt-noticia/",
-   "fecha": "2026-12-20T08:10:02Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/3PIHAYQYP5CT5KUQ6UL2IWG2AU.jpg?auth=1871e9ba0763049a9f51f7aedf5a67788b365e57007f11794164f0f1c5d57661&smart=true&width=1200&height=809",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Venció el plazo para los demandantes, pero el caso no terminó. Esto es lo que debes saber si tienes o tenías TPS.",
-   "puntos": [
-    "Venció el plazo para los demandantes, pero el caso no terminó.",
-    "Esto es lo que debes saber si tienes o tenías TPS.",
-    "Si tienes o tenías TPS como venezolano en Estados Unidos, esta semana llegó un nuevo paso en el caso que decidirá el futuro de tu estatus."
-   ],
-   "datos": [
-    {
-     "v": "18 de diciembre",
-     "t": "fecha",
-     "c": "El viernes 18 de diciembre venció el plazo que la Corte Suprema dio a los demandantes…"
-    },
-    {
-     "v": "11 de diciembre",
-     "t": "fecha",
-     "c": "El 11 de diciembre, Kagan emitió una suspensión administrativa, es decir, una pausa temporal."
-    },
-    {
-     "v": "15 de diciembre",
-     "t": "fecha",
-     "c": "Dicho fallo debía empezar a aplicarse el martes 15 de diciembre y obligaba al gobierno a iniciar el restablecimiento de las protecciones.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/usa/local-us/tps-de-los-venezolanos-sigue-en-suspenso-lo-que-debes-saber-tras-el-plazo-de-la-corte-suprema-de-eeuu-nnda-nnlt-noticia/"
   },
   {
    "id": "80063dc91c",
@@ -6901,46 +7001,6 @@
    "acceso": "sin_verificar"
   },
   {
-   "id": "7b5f0a7ca8",
-   "sector": "investigacion",
-   "titulo": "Sicarios asesinan a prestamista de 70 años en el Callao: PNP captura a uno de los presuntos implicados",
-   "resumen": "Una mujer que prestaba dinero a comerciantes del Terminal Pesquero fue atacada cuando desayunaba. La Policía Nacional investiga si el crimen estuvo vinculado con esa actividad",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/20/sicarios-asesinan-a-prestamista-de-70-anos-en-el-callao-pnp-captura-a-uno-de-los-presuntos-implicados/",
-   "fecha": "2026-12-20T02:37:23Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/SHVGVNSENJHJ3JCHOELBFO2SQI.jpg?auth=1408eeec33aff2f3a31714d508ae5f6f211c566c75ae73b68bc65bd0d914ed2c&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Una mujer que prestaba dinero a comerciantes del Terminal Pesquero fue atacada cuando desayunaba. La Policía Nacional investiga si el crimen estuvo vinculado con esa actividad",
-   "puntos": [
-    "Una mujer que prestaba dinero a comerciantes del Terminal Pesquero fue atacada cuando desayunaba.",
-    "La Policía Nacional investiga si el crimen estuvo vinculado con esa actividad",
-    "Sicarios asesinan a una mujer prestamista en el Callao."
-   ],
-   "datos": [
-    {
-     "v": "70 años",
-     "t": "cantidad",
-     "c": "Sicarios asesinan a prestamista de 70 años en el Callao: PNP captura a uno de los presuntos implicados."
-    },
-    {
-     "v": "19 de diciembre",
-     "t": "fecha",
-     "c": "…fue asesinada a balazos durante la madrugada del sábado 19 de diciembre frente al Terminal Pesquero del Callao ."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/20/sicarios-asesinan-a-prestamista-de-70-anos-en-el-callao-pnp-captura-a-uno-de-los-presuntos-implicados/"
-  },
-  {
    "id": "968ee7e633",
    "sector": "nino",
    "titulo": "Bonos por fenómeno El Niño: revisa los montos y links para consultar si eres beneficiario",
@@ -7119,34 +7179,6 @@
     "El aparato también capta lo que dicen las personas que están cerca, incluso desconocidos; la IA recopila información sobre sus vidas también."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "89ec944733",
-   "sector": "investigacion",
-   "titulo": "Desaparecen 216 granadas y 10 mil municiones de un fuerte militar en Moquegua: Ejército investiga el caso",
-   "resumen": "La irregularidad fue detectada durante una inspección de los almacenes del Fuerte Los Ángeles, en el distrito de Samegua. El Ejército activó sus protocolos de seguridad y facilitó las investigaciones del Ministerio Público y la Policía Nacional",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/20/desaparecen-216-granadas-y-10-mil-municiones-de-un-fuerte-militar-en-moquegua-ejercito-investiga-el-caso/",
-   "fecha": "2026-12-20T00:22:30Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/5A24S64HKFCDRGEM7DQBXFSAHE.png?auth=32baeac2361e3b00a261f62cf04f92ced1d7a721ca0c59971c75cd0946d2b4a1&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La irregularidad fue detectada durante una inspección de los almacenes del Fuerte Los Ángeles, en el distrito de Samegua. El Ejército activó sus protocolos de seguridad y facilitó las investigaciones del Ministerio Público y la Policía Nacional",
-   "puntos": [
-    "La irregularidad fue detectada durante una inspección de los almacenes del Fuerte Los Ángeles, en el distrito de Samegua.",
-    "El Ejército activó sus protocolos de seguridad y facilitó las investigaciones del Ministerio Público y la Policía Nacional",
-    "La irregularidad fue comunicada a la diputada de Juntos por el Perú, Graciela Chipana , durante una reunión con el comandante general de la Tercera Brigada Blindada ."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/20/desaparecen-216-granadas-y-10-mil-municiones-de-un-fuerte-militar-en-moquegua-ejercito-investiga-el-caso/"
   },
   {
    "id": "662e1c10f9",
@@ -7388,62 +7420,6 @@
     "Coastal town of San Vicente and other regions hit by continuous downpours and flash flooding that have destroyed communities",
     "Rescuers are searching for survivors in San Vicente, a coastal town battered by heavy rains fuelled by a particularly powerful El Niño , Ecuador’s president, Daniel Noboa, has said.",
     "At least nine people died on Friday in San Vicente, in the western province of Manabí, after hours of continuous rainfall, overflowing streams and a flash flood that swept away several homes."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "42f54bcb95",
-   "sector": "nino",
-   "titulo": "Senamhi prevé lluvias extremas de hasta 80 mm en Piura y Tumbes este fin de semana y aumento de temperaturas hasta el 22 de diciembre",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSXlvX2p4X3ZHYjF3RlNyQkFZZHhJSmRjTWt4OVh2Y2Ixblp0dG9jUER5bEJ4T3lTeHBYOGZnNUZZb2VTd3IxZUh5NU1rZmVBYXdvVnhDeEx6NjBPa082UXE2UzhyLTVjTVluSWlzb3F6NXQtZUd4VGZQN2RqU2xDem5ob0lKaUxQa3VtQjF0dDBPSTFxemhTZ1NiUi0wbVZZZ1dHYWVoSUdTaHdGUnIxb2dQTERhYVVVaUhqOVJSZFZSRVlLTzdhYWxEcjljQ0lLR0FuSm1TdjVobUpVTnhwTngxN3hGN2pRZEVSdXV1RzBoQ1hjaHZxM1JBYnZDUVlmSkdKNnNndWlQT1V5MVZnbNIBlgJBVV95cUxNakNhY1Rvd2lDNllvSDl3OHlLMlRBVEs5bUktQXdEV2NGbmNqVTc5a2JPT25IZjV4RzdicGdpWlQ1SVl2M0FnYjVta3VXSExmSEJQYW1aZFNncURoVk5IN08tOUFGVU9BQXM5Uk5LSWY3N1cyZFI1dF80eDhsWlNGY2ZuLVhIREgyQmFOUkVvZUV3aWg5TzFjVlloTjVieFNPT0xfYllhY29XOVctTEgtQ2lualh6WERqd05KYkxYZnI5UVZKRlV2WkZ4aWxlZWktcF9MN3lJY080c2VoODMzMmxYVERlbllaSFNqUmVvcXZRWklNNVpRbkdYcEVfWnFjRDBnQU9lLW1scmpxaElMMGZ4eUJDdw?oc=5",
-   "fecha": "2026-12-19T17:45:21Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/12/19/6b26ab8a1e47858cd401e4a2.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/sociedad/2026/12/19/senamhi-preve-lluvias-extremas-de-hasta-80-mm-en-piura-y-tumbes-este-fin-de-semana-y-aumento-de-temperaturas-hasta-el-22-de-diciembre-464246",
-   "sintesis": "Las temperaturas en la costa peruana ya alcanzan los 33 °C y se esperan picos de hasta 36 °C durante el verano, en relación al fenómeno de El Niño. El pronóstico se extiende hasta el martes 22 de diciembre y comprende la costa y sierra norte.",
-   "puntos": [
-    "Las temperaturas en la costa peruana ya alcanzan los 33 °C y se esperan picos de hasta 36 °C durante el verano, en relación al fenómeno de El Niño.",
-    "El pronóstico se extiende hasta el martes 22 de diciembre y comprende la costa y sierra norte.",
-    "La entidad también informó que la costa peruana ya presenta temperaturas de hasta 33 °C, mientras que durante el verano los valores podrían alcanzar los 36 °C."
-   ],
-   "datos": [
-    {
-     "v": "S/30 mil",
-     "t": "monto",
-     "c": "…lluvias: paredes con hongos, luminarias dañadas y requiere S/30 mil para reparaciones"
-    },
-    {
-     "v": "33 °C",
-     "t": "temperatura",
-     "c": "Las temperaturas en la costa peruana ya alcanzan los 33 °C y se esperan picos de hasta 36 °C durante el verano, en…"
-    },
-    {
-     "v": "36 °C",
-     "t": "temperatura",
-     "c": "…peruana ya alcanzan los 33 °C y se esperan picos de hasta 36 °C durante el verano, en relación al fenómeno de El Niño.."
-    },
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "Senamhi prevé lluvias extremas de hasta 80 mm en Piura y Tumbes este fin de semana y aumento de temperaturas hasta el 22 de diciembre."
-    },
-    {
-     "v": "18 de diciembre",
-     "t": "fecha",
-     "c": "…20,2 mm entre las 7:00 a. m. del 17 y las 7:00 a. m. del 18 de diciembre, mientras que otras localidades también reportaron…"
-    }
    ],
    "acceso": "abierto"
   },
@@ -8354,7 +8330,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/19/espanol/estados-unidos/poblacion-crecimiento-trump-migracion.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -9323,86 +9299,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "c22feb386c",
-   "sector": "mundo",
-   "titulo": "Venezuela, Cuba, migrantes y refugiados, Afganistán, Guinea Ecuatorial… Las noticias del viernes",
-   "resumen": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba. La OIM pide combatir el sentimiento antimigratorio. Millones de niños afganos sufrirán malnutrición y miles podrían morir este invierno.…",
-   "fuente": "ONU Noticias",
-   "url": "https://news.un.org/feed/view/es/story/2026/12/1542312",
-   "fecha": "2026-12-18T12:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/30-12-2025_Wiki_Caracas.jpg/image560x340cropped.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://news.un.org/es/story/2026/12/1542312",
-   "sintesis": "El Secretario General celebra los indultos y la liberación de presos en Venezuela. Guterres celebra el indulto de 709 presos en Cuba.",
-   "puntos": [
-    "El Secretario General celebra los indultos y la liberación de presos en Venezuela.",
-    "Guterres celebra el indulto de 709 presos en Cuba.",
-    "La OIM pide combatir el sentimiento antimigratorio."
-   ],
-   "datos": [
-    {
-     "v": "709 personas",
-     "t": "cantidad",
-     "c": "…del Gobierno cubano de conceder indultos presidenciales a 709 personas privadas de libertad."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "c57125b2ec",
-   "sector": "mundo",
-   "titulo": "Lo que los sobrevivientes de la tragedia de los Andes le contaron a la BBC sobre las decisiones que les salvaron la vida",
-   "resumen": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T11:54:24Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/934a/live/de489b20-fade-11f1-9a3b-5d1eca5dc5f4.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cv8e0zz583xlo",
-   "sintesis": "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972. Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
-   "puntos": [
-    "Los miembros de un equipo de rugby de Uruguay quedó atrapado en la cordillera de los Andes en octubre de 1972.",
-    "Los sobrevivientes le contaron a la BBC cómo soportaron un frío intenso y una situación cercana a la inanición antes de emprender una travesía en busca de ayuda.",
-    "\"Vimos a dos jóvenes que corrían y se caían."
-   ],
-   "datos": [
-    {
-     "v": "45 personas",
-     "t": "cantidad",
-     "c": "De las 45 personas que viajaban a bordo cuando la aeronave se estrelló en los…"
-    },
-    {
-     "v": "21 de diciembre de 1972",
-     "t": "fecha",
-     "c": "Esta persona describió el momento del 21 de diciembre de 1972 en el que dos supervivientes de un accidente aéreo de un…"
-    },
-    {
-     "v": "13 de octubre",
-     "t": "fecha",
-     "c": "…la aeronave se estrelló en los Andes del lado argentino el 13 de octubre, solo 16 sobrevivieron a la odisea."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "e3bc5f38d3",
    "sector": "ia",
    "titulo": "Inteligencia artificial: el “principio del fin del mundo” tiene fecha, el 15 de junio de 2027",
@@ -9438,41 +9334,6 @@
      "v": "12 de septiembre",
      "t": "fecha",
      "c": "…por decir lo menos preocupantes, que hizo el pasado 12 de septiembre Dario Amodei, director de Anthropic, una de las dos…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "68876b5f70",
-   "sector": "mundo",
-   "titulo": "Las influencers adolescentes a las que les pagan para divulgar desinformación sobre anticonceptivos",
-   "resumen": "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/cqpv9744nygdo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-18T10:38:52Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/72c2/live/80577b70-ef13-11f1-99a1-253766e7ad8b.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cqpv9744nygdo",
-   "sintesis": "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido. Un grupo de jóvenes influencers está recibiendo dinero por difundir desinformación que podría ser perjudicial para quienes estén interesados en usar píldoras anticonceptivas.",
-   "puntos": [
-    "Empresas dedican amplios recursos para difundir información falsa sobre las pastillas anticonceptivas en EE.UU. y Reino Unido.",
-    "Un grupo de jóvenes influencers está recibiendo dinero por difundir desinformación que podría ser perjudicial para quienes estén interesados en usar píldoras anticonceptivas.",
-    "Expertos en salud advierten que las afirmaciones falsas en las redes sociales podrían estar contribuyendo al aumento de embarazos adolescentes en países como Reino Unido y EE.UU."
-   ],
-   "datos": [
-    {
-     "v": "16 años",
-     "t": "cantidad",
-     "c": "La empresa, llamada Claimedmoney.app, asegura ofrecer un \"curso intensivo para hacerse viral\" a influencers de apenas 16 años.."
     }
    ],
    "acceso": "abierto"
@@ -9569,56 +9430,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "1feec1c456",
-   "sector": "ia",
-   "titulo": "SONDA: IA y transformación digital impulsan la minería peruana",
-   "resumen": "",
-   "fuente": "Revista ProActivo",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSEhlMmJicG9QelJmNU1Dcm9pMDl4czhJVHhrSUotTGgzODF1Mmt0akY2eTNLLUcyQU5IcFVBczNIekxCMVg3U1IyLXkyVU0xc1B2TVBYM3diZ05kemNhUVRWYU1FRTAxQVNRZzhlTHNWT3V3bGcxc3BUZk9ycEJ3NDdVb0JBeEVWLU42LU5MUW4?oc=5",
-   "fecha": "2026-12-17T22:49:04Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://proactivo.com.pe/wp-content/uploads/2026/12/Sonda-Estudio-Mercado-de-IT-Services-Peru.jpeg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://proactivo.com.pe/sonda-ia-y-transformacion-digital-impulsan-la-mineria-peruana/",
-   "sintesis": "SONDA identifica tres tecnologías que transformarán la minería peruana hacia 2030: robótica avanzada, inteligencia artificial predictiva y gemelos digitales. Estudio de SONDA revela que el sector de manufactura y recursos naturales ya concentra el 18.9% del gasto en servicios de Inteligencia Artificial en el país.",
-   "puntos": [
-    "SONDA identifica tres tecnologías que transformarán la minería peruana hacia 2030: robótica avanzada, inteligencia artificial predictiva y gemelos digitales.",
-    "Estudio de SONDA revela que el sector de manufactura y recursos naturales ya concentra el 18.9% del gasto en servicios de Inteligencia Artificial en el país.",
-    "Robótica en zonas de riesgo, mantenimiento predictivo sobre Big Data operacional y gemelos digitales con Edge Computing marcarán el salto hacia la minería autónoma."
-   ],
-   "datos": [
-    {
-     "v": "18.9%",
-     "t": "porcentaje",
-     "c": "…sector de manufactura y recursos naturales ya concentra el 18.9% del gasto en servicios de Inteligencia Artificial en el…"
-    },
-    {
-     "v": "11.2%",
-     "t": "porcentaje",
-     "c": "…de doble dígito — con una proyección de crecimiento del 11.2% para 2026, según el informe Mercado de IT Services Perú…"
-    },
-    {
-     "v": "496.9 millones de dólares",
-     "t": "escala",
-     "c": "…dentro de un mercado local de IA que alcanzó los 496.9 millones de dólares en 2025 , mientras que el segmento de Big Data & Analytics…"
-    },
-    {
-     "v": "534.4 millones de dólares",
-     "t": "escala",
-     "c": "…mientras que el segmento de Big Data & Analytics registró 534.4 millones de dólares en el mismo periodo.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "a58fb465d7",
    "sector": "tecnologia",
    "titulo": "Sunafil: más de 221,000 trabajadores verificaron si están en planilla mediante aplicativo",
@@ -9690,46 +9501,41 @@
    "acceso": "abierto"
   },
   {
-   "id": "52929da667",
+   "id": "4b5e76778e",
    "sector": "ia",
-   "titulo": "NYC logra que Google permita desactivar la inteligencia artificial en las búsquedas escolares",
+   "titulo": "UPC recibe reconocimiento por sus 20 años como Cisco Networking Academy en el Perú",
    "resumen": "",
-   "fuente": "El Diario NY",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQd1JVMEV4ZHZSN1dUYm93eWNSMmtzbl9rV09HbC04Y1JSVGpPNGhzVVBiWjV6Y0pEMUFlSUpobmJGWTZRMHg0Ylo0RWJmbmpyVmQ0LVFVNllkc0NTZFNLZUN4WFVaRmRLbWNhYWRKS3Juano2emZHWk8tZ1FpVFdrMENPblJwUTJPU3J6bXRja2FGS1pQdHBqRDBpRVYwZC1qNUt1TGZ3ejk2dks2Y3ZzZlhmZ3dfZGFpOGFKRnBuSllpeU9wYkhR?oc=5",
-   "fecha": "2026-12-17T19:53:22Z",
-   "tipo": "internacional",
+   "fuente": "Noticias UPC",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRHFmOHMxTEJzVzdXU1NLd2k4TWcxdXBQb3dhZVV4VEZRWUhCVU1SSEZsM0NXMzBKM1N3RVAxSjVPVnZUV0RHNlBabjJLOWxyS1JnT0lTR3NITGRKdmRVRjFqaEUzU0V0eXFhWHM5SzNKWHZLeHJveDNWS09ILWs5UkxZZ28tTEFs?oc=5",
+   "fecha": "2026-12-17T19:39:57Z",
+   "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://eldiariony.com/wp-content/uploads/sites/2/2026/12/NYC-logra-que-Google-permita-desactivar-la-inteligencia-artificial-en-las-busquedas-escolares-shutterstock_2642041161.jpg?w=1200",
+   "imagen": "https://noticias.upc.edu.pe/wp-content/uploads/2026/12/1795841760009_Jackeline-Benavente.jpeg",
    "geografia": {
     "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
    },
-   "ambito": "pendiente",
+   "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://eldiariony.com/2026/12/17/nyc-logra-que-google-permita-desactivar-la-inteligencia-artificial-en-las-busquedas-escolares/",
-   "sintesis": "La ciudad logró que Google permita búsquedas sin resúmenes de IA en las escuelas, mientras crecen las alertas por privacidad de menores La ciudad de Nueva York consiguió una concesión clave de Google en la disputa por el uso de inteligencia artificial en las escuelas públicas: el gigante tecnológico permitirá que los centros educativos desactiven los resúmenes generados por IA en su buscador sin perder el acceso a los resultados tradicionales.",
+   "url_medio": "https://noticias.upc.edu.pe/2026/12/17/upc-20-anos-cisco-networking-academy-peru/",
+   "sintesis": "La UPC recibió un reconocimiento por sus 20 años como Cisco Networking Academy en el Perú durante el Cisco Academy Day 2026, realizado en INICTEL-UNI. La distinción fue entregada durante el Cisco Academy Day 2026, encuentro en el que también se presentaron actualizaciones sobre formación tecnológica e inteligencia artificial aplicada a la enseñanza y la gestión de redes.",
    "puntos": [
-    "La ciudad logró que Google permita búsquedas sin resúmenes de IA en las escuelas, mientras crecen las alertas por privacidad de menores",
-    "La ciudad de Nueva York consiguió una concesión clave de Google en la disputa por el uso de inteligencia artificial en las escuelas públicas: el gigante tecnológico permitirá que los centros educativos desactiven los resúmenes generados por IA en su buscador sin perder el acceso a los resultados tradicionales.",
-    "El cambio, anunciado el miércoles, llega en medio de un acuerdo de $1,000 millones de dólares con la Comisión Federal de Comercio (FTC) por presuntas violaciones a la privacidad infantil, según informó Gothamist ."
+    "La UPC recibió un reconocimiento por sus 20 años como Cisco Networking Academy en el Perú durante el Cisco Academy Day 2026, realizado en INICTEL-UNI.",
+    "La distinción fue entregada durante el Cisco Academy Day 2026, encuentro en el que también se presentaron actualizaciones sobre formación tecnológica e inteligencia artificial aplicada a la enseñanza y la gestión de redes.",
+    "El 21 de noviembre, participamos en el Cisco Academy Day 2026, realizado en las instalaciones de INICTEL-UNI."
    ],
    "datos": [
     {
-     "v": "$1,000 millones",
-     "t": "monto",
-     "c": "…anunciado el miércoles, llega en medio de un acuerdo de $1,000 millones de dólares con la Comisión Federal de Comercio (FTC) por…"
+     "v": "20 años",
+     "t": "cantidad",
+     "c": "UPC recibe reconocimiento por sus 20 años como Cisco Networking Academy en el Perú."
     },
     {
-     "v": "1,000 millones de dólares",
-     "t": "escala",
-     "c": "…anunciado el miércoles, llega en medio de un acuerdo de $1,000 millones de dólares con la Comisión Federal de Comercio (FTC) por presuntas…"
-    },
-    {
-     "v": "1.3 millones de estudiantes",
-     "t": "escala",
-     "c": "…más grande de Estados Unidos, que atiende a alrededor de 1.3 millones de estudiantes y utiliza ampliamente dispositivos y servicios de Google.."
+     "v": "21 de noviembre",
+     "t": "fecha",
+     "c": "El 21 de noviembre, participamos en el Cisco Academy Day 2026, realizado en las instalaciones de INICTEL-UNI."
     }
    ],
    "acceso": "abierto"
@@ -9990,6 +9796,28 @@
    "acceso": "abierto"
   },
   {
+   "id": "1a57cd46d2",
+   "sector": "ia",
+   "titulo": "Cuatro estados de EE. UU. demandan a OpenAI, Google, Meta y otras empresas de inteligencia artificial: estas son las razones y lo que solicitan",
+   "resumen": "",
+   "fuente": "El Tiempo",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNdFlGS21rZm5yWHVpR25ueE52bm9tNE43ODZIRHFhWTgzLThYbnpRS3RsX25faW1FeWpILVhBd2VEV0xrbTdNLXJWTkM5Tk9palJlY1AwWTJkVkExbGRTWUNRREZtZEprLWk2WnBqSkMzT1BzR0JqVE83ZGloS1daR3J1OGlBbmx1cUx2Q3NmZlB1c0R4NXdpSXRoZ2pYSDNJTlY0aVo4OFlOUG83NENNY3lmY1pSUkF4LWJQNWQ2b25pb2kzSDFMMTZKU1QtOElHR1FGU2pzSF9leGNydHBWYV9xOTNCa3ZQcG1GeHFucUQzUzlfOUk0T3NSWU41X1dpTnJkVHFEVmlTLUZMYWVzdWtFSkU2Qm5SWFdyTzl1aVJDSmZXejBN0gGsAkFVX3lxTE9Xa2dWWHRCUEI2YTdrWW5Yb3ItV2p2bk5zLWhJX1F0Z0lqWGVzSHNYT0ZJS241Q3JzTE9IZG91LW1idXhQR1c3TVdFMW5NWVl4ZE52ejNLejUzRlY5OVEyN2lpMzJYVW1BUDRlcmRkVEh6Q3M0M0VtYUJIQ2xnZUVpc1ZtNWlYSlFKaXZudUlYNnNyMDF3c1RSTFVkemloYTFuUjFrUzJ0bjlYZ0RRTTB4WUpaekZJUXI5ak5rMV9MVVVfUzY4VXpqQzduQW5PdExlSlR2WnAxbTNFVlYtMmdwWEZISFVQVGQ3WUpBWklYb0gxakdHcmNSS1l5Rk5iRVg0SVg3bTItcVhSQnJabGZDaUQyVy1zaS1tdFlMVFVQM1M5SkVlNFNYLWs1eA?oc=5",
+   "fecha": "2026-12-17T02:56:46Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/uploads/2026/12/16/6b234de9182b4.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://www.eltiempo.com/mundo/eeuu-y-canada/cuatro-estados-de-estados-unidos-demandan-a-openai-google-meta-y-otras-empresas-de-inteligencia-artificial-estas-son-las-razones-y-lo-que-solicitan-3609833",
+   "acceso": "sin_verificar"
+  },
+  {
    "id": "818a9936d5",
    "sector": "politica",
    "titulo": "Digesa recomendó levantar la suspensión del glifosato cuatro días después de reunirse con dos ministros",
@@ -10228,34 +10056,6 @@
      "t": "fecha",
      "c": "…la Esperanza y el Fortalecimiento de la Democracia SÁBADO 19 de diciembre de 2026 Ciencia y Tecnología ESTUDIO DE MICROSOFT Inteligencia…"
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "acc4ba10e5",
-   "sector": "ia",
-   "titulo": "Trump, abierto a regular la IA pero sin limitaciones estrictas",
-   "resumen": "",
-   "fuente": "Euronews",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVlk0UHc2ZG1nb2ZQd0tUdHNQWk16YVRobkVTd2xlY0ZZeGlxZjFIaEw4aWw1M3N0VUdMNFI0WjZPYVRYZFNSNHNUT3R4Nlp1c2FnNGFsRnpzNmVRMlh6Mk1adzhuZllFTzU3YjdDb2JjVEoxSW4wSy00Ul9DWnVQbWNqY1ZIZnhTQW5rdzhvSmF2Vi1nUFNPUDYtN3lleWtnVWdlSHdxWQ?oc=5",
-   "fecha": "2026-12-16T06:35:26Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://images.euronews.com/articles/stories/10/03/68/85/1200x675_cmsv2_580c611d-e898-56f8-bc26-98b140a7037a-10036885.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://es.euronews.com/2026/12/16/trump-se-abre-a-abordar-posibles-limites-a-la-inteligencia-artificial",
-   "sintesis": "La idea de limitar la IA fue señalada por muchos líderes como prioridad antes de la cumbre. Trump dijo que su Gobierno escuchará esas preocupaciones, pero rechazó apoyar regulaciones amplias.",
-   "puntos": [
-    "La idea de limitar la IA fue señalada por muchos líderes como prioridad antes de la cumbre.",
-    "Trump dijo que su Gobierno escuchará esas preocupaciones, pero rechazó apoyar regulaciones amplias.",
-    "El mandatario defendió con vehemencia la mínima regulación , en un momento en que varios líderes mundiales en la cumbre del G20 en su campo de golf cerca de Miami presionan para lograr salvaguardas más fuertes y alertan de los crecientes riesgos de la IA."
    ],
    "acceso": "abierto"
   },
@@ -10791,6 +10591,84 @@
    "acceso": "abierto"
   },
   {
+   "id": "31197fab88",
+   "sector": "nino",
+   "titulo": "El Niño Costero: Enfen extiende hasta marzo de 2027 la previsión de intensidad extraordinaria",
+   "resumen": "",
+   "fuente": "Radio RSD",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTVdiT1Y4LW5hSjJBSWg4eWhzV2h6dnktSjBhY3NoX1ZYY3l5anR2SEszbEtJUVJTVUdHMktFM29ZbVJmbThBQ3A4cFUxdFp4WWxnZUNPRHBzNHhCRUdyODR2R0VpaGtxRFRBWFJrX092R0hMY1Z4QUYtOThQWWplRF9Yb1YycTdBT0FyeTZ6bk9YVmoxeUZWTWYwVlloSFprY3pTcjBtSHVXZw?oc=5",
+   "fecha": "2026-12-14T23:38:19Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://radiorsd.pe/noticias/el-nino-costero-enfen-extiende-hasta-marzo-de-2027-la-prevision-de-intensidad",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "0b6bbb72b0",
+   "sector": "salud",
+   "titulo": "IBT y Deutsche Bank: el negocio de no terminar hospitales",
+   "resumen": "El gobierno de Ricardo Martinelli adjudicó a IBT Group la construcción de cuatro hospitales por $237 millones en 2010. Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/ibt-y-deutsche-bank-el-negocio-de-no-terminar-hospitales/",
+   "fecha": "2026-12-14T23:10:49Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/portada.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional.",
+   "puntos": [
+    "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la",
+    "Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional.",
+    "Durante una década, el banco alemán siguió financiando a la compañía pese a las denuncias públicas por incumplimientos e irregularidades que la rodeaban."
+   ],
+   "datos": [
+    {
+     "v": "$237 millones",
+     "t": "monto",
+     "c": "…a IBT Group la construcción de cuatro hospitales por $237 millones en 2010."
+    },
+    {
+     "v": "$181 millones",
+     "t": "monto",
+     "c": "…de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al…"
+    },
+    {
+     "v": "$60.7 millones",
+     "t": "monto",
+     "c": "…terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional."
+    },
+    {
+     "v": "237 millones de dólares",
+     "t": "escala",
+     "c": "…en una licitación para construir cuatro hospitales por 237 millones de dólares, dos de ellos en zonas que no tenían ni siquiera uno: el…"
+    },
+    {
+     "v": "13 años",
+     "t": "cantidad",
+     "c": "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/ibt-y-deutsche-bank-el-negocio-de-no-terminar-hospitales/"
+  },
+  {
    "id": "e3029b4c91",
    "sector": "investigacion",
    "titulo": "El venezolano que dejó un rastro de transacciones sospechosas en Banesco Panamá",
@@ -11113,6 +10991,51 @@
    "acceso": "abierto"
   },
   {
+   "id": "bdc2dd307c",
+   "sector": "investigacion",
+   "titulo": "La partida en falso del Deutsche Bank de América Latina",
+   "resumen": "“El Deutsche Bank abandona América Latina” y “El Deutsche Bank cerrará operaciones en cinco países de América Latina” fueron algunos de los titulares de la prensa internacional los últimos días de octubre de 2015, reflejando el remezón de la noticia que llegaba desde Frankfurt.…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/la-partida-en-falso-del-deutsche-bank-de-america-latina/",
+   "fecha": "2026-12-11T18:02:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/Salida1400.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "“El Deutsche Bank abandona América Latina” y “El Deutsche Bank cerrará operaciones en cinco países de América Latina” fueron algunos Los documentos de la filtración “Inside Deutsche Bank” muestran que siguió atendiendo a sus clientes de alto patrimonio a la distancia y mantuvo grandes negocios como colocaciones de deuda o banca corresponsal.",
+   "puntos": [
+    "“El Deutsche Bank abandona América Latina” y “El Deutsche Bank cerrará operaciones en cinco países de América Latina” fueron algunos",
+    "Los documentos de la filtración “Inside Deutsche Bank” muestran que siguió atendiendo a sus clientes de alto patrimonio a la distancia y mantuvo grandes negocios como colocaciones de deuda o banca corresponsal.",
+    "ALIANZA INVESTIGATIVA: INSIDE DEUTSCHE BANK por Francisca Skoknic (CLIP) PUBLICADO viernes 11 DE diciembre, 2026 A LAS 13:02 ACTUALIZADO lunes 14 DE diciembre, 2026 A LAS 14:09 “ El Deutsche Bank abandona América Latina ” y “ El…"
+   ],
+   "datos": [
+    {
+     "v": "15 millones de documentos",
+     "t": "escala",
+     "c": "…del gigante alemán encontradas en la filtración de más de 15 millones de documentos internos por la colaboración periodística internacional…"
+    },
+    {
+     "v": "11 DE diciembre",
+     "t": "fecha",
+     "c": "…BANK por Francisca Skoknic (CLIP) PUBLICADO viernes 11 DE diciembre, 2026 A LAS 13:02 ACTUALIZADO lunes 14 DE diciembre, 2026…"
+    },
+    {
+     "v": "14 DE diciembre",
+     "t": "fecha",
+     "c": "…11 DE diciembre, 2026 A LAS 13:02 ACTUALIZADO lunes 14 DE diciembre, 2026 A LAS 14:09 “ El Deutsche Bank abandona América…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/la-partida-en-falso-del-deutsche-bank-de-america-latina/"
+  },
+  {
    "id": "400e844420",
    "sector": "salud",
    "titulo": "Perú vive siete veces más días bajo olas de calor en ciudades con pocos árboles",
@@ -11183,6 +11106,91 @@
    "acceso": "abierto"
   },
   {
+   "id": "0c07388db4",
+   "sector": "investigacion",
+   "titulo": "El silencioso aliado alemán de Odebrecht durante el Lava Jato",
+   "resumen": "Cuando en diciembre de 2016, Marcelo Odebrecht confesó haber repartido sobornos millonarios en América Latina para garantizarse obras que en algunos casos tuvieron sobrecostos igual de millonarios, provocó un terremoto político desde el Río Bravo hasta Tierra del Fuego.",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/el-silencioso-aliado-aleman-de-odebrecht-durante-el-lava-jato/",
+   "fecha": "2026-12-06T19:15:38Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/1400x788.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "contexto_latinoamerica_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Cuando en diciembre de 2016, Marcelo Odebrecht confesó haber repartido sobornos millonarios en América Latina para garantizarse obras que en Documentos internos revelan que el banco monitoreó las investigaciones judiciales, pero mantuvo las cuentas abiertas durante años, aún cuando sabían el riesgo reputacional que corrían.",
+   "puntos": [
+    "Cuando en diciembre de 2016, Marcelo Odebrecht confesó haber repartido sobornos millonarios en América Latina para garantizarse obras que en",
+    "Documentos internos revelan que el banco monitoreó las investigaciones judiciales, pero mantuvo las cuentas abiertas durante años, aún cuando sabían el riesgo reputacional que corrían.",
+    "Tampoco cortó relaciones con bancos panameños investigados en la justicia por facilitar pagos ilícitos para la constructora brasilera."
+   ],
+   "datos": [
+    {
+     "v": "$800",
+     "t": "monto",
+     "c": "Por una sola de ellas, Credicorp, circularon más de $800…."
+    },
+    {
+     "v": "800 millones de dólares",
+     "t": "escala",
+     "c": "…del empresario arrepentido, ya había hecho circular más de 800 millones de dólares desde cuentas bancarias que controlaba en Panamá."
+    },
+    {
+     "v": "15 millones de archivos",
+     "t": "escala",
+     "c": "La información se desprende de 15 millones de archivos confidenciales de la filtración Inside Deutsche Bank…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/el-silencioso-aliado-aleman-de-odebrecht-durante-el-lava-jato/"
+  },
+  {
+   "id": "352cbd6bb1",
+   "sector": "investigacion",
+   "titulo": "La única regla es la trampa",
+   "resumen": "En estos tiempos de desinformación y eufemismo hipócrita, las palabras caminan inseguras. No las pueden matar, como a la gente, pero sí secuestrarles el alma: su significado.",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/la-unica-regla-es-la-trampa/",
+   "fecha": "2026-12-04T22:23:02Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/1400x788tomastomas.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "En estos tiempos de desinformación y eufemismo hipócrita, las palabras caminan inseguras. No las pueden matar, como a la gente, pero sí secuestrarles el alma: su significado.",
+   "puntos": [
+    "En estos tiempos de desinformación y eufemismo hipócrita, las palabras caminan inseguras.",
+    "No las pueden matar, como a la gente, pero sí secuestrarles el alma: su significado.",
+    "Hace algo más de una semana, Ricardo Uceda publicó un artículo en el que da cuenta sumaria y despectiva de virtualmente todas las importantes investigaciones anticorrupción de este siglo."
+   ],
+   "datos": [
+    {
+     "v": "04 DE diciembre",
+     "t": "fecha",
+     "c": "…fiscal de la Nación. por Gustavo Gorriti PUBLICADO viernes 04 DE diciembre, 2026 A LAS 17:23 ACTUALIZADO sábado 05 DE diciembre, 2026…"
+    },
+    {
+     "v": "05 DE diciembre",
+     "t": "fecha",
+     "c": "…04 DE diciembre, 2026 A LAS 17:23 ACTUALIZADO sábado 05 DE diciembre, 2026 A LAS 20:45 En estos tiempos de desinformación y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/la-unica-regla-es-la-trampa/"
+  },
+  {
    "id": "bb64d4e174",
    "sector": "economia",
    "titulo": "¿Quién manda sobre la riqueza natural de América Latina?",
@@ -11201,6 +11209,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/",
    "sintesis": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones... Así lo muestra el informe que el Departamento de Estado de Estados Unidos publicó sobre la administración de esos fondos.",
    "puntos": [
     "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...",
@@ -11234,8 +11243,62 @@
      "c": "…de 95 millones para construir y desarrollar la mina, y 16.4 millones en deuda convertible en acciones.."
     }
    ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "ac46cee8aa",
+   "sector": "economia",
+   "titulo": "«Al menos el banco ganó dinero»: una filtración revela los entresijos de Deutsche Bank en Brasil",
+   "resumen": "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez? Además de ser empresas brasileñas, mover miles de millones y operar más allá de las fronteras de su país, las cuatro fueron clientes de un banco cuyos empleados…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/al-menos-el-banco-gano-dinero-una-filtracion-revela-los-entresijos-de-deutsche-bank-en-brasil/",
+   "fecha": "2026-12-04T19:13:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/Braskem_Vale_Safra.jpg.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez? Además de ser empresas brasileñas, mover miles de millones y operar más allá de…",
+   "puntos": [
+    "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez?",
+    "Además de ser empresas brasileñas, mover miles de millones y operar más allá de…",
+    "Así lo revelan documentos confidenciales a los que tuvo acceso Agência Pública , entre ellos correos electrónicos, informes y hojas de cálculo internas de Deutsche Bank (DB), uno de los mayores bancos del mundo, con presencia en Brasil desde hace más de un siglo."
+   ],
+   "datos": [
+    {
+     "v": "50%",
+     "t": "porcentaje",
+     "c": "…de ambas compañías, cada una con una participación del 50%."
+    },
+    {
+     "v": "15 millones de archivos",
+     "t": "escala",
+     "c": "…participa Pública y que se basa en la filtración de más de 15 millones de archivos del banco, obtenidos por el periodista indio Josy Joseph y…"
+    },
+    {
+     "v": "272 personas",
+     "t": "cantidad",
+     "c": "…de la mina de hierro Córrego do Feijão causó la muerte de 272 personas y vertió millones de toneladas de desechos mineros en la…"
+    },
+    {
+     "v": "04 DE diciembre",
+     "t": "fecha",
+     "c": "…por Rafael Oliveira (Agência Pública) PUBLICADO viernes 04 DE diciembre, 2026 A LAS 14:13 ACTUALIZADO lunes 14 DE diciembre, 2026…"
+    },
+    {
+     "v": "14 DE diciembre",
+     "t": "fecha",
+     "c": "…04 DE diciembre, 2026 A LAS 14:13 ACTUALIZADO lunes 14 DE diciembre, 2026 A LAS 14:13 ¿Qué tienen en común la minera Vale, el…"
+    }
+   ],
    "acceso": "abierto",
-   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/"
+   "url_medio": "https://www.idl-reporteros.pe/al-menos-el-banco-gano-dinero-una-filtracion-revela-los-entresijos-de-deutsche-bank-en-brasil/"
   },
   {
    "id": "b08582cf1d",
@@ -11301,14 +11364,14 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://wayka.pe/investigacion-global-advierte-precariedad-estigma-y-falta-de-atencion-intercultural-para-mujeres-indigenas-con-vih-en-el-peru/",
    "sintesis": "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a... En el Perú, el VIH afecta de manera creciente a jóvenes de pueblos quechuas, aymaras y amazónicos; sin embargo, las mujeres, niñas y diversidades sexuales indígenas continúan invisibilizadas dentro de las políticas públicas de salud.",
    "puntos": [
     "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a...",
     "En el Perú, el VIH afecta de manera creciente a jóvenes de pueblos quechuas, aymaras y amazónicos; sin embargo, las mujeres, niñas y diversidades sexuales indígenas continúan invisibilizadas dentro de las políticas públicas de salud.",
     "Así lo advierte el proyecto de investigación participativa “Midiendo los Derechos a la Salud Sexual y Reproductiva (DSSR): respondiendo a las necesidades de las mujeres y niñas indígenas en el Perú” , cuyos hallazgos revelan barreras estructurales, ausencia de confidencialidad y carencia de atención en salud mental en los establecimientos estatales."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://wayka.pe/investigacion-global-advierte-precariedad-estigma-y-falta-de-atencion-intercultural-para-mujeres-indigenas-con-vih-en-el-peru/"
+   "acceso": "abierto"
   },
   {
    "id": "f30a4ae8c4",
@@ -11379,6 +11442,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/",
    "sintesis": "El avance sostenido del dengue en diversas regiones del Perú y... Lejos de tratarse de brotes aislados, los especialistas en salud pública señalan que el virus transmitido por el zancudo Aedes aegypti está poniendo a prueba la capacidad de respuesta del primer nivel de atención y de los hospitales de referencia en el norte y la costa del país, donde la demanda de camas y personal médico supera…",
    "puntos": [
     "El avance sostenido del dengue en diversas regiones del Perú y...",
@@ -11412,8 +11476,7 @@
      "c": "…trimestre: solo entre octubre (36 muertes) y los primeros 25 días de noviembre (78 muertes, con un promedio de 3.1 decesos…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/"
+   "acceso": "abierto"
   },
   {
    "id": "711ba9d3f4",
@@ -11456,67 +11519,89 @@
    "acceso": "abierto"
   },
   {
-   "id": "432a942cfc",
-   "sector": "salud",
-   "titulo": "Parir sin ser escuchadas, perder un bebé sin apoyo",
-   "resumen": "Procedimientos sin consentimiento, humillaciones y falta de apoyo emocional son algunas de las formas de violencia documentadas por el colectivo Mi Parto, Mi Decisión en 901 experiencias de parto y 328 pérdidas perinatales. Entre 2021 y abril de 2026, Susalud tramitó apenas 18…",
-   "fuente": "Salud con Lupa",
-   "url": "https://saludconlupa.com/noticias/parir-sin-ser-escuchadas-perder-un-bebe-sin-apoyo/",
-   "fecha": "2026-11-23T16:52:00Z",
+   "id": "16310cb631",
+   "sector": "investigacion",
+   "titulo": "Deutsche Bank: la alerta interna sobre los negocios del empresario Eric Wong",
+   "resumen": "Una investigación periodística global sobre las malas prácticas del banco alemán revela que sus ejecutivos analizaron y discutieron la conveniencia de mantener como cliente al empresario Eric Wong Lu Vega, al mismo tiempo que la fiscalía lo investigaba, junto a sus cuatro…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/deutsche-bank-la-alerta-interna-sobre-los-negocios-del-empresario-eric-wong/",
+   "fecha": "2026-11-21T15:48:55Z",
    "tipo": "independiente",
    "genero": "noticia",
-   "imagen": "https://saludconlupa.com/media/images/Violencia_obstetrica_portada1.2e16d0ba.fill-1800x945.jpg",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/11/Portada-1.jpg",
    "geografia": {
     "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
    },
-   "ambito": "pendiente",
+   "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://saludconlupa.com/noticias/parir-sin-ser-escuchadas-perder-un-bebe-sin-apoyo/",
-   "sintesis": "Procedimientos sin consentimiento, humillaciones y falta de apoyo emocional son algunas de las formas de violencia documentadas por el colectivo Mi Parto, Mi… Entre 2021 y abril de 2026, Susalud tramitó apenas 18 denuncias por violencia obstétrica.",
+   "sintesis": "Esta historia se remonta a inicios del año 2017. Entonces el banco alemán Deutsche Bank (DB) tenía ciertas reservas sobre",
    "puntos": [
-    "Procedimientos sin consentimiento, humillaciones y falta de apoyo emocional son algunas de las formas de violencia documentadas por el colectivo Mi Parto, Mi…",
-    "Entre 2021 y abril de 2026, Susalud tramitó apenas 18 denuncias por violencia obstétrica.",
-    "-Por Fabiola Torres 23 noviembre, 2026 «Cuando me cosieron el corte que me hicieron para que saliera mi bebé, me pareció que me dieron puntos de más."
+    "Esta historia se remonta a inicios del año 2017.",
+    "Entonces el banco alemán Deutsche Bank (DB) tenía ciertas reservas sobre",
+    "ALIANZA INVESTIGATIVA: INSIDE DEUTSCHE BANK por Romina Mella PUBLICADO sábado 21 DE noviembre, 2026 A LAS 10:48 ACTUALIZADO sábado 21 DE noviembre, 2026 A LAS 11:37 Esta…"
    ],
    "datos": [
     {
-     "v": "70 %",
-     "t": "porcentaje",
-     "c": "En el caso de los partos, casi el 70 % de las experiencias corresponde a Lima y el resto se…"
+     "v": "15 millones de documentos",
+     "t": "escala",
+     "c": "…que nació a partir de la filtración de más de 15 millones de documentos del banco , liderada por Barracuda Media y coordinada en…"
+    },
+    {
+     "v": "50 millones de acciones",
+     "t": "escala",
+     "c": "…con los que los hermanos Wong compraron, en 2009, cerca de 50 millones de acciones de la azucarera Andahuasi."
+    },
+    {
+     "v": "21 DE noviembre",
+     "t": "fecha",
+     "c": "…INSIDE DEUTSCHE BANK por Romina Mella PUBLICADO sábado 21 DE noviembre, 2026 A LAS 10:48 ACTUALIZADO sábado 21 DE noviembre, 2026…"
+    },
+    {
+     "v": "11 de enero de 2017",
+     "t": "fecha",
+     "c": "…de un reporte de riesgo sobre el empresario elaborado el 11 de enero de 2017.."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/deutsche-bank-la-alerta-interna-sobre-los-negocios-del-empresario-eric-wong/"
   },
   {
-   "id": "3bf3cc590a",
-   "sector": "salud",
-   "titulo": "Una guía para conocer tus derechos durante el parto, ante un aborto o el duelo perinatal",
-   "resumen": "Elaborada por la organización Proyecta Igualdad, Parir, decidir, despedir explica qué atención puedes exigir, cómo identificar posibles vulneraciones y dónde buscar ayuda. También ofrece información práctica sobre los procedimientos y las vías para reclamar o denunciar en el…",
-   "fuente": "Salud con Lupa",
-   "url": "https://saludconlupa.com/noticias/una-guia-para-conocer-tus-derechos-durante-el-parto-ante-un-aborto-o-el-duelo-perinatal/",
-   "fecha": "2026-11-23T13:00:00Z",
+   "id": "81ce57ea49",
+   "sector": "politica",
+   "titulo": "Argentina: Senado aprueba proyecto del Super RIGI y ambientalistas alertan riesgos para el agua y la energía",
+   "resumen": "El Senado de Argentina aprobó la noche del jueves el proyecto conocido como Super RIGI (Régimen de Incentivos para Grandes Inversiones). Esta iniciativa impulsada por el gobierno de Javier Milei busca atraer más inversiones en nuevas industrias e infraestructura digital, como…",
+   "fuente": "Mongabay Latam",
+   "url": "https://es.mongabay.com/short-article/2026/12/senado-argentino-aprueba-proyecto-super-rigi-alertan-riesgos-agua-territorios/",
+   "fecha": null,
    "tipo": "independiente",
    "genero": "noticia",
-   "imagen": "https://saludconlupa.com/media/images/Guia_violencia_obstetrica.2e16d0ba.fill-1800x945.jpg",
+   "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2026/12/19112229/javier-milei-ministro-caputo-argentina-super-rigi-2026-768x512.jpg",
    "geografia": {
     "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
    },
-   "ambito": "pendiente",
+   "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://saludconlupa.com/noticias/una-guia-para-conocer-tus-derechos-durante-el-parto-ante-un-aborto-o-el-duelo-perinatal/",
-   "sintesis": "Elaborada por la organización Proyecta Igualdad, Parir, decidir, despedir explica qué atención puedes exigir, cómo identificar posibles vulneraciones y dónde… También ofrece información práctica sobre los procedimientos y las vías para reclamar o denunciar en el Perú.",
+   "sintesis": "La falta de límites y condiciones ambientales específicas sobre el uso del agua y energías para los proyectos de “infraestructura tecnológica y digital estratégica” ha generado especial preocupación. En un pronunciamiento público, la Asociación Argentina de Abogados y Abogadas Ambientalistas (AAdeAA) advirtió que el proyecto permite que el consumo de agua se sustente en una declaración jurada del propio inversor, respaldada por un estudio técnico, pero no establece un tope de consumo.",
    "puntos": [
-    "Elaborada por la organización Proyecta Igualdad, Parir, decidir, despedir explica qué atención puedes exigir, cómo identificar posibles vulneraciones y dónde…",
-    "También ofrece información práctica sobre los procedimientos y las vías para reclamar o denunciar en el Perú.",
-    "-Por Fabiola Torres 23 noviembre, 2026 Q ue te realicen un procedimiento médico sin tu consentimiento, ignoren tu dolor, te humillen durante la atención o te comuniquen de manera insensible la muerte de tu bebé son situaciones que pueden vulnerar tus derechos."
+    "La falta de límites y condiciones ambientales específicas sobre el uso del agua y energías para los proyectos de “infraestructura tecnológica y digital estratégica” ha generado especial preocupación.",
+    "En un pronunciamiento público, la Asociación Argentina de Abogados y Abogadas Ambientalistas (AAdeAA) advirtió que el proyecto permite que el consumo de agua se sustente en una declaración jurada del propio inversor, respaldada por un estudio técnico, pero no establece un tope de consumo.",
+    "El abogado ecologista y docente de la Universidad de Buenos Aires (UBA), Rafael Colombo, cuestionó los alcances de este nuevo régimen y sostuvo que representa “ la consagración legal de la destrucción masiva de los ecosistemas y, en consecuencia, una amenaza contra los derechos humanos de pueblos y comunidades del territorio argentino ”."
    ],
-   "acceso": "abierto"
+   "datos": [
+    {
+     "v": "30 años",
+     "t": "cantidad",
+     "c": "…sin límites del agua y energía del país por un plazo de 30 años ”.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://es.mongabay.com/short-article/senado-argentino-aprueba-proyecto-super-rigi-alertan-riesgos-agua-territorios/"
   },
   {
    "id": "a927b7af79",
@@ -11593,41 +11678,6 @@
     "Pero no todas fueron malas noticias: científicos, comunidades indígenas y ciudadanos están logrando avances en la recuperación de especies, la restauración de ecosistemas y la protección de la naturaleza.",
     "En Mongabay Latam reunimos las historias que marcaron nuestra cobertura ambiental en siete países de Latinoamérica durante este año.",
     "¿Cuáles fueron las historias ambientales más destacadas de Bolivia durante 2026?"
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "523560a217",
-   "sector": "economia",
-   "titulo": "El yunco vence al conejo europeo, especie invasora que le había quitado su hogar en la isla Choros de Chile | Reportaje fotográfico",
-   "resumen": "En la isla Choros, en Chile, la población del yunco pasó de 300 parejas reproductoras en 1980 a 89 876 en 2024. En 2013 se completó la erradicación del conejo europeo, una especie invasora que degradaba el hábitat reproductivo del yunco. En 2020, esta ave pasó de estar…",
-   "fuente": "Mongabay Latam",
-   "url": "https://es.mongabay.com/custom-story/2026/12/ave-yunco-vence-conejo-europeo-especie-invasora-isla-choros-chile-reportaje-fotografico/",
-   "fecha": null,
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://imgs.mongabay.com/wp-content/uploads/sites/25/2019/02/01225747/yuncos-768x512.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://es.mongabay.com/custom-story/ave-yunco-vence-conejo-europeo-especie-invasora-isla-choros-chile-reportaje-fotografico/",
-   "sintesis": "Un estudio publicado en la revista científica Marine Ornithology documentó la extraordinaria recuperación de la población del yunco tras la implementación de diversas acciones de protección. Mongabay Latam conversó con Marián Méndez Cabello, autora principal de la investigación e investigadora del Laboratorio de Ecología y Diversidad de Aves Marinas (EDAM) de la Universidad Católica del Norte, para conocer las claves de este éxito de conservación y las amenazas que todavía enfrenta la especie.",
-   "puntos": [
-    "Un estudio publicado en la revista científica Marine Ornithology documentó la extraordinaria recuperación de la población del yunco tras la implementación de diversas acciones de protección.",
-    "Mongabay Latam conversó con Marián Méndez Cabello, autora principal de la investigación e investigadora del Laboratorio de Ecología y Diversidad de Aves Marinas (EDAM) de la Universidad Católica del Norte, para conocer las claves de este éxito de conservación y las amenazas que todavía enfrenta la especie.",
-    "En 1980, apenas quedaban 300 parejas reproductoras del yunco en la isla Choros."
-   ],
-   "datos": [
-    {
-     "v": "57.6 %",
-     "t": "porcentaje",
-     "c": "En 2024, los investigadores estimaron 89 876 parejas reproductoras y encontraron que el 57.6 % de los nidos estaba ocupado."
-    }
    ],
    "acceso": "abierto"
   }
@@ -12332,28 +12382,10 @@
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-21T07:18:06Z",
+  "comprobado": "2026-12-21T09:18:20Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-10T20:49:23Z",
-   "fuentes_ok": 27,
-   "fuentes": 28,
-   "nuevas": 354,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "ONU Noticias"
-   ]
-  },
   {
    "t": "2026-12-11T10:53:50Z",
    "fuentes_ok": 27,
@@ -12860,6 +12892,22 @@
    "sin_datos": [
     "IDL-Reporteros"
    ]
+  },
+  {
+   "t": "2026-12-21T09:17:33Z",
+   "fuentes_ok": 28,
+   "fuentes": 28,
+   "nuevas": 375,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": []
   }
  ]
 }
