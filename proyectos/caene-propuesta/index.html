@@ -2,577 +2,955 @@
 <html lang="es-PE">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>CAENE Educación Ejecutiva | Conectamos líderes y jóvenes para transformar el país</title>
-<meta name="description" content="CAENE conecta a empresas, Estado y academia con jóvenes talentos del Perú: foros regionales, el Encuentro de Líderes Empresariales (ELE), formación en empleabilidad y consultoría de impacto.">
+<meta name="description" content="CAENE conecta a empresas, Estado y academia con jóvenes talentos del Perú: Encuentro de Líderes Empresariales (ELE), foros regionales, formación en empleabilidad y consultoría de impacto.">
+<meta name="robots" content="noindex, nofollow">
 <meta property="og:title" content="CAENE Educación Ejecutiva">
 <meta property="og:description" content="Conectamos líderes y jóvenes para transformar el país.">
 <meta property="og:image" content="img/social.jpg">
-<meta name="robots" content="noindex, nofollow">
-<meta name="theme-color" content="#0819A2">
+<meta name="theme-color" content="#060B3A">
 <script>document.documentElement.classList.add('js')</script>
 <link rel="icon" href="img/favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/nosotros.webp">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"EducationalOrganization","name":"CAENE Educación Ejecutiva","legalName":"Corporación Caene S.A.C.","taxID":"20607075272","foundingDate":"2015","url":"https://caene.org.pe/","email":"contacto@caene.org.pe","telephone":"+51 951 249 852","address":{"@type":"PostalAddress","streetAddress":"Av. Euterpe 155","addressLocality":"Ate","addressRegion":"Lima","addressCountry":"PE"},"sameAs":["https://www.facebook.com/caene.educacion/","https://www.youtube.com/@caene.educacion","https://www.linkedin.com/company/caene/","https://www.instagram.com/caene.educacion/","https://www.tiktok.com/@caene.educacion"]}
 </script>
 <style>
+/* ============ Sistema ============ */
+@property --accent{syntax:'<color>';inherits:true;initial-value:#FFB020}
 :root{
-  --blue:#2C3CBB; --navy:#0819A2; --ink:#0B1030; --deep:#060B3A;
-  --sky:#E9ECFF; --line:#DDE1F2; --muted:#5A6185; --bg:#F7F8FD;
-  --amber:#FFB020; --amber-ink:#3A2600; --ok:#1F8A5B;
-  --r:18px; --shadow:0 18px 50px -22px rgba(8,25,162,.35);
+  --blue:#2C3CBB; --navy:#0819A2; --deep:#050934; --ink:#0B1030; --ink2:#2A3060;
+  --muted:#5A6185; --line:#E2E5F3; --soft:#F5F6FC; --white:#fff;
+  --amber:#FFB020; --violet:#8E3FD6; --magenta:#D9479F; --teal:#00A7C7; --coral:#FF6B4A;
+  --accent:#FFB020;
   --h:"Exo 2",system-ui,sans-serif; --t:"Open Sans",system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1); --ease-in-out:cubic-bezier(.7,0,.2,1);
+  --r:22px; --shadow:0 30px 80px -30px rgba(8,25,162,.45);
+  transition:--accent .9s var(--ease);
 }
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:84px}
-body{margin:0;font:16px/1.6 var(--t);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;font:16px/1.65 var(--t);color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img{max-width:100%;height:auto;display:block}
 [hidden]{display:none!important}
-a{color:var(--blue)}
-h1,h2,h3,h4{font-family:var(--h);line-height:1.12;margin:0 0 .5em;letter-spacing:-.01em}
-h2{font-size:clamp(28px,3.6vw,44px)}
-h3{font-size:21px}
+a{color:inherit}
+h1,h2,h3,h4{font-family:var(--h);line-height:1.05;margin:0 0 .45em;letter-spacing:-.02em}
+h2{font-size:clamp(34px,5vw,68px);font-weight:800}
+h3{font-size:22px;font-weight:700}
 p{margin:0 0 1em}
-.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.eyebrow{font:700 12px/1 var(--t);letter-spacing:.18em;text-transform:uppercase;color:var(--blue);margin-bottom:14px;display:inline-flex;gap:10px;align-items:center}
-.eyebrow::before{content:"";width:22px;height:2px;background:currentColor}
-.lead{font-size:18px;color:var(--muted);max-width:62ch}
-section{padding:96px 0}
-.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;border-radius:8px;z-index:100}
+.wrap{max-width:1280px;margin:0 auto;padding:0 28px}
+section{position:relative}
+.pad{padding:clamp(90px,12vw,160px) 0}
+.eyebrow{font:700 12px/1 var(--t);letter-spacing:.22em;text-transform:uppercase;color:var(--blue);display:inline-flex;gap:12px;align-items:center;margin-bottom:22px}
+.eyebrow::before{content:"";width:28px;height:2px;background:currentColor;transform-origin:left;transition:transform .8s var(--ease)}
+.lead{font-size:clamp(17px,1.5vw,20px);color:var(--muted);max-width:60ch}
+.grad{background:linear-gradient(90deg,var(--accent),#fff 140%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hl{position:relative;white-space:nowrap;color:var(--blue)}
+.hl::after{content:"";position:absolute;left:0;right:0;bottom:.04em;height:.16em;background:var(--accent);opacity:.55;z-index:-1;transform:scaleX(0);transform-origin:left;transition:transform 1.1s .3s var(--ease)}
+.in .hl::after,.hl.in::after{transform:scaleX(1)}
+.skip{position:absolute;left:-999px;top:8px;background:#fff;padding:10px 14px;border-radius:8px;z-index:999}
 .skip:focus{left:8px}
-:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:6px}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 
 /* Botones */
-.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;font:700 15px/1 var(--t);text-decoration:none;border:2px solid transparent;cursor:pointer;transition:transform .15s,background .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-primary{background:var(--amber);color:var(--amber-ink);box-shadow:0 10px 24px -10px rgba(255,176,32,.8)}
-.btn-blue{background:var(--blue);color:#fff}
-.btn-ghost{border-color:currentColor;color:inherit;background:transparent}
-.btn svg{width:18px;height:18px}
+.btn{--bg:var(--amber);--fg:#2A1B00;position:relative;display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border-radius:999px;font:700 15px/1 var(--t);text-decoration:none;border:0;cursor:pointer;background:var(--bg);color:var(--fg);overflow:hidden;isolation:isolate;transition:transform .35s var(--ease),box-shadow .35s}
+.btn::before{content:"";position:absolute;inset:0;background:#fff;transform:translateY(101%);transition:transform .5s var(--ease);z-index:-1;border-radius:inherit;opacity:.25}
+.btn:hover::before{transform:none}
+.btn:hover{box-shadow:0 18px 40px -14px rgba(255,176,32,.7)}
+.btn .arr{display:inline-block;transition:transform .35s var(--ease)}
+.btn:hover .arr{transform:translateX(4px)}
+.btn-blue{--bg:var(--blue);--fg:#fff}
+.btn-blue:hover{box-shadow:0 18px 40px -14px rgba(44,60,187,.7)}
+.btn-line{--bg:transparent;--fg:currentColor;box-shadow:inset 0 0 0 1.5px currentColor}
+.btn-line:hover{box-shadow:inset 0 0 0 1.5px currentColor}
 
-/* Aviso de propuesta */
-.proposal{background:var(--deep);color:#C9CEF5;font-size:13px;text-align:center;padding:8px 16px}
-.proposal button{background:none;border:0;color:var(--amber);font:inherit;font-weight:700;cursor:pointer;text-decoration:underline}
+/* ============ Telón de entrada ============ */
+.curtain{position:fixed;inset:0;z-index:200;background:var(--deep);display:grid;place-items:center;transition:transform 1s var(--ease-in-out) .15s}
+.curtain img{width:min(300px,60vw);opacity:0;transform:translateY(14px);animation:cIn .7s var(--ease) .1s forwards}
+.curtain .bar{position:absolute;bottom:0;left:0;height:3px;background:var(--amber);width:0;animation:cBar 1s var(--ease) forwards}
+.curtain.out{transform:translateY(-100%)}
+@keyframes cIn{to{opacity:1;transform:none}}
+@keyframes cBar{to{width:100%}}
+html:not(.js) .curtain{display:none}
 
-/* Encabezado */
-header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:saturate(1.6) blur(12px);border-bottom:1px solid transparent;transition:border-color .2s,box-shadow .2s}
-header.site.scrolled{border-color:var(--line);box-shadow:0 6px 24px -18px rgba(8,25,162,.5)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
-.nav .logo img{height:40px;width:auto}
-.menu{display:flex;gap:4px;list-style:none;margin:0;padding:0}
-.menu a{display:block;padding:10px 14px;border-radius:10px;text-decoration:none;color:var(--ink);font-weight:600;font-size:15px}
-.menu a:hover{background:var(--sky);color:var(--navy)}
+/* ============ Encabezado ============ */
+.progress{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:left;transform:scaleX(0);background:linear-gradient(90deg,var(--accent),#fff);z-index:120}
+header.site{position:fixed;top:0;left:0;right:0;z-index:100;color:#fff;transition:background .4s,color .4s,box-shadow .4s,transform .45s var(--ease)}
+header.site.solid{background:rgba(255,255,255,.86);backdrop-filter:saturate(1.8) blur(16px);-webkit-backdrop-filter:saturate(1.8) blur(16px);color:var(--ink);box-shadow:0 10px 30px -20px rgba(8,25,162,.45)}
+header.site.hide{transform:translateY(-100%)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:84px;gap:20px}
+.logo{position:relative;display:block;width:150px;height:42px}
+.logo img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .4s}
+.logo .lb{opacity:0}
+.solid .logo .lw{opacity:0}.solid .logo .lb{opacity:1}
+.menu{display:flex;gap:2px;list-style:none;margin:0;padding:0}
+.menu a{position:relative;display:block;padding:10px 14px;text-decoration:none;font-weight:600;font-size:15px}
+.menu a::after{content:"";position:absolute;left:14px;right:14px;bottom:4px;height:2px;background:var(--accent);transform:scaleX(0);transform-origin:right;transition:transform .45s var(--ease)}
+.menu a:hover::after,.menu a.on::after{transform:scaleX(1);transform-origin:left}
 .nav-cta{display:flex;gap:10px;align-items:center}
-.nav-cta .btn{padding:11px 18px;font-size:14px}
-.burger{display:none;background:none;border:0;padding:8px;cursor:pointer}
-.burger span{display:block;width:24px;height:2px;background:var(--ink);margin:5px 0;transition:.2s}
+.nav-cta .btn{padding:12px 20px;font-size:14px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:inherit;position:relative}
+.burger i{position:absolute;left:10px;right:10px;height:2px;background:currentColor;transition:.35s var(--ease)}
+.burger i:nth-child(1){top:15px}.burger i:nth-child(2){top:21px}.burger i:nth-child(3){top:27px}
+.burger[aria-expanded="true"] i:nth-child(1){top:21px;transform:rotate(45deg)}
+.burger[aria-expanded="true"] i:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] i:nth-child(3){top:21px;transform:rotate(-45deg)}
 
-/* Hero */
-.hero{position:relative;color:#fff;padding:72px 0 120px;overflow:hidden;
-  background:radial-gradient(1000px 500px at 85% 10%,rgba(90,110,255,.55),transparent 60%),
-             radial-gradient(700px 600px at 0% 100%,rgba(44,60,187,.9),transparent 60%),
-             linear-gradient(160deg,var(--navy),var(--deep) 70%)}
-.hero::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(to bottom,#000,transparent 85%);pointer-events:none}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center}
-.hero .eyebrow{color:#B9C2FF}
-.hero h1{font-size:clamp(38px,5.4vw,68px);font-weight:800;margin-bottom:22px}
-.hero h1 em{font-style:normal;color:var(--amber)}
-.hero .lead{color:#D2D7FB}
-.tabs{display:inline-flex;flex-wrap:wrap;gap:6px;padding:6px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;margin:8px 0 22px}
-.tabs button{border:0;background:transparent;color:#D2D7FB;font:600 14px/1 var(--t);padding:11px 16px;border-radius:999px;cursor:pointer}
-.tabs button[aria-selected="true"]{background:#fff;color:var(--navy)}
+/* ============ Hero ============ */
+.hero{min-height:100svh;color:#fff;overflow:hidden;background:var(--deep);display:flex;flex-direction:column;justify-content:flex-end;isolation:isolate}
+.slides,.slides div{position:absolute;inset:0}
+.slides div{background-size:cover;background-position:center;opacity:0;transform:scale(1.12);transition:opacity 1.6s ease,transform 9s linear}
+.slides div.on{opacity:1;transform:scale(1)}
+.hero::before{content:"";position:absolute;inset:0;z-index:1;background:
+  linear-gradient(100deg,rgba(5,9,52,.96) 0%,rgba(5,9,52,.86) 38%,rgba(8,25,162,.45) 70%,rgba(5,9,52,.6) 100%),
+  linear-gradient(0deg,rgba(5,9,52,1) 0%,rgba(5,9,52,0) 45%)}
+.aurora{position:absolute;inset:-20%;z-index:1;pointer-events:none;filter:blur(70px);opacity:.55;mix-blend-mode:screen}
+.aurora i{position:absolute;border-radius:50%;animation:float 18s ease-in-out infinite alternate}
+.aurora i:nth-child(1){width:46vw;height:46vw;left:45%;top:5%;background:radial-gradient(circle,#3F5BFF,transparent 65%)}
+.aurora i:nth-child(2){width:36vw;height:36vw;left:70%;top:40%;background:radial-gradient(circle,#C23AA0,transparent 65%);animation-duration:22s}
+.aurora i:nth-child(3){width:30vw;height:30vw;left:15%;top:55%;background:radial-gradient(circle,#FFB020,transparent 65%);opacity:.5;animation-duration:26s}
+@keyframes float{to{transform:translate(-8%,6%) scale(1.15)}}
+.grain{position:absolute;inset:0;z-index:2;pointer-events:none;opacity:.08;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+.hero-inner{position:relative;z-index:3;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;padding-top:130px;padding-bottom:50px;flex:1}
+.hero-inner>*{min-width:0}
+.hero .eyebrow{color:#C7CEFF}
+.hero h1{font-size:clamp(38px,4.5vw,72px);font-weight:900;line-height:.98;margin-bottom:26px;letter-spacing:-.03em}
+.hero h1 .ln{display:block;overflow:hidden;padding-bottom:.06em}
+.hero h1 .ln>span{display:inline-block;transform:translateY(110%);transition:transform 1.1s var(--ease)}
+.ready .hero h1 .ln>span{transform:none}
+.hero h1 .ln:nth-child(2)>span{transition-delay:.1s}.hero h1 .ln:nth-child(3)>span{transition-delay:.2s}
+.rot{display:inline-grid;vertical-align:bottom;color:var(--amber);font-size:.8em}
+.rot span{grid-area:1/1;white-space:nowrap;transition:transform .8s var(--ease),opacity .6s;font-style:italic}
+.rot span:not(.on){opacity:0;transform:translateY(60%) rotateX(-60deg)}
+.rot span.off{opacity:0;transform:translateY(-60%) rotateX(60deg)}
+.hero .lead{color:#D5DAFF;max-width:52ch}
+.fade-up{opacity:0;transform:translateY(24px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.ready .fade-up{opacity:1;transform:none}
+.ready .fade-up.d1{transition-delay:.35s}.ready .fade-up.d2{transition-delay:.5s}.ready .fade-up.d3{transition-delay:.65s}.ready .fade-up.d4{transition-delay:.8s}
+.tabs{display:inline-flex;flex-wrap:wrap;gap:4px;padding:5px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;margin:6px 0 22px;backdrop-filter:blur(10px);position:relative}
+.tabs .pill{position:absolute;top:5px;left:5px;height:calc(100% - 10px);background:#fff;border-radius:999px;transition:transform .55s var(--ease),width .55s var(--ease);z-index:0}
+.tabs button{position:relative;z-index:1;border:0;background:transparent;color:#D5DAFF;font:600 14px/1 var(--t);padding:12px 18px;border-radius:999px;cursor:pointer;transition:color .4s}
+.tabs button[aria-selected="true"]{color:var(--navy)}
 .aud{min-height:150px}
-.aud p.big{font:600 22px/1.35 var(--h);color:#fff;max-width:34ch;margin-bottom:10px}
-.aud p.sub{color:#B9C2FF;margin-bottom:22px}
+.aud .big{font:700 clamp(20px,1.8vw,25px)/1.3 var(--h);color:#fff;max-width:36ch;margin-bottom:8px}
+.aud .sub{color:#AEB7F5;margin-bottom:22px}
 .aud .actions{display:flex;flex-wrap:wrap;gap:12px}
-.hero .btn-ghost{color:#fff}
-.hero-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);border-radius:24px;padding:16px;box-shadow:0 30px 80px -30px rgba(0,0,0,.6);transform:rotate(1.5deg)}
-.hero-card img{border-radius:14px;aspect-ratio:1/1;object-fit:cover;width:100%}
-.hero-card .cap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 6px 4px;font-size:14px;color:#D2D7FB}
-.tag{display:inline-block;font:700 11px/1 var(--t);letter-spacing:.08em;text-transform:uppercase;padding:7px 10px;border-radius:999px;background:var(--sky);color:var(--navy)}
-.tag.done{background:#E3F4EC;color:var(--ok)}
-.tag.amber{background:var(--amber);color:var(--amber-ink)}
+.aud>*{animation:audIn .6s var(--ease) both}
+.aud>*:nth-child(2){animation-delay:.06s}.aud>*:nth-child(3){animation-delay:.12s}
+@keyframes audIn{from{opacity:0;transform:translateY(12px)}}
+.stack{position:relative;height:min(560px,62vh);min-height:380px;perspective:1200px}
+.stack figure{position:absolute;margin:0;border-radius:20px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.75);border:1px solid rgba(255,255,255,.18);transition:transform .9s var(--ease)}
+.stack figure img{width:100%;height:100%;object-fit:cover}
+.stack .s1{width:62%;aspect-ratio:1;right:4%;top:0;transform:rotate(4deg)}
+.stack .s2{width:52%;aspect-ratio:4/5;left:0;top:22%;transform:rotate(-6deg)}
+.stack .s3{width:56%;aspect-ratio:3/2;right:0;bottom:0;transform:rotate(-2deg)}
+.chip{position:absolute;z-index:4;background:rgba(255,255,255,.96);color:var(--ink);border-radius:16px;padding:12px 16px;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);font-size:13px;line-height:1.3;display:flex;gap:12px;align-items:center;animation:bob 5s ease-in-out infinite}
+.chip b{display:block;font:800 22px/1 var(--h);color:var(--blue)}
+.chip .dot{width:10px;height:10px;border-radius:50%;background:#1FBF75;box-shadow:0 0 0 6px rgba(31,191,117,.2)}
+.chip.c1{left:-4%;bottom:14%}
+.chip.c2{right:2%;top:46%;animation-delay:-2.5s}
+@keyframes bob{50%{transform:translateY(-10px)}}
+.hero-foot{position:relative;z-index:3;border-top:1px solid rgba(255,255,255,.12)}
+.hero-foot .wrap{display:flex;align-items:center;gap:28px}
+.hero-foot small{flex:none;color:#9AA3E8;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:700}
+.marquee{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marquee .track{display:flex;gap:56px;width:max-content;animation:mq 50s linear infinite;padding:26px 0}
+.marquee:hover .track{animation-play-state:paused}
+.marquee img{height:34px;width:auto;filter:brightness(0) invert(1);opacity:.72;transition:opacity .3s}
+.marquee img:hover{opacity:1}
+@keyframes mq{to{transform:translateX(-50%)}}
+.scroll-cue{position:absolute;z-index:3;right:28px;bottom:110px;width:26px;height:42px;border:1.5px solid rgba(255,255,255,.5);border-radius:14px}
+.scroll-cue::after{content:"";position:absolute;left:50%;top:8px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:cue 1.8s infinite}
+@keyframes cue{60%{transform:translateY(12px);opacity:0}100%{opacity:0}}
 
-/* Cifras */
-.stats{margin-top:-64px;position:relative;z-index:2;padding:0}
-.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);background:#fff;border-radius:22px;box-shadow:var(--shadow);border:1px solid var(--line)}
-.stat{padding:28px 26px;border-right:1px solid var(--line)}
+/* ============ Cifras ============ */
+.stats{background:var(--deep);color:#fff;padding:0 0 110px}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid rgba(255,255,255,.12)}
+.stat{padding:48px 28px 0;border-right:1px solid rgba(255,255,255,.12);position:relative}
 .stat:last-child{border-right:0}
-.stat b{display:block;font:800 clamp(32px,3.4vw,44px)/1 var(--h);color:var(--blue);margin-bottom:8px}
-.stat span{color:var(--muted);font-size:14px}
-.stats-note{font-size:12px;color:var(--muted);text-align:right;margin-top:10px}
+.stat b{display:block;font:900 clamp(46px,5.4vw,82px)/.95 var(--h);letter-spacing:-.03em;margin-bottom:14px;background:linear-gradient(180deg,#fff 30%,#8C98FF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.stat span{color:#AEB7F5;font-size:15px;display:block;max-width:26ch}
+.stat::before{content:"";position:absolute;top:-1px;left:0;height:2px;width:0;background:var(--amber);transition:width 1.4s var(--ease)}
+.stat.in::before{width:60%}
+.stats-note{font-size:12px;color:#7983CF;margin-top:28px}
 
-/* Modelo */
-.model{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:start}
-.steps{display:grid;grid-template-columns:1fr 1fr;gap:16px;counter-reset:s}
-.step{border:1px solid var(--line);border-radius:var(--r);padding:24px;background:#fff;position:relative;transition:border-color .2s,transform .2s}
-.step:hover{border-color:var(--blue);transform:translateY(-3px)}
-.step::before{counter-increment:s;content:"0" counter(s);font:800 14px/1 var(--h);color:var(--blue);display:block;margin-bottom:14px}
-.step h3{font-size:19px;text-transform:uppercase;letter-spacing:.04em}
-.step p{color:var(--muted);margin:0;font-size:15px}
-.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.values span{border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-size:14px;background:var(--bg)}
+/* ============ Nosotros ============ */
+.about{display:grid;grid-template-columns:1fr 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.collage{position:relative;aspect-ratio:1/1.05}
+.collage figure{position:absolute;margin:0;border-radius:24px;overflow:hidden;box-shadow:var(--shadow)}
+.collage figure img{width:100%;height:100%;object-fit:cover;transform:scale(1.15);transition:transform 1.4s var(--ease)}
+.collage .in img,.collage figure.in img{transform:scale(1)}
+.collage .k1{inset:0 22% 18% 0}
+.collage .k2{width:44%;aspect-ratio:3/4;right:0;top:8%}
+.collage .k3{width:58%;aspect-ratio:2.2/1;right:6%;bottom:0;border:6px solid #fff}
+.seal{position:absolute;left:-30px;bottom:6%;width:150px;height:150px;border-radius:50%;background:var(--amber);display:grid;place-items:center;z-index:2;box-shadow:0 20px 40px -14px rgba(255,176,32,.7)}
+.seal svg{position:absolute;inset:0;animation:spin 18s linear infinite}
+.seal text{font:700 11.5px var(--t);letter-spacing:.22em;fill:#2A1B00}
+.seal b{font:900 34px/1 var(--h);color:#2A1B00;text-align:center}
+.seal b small{display:block;font:700 10px/1.2 var(--t);letter-spacing:.14em}
+@keyframes spin{to{transform:rotate(360deg)}}
+.values{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:30px}
+.value{display:flex;gap:14px;align-items:center;padding:16px 18px;border-radius:16px;border:1px solid var(--line);background:#fff;transition:transform .4s var(--ease),border-color .4s,box-shadow .4s;cursor:default}
+.value:hover{transform:translateY(-4px);border-color:var(--c);box-shadow:0 18px 30px -20px var(--c)}
+.value i{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:color-mix(in srgb,var(--c) 14%,#fff);color:var(--c);flex:none;transition:transform .5s var(--ease)}
+.value:hover i{transform:rotate(-10deg) scale(1.08)}
+.value svg{width:22px;height:22px}
+.value b{font-family:var(--h);font-size:17px;display:block;line-height:1.1}
+.value span{font-size:13px;color:var(--muted)}
 
-/* Servicios */
-.bg-soft{background:var(--bg)}
-.head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:40px;flex-wrap:wrap}
-.services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
-.svc{background:#fff;border:1px solid var(--line);border-radius:22px;padding:28px;display:flex;flex-direction:column;transition:box-shadow .2s,transform .2s}
-.svc:hover{box-shadow:var(--shadow);transform:translateY(-4px)}
-.svc .ico{width:52px;height:52px;border-radius:14px;background:var(--sky);display:grid;place-items:center;margin-bottom:20px}
-.svc .ico svg{width:26px;height:26px;stroke:var(--blue)}
-.svc h3 small{display:block;font:700 12px/1 var(--t);letter-spacing:.14em;color:var(--muted);text-transform:uppercase;margin-bottom:8px}
+/* Modelo de impacto: paletas dinámicas */
+.model-head{display:flex;justify-content:space-between;align-items:end;gap:28px;flex-wrap:wrap;margin:clamp(90px,10vw,140px) 0 36px}
+.model-head h2{margin:0}
+.pal-hint{color:var(--muted);font-size:14px;display:flex;gap:10px;align-items:center}
+.pal-hint i{width:36px;height:4px;border-radius:4px;background:var(--line);position:relative;overflow:hidden}
+.pal-hint i::after{content:"";position:absolute;inset:0;background:var(--accent);transform-origin:left;animation:hint 4.5s linear infinite}
+@keyframes hint{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.palettes{display:flex;gap:14px;height:560px}
+.pal{--c:var(--blue);position:relative;flex:1;min-width:0;border-radius:26px;overflow:hidden;cursor:pointer;color:#fff;transition:flex 1s var(--ease);isolation:isolate;border:0;padding:0;text-align:left;font:inherit;background:var(--c)}
+.pal.open{flex:3.4}
+.pal img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transform:scale(1.1);filter:grayscale(.6) contrast(1.05);transition:transform 1.4s var(--ease),filter 1s}
+.pal.open img{transform:scale(1);filter:none}
+.pal::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,color-mix(in srgb,var(--c) 55%,transparent) 0%,color-mix(in srgb,var(--c) 92%,#000) 78%);transition:opacity 1s}
+.pal.open::before{background:linear-gradient(180deg,rgba(0,0,0,0) 20%,color-mix(in srgb,var(--c) 95%,#000) 85%)}
+.pal .num{position:absolute;z-index:2;top:26px;left:26px;font:800 15px/1 var(--h);letter-spacing:.1em;padding:9px 12px;border-radius:999px;background:rgba(255,255,255,.18);backdrop-filter:blur(8px)}
+.pal .vt{position:absolute;z-index:2;left:26px;bottom:30px;font:900 30px/1 var(--h);letter-spacing:.04em;text-transform:uppercase;writing-mode:vertical-rl;transform:rotate(180deg);transition:opacity .5s,transform .8s var(--ease);white-space:nowrap}
+.pal.open .vt{opacity:0;transform:rotate(180deg) translateY(-30px)}
+.pal .body{position:absolute;z-index:2;left:34px;right:34px;bottom:34px;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .8s var(--ease);pointer-events:none}
+.pal.open .body{opacity:1;transform:none;transition-delay:.35s}
+.pal .body .t{display:block;font:900 clamp(34px,3.6vw,56px)/1 var(--h);text-transform:uppercase;margin-bottom:12px}
+.pal .body .d{display:block;font-size:18px;max-width:42ch;color:rgba(255,255,255,.92);margin-bottom:18px}
+.pal .kw{display:flex;gap:8px;flex-wrap:wrap}
+.pal .kw span{font-size:13px;font-weight:600;padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.18);backdrop-filter:blur(6px)}
+.pal .bar{position:absolute;z-index:3;left:0;bottom:0;height:5px;width:100%;background:#fff;transform:scaleX(0);transform-origin:left}
+.pal.open .bar.run{animation:palbar 5s linear forwards}
+@keyframes palbar{to{transform:scaleX(1)}}
+
+/* ============ Servicios ============ */
+.services-sec{background:var(--soft)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:28px;margin-bottom:56px;flex-wrap:wrap}
+.head h2{margin:0}
+.services{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;perspective:1400px}
+.svc{--c:var(--blue);position:relative;background:#fff;border-radius:26px;overflow:hidden;display:flex;flex-direction:column;transform-style:preserve-3d;transition:transform .5s var(--ease),box-shadow .5s;box-shadow:0 1px 0 var(--line),0 0 0 1px var(--line)}
+.svc::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;background:radial-gradient(420px circle at var(--mx,50%) var(--my,0%),color-mix(in srgb,var(--c) 22%,transparent),transparent 45%);opacity:0;transition:opacity .4s}
+.svc:hover::after{opacity:1}
+.svc:hover{box-shadow:0 40px 80px -36px color-mix(in srgb,var(--c) 80%,#000),0 0 0 1.5px var(--c)}
+.svc .ph{height:190px;overflow:hidden;position:relative}
+.svc .ph img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.svc:hover .ph img{transform:scale(1.08)}
+.svc .ph::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,color-mix(in srgb,var(--c) 70%,transparent))}
+.svc .tagline{position:absolute;z-index:2;left:20px;bottom:16px;font:800 13px/1 var(--t);letter-spacing:.2em;text-transform:uppercase;color:#fff}
+.svc .bd{padding:26px 26px 28px;display:flex;flex-direction:column;flex:1;transform:translateZ(30px)}
+.svc h3{font-size:23px}
 .svc p{color:var(--muted);font-size:15px}
-.svc ul{list-style:none;padding:0;margin:0 0 20px;font-size:14px}
-.svc li{padding:6px 0 6px 22px;position:relative;border-top:1px dashed var(--line)}
-.svc li::before{content:"";position:absolute;left:2px;top:13px;width:9px;height:9px;border-radius:50%;background:var(--blue);opacity:.25}
-.svc .for{margin-top:auto;display:flex;gap:6px;flex-wrap:wrap;margin-bottom:16px}
-.svc a.more{font-weight:700;text-decoration:none;display:inline-flex;gap:8px;align-items:center}
-.svc a.more:hover{gap:12px}
+.svc ul{list-style:none;padding:0;margin:0 0 22px;font-size:14px}
+.svc li{padding:8px 0 8px 26px;position:relative;border-top:1px solid var(--line)}
+.svc li::before{content:"";position:absolute;left:0;top:13px;width:14px;height:14px;border-radius:50%;background:color-mix(in srgb,var(--c) 18%,#fff);box-shadow:inset 0 0 0 4px #fff,inset 0 0 0 14px var(--c)}
+.svc .more{margin-top:auto;font-weight:700;color:var(--c);text-decoration:none;display:inline-flex;gap:10px;align-items:center}
+.svc .more span{transition:transform .35s var(--ease)}
+.svc:hover .more span{transform:translateX(6px)}
+.cert{height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#E9F9FC,#fff);position:relative}
+.cert .paper{width:76%;background:#fff;border-radius:10px;padding:14px 16px;box-shadow:0 20px 40px -20px rgba(0,80,100,.5);border:1px solid #D6EEF2;transform:rotate(-3deg);transition:transform .8s var(--ease)}
+.svc:hover .cert .paper{transform:rotate(0) translateY(-4px)}
+.cert .paper i{display:block;height:6px;border-radius:4px;background:#E3E8F5;margin:6px 0}
+.cert .paper i:first-child{width:50%;background:var(--blue);height:8px}
+.cert .paper i:nth-child(3){width:70%}
+.cert .ok{position:absolute;right:16%;bottom:16%;width:54px;height:54px;border-radius:50%;background:#1FBF75;display:grid;place-items:center;box-shadow:0 10px 24px -8px rgba(31,191,117,.8);transform:scale(.8);transition:transform .6s var(--ease)}
+.svc:hover .cert .ok{transform:scale(1)}
+.cert .ok svg{width:28px;height:28px;stroke:#fff}
 
-/* ELE */
-.ele{background:linear-gradient(120deg,#2A0B5E,#6B1F9C 55%,#C23A9E);color:#fff;position:relative;overflow:hidden}
-.ele::before{content:"ELE";position:absolute;right:-30px;bottom:-90px;font:800 320px/1 var(--h);color:rgba(255,255,255,.06);pointer-events:none}
-.ele-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative}
-.ele .eyebrow{color:#F6C6FF}
-.ele p{color:#EBD8F7}
-.ele-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:26px 0 30px}
-.ele-facts div{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:16px}
-.ele-facts b{display:block;font:700 18px/1.2 var(--h)}
-.ele-facts span{font-size:13px;color:#EBD8F7}
-.speakers{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.speaker{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:18px}
-.speaker b{font-family:var(--h);font-size:17px;display:block}
-.speaker span{font-size:14px;color:#EBD8F7}
-.ele .btn-ghost{color:#fff}
+/* ============ ELE (galería horizontal fijada) ============ */
+.ele{background:#1A0640;color:#fff}
+.ele-pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;isolation:isolate}
+.ele-pin::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(900px 600px at 20% 20%,rgba(142,63,214,.55),transparent 60%),radial-gradient(800px 700px at 90% 90%,rgba(217,71,159,.5),transparent 60%),#1A0640}
+.ele-bgword{position:absolute;z-index:-1;left:0;bottom:-6vw;font:900 34vw/1 var(--h);color:rgba(255,255,255,.04);white-space:nowrap;letter-spacing:-.04em;pointer-events:none}
+.ele-track{display:flex;gap:28px;padding:0 6vw;will-change:transform;align-items:center}
+.ele-intro{flex:none;width:min(560px,80vw)}
+.ele-intro .eyebrow{color:#F3B8FF}
+.ele-intro h2{font-size:clamp(40px,5vw,76px)}
+.ele-intro p{color:#E5D3F7;font-size:18px}
+.ele-facts{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0 28px}
+.ele-facts span{border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 14px;font-size:14px;background:rgba(255,255,255,.06)}
+.ele-card{flex:none;margin:0;position:relative;border-radius:26px;overflow:hidden;height:min(68vh,580px);box-shadow:0 40px 90px -40px rgba(0,0,0,.8)}
+.ele-card img{height:100%;width:auto;max-width:none;object-fit:cover;transition:transform 1.2s var(--ease)}
+.ele-card:hover img{transform:scale(1.05)}
+.ele-card figcaption{position:absolute;left:0;right:0;bottom:0;padding:60px 24px 22px;background:linear-gradient(180deg,transparent,rgba(26,6,64,.92));font-size:14px;color:#F1E6FA}
+.ele-card figcaption b{display:block;font:800 20px/1.2 var(--h);color:#fff}
+.ele-card.tall{height:min(76vh,640px)}
+.ele-quote{flex:none;width:min(520px,80vw);padding:44px;border-radius:26px;background:linear-gradient(140deg,var(--magenta),var(--violet));position:relative;overflow:hidden}
+.ele-quote::before{content:"“";position:absolute;right:20px;top:-40px;font:900 240px/1 var(--h);color:rgba(255,255,255,.15)}
+.ele-quote p{font:700 clamp(22px,2.2vw,30px)/1.3 var(--h);margin-bottom:20px}
+.ele-quote small{color:#FBE3F4;font-size:14px}
+.ele-panel{flex:none;width:min(460px,80vw);padding:40px;border-radius:26px;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.06);backdrop-filter:blur(10px)}
+.ele-panel h3{font-size:28px}
+.speakers{display:grid;gap:10px;margin:18px 0 0}
+.speaker{display:flex;justify-content:space-between;gap:12px;padding:14px 0;border-top:1px solid rgba(255,255,255,.15)}
+.speaker b{font-family:var(--h);font-size:17px}
+.speaker span{color:#E5D3F7;font-size:14px;text-align:right}
+.ele-end{flex:none;width:min(420px,80vw);text-align:left}
+.ele-end h3{font:900 clamp(32px,3.2vw,48px)/1.05 var(--h)}
+.ele-end p{color:#E5D3F7}
+.ele-end .btn+.btn{margin-top:10px}
+.ele-prog{position:absolute;left:6vw;right:6vw;bottom:5vh;height:2px;background:rgba(255,255,255,.15);border-radius:2px}
+.ele-prog i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--magenta),var(--amber));transform-origin:left;transform:scaleX(0)}
+.ele.native .ele-pin{position:relative;height:auto;padding:110px 0}
+.ele.native .ele-track{overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:6vw;padding-bottom:30px;scrollbar-width:none}
+.ele.native .ele-track>*{scroll-snap-align:start}
+.ele.native .ele-prog{display:none}
 
-/* Agenda */
-.agenda-tabs{display:inline-flex;gap:6px;background:var(--bg);border:1px solid var(--line);padding:6px;border-radius:999px}
-.agenda-tabs button{border:0;background:none;padding:10px 16px;border-radius:999px;font:600 14px/1 var(--t);cursor:pointer;color:var(--muted)}
-.agenda-tabs button[aria-selected="true"]{background:var(--blue);color:#fff}
-.events{display:grid;gap:14px}
-.event{display:grid;grid-template-columns:110px 1fr auto;gap:24px;align-items:center;border:1px solid var(--line);border-radius:20px;padding:20px 24px;background:#fff}
-.date{text-align:center;border-right:1px solid var(--line);padding-right:20px}
-.date b{display:block;font:800 40px/1 var(--h);color:var(--blue)}
-.date span{font:700 13px/1.4 var(--t);text-transform:uppercase;color:var(--muted);letter-spacing:.08em}
-.event h3{font-size:19px;margin-bottom:6px}
-.event p{margin:0;color:var(--muted);font-size:14px}
-.empty{border:2px dashed var(--line);border-radius:22px;padding:40px;text-align:center;background:var(--bg)}
-.empty h3{margin-bottom:8px}
-.subscribe{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:18px}
-.subscribe input{padding:14px 18px;border-radius:999px;border:1px solid var(--line);font:inherit;min-width:280px;width:auto}
+/* ============ Voces ============ */
+.voices{background:#fff}
+.vgrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(40px,6vw,90px);align-items:center}
+.vphoto{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:var(--shadow)}
+.vphoto img{width:100%;height:100%;object-fit:cover}
+.vphoto .lab{position:absolute;left:18px;bottom:18px;right:18px;background:rgba(255,255,255,.94);border-radius:16px;padding:14px 18px;font-size:14px;color:var(--ink)}
+.vphoto .lab b{font-family:var(--h);font-size:20px;color:var(--blue)}
+.quote-box{position:relative;min-height:330px}
+.qmark{font:900 140px/.7 var(--h);color:var(--accent);display:block;height:70px}
+.q{position:absolute;inset:80px 0 auto 0;opacity:0;transform:translateY(20px);transition:opacity .7s,transform .9s var(--ease);pointer-events:none}
+.q.on{opacity:1;transform:none;pointer-events:auto;position:relative;inset:auto}
+.q blockquote{margin:0 0 30px;font:700 clamp(22px,2.4vw,34px)/1.3 var(--h);letter-spacing:-.01em;color:var(--ink)}
+.q .who{display:flex;gap:16px;align-items:center}
+.q .who img{width:64px;height:64px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 3px #fff,0 0 0 5px var(--accent)}
+.q .who b{display:block;font-family:var(--h);font-size:19px}
+.q .who span{color:var(--muted);font-size:14px}
+.qnav{display:flex;gap:10px;align-items:center;margin-top:40px}
+.qnav .dots{display:flex;gap:8px;flex:1}
+.qnav .dots button{flex:1;max-width:80px;height:4px;border:0;border-radius:4px;background:var(--line);cursor:pointer;position:relative;overflow:hidden;padding:0}
+.qnav .dots button i{position:absolute;inset:0;background:var(--blue);transform:scaleX(0);transform-origin:left}
+.qnav .dots button.done i{transform:scaleX(1)}
+.qnav .dots button.on i{animation:qbar 7s linear forwards}
+.paused .qnav .dots button.on i{animation-play-state:paused}
+@keyframes qbar{to{transform:scaleX(1)}}
+.round{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;display:grid;place-items:center;transition:background .3s,border-color .3s,color .3s;color:var(--ink)}
+.round:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+.round svg{width:20px;height:20px}
 
-/* Voces */
-.voices{display:grid;grid-template-columns:repeat(5,1fr);gap:14px}
-.voice{border:1px solid var(--line);border-radius:18px;padding:22px;background:#fff}
-.voice .ini{width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--navy));color:#fff;display:grid;place-items:center;font:700 16px/1 var(--h);margin-bottom:16px}
-.voice b{display:block;font-family:var(--h);font-size:16px;line-height:1.25;margin-bottom:6px}
-.voice span{font-size:13px;color:var(--muted)}
+/* ============ Agenda ============ */
+.agenda{background:var(--soft)}
+.agrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(40px,6vw,90px);align-items:start}
+.agenda-cta{position:sticky;top:120px;background:linear-gradient(150deg,var(--navy),var(--deep));color:#fff;border-radius:28px;padding:40px;overflow:hidden;isolation:isolate}
+.agenda-cta::after{content:"2027";position:absolute;right:-10px;bottom:-40px;font:900 150px/1 var(--h);color:rgba(255,255,255,.06);z-index:-1}
+.agenda-cta h3{font-size:clamp(28px,2.6vw,38px)}
+.agenda-cta p{color:#C7CEFF}
+.subscribe{display:flex;gap:8px;background:#fff;padding:6px;border-radius:999px;margin-top:22px}
+.subscribe input{flex:1;min-width:0;border:0;padding:12px 16px;font:inherit;border-radius:999px;outline:0;color:var(--ink)}
+.subscribe .btn{padding:13px 20px}
+.ok-msg{display:none;margin-top:14px;font-weight:600;color:#7CF2B9}
+.timeline{position:relative;padding-left:40px}
+.timeline .rail{position:absolute;left:11px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.timeline .rail i{position:absolute;inset:0;background:linear-gradient(var(--blue),var(--accent));transform-origin:top;transform:scaleY(0)}
+.ev{position:relative;display:grid;grid-template-columns:1fr 170px;gap:22px;align-items:center;background:#fff;border-radius:22px;padding:22px;margin-bottom:18px;box-shadow:0 0 0 1px var(--line);transition:transform .5s var(--ease),box-shadow .5s}
+.ev:hover{transform:translateX(6px);box-shadow:0 0 0 1.5px var(--blue),0 24px 40px -28px rgba(8,25,162,.6)}
+.ev::before{content:"";position:absolute;left:-36px;top:30px;width:16px;height:16px;border-radius:50%;background:#fff;box-shadow:inset 0 0 0 4px var(--blue)}
+.ev time{font:800 14px/1 var(--h);letter-spacing:.08em;color:var(--blue);text-transform:uppercase}
+.ev h3{font-size:20px;margin:10px 0 6px}
+.ev p{margin:0;color:var(--muted);font-size:14px}
+.ev .thumb{height:120px;border-radius:14px;overflow:hidden}
+.ev .thumb img{width:100%;height:100%;object-fit:cover;transition:transform 1s var(--ease)}
+.ev:hover .thumb img{transform:scale(1.07)}
+.ev .thumb.icon{display:grid;place-items:center;background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;font:800 13px/1.3 var(--h);text-align:center;padding:10px;letter-spacing:.06em;text-transform:uppercase}
+.done-tag{display:inline-block;margin-left:10px;font:700 10px/1 var(--t);letter-spacing:.1em;padding:5px 8px;border-radius:999px;background:#E3F4EC;color:#1F8A5B;vertical-align:2px}
 
-/* Aliados */
-.tier{display:grid;grid-template-columns:140px 1fr;gap:24px;align-items:center;padding:22px 0;border-top:1px solid var(--line)}
-.tier h3{font-size:14px;letter-spacing:.16em;text-transform:uppercase;margin:0;display:flex;align-items:center;gap:10px}
-.tier h3 i{width:14px;height:14px;border-radius:50%;display:inline-block}
-.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px}
-.logos figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:14px;height:78px;display:grid;place-items:center;padding:10px}
-.logos img{max-height:52px;width:auto;filter:grayscale(1);opacity:.75;transition:.25s}
-.logos figure:hover img{filter:none;opacity:1}
+/* ============ Impacto social ============ */
+.social-sec{background:#fff}
+.masonry{columns:3 300px;column-gap:16px}
+.masonry button{all:unset;display:block;break-inside:avoid;margin-bottom:16px;border-radius:22px;overflow:hidden;position:relative;cursor:zoom-in;width:100%}
+.masonry button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+.masonry img{width:100%;transition:transform 1.2s var(--ease),filter .6s}
+.masonry button:hover img{transform:scale(1.06)}
+.masonry .cap{position:absolute;inset:auto 0 0 0;padding:50px 20px 18px;color:#fff;background:linear-gradient(180deg,transparent,rgba(5,9,52,.85));transform:translateY(30%);opacity:0;transition:.6s var(--ease)}
+.masonry button:hover .cap,.masonry button:focus-visible .cap{transform:none;opacity:1}
+.masonry .cap b{display:block;font:800 19px/1.2 var(--h)}
+.masonry .cap span{font-size:13px;color:#D5DAFF}
+.lightbox{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh;margin:0}
+.lightbox::backdrop{background:rgba(5,9,52,.92);backdrop-filter:blur(6px)}
+.lb-in{position:fixed;inset:0;display:grid;place-items:center;padding:60px 80px}
+.lb-in img{max-height:78vh;width:auto;border-radius:16px;box-shadow:0 40px 100px -30px #000;animation:lbIn .5s var(--ease)}
+@keyframes lbIn{from{opacity:0;transform:scale(.96)}}
+.lb-in p{color:#fff;text-align:center;margin-top:14px;font-family:var(--h);font-size:18px}
+.lb-btn{position:fixed;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(255,255,255,.08);color:#fff;cursor:pointer;display:grid;place-items:center}
+.lb-btn svg{width:22px;height:22px}
+.lb-prev{left:18px}.lb-next{right:18px}
+.lb-close{position:fixed;top:18px;right:18px;transform:none}
 
-/* Noticias */
-.news{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:20px}
-.post{border-radius:22px;overflow:hidden;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;text-decoration:none;color:inherit;transition:transform .2s,box-shadow .2s}
-.post:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-.post img{aspect-ratio:16/10;object-fit:cover;width:100%}
-.post div{padding:22px}
-.post time{font-size:13px;color:var(--muted);font-weight:600}
-.post h3{font-size:19px;margin:8px 0 0}
+/* ============ Equipo ============ */
+.team{background:var(--deep);color:#fff;overflow:hidden}
+.team .eyebrow{color:#AEB7F5}
+.team-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(40px,6vw,90px);align-items:center}
+.team p{color:#C7CEFF}
+.areas{display:grid;gap:8px;margin-top:26px}
+.areas button{all:unset;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:18px 22px;border-radius:16px;border:1px solid rgba(255,255,255,.12);font:700 19px/1 var(--h);transition:background .4s,border-color .4s,padding .4s var(--ease)}
+.areas button span{font:600 13px/1 var(--t);color:#AEB7F5}
+.areas button[aria-selected="true"]{background:rgba(255,255,255,.08);border-color:var(--amber);padding-left:30px}
+.areas button:focus-visible{outline:3px solid var(--amber)}
+.team-photo{position:relative;aspect-ratio:3/2;border-radius:28px;overflow:hidden;box-shadow:0 50px 100px -40px rgba(0,0,0,.9)}
+.team-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity .9s,transform 1.6s var(--ease)}
+.team-photo img.on{opacity:1;transform:none}
+.team-wide{margin-top:clamp(60px,8vw,110px);border-radius:28px;overflow:hidden;position:relative}
+.team-wide img{width:100%;transform:scale(1.1)}
 
-/* Contacto */
-.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px}
+/* ============ Aliados ============ */
+.allies{background:#fff}
+.tier{display:grid;grid-template-columns:170px 1fr;gap:28px;align-items:center;padding:28px 0;border-top:1px solid var(--line)}
+.tier h3{font-size:14px;letter-spacing:.2em;text-transform:uppercase;margin:0;display:flex;align-items:center;gap:12px}
+.tier h3 i{width:30px;height:30px;border-radius:50%;display:inline-block;box-shadow:inset 0 -6px 10px rgba(0,0,0,.15)}
+.tier h3 small{display:block;color:var(--muted);letter-spacing:.04em;text-transform:none;font:600 13px var(--t)}
+.logos{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.logos figure{margin:0;background:#fff;border-radius:18px;height:92px;display:grid;place-items:center;padding:14px;box-shadow:0 0 0 1px var(--line);transition:transform .45s var(--ease),box-shadow .45s}
+.logos figure:hover{transform:translateY(-6px) scale(1.03);box-shadow:0 0 0 1.5px var(--blue),0 22px 34px -22px rgba(8,25,162,.6)}
+.logos img{max-height:58px;width:auto}
+.tier.platino .logos figure{height:104px}
+
+/* ============ Noticias ============ */
+.news{background:var(--soft)}
+.news-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.feat{position:relative;border-radius:28px;overflow:hidden;min-height:540px;color:#fff;text-decoration:none;display:flex;align-items:flex-end;isolation:isolate}
+.feat img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.4s var(--ease)}
+.feat:hover img{transform:scale(1.05)}
+.feat::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 30%,rgba(5,9,52,.92))}
+.feat div{padding:36px}
+.feat h3{font-size:clamp(26px,2.6vw,38px);margin:10px 0 0}
+.feat time,.nitem time{font-size:13px;font-weight:700;letter-spacing:.06em;color:var(--amber)}
+.nlist{display:grid;gap:12px;align-content:start}
+.nitem{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;background:#fff;border-radius:20px;padding:12px;text-decoration:none;color:inherit;box-shadow:0 0 0 1px var(--line);transition:transform .45s var(--ease),box-shadow .45s}
+.nitem:hover{transform:translateX(6px);box-shadow:0 0 0 1.5px var(--blue),0 20px 30px -24px rgba(8,25,162,.6)}
+.nitem img{width:120px;height:88px;object-fit:cover;border-radius:14px}
+.nitem time{color:var(--blue)}
+.nitem h3{font-size:17px;margin:6px 0 0;line-height:1.25}
+
+/* ============ CTA final ============ */
+.final{background:var(--blue);color:#fff;overflow:hidden;text-align:center;isolation:isolate}
+.final::before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(800px 500px at var(--fx,50%) var(--fy,50%),rgba(255,176,32,.35),transparent 60%),radial-gradient(900px 600px at 10% 110%,rgba(142,63,214,.6),transparent 60%),linear-gradient(140deg,var(--blue),var(--navy))}
+.final h2{font-size:clamp(40px,6.5vw,96px);font-weight:900;max-width:16ch;margin:0 auto .4em}
+.final p{color:#D5DAFF;max-width:56ch;margin:0 auto 34px;font-size:19px}
+.final .row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.magnet{transition:transform .35s var(--ease)}
+
+/* ============ Contacto ============ */
+.contact{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}
 .contact>*,.fgrid>*{min-width:0}
-input,select,textarea{width:100%}
-.check input{width:auto}
-.cinfo{background:linear-gradient(160deg,var(--navy),var(--deep));color:#fff;border-radius:24px;padding:36px;display:flex;flex-direction:column;gap:18px}
-.cinfo h2{color:#fff}
-.cinfo p{color:#C9CEF5}
-.crow{display:flex;gap:14px;align-items:flex-start}
-.crow svg{width:22px;height:22px;flex:none;stroke:var(--amber);margin-top:2px}
-.crow a{color:#fff;font-weight:600}
-.crow small{display:block;color:#B9C2FF}
-.map{border-radius:16px;overflow:hidden;border:0;width:100%;height:200px;margin-top:auto;filter:saturate(.8)}
-form.card{border:1px solid var(--line);border-radius:24px;padding:36px;background:#fff;box-shadow:var(--shadow)}
-.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-.field{display:flex;flex-direction:column;gap:6px}
+.cinfo{background:var(--deep);color:#fff;border-radius:28px;padding:40px;display:flex;flex-direction:column;gap:20px;overflow:hidden;position:relative}
+.cinfo h2{font-size:clamp(34px,3.6vw,52px)}
+.cinfo p{color:#C7CEFF}
+.crow{display:flex;gap:16px;align-items:flex-start}
+.crow i{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.08);display:grid;place-items:center;flex:none}
+.crow svg{width:20px;height:20px;stroke:var(--amber)}
+.crow a{color:#fff;font-weight:700;text-decoration:none}
+.crow a:hover{text-decoration:underline}
+.crow small{display:block;color:#9AA3E8;font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:700}
+.map{border-radius:18px;overflow:hidden;border:0;width:100%;height:210px;margin-top:auto;filter:grayscale(.3) contrast(1.05)}
+form.card{border-radius:28px;padding:40px;background:#fff;box-shadow:0 0 0 1px var(--line),var(--shadow)}
+form.card h3{font-size:28px}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.field{position:relative}
 .field.full{grid-column:1/-1}
-label{font-weight:600;font-size:14px}
-input,select,textarea{font:inherit;padding:13px 14px;border:1px solid #C9CEE6;border-radius:12px;background:#fff;color:var(--ink)}
-input:focus,select:focus,textarea:focus{border-color:var(--blue);outline:3px solid rgba(44,60,187,.15)}
-textarea{min-height:110px;resize:vertical}
-.check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--muted);grid-column:1/-1}
-.check input{margin-top:4px}
-.form-ok{display:none;background:#E3F4EC;color:var(--ok);padding:14px;border-radius:12px;margin-top:16px;font-weight:600}
+.field input,.field select,.field textarea{width:100%;font:inherit;padding:24px 16px 10px;border:1.5px solid #D5D9EC;border-radius:14px;background:#fff;color:var(--ink);transition:border-color .3s,box-shadow .3s;appearance:none}
+.field select{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%235A6185' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 16px center #fff}
+.field textarea{min-height:120px;resize:vertical}
+.field label{position:absolute;left:17px;top:17px;font-size:15px;color:var(--muted);pointer-events:none;transition:.25s var(--ease)}
+.field input:focus,.field select:focus,.field textarea:focus{outline:0;border-color:var(--blue);box-shadow:0 0 0 4px rgba(44,60,187,.12)}
+.field input:focus+label,.field input:not(:placeholder-shown)+label,.field textarea:focus+label,.field textarea:not(:placeholder-shown)+label,.field select+label{top:8px;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--blue)}
+.check{display:flex;gap:12px;align-items:flex-start;font-size:14px;color:var(--muted);grid-column:1/-1}
+.check input{margin-top:4px;width:18px;height:18px;accent-color:var(--blue)}
+.form-ok{display:none;background:#E3F4EC;color:#1F8A5B;padding:14px;border-radius:12px;margin-top:16px;font-weight:600}
 
-/* Pie */
-footer{background:var(--deep);color:#B9C2FF;padding:72px 0 28px;font-size:15px}
-.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
-footer h4{color:#fff;font-size:15px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
-footer a{color:#B9C2FF;text-decoration:none}
+/* ============ Pie ============ */
+footer{background:#03061F;color:#9AA3E8;padding:90px 0 30px;font-size:15px;overflow:hidden}
+.fbig{font:900 clamp(60px,15vw,230px)/.8 var(--h);letter-spacing:-.05em;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.14);margin:0 0 60px;user-select:none;white-space:nowrap}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
+footer h4{color:#fff;font-size:13px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:18px}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+footer a{color:#9AA3E8;text-decoration:none;transition:color .3s}
 footer a:hover{color:#fff}
-.social{display:flex;gap:10px;margin-top:18px}
-.social a{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.2);display:grid;place-items:center}
+.social{display:flex;gap:10px;margin-top:20px}
+.social a{width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,.18);display:grid;place-items:center;transition:background .3s,border-color .3s,transform .4s var(--ease)}
+.social a:hover{background:var(--blue);border-color:var(--blue);transform:translateY(-4px)}
 .social svg{width:18px;height:18px;fill:currentColor}
-.reclamos{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 14px;margin-top:6px}
-.legal{border-top:1px solid rgba(255,255,255,.12);margin-top:48px;padding-top:22px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.reclamos{display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:10px 14px}
+.legal{border-top:1px solid rgba(255,255,255,.1);margin-top:56px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:13px}
+.legal button{background:none;border:0;color:var(--amber);font:inherit;cursor:pointer;text-decoration:underline;padding:0}
 
-/* WhatsApp flotante */
-.wa{position:fixed;right:22px;bottom:22px;z-index:60;width:58px;height:58px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(0,0,0,.4)}
+/* WhatsApp */
+.wa{position:fixed;right:22px;bottom:22px;z-index:90;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 14px 30px -8px rgba(0,0,0,.45);transition:transform .4s var(--ease)}
+.wa::before{content:"";position:absolute;inset:0;border-radius:50%;background:#25D366;animation:ping 2.6s infinite;z-index:-1}
+.wa:hover{transform:scale(1.08)}
 .wa svg{width:30px;height:30px;fill:#fff}
+@keyframes ping{70%,100%{transform:scale(1.7);opacity:0}}
 
-/* Diálogo de mejoras */
-dialog{border:0;border-radius:22px;padding:0;max-width:720px;width:calc(100% - 32px);box-shadow:0 40px 120px -20px rgba(0,0,0,.5)}
-dialog::backdrop{background:rgba(6,11,58,.6);backdrop-filter:blur(3px)}
-.dlg{padding:32px}
+/* Diálogo de cambios */
+dialog.info{border:0;border-radius:24px;padding:0;max-width:760px;width:calc(100% - 32px);box-shadow:0 40px 120px -20px rgba(0,0,0,.5)}
+dialog.info::backdrop{background:rgba(5,9,52,.7);backdrop-filter:blur(4px)}
+.dlg{padding:34px}
 .dlg table{width:100%;border-collapse:collapse;font-size:14px;margin-top:12px}
 .dlg th,.dlg td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
 .dlg th{font-family:var(--h);color:var(--navy)}
-.dlg .close{float:right;border:0;background:var(--bg);width:36px;height:36px;border-radius:50%;cursor:pointer;font-size:18px}
+.dlg .x{float:right;border:0;background:var(--soft);width:38px;height:38px;border-radius:50%;cursor:pointer;font-size:20px}
 
-/* Revelado al desplazar */
-.js .reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease}
-.js .reveal.in{opacity:1;transform:none}
+/* Revelado */
+.js .rv{opacity:0;transform:translateY(40px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.d1{transition-delay:.1s}.js .rv.d2{transition-delay:.2s}.js .rv.d3{transition-delay:.3s}
+.js .clip{clip-path:inset(12% 12% 12% 12% round 26px);transition:clip-path 1.4s var(--ease)}
+.js .clip.in{clip-path:inset(0 0 0 0 round 26px)}
 
-@media (max-width:1060px){
+/* ============ Responsive ============ */
+@media (max-width:1100px){
   .services{grid-template-columns:repeat(2,1fr)}
-  .voices{grid-template-columns:repeat(3,1fr)}
   .fcols{grid-template-columns:1fr 1fr}
+  .stack{height:440px}
 }
 @media (max-width:900px){
-  section{padding:72px 0}
-  .menu,.nav-cta .btn-ghost{display:none}
+  .menu{display:none}
   .burger{display:block}
-  .menu.open{display:flex;flex-direction:column;position:absolute;top:76px;left:0;right:0;background:#fff;padding:12px 24px 20px;border-bottom:1px solid var(--line);box-shadow:0 20px 30px -20px rgba(0,0,0,.3)}
-  .hero-grid,.model,.ele-grid,.contact{grid-template-columns:1fr}
-  .hero-card{max-width:420px;transform:none}
+  .nav-cta .btn-line{display:none}
+  .menu.open{display:flex;flex-direction:column;position:fixed;inset:84px 0 auto 0;background:#fff;color:var(--ink);padding:14px 24px 26px;box-shadow:0 30px 40px -30px rgba(0,0,0,.4)}
+  .menu.open a{font-size:20px;font-family:var(--h);padding:14px 0}
+  .hero-inner,.about,.vgrid,.agrid,.team-grid,.contact,.news-grid{grid-template-columns:1fr}
+  .stack{height:380px;max-width:520px}
   .stats-grid{grid-template-columns:1fr 1fr}
   .stat:nth-child(2){border-right:0}
-  .stat:nth-child(-n+2){border-bottom:1px solid var(--line)}
-  .news{grid-template-columns:1fr}
-  .event{grid-template-columns:80px 1fr}
-  .event .btn,.event .tag{grid-column:2}
-  .date b{font-size:30px}
-  .tier{grid-template-columns:1fr;gap:12px}
+  .stat{padding-bottom:36px}
+  .palettes{flex-direction:column;height:auto}
+  .pal{flex:none;height:96px;transition:height .9s var(--ease)}
+  .pal.open{height:440px;flex:none}
+  .pal .vt{writing-mode:horizontal-tb;transform:none;left:90px;bottom:auto;top:30px;font-size:22px}
+  .pal.open .vt{transform:translateY(-20px)}
+  .agenda-cta{position:relative;top:0}
+  .tier{grid-template-columns:1fr;gap:16px}
+  .seal{width:120px;height:120px;left:-8px}
+  .scroll-cue{display:none}
 }
-@media (max-width:600px){
-  .services,.steps,.fgrid,.ele-facts,.speakers{grid-template-columns:1fr}
-  .voices{grid-template-columns:1fr 1fr}
-  .fcols{grid-template-columns:1fr}
+@media (max-width:620px){
+  .wrap{padding-left:20px;padding-right:20px}
+  .services,.fgrid,.values,.fcols{grid-template-columns:1fr}
+  .hero-inner{padding-top:110px}
   .nav-cta .btn-primary{display:none}
-  form.card,.cinfo{padding:24px}
-  .tabs{border-radius:20px}
-  .subscribe input{min-width:0;width:100%}
+  .stack{height:320px}
+  .chip.c2{display:none}
+  .ev{grid-template-columns:1fr}
+  .ev .thumb{height:150px}
+  .nitem{grid-template-columns:96px 1fr}
+  .nitem img{width:96px;height:76px}
+  form.card,.cinfo,.agenda-cta{padding:26px}
+  .tabs{border-radius:22px}
+  .tabs .pill{display:none}
+  .tabs button[aria-selected="true"]{background:#fff}
+  .hero-foot small{display:none}
+  .lb-in{padding:60px 14px}
+  .lb-btn.lb-prev,.lb-btn.lb-next{top:auto;bottom:20px;transform:none}
 }
 @media (prefers-reduced-motion:reduce){
-  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
-  .reveal{opacity:1;transform:none}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+  .js .rv,.js .clip{opacity:1;transform:none;clip-path:none}
+  .marquee .track{animation:none}
 }
 </style>
 </head>
 <body>
 <a class="skip" href="#main">Saltar al contenido</a>
+<div class="curtain" id="curtain" aria-hidden="true"><img src="img/logo-blanco.png" alt=""><span class="bar"></span></div>
+<div class="progress" id="progress"></div>
 
-<div class="proposal">Propuesta de rediseño del sitio caene.org.pe (borrador para revisión interna). <button type="button" id="openDlg">Ver qué mejora frente al sitio actual</button></div>
-
-<header class="site" id="top">
+<header class="site" id="hdr">
   <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="CAENE Educación Ejecutiva, inicio"><img src="img/logo.png" alt="CAENE Educación Ejecutiva" width="143" height="40"></a>
+    <a class="logo" href="#top" aria-label="CAENE Educación Ejecutiva, inicio">
+      <img class="lw" src="img/logo-blanco.png" alt="CAENE Educación Ejecutiva" width="150" height="42">
+      <img class="lb" src="img/logo.png" alt="" width="150" height="42">
+    </a>
     <nav aria-label="Principal">
       <ul class="menu" id="menu">
         <li><a href="#nosotros">Nosotros</a></li>
         <li><a href="#servicios">Servicios</a></li>
         <li><a href="#ele">ELE</a></li>
         <li><a href="#agenda">Agenda</a></li>
+        <li><a href="#impacto">Impacto</a></li>
         <li><a href="#noticias">Noticias</a></li>
         <li><a href="#contacto">Contacto</a></li>
       </ul>
     </nav>
     <div class="nav-cta">
-      <a class="btn btn-ghost" href="https://caene-verifica.vercel.app/" target="_blank" rel="noopener">Verificar certificado</a>
+      <a class="btn btn-line" href="https://caene-verifica.vercel.app/" target="_blank" rel="noopener">Verificar certificado</a>
       <a class="btn btn-primary" href="#contacto">Hablemos</a>
-      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+      <button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><i></i><i></i><i></i></button>
     </div>
   </div>
 </header>
 
 <main id="main">
 
-<!-- HERO con selector de público -->
-<section class="hero">
-  <div class="wrap hero-grid">
+<!-- ============ HERO ============ -->
+<section class="hero" id="top" data-accent="#FFB020">
+  <div class="slides" aria-hidden="true">
+    <div style="background-image:url(img/nosotros.webp)" class="on"></div>
+    <div style="background-image:url(img/arequipa.webp)"></div>
+    <div style="background-image:url(img/elef2025.webp)"></div>
+    <div style="background-image:url(img/foro-mujeres.webp)"></div>
+  </div>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="grain" aria-hidden="true"></div>
+
+  <div class="wrap hero-inner">
     <div>
-      <p class="eyebrow">Empresa social desde 2015</p>
-      <h1>Conectamos líderes y jóvenes para <em>transformar el país</em>.</h1>
-      <p class="lead">Unimos a empresas, Estado y academia con el talento joven del Perú a través de foros regionales, el Encuentro de Líderes Empresariales y programas de empleabilidad.</p>
-
-      <div class="tabs" role="tablist" aria-label="¿Quién eres?">
-        <button role="tab" aria-selected="true" aria-controls="aud" data-aud="empresa">Soy empresa o sponsor</button>
-        <button role="tab" aria-selected="false" aria-controls="aud" data-aud="org">Soy organismo o institución</button>
-        <button role="tab" aria-selected="false" aria-controls="aud" data-aud="estudiante">Soy estudiante</button>
+      <p class="eyebrow fade-up">Empresa social peruana · Desde 2015</p>
+      <h1>
+        <span class="ln"><span>Conectamos líderes</span></span>
+        <span class="ln"><span>y jóvenes para</span></span>
+        <span class="ln"><span class="rot" id="rot" aria-live="polite"><span class="on">transformar el país.</span><span>crear oportunidades.</span><span>liderar el futuro.</span></span></span>
+      </h1>
+      <p class="lead fade-up d1">Unimos a empresas, Estado y academia con el talento joven del Perú a través del Encuentro de Líderes Empresariales, foros regionales y programas de empleabilidad.</p>
+      <div class="fade-up d2">
+        <div class="tabs" role="tablist" aria-label="¿Quién eres?">
+          <span class="pill" aria-hidden="true"></span>
+          <button role="tab" aria-selected="true" aria-controls="aud" data-aud="empresa">Soy empresa o sponsor</button>
+          <button role="tab" aria-selected="false" aria-controls="aud" data-aud="org">Soy institución</button>
+          <button role="tab" aria-selected="false" aria-controls="aud" data-aud="estudiante">Soy estudiante</button>
+        </div>
+        <div class="aud" id="aud" role="tabpanel"></div>
       </div>
-      <div class="aud" id="aud" role="tabpanel" aria-live="polite"></div>
     </div>
-
-    <figure class="hero-card reveal">
-      <img src="img/ele25.png" alt="Afiche del panel Gestión con propósito: liderar para transformar, XI Encuentro de Líderes Empresariales 2025" width="630" height="630">
-      <figcaption class="cap"><span>XI Encuentro de Líderes Empresariales · ELE25</span><span class="tag done">Realizado</span></figcaption>
-    </figure>
+    <div class="stack fade-up d3" id="stack" aria-hidden="true">
+      <figure class="s1" data-depth="18"><img src="img/ele25.webp" alt=""></figure>
+      <figure class="s2" data-depth="30"><img src="img/talentum.webp" alt=""></figure>
+      <figure class="s3" data-depth="12"><img src="img/foro-2.webp" alt=""></figure>
+      <div class="chip c1" data-depth="40"><span class="dot"></span><div><b>3 400+</b>asistentes al ELEF 2025</div></div>
+      <div class="chip c2" data-depth="24"><div><b>24</b>empresas aliadas</div></div>
+    </div>
+  </div>
+  <div class="scroll-cue" aria-hidden="true"></div>
+  <div class="hero-foot fade-up d4">
+    <div class="wrap"><small>Con el respaldo de</small><div class="marquee" aria-label="Empresas aliadas"><div class="track" id="mq"></div></div></div>
   </div>
 </section>
 
-<!-- Cifras: valor final en el HTML (no dependen de JavaScript) -->
-<section class="stats" aria-label="CAENE en cifras">
+<!-- ============ CIFRAS ============ -->
+<section class="stats" aria-label="CAENE en cifras" data-accent="#FFB020">
   <div class="wrap">
     <div class="stats-grid">
-      <div class="stat"><b data-count="11">11</b><span>años conectando empresas y jóvenes (desde 2015)</span></div>
-      <div class="stat"><b data-count="60" data-suffix=" mil+">60 mil+</b><span>profesionales capacitados en la comunidad Talentum</span></div>
-      <div class="stat"><b data-count="180" data-prefix="~">~180</b><span>eventos al año entre seminarios, talleres y foros</span></div>
-      <div class="stat"><b data-count="24">24</b><span>empresas aliadas del ELE en tres niveles de auspicio</span></div>
+      <div class="stat rv"><b data-count="11">11</b><span>años conectando empresas y jóvenes</span></div>
+      <div class="stat rv d1"><b data-count="60" data-suffix=" mil+">60 mil+</b><span>profesionales capacitados en la comunidad Talentum</span></div>
+      <div class="stat rv d2"><b data-count="3400" data-suffix="+">3 400+</b><span>jóvenes en el ELEF 2025: 700+ en la Universidad de Lima y 2 700+ por streaming</span></div>
+      <div class="stat rv d3"><b data-count="180" data-prefix="~">~180</b><span>eventos al año entre seminarios, talleres y foros</span></div>
     </div>
-    <p class="stats-note">Fuente: caene.org.pe (Nosotros, CAENE Talentum y aliados ELE). Actualizar con la memoria anual.</p>
+    <p class="stats-note">Fuentes: caene.org.pe (Nosotros, CAENE Talentum y nota “Volvamos al ELEF 2025”, 22/07/2025). Actualizar con la memoria anual.</p>
   </div>
 </section>
 
-<!-- Nosotros / modelo de impacto -->
-<section id="nosotros">
-  <div class="wrap model">
-    <div class="reveal">
-      <p class="eyebrow">Nosotros</p>
-      <h2>Un puente entre la empresa y la juventud del Perú</h2>
-      <p class="lead">CAENE nació en 2015, fundada por un grupo de jóvenes emprendedores peruanos en un espacio de trabajo compartido. Hoy diseñamos experiencias que acercan a líderes del sector privado con estudiantes de universidades e institutos de todo el país.</p>
-      <p>Nuestro propósito: facilitar una conexión auténtica entre las empresas y la sociedad peruana, con consultorías innovadoras y eventos que generan impacto positivo y desarrollo sostenible.</p>
-      <div class="values" aria-label="Valores"><span>Integridad</span><span>Compromiso</span><span>Pasión</span><span>Excelencia</span></div>
-    </div>
-    <div class="steps reveal">
-      <article class="step"><h3>Conectamos</h3><p>Al sector empresarial con jóvenes de universidades e institutos.</p></article>
-      <article class="step"><h3>Impactamos</h3><p>Capacitando y empoderando a los jóvenes para hacerlos más empleables.</p></article>
-      <article class="step"><h3>Influenciamos</h3><p>En la sociedad, mostrando el aporte real de la actividad empresarial.</p></article>
-      <article class="step"><h3>Involucramos</h3><p>A los jóvenes con el propósito de las empresas líderes del país.</p></article>
-    </div>
-  </div>
-</section>
-
-<!-- Servicios -->
-<section id="servicios" class="bg-soft">
+<!-- ============ NOSOTROS ============ -->
+<section id="nosotros" class="pad" data-accent="#4F63FF">
   <div class="wrap">
-    <div class="head reveal">
-      <div><p class="eyebrow">Servicios</p><h2>Cuatro líneas, un mismo objetivo</h2></div>
-      <p class="lead" style="max-width:44ch;margin:0">Cada línea responde a una necesidad distinta. Elige la tuya o escríbenos y te orientamos.</p>
+    <div class="about">
+      <div class="collage">
+        <figure class="k1 clip"><img src="img/nosotros.webp" alt="Jóvenes y líderes empresariales en un encuentro de CAENE" loading="lazy" data-speed="-.06"></figure>
+        <figure class="k2 clip"><img src="img/senati-asistentes.webp" alt="Estudiantes de SENATI en un foro de CAENE" loading="lazy" data-speed=".05"></figure>
+        <figure class="k3 clip"><img src="img/equipo-2.webp" alt="Equipo de CAENE" loading="lazy"></figure>
+        <div class="seal" aria-hidden="true">
+          <svg viewBox="0 0 150 150"><defs><path id="circ" d="M75,75 m-58,0 a58,58 0 1,1 116,0 a58,58 0 1,1 -116,0"/></defs><text><textPath href="#circ">CONECTANDO EMPRESAS • TRANSFORMANDO SOCIEDADES •</textPath></text></svg>
+          <b>2015<small>DESDE</small></b>
+        </div>
+      </div>
+      <div>
+        <p class="eyebrow rv">Nosotros</p>
+        <h2 class="rv d1">Un puente entre la empresa y la <span class="hl">juventud</span> del Perú</h2>
+        <p class="lead rv d2">Nacimos en 2015, fundados por un grupo de jóvenes emprendedores peruanos en un espacio de trabajo compartido. Hoy diseñamos experiencias que acercan a líderes del sector privado con estudiantes de universidades e institutos de todo el país.</p>
+        <p class="rv d2" style="color:var(--ink2)">Nuestro propósito: facilitar una conexión auténtica entre las empresas y la sociedad peruana, con consultorías innovadoras y eventos que generan impacto positivo y desarrollo sostenible.</p>
+        <div class="values rv d3">
+          <div class="value" style="--c:#2C3CBB"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6z"/></svg></i><div><b>Integridad</b><span>Hacemos lo correcto</span></div></div>
+          <div class="value" style="--c:#00A7C7"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 12l3 3 5-6"/><circle cx="12" cy="12" r="9"/></svg></i><div><b>Compromiso</b><span>Con el país y los jóvenes</span></div></div>
+          <div class="value" style="--c:#D9479F"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></i><div><b>Pasión</b><span>Por lo que hacemos</span></div></div>
+          <div class="value" style="--c:#F29A0E"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></i><div><b>Excelencia</b><span>En cada experiencia</span></div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="model-head">
+      <div><p class="eyebrow rv">Modelo de impacto</p><h2 class="rv d1">Cuatro verbos que nos mueven</h2></div>
+      <p class="pal-hint rv d2"><i></i>Pasa el cursor o toca cada paleta</p>
+    </div>
+    <div class="palettes rv" id="palettes">
+      <button class="pal open" style="--c:#2C3CBB" aria-expanded="true">
+        <img src="img/konecta.webp" alt="" loading="lazy">
+        <span class="num">01</span><span class="vt">Conectamos</span>
+        <span class="body"><span class="t">Conectamos</span><span class="d">Al sector empresarial con jóvenes de universidades e institutos de todo el país.</span><span class="kw"><span>Visitas a empresas</span><span>Networking</span><span>Mentoría</span></span></span>
+        <span class="bar"></span>
+      </button>
+      <button class="pal" style="--c:#0094B3" aria-expanded="false">
+        <img src="img/talentum.webp" alt="" loading="lazy">
+        <span class="num">02</span><span class="vt">Impactamos</span>
+        <span class="body"><span class="t">Impactamos</span><span class="d">Capacitando y empoderando a los jóvenes para hacerlos más empleables.</span><span class="kw"><span>Talentum</span><span>Certificaciones</span><span>Empleabilidad</span></span></span>
+        <span class="bar"></span>
+      </button>
+      <button class="pal" style="--c:#8E3FD6" aria-expanded="false">
+        <img src="img/foro-2.webp" alt="" loading="lazy">
+        <span class="num">03</span><span class="vt">Influenciamos</span>
+        <span class="body"><span class="t">Influenciamos</span><span class="d">En la sociedad, mostrando el aporte real de la actividad empresarial al desarrollo.</span><span class="kw"><span>ELE</span><span>FRAD regionales</span><span>Foros especializados</span></span></span>
+        <span class="bar"></span>
+      </button>
+      <button class="pal" style="--c:#E0820B" aria-expanded="false">
+        <img src="img/voluntariado.webp" alt="" loading="lazy">
+        <span class="num">04</span><span class="vt">Involucramos</span>
+        <span class="body"><span class="t">Involucramos</span><span class="d">A los jóvenes con el propósito de las empresas líderes y con causas que transforman su entorno.</span><span class="kw"><span>Voluntariado</span><span>Propósito</span><span>Sostenibilidad</span></span></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SERVICIOS ============ -->
+<section id="servicios" class="pad services-sec" data-accent="#00A7C7">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow rv">Servicios</p><h2 class="rv d1">Cuatro líneas,<br>un mismo objetivo</h2></div>
+      <p class="lead rv d2" style="max-width:42ch;margin:0">Cada línea responde a una necesidad distinta. Elige la tuya o escríbenos y te orientamos.</p>
     </div>
     <div class="services">
-      <article class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 20h18M5 20V9l7-5 7 5v11M9 20v-6h6v6"/></svg></div>
-        <h3><small>Consulting</small>Foros y eventos de impacto</h3>
-        <p>Espacios donde las empresas dialogan con jóvenes destacados y comunican su propósito.</p>
-        <ul><li>Foros especializados: sostenibilidad, innovación, marca empleadora</li><li>FRAD: Foro Regional de Alta Dirección</li><li>Eventos a pedido</li></ul>
-        <div class="for"><span class="tag">Empresas</span><span class="tag">Organismos</span></div>
-        <a class="more" href="https://caene.org.pe/caene-consulting/">Conocer Consulting →</a>
+      <article class="svc rv" style="--c:#2C3CBB" data-tilt>
+        <div class="ph"><img src="img/team-consulting.webp" alt="Equipo de CAENE Consulting" loading="lazy"><span class="tagline">Consulting</span></div>
+        <div class="bd"><h3>Foros y eventos de impacto</h3><p>Espacios donde las empresas dialogan con jóvenes destacados y comunican su propósito.</p>
+          <ul><li>Foros: sostenibilidad, innovación, marca empleadora</li><li>FRAD: Foro Regional de Alta Dirección</li><li>Eventos a pedido</li></ul>
+          <a class="more" href="https://caene.org.pe/caene-consulting/">Conocer Consulting <span>→</span></a></div>
       </article>
-      <article class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5M16 4.5a3.5 3.5 0 0 1 0 7M18.5 14.8c1.6.8 2.6 2.5 3 5.2"/></svg></div>
-        <h3><small>Talentum</small>Talento joven y empleabilidad</h3>
-        <p>Formación, reclutamiento y mentoría para que el talento joven llegue preparado a la empresa.</p>
-        <ul><li>Programas de liderazgo y empleabilidad</li><li>Reclutamiento y bolsa de talento</li><li>Mentoring 1 a 1 y Talentum Experience</li></ul>
-        <div class="for"><span class="tag">Empresas</span><span class="tag">Estudiantes</span></div>
-        <a class="more" href="https://caene.org.pe/caene-talentum/">Conocer Talentum →</a>
+      <article class="svc rv d1" style="--c:#0094B3" data-tilt>
+        <div class="ph"><img src="img/ganadores.webp" alt="Jóvenes participantes de un programa de CAENE" loading="lazy" style="object-position:center 30%"><span class="tagline">Talentum</span></div>
+        <div class="bd"><h3>Talento joven y empleabilidad</h3><p>Formación, reclutamiento y mentoría para que el talento joven llegue preparado a la empresa.</p>
+          <ul><li>Liderazgo y empleabilidad</li><li>Reclutamiento y bolsa de talento</li><li>Mentoring 1 a 1 y Talentum Experience</li></ul>
+          <a class="more" href="https://caene.org.pe/caene-talentum/">Conocer Talentum <span>→</span></a></div>
       </article>
-      <article class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div>
-        <h3><small>Data</small>Inteligencia para decidir</h3>
-        <p>Datos que revelan tendencias, riesgos y oportunidades sobre juventud, empleo y regiones.</p>
-        <ul><li>Estudios y encuestas a jóvenes</li><li>Indicadores regionales</li><li>Informes a medida</li></ul>
-        <div class="for"><span class="tag">Empresas</span><span class="tag">Organismos</span></div>
-        <a class="more" href="https://caene.org.pe/caene-data/">Conocer Data →</a>
+      <article class="svc rv d2" style="--c:#8E3FD6" data-tilt>
+        <div class="ph"><img src="img/team-data.webp" alt="Equipo de CAENE Data" loading="lazy"><span class="tagline">Data</span></div>
+        <div class="bd"><h3>Inteligencia para decidir</h3><p>Datos que revelan tendencias, riesgos y oportunidades sobre juventud, empleo y regiones.</p>
+          <ul><li>Sondeos a jóvenes en cada foro</li><li>Indicadores regionales</li><li>Informes a medida</li></ul>
+          <a class="more" href="https://caene.org.pe/caene-data/">Conocer Data <span>→</span></a></div>
       </article>
-      <article class="svc reveal">
-        <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.7-7 9-4-1.3-7-4.5-7-9V6l7-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></div>
-        <h3><small>Verifica</small>Certificados auténticos</h3>
-        <p>Valida en segundos un certificado emitido por CAENE con su código único.</p>
-        <ul><li>Consulta pública y gratuita</li><li>Para empleadores y participantes</li><li>Respaldo de certificados internacionales</li></ul>
-        <div class="for"><span class="tag">Todos</span></div>
-        <a class="more" href="https://caene-verifica.vercel.app/" target="_blank" rel="noopener">Verificar ahora →</a>
+      <article class="svc rv d3" style="--c:#1F8A5B" data-tilt>
+        <div class="ph"><div class="cert"><div class="paper"><i></i><i></i><i></i><i></i></div><span class="ok"><svg viewBox="0 0 24 24" fill="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></span></div><span class="tagline" style="color:#0E5C3B">Verifica</span></div>
+        <div class="bd"><h3>Certificados auténticos</h3><p>Valida en segundos un certificado emitido por CAENE con su código único.</p>
+          <ul><li>Consulta pública y gratuita</li><li>Para empleadores y participantes</li><li>Respaldo de certificados internacionales</li></ul>
+          <a class="more" href="https://caene-verifica.vercel.app/" target="_blank" rel="noopener">Verificar ahora <span>→</span></a></div>
       </article>
     </div>
   </div>
 </section>
 
-<!-- ELE -->
-<section id="ele" class="ele">
-  <div class="wrap ele-grid">
-    <div class="reveal">
-      <p class="eyebrow">#ELE · Encuentro de Líderes Empresariales</p>
-      <h2>Aprende de los líderes que hacen grande al Perú</h2>
-      <p>CEOs, presidentes de directorio y referentes del país comparten su experiencia con estudiantes y profesionales. Formación, networking y certificado internacional, en modalidad presencial o digital.</p>
-      <div class="ele-facts">
-        <div><b>XI edición</b><span>ELE25 · “Liderar para transformar”</span></div>
-        <div><b>29 al 31/10/2025</b><span>Apertura el 29/10, 7:00 a. m.</span></div>
-        <div><b>ZUM</b><span>Universidad de Lima</span></div>
+<!-- ============ ELE ============ -->
+<section id="ele" class="ele" data-accent="#D9479F">
+  <div class="ele-pin">
+    <div class="ele-bgword" aria-hidden="true">LÍDERES</div>
+    <div class="ele-track" id="eleTrack">
+      <div class="ele-intro">
+        <p class="eyebrow">#ELE · Líderes Empresariales</p>
+        <h2>Aprende de los líderes que hacen grande al Perú</h2>
+        <p>CEOs, presidentes de directorio y referentes del país comparten su experiencia con estudiantes y profesionales. Formación, networking y certificado internacional, presencial o digital.</p>
+        <div class="ele-facts"><span>XI edición · ELE25</span><span>29 al 31/10/2025</span><span>ZUM, Universidad de Lima</span></div>
+        <a class="btn btn-primary" href="#agenda">Avísenme de ELE 2026 <span class="arr">→</span></a>
       </div>
-      <div class="actions" style="display:flex;gap:12px;flex-wrap:wrap">
-        <a class="btn btn-primary" href="#agenda">Avísenme de ELE 2026</a>
-        <a class="btn btn-ghost" href="https://ele.lat/" target="_blank" rel="noopener">Ir a ele.lat</a>
+      <figure class="ele-card tall"><img width="630" height="630" src="img/ele25.webp" alt="Afiche del panel Gestión con propósito del ELE25"><figcaption><b>Gestión con propósito: liderar para transformar</b>Panel de diálogo · ELE25</figcaption></figure>
+      <figure class="ele-card"><img width="847" height="560" src="img/elef2025.webp" alt="Panel en el escenario del ELEF 2025"><figcaption><b>ELEF 2025</b>Políticas económicas para un Perú más competitivo</figcaption></figure>
+      <div class="ele-quote"><p>700+ jóvenes en la Universidad de Lima y 2 700+ conectados por streaming.</p><small>ELEF 2025 · según caene.org.pe (22/07/2025)</small></div>
+      <figure class="ele-card"><img width="847" height="560" src="img/arequipa.webp" alt="Cientos de jóvenes en un encuentro de CAENE en Arequipa"><figcaption><b>Educación económica en Arequipa</b>Decisiones que construyen futuro</figcaption></figure>
+      <div class="ele-panel">
+        <p class="eyebrow" style="color:#F3B8FF">Panelistas ELE25</p>
+        <h3>Gestión con propósito</h3>
+        <div class="speakers">
+          <div class="speaker"><b>Rosa Flores-Aráoz</b><span>CEO de Kallpa Generación</span></div>
+          <div class="speaker"><b>Paulo Pantigoso</b><span>Managing Partner, EY Perú</span></div>
+          <div class="speaker"><b>Gianfranco Ferrari</b><span>CEO de Credicorp</span></div>
+          <div class="speaker"><b>Johanna Inti</b><span>CEO de NGR Perú</span></div>
+        </div>
+      </div>
+      <figure class="ele-card tall"><img width="403" height="403" src="img/sin-academia.webp" alt="Expositor en un foro de CAENE con la frase Sin academia no hay futuro"><figcaption><b>“Sin academia no hay futuro”</b>Foro regional con jóvenes</figcaption></figure>
+      <figure class="ele-card"><img width="620" height="405" src="img/frad-piura.webp" alt="Afiche del FRAD Piura en la UTP"><figcaption><b>FRAD Piura</b>El rol de la inversión privada para el desarrollo de la región</figcaption></figure>
+      <div class="ele-end">
+        <h3>La próxima edición se construye contigo</h3>
+        <p>Auspicia, participa o lleva el ELE a tu región.</p>
+        <a class="btn btn-primary" href="#contacto" data-interes="Auspicio ELE" data-perfil="Empresa o sponsor">Quiero ser sponsor <span class="arr">→</span></a><br>
+        <a class="btn btn-line" href="https://ele.lat/" target="_blank" rel="noopener">Ir a ele.lat</a>
       </div>
     </div>
-    <div class="reveal">
-      <p class="eyebrow">Panel “Gestión con propósito” · ELE25</p>
-      <div class="speakers">
-        <div class="speaker"><b>Rosa Flores-Aráoz</b><span>CEO de Kallpa Generación</span></div>
-        <div class="speaker"><b>Paulo Pantigoso</b><span>Managing Partner de EY Perú</span></div>
-        <div class="speaker"><b>Gianfranco Ferrari</b><span>CEO de Credicorp</span></div>
-        <div class="speaker"><b>Johanna Inti</b><span>CEO de NGR Perú</span></div>
+    <div class="ele-prog" aria-hidden="true"><i id="eleProg"></i></div>
+  </div>
+</section>
+
+<!-- ============ VOCES ============ -->
+<section class="pad voices" data-accent="#FFB020" aria-labelledby="voces-t">
+  <div class="wrap vgrid">
+    <div class="vphoto clip"><img src="img/foro-4.webp" alt="Jóvenes participantes del V Foro de Mujeres Ejecutivas y Empresarias" loading="lazy"><div class="lab"><b>10+ años</b> de respaldo de líderes empresariales</div></div>
+    <div>
+      <p class="eyebrow rv">Voces</p>
+      <h2 id="voces-t" class="rv d1" style="font-size:clamp(30px,3.4vw,48px)">Lo que dicen quienes nos acompañan</h2>
+      <div class="quote-box" id="quotes">
+        <span class="qmark" aria-hidden="true">“</span>
+        <figure class="q on" style="margin:0"><blockquote>Felicito a CAENE por sus 10 años de trayectoria y por el ambicioso camino que están emprendiendo, incluso con miras a su internacionalización. Es una iniciativa que merece reconocimiento y respaldo.</blockquote><figcaption class="who"><img src="img/p-velarde.webp" alt="" loading="lazy"><div><b>Julio Velarde</b><span>Presidente del BCRP</span></div></figcaption></figure>
+        <figure class="q" style="margin:0"><blockquote>CAENE superó expectativas: de una iniciativa estudiantil a un referente nacional con impacto real. Orgullo de haberla apoyado desde el inicio.</blockquote><figcaption class="who"><img src="img/p-benavides.webp" alt="" loading="lazy"><div><b>Roque Benavides</b><span>Presidente de Minas Buenaventura</span></div></figcaption></figure>
+        <figure class="q" style="margin:0"><blockquote>CAENE, desde hace 11 años, conecta de forma innovadora a jóvenes con el sector empresarial, promoviendo opinión plural, reflexión informada y diálogo político, económico y social.</blockquote><figcaption class="who"><img src="img/p-pantigoso.webp" alt="" loading="lazy"><div><b>Paulo Pantigoso</b><span>Managing Partner, EY Perú</span></div></figcaption></figure>
+        <figure class="q" style="margin:0"><blockquote>CAENE impulsa un liderazgo consciente y sostenible, conectando líderes universitarios con el futuro empresarial humano, diverso y comprometido con el desarrollo del país.</blockquote><figcaption class="who"><img src="img/p-orozco.webp" alt="" loading="lazy"><div><b>Violeta Orozco</b><span>Presidenta de Líderes por la Diversidad, Konecta</span></div></figcaption></figure>
+        <figure class="q" style="margin:0"><blockquote>Me encantaron los cursos. Aprendí lo que realmente buscan las empresas y los docentes son cracks. ¡Recomiendo CAENE y seguiré capacitándome con ellos!</blockquote><figcaption class="who"><img src="img/p-valle.webp" alt="" loading="lazy"><div><b>Débora Valle</b><span>Estudiante, PUCP</span></div></figcaption></figure>
+      </div>
+      <div class="qnav">
+        <div class="dots" id="qdots" role="tablist" aria-label="Testimonios"></div>
+        <button class="round" id="qprev" aria-label="Testimonio anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+        <button class="round" id="qnext" aria-label="Testimonio siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
       </div>
     </div>
   </div>
 </section>
 
-<!-- Agenda -->
-<section id="agenda">
+<!-- ============ AGENDA ============ -->
+<section id="agenda" class="pad agenda" data-accent="#2C3CBB">
+  <div class="wrap agrid">
+    <div class="agenda-cta rv">
+      <p class="eyebrow" style="color:#AEB7F5">Agenda 2027</p>
+      <h3>Sé el primero en enterarte</h3>
+      <p>Estamos preparando la nueva temporada de ELE, FRAD regionales y foros especializados. Deja tu correo y te avisamos cuando abran las inscripciones.</p>
+      <form class="subscribe" id="subForm"><label for="subMail" class="sr">Correo electrónico</label><input id="subMail" type="email" required placeholder="tu@correo.com" autocomplete="email"><button class="btn btn-primary" type="submit">Avisarme</button></form>
+      <p class="ok-msg" id="subOk" role="status">Listo. Se abrió tu correo para confirmar la suscripción.</p>
+    </div>
+    <div>
+      <p class="eyebrow rv">Eventos realizados</p>
+      <h2 class="rv d1" style="font-size:clamp(30px,3.4vw,48px)">Lo que ya vivimos en 2025</h2>
+      <div class="timeline" id="timeline">
+        <span class="rail"><i id="rail"></i></span>
+        <article class="ev rv"><div><time datetime="2025-10-29">29 al 31/10/2025</time><span class="done-tag">REALIZADO</span><h3>XI Encuentro de Líderes Empresariales: “Liderar para transformar”</h3><p>ZUM, Universidad de Lima</p></div><div class="thumb"><img src="img/ele25.webp" alt="" loading="lazy"></div></article>
+        <article class="ev rv"><div><time datetime="2025-09-12">12/09/2025</time><span class="done-tag">REALIZADO</span><h3>Talk magistral digital: “Impulsa tu empleabilidad”</h3><p>Virtual · Estudiantes del tercio superior</p></div><div class="thumb icon">Talk<br>digital</div></article>
+        <article class="ev rv"><div><time datetime="2025-09-09">09/09/2025</time><span class="done-tag">REALIZADO</span><h3>FRAD Piura: el rol de la inversión privada para el desarrollo de la región</h3><p>Campus UTP Piura · 10:00 a. m. a 12:00 p. m.</p></div><div class="thumb"><img src="img/frad-piura.webp" alt="" loading="lazy"></div></article>
+        <article class="ev rv"><div><time datetime="2025-08-27">27/08/2025</time><span class="done-tag">REALIZADO</span><h3>FRAD Empresarial Cajamarca con jóvenes de SENATI</h3><p>Cajamarca</p></div><div class="thumb"><img src="img/frad-cajamarca.webp" alt="" loading="lazy"></div></article>
+        <article class="ev rv"><div><time datetime="2025-08-22">22/08/2025</time><span class="done-tag">PUBLICADO</span><h3>V Foro de Mujeres Ejecutivas y Empresarias</h3><p>Liderazgo femenino con jóvenes universitarias</p></div><div class="thumb"><img src="img/foro-1.webp" alt="" loading="lazy"></div></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ IMPACTO SOCIAL ============ -->
+<section id="impacto" class="pad social-sec" data-accent="#FF6B4A">
   <div class="wrap">
-    <div class="head reveal">
-      <div><p class="eyebrow">Agenda</p><h2>Eventos</h2></div>
-      <div class="agenda-tabs" role="tablist" aria-label="Filtrar eventos">
-        <button role="tab" aria-selected="true" data-tab="prox">Próximos</button>
-        <button role="tab" aria-selected="false" data-tab="real">Realizados</button>
+    <div class="head">
+      <div><p class="eyebrow rv" style="color:#E0502F">Impacto social</p><h2 class="rv d1">Jóvenes que también<br>transforman con las manos</h2></div>
+      <p class="lead rv d2" style="max-width:40ch;margin:0">Voluntariados, campañas y causas donde la comunidad CAENE pone en práctica lo que aprende.</p>
+    </div>
+    <div class="masonry" id="gallery">
+      <button class="rv" data-cap="Jóvenes voluntarios en la Casa Hogar Shama"><img src="img/shama.webp" alt="Jóvenes voluntarios con niños de la Casa Hogar Shama" loading="lazy"><span class="cap"><b>Casa Hogar Shama</b><span>Voluntariado · 18/08/2025</span></span></button>
+      <button class="rv d1" data-cap="Un abrazo que inspira"><img src="img/abrazo.webp" alt="Voluntaria abrazando a una niña" loading="lazy"><span class="cap"><b>Un abrazo que inspira</b><span>Voluntariado</span></span></button>
+      <button class="rv d2" data-cap="Jóvenes CAENE por el planeta"><img src="img/planeta.webp" alt="Jóvenes en una jornada de limpieza de playa" loading="lazy"><span class="cap"><b>Jóvenes CAENE por el planeta</b><span>Acción ambiental · 01/07/2025</span></span></button>
+      <button class="rv" data-cap="Juntos por la infancia"><img src="img/infancia.webp" alt="Niño pintando durante una actividad de voluntariado" loading="lazy"><span class="cap"><b>Juntos por la infancia</b><span>Voluntariado</span></span></button>
+      <button class="rv d1" data-cap="Solidaridad en acción"><img src="img/solidaridad.webp" alt="Voluntaria compartiendo con niños" loading="lazy"><span class="cap"><b>Solidaridad en acción</b><span>Voluntariado</span></span></button>
+      <button class="rv d2" data-cap="Voluntariado con propósito"><img src="img/voluntariado.webp" alt="Voluntaria ayudando a niños en una mesa de trabajo" loading="lazy"><span class="cap"><b>Voluntariado con propósito</b><span>Voluntariado</span></span></button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EQUIPO ============ -->
+<section class="pad team" data-accent="#FFB020" aria-labelledby="team-t">
+  <div class="wrap">
+    <div class="team-grid">
+      <div>
+        <p class="eyebrow rv">Nuestro equipo</p>
+        <h2 id="team-t" class="rv d1">Jóvenes que trabajan por jóvenes</h2>
+        <p class="rv d2">Cuatro áreas que hacen posible cada encuentro, cada informe y cada oportunidad.</p>
+        <div class="areas rv d3" role="tablist" aria-label="Áreas del equipo">
+          <button role="tab" aria-selected="true" data-i="0">Consulting <span>Foros y eventos</span></button>
+          <button role="tab" aria-selected="false" data-i="1">Data <span>Sondeos e informes</span></button>
+          <button role="tab" aria-selected="false" data-i="2">Comercial <span>Alianzas y auspicios</span></button>
+          <button role="tab" aria-selected="false" data-i="3">Comunicaciones <span>Marca y comunidad</span></button>
+        </div>
+      </div>
+      <div class="team-photo rv clip" id="teamPhoto">
+        <img class="on" src="img/team-consulting.webp" alt="Equipo de Consulting" loading="lazy">
+        <img src="img/team-data.webp" alt="Equipo de Data" loading="lazy">
+        <img src="img/team-comercial.webp" alt="Equipo Comercial" loading="lazy">
+        <img src="img/team-comunicaciones.webp" alt="Equipo de Comunicaciones" loading="lazy">
       </div>
     </div>
+    <div class="team-wide clip"><img src="img/equipo-1.webp" alt="Equipo completo de CAENE" loading="lazy" data-speed=".05"></div>
+  </div>
+</section>
 
-    <div id="tab-prox" class="reveal">
-      <div class="empty">
-        <h3>Estamos preparando la agenda 2027</h3>
-        <p style="color:var(--muted);margin:0">Deja tu correo y te avisamos cuando se abran las inscripciones a ELE, FRAD y foros especializados.</p>
-        <form class="subscribe" id="subForm">
-          <label for="subMail" class="skip">Correo electrónico</label>
-          <input id="subMail" type="email" required placeholder="tu@correo.com" autocomplete="email">
-          <button class="btn btn-blue" type="submit">Quiero enterarme</button>
-        </form>
-        <p class="form-ok" id="subOk" role="status">Listo. Te escribiremos con la próxima convocatoria.</p>
+<!-- ============ ALIADOS ============ -->
+<section id="aliados" class="pad allies" data-accent="#2C3CBB">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow rv">Aliados</p><h2 class="rv d1">Las marcas que hacen<br>posible el ELE</h2></div>
+      <a class="btn btn-blue rv d2" href="#contacto" data-interes="Auspicio ELE" data-perfil="Empresa o sponsor">Quiero ser sponsor <span class="arr">→</span></a>
+    </div>
+    <div class="tier platino rv"><h3><i style="background:linear-gradient(135deg,#F4F6FA,#B8C2D9)"></i><div>Platino<small>11 empresas</small></div></h3><div class="logos" data-tier="platino"></div></div>
+    <div class="tier rv"><h3><i style="background:linear-gradient(135deg,#FFE28A,#E5B53A)"></i><div>Oro<small>7 empresas</small></div></h3><div class="logos" data-tier="oro"></div></div>
+    <div class="tier rv"><h3><i style="background:linear-gradient(135deg,#F1F2F5,#A9AFBF)"></i><div>Plata<small>6 empresas</small></div></h3><div class="logos" data-tier="plata"></div></div>
+  </div>
+</section>
+
+<!-- ============ NOTICIAS ============ -->
+<section id="noticias" class="pad news" data-accent="#00A7C7">
+  <div class="wrap">
+    <div class="head">
+      <div><p class="eyebrow rv">Noticias</p><h2 class="rv d1">Lo último de CAENE</h2></div>
+      <a class="btn btn-line rv d2" style="color:var(--blue)" href="https://caene.org.pe/noticias/">Ver todas <span class="arr">→</span></a>
+    </div>
+    <div class="news-grid">
+      <a class="feat rv" href="https://caene.org.pe/frad-empresarial-en-cajamarca-reunio-a-jovenes-de-senati/"><img src="img/frad-cajamarca.webp" alt="Auditorio con jóvenes de SENATI en el FRAD Cajamarca" loading="lazy"><div><time datetime="2025-08-27">27/08/2025</time><h3>FRAD Empresarial en Cajamarca reunió a jóvenes de SENATI</h3></div></a>
+      <div class="nlist">
+        <a class="nitem rv" href="https://caene.org.pe/v-foro-de-mujeres-ejecutivas-y-empresarias-2025/"><img src="img/foro-mujeres.webp" alt="" loading="lazy"><div><time datetime="2025-08-22">22/08/2025</time><h3>V Foro de Mujeres Ejecutivas y Empresarias</h3></div></a>
+        <a class="nitem rv d1" href="https://caene.org.pe/jovenes-que-inspiran-con-su-voluntariado/"><img src="img/shama.webp" alt="" loading="lazy"><div><time datetime="2025-08-18">18/08/2025</time><h3>Jóvenes voluntarios en la Casa Hogar Shama</h3></div></a>
+        <a class="nitem rv d2" href="https://caene.org.pe/volvamos-al-elef-2025-ideas-decisiones-y-juventud-en-accion/"><img src="img/elef2025.webp" alt="" loading="lazy"><div><time datetime="2025-07-22">22/07/2025</time><h3>Volvamos al ELEF 2025: ideas, decisiones y juventud en acción</h3></div></a>
+        <a class="nitem rv" href="https://caene.org.pe/decisiones-que-construyen-futuro-caene-en-arequipa/"><img src="img/arequipa.webp" alt="" loading="lazy"><div><time datetime="2025-07-15">15/07/2025</time><h3>Educación económica para jóvenes en Arequipa</h3></div></a>
+        <a class="nitem rv d1" href="https://caene.org.pe/konecta-abre-sus-puertas-a-jovenes-lideres-de-caene/"><img src="img/konecta.webp" alt="" loading="lazy"><div><time datetime="2025-07-08">08/07/2025</time><h3>Konecta abre sus puertas a jóvenes líderes de CAENE</h3></div></a>
       </div>
     </div>
+  </div>
+</section>
 
-    <div id="tab-real" class="events" hidden>
-      <article class="event">
-        <div class="date"><b>29</b><span>oct 2025</span></div>
-        <div><h3>XI Encuentro de Líderes Empresariales: “Liderar para transformar”</h3><p>ZUM, Universidad de Lima · 29 al 31/10/2025</p></div>
-        <span class="tag done">Realizado</span>
-      </article>
-      <article class="event">
-        <div class="date"><b>12</b><span>set 2025</span></div>
-        <div><h3>Talk magistral digital: “Impulsa tu empleabilidad”</h3><p>Virtual · Dirigido a estudiantes del tercio superior</p></div>
-        <span class="tag done">Realizado</span>
-      </article>
-      <article class="event">
-        <div class="date"><b>09</b><span>set 2025</span></div>
-        <div><h3>Foro Regional de Alta Dirección Empresarial (FRAD) Piura</h3><p>Campus UTP Piura · 10:00 a. m. a 12:00 p. m.</p></div>
-        <span class="tag done">Realizado</span>
-      </article>
-      <article class="event">
-        <div class="date"><b>27</b><span>ago 2025</span></div>
-        <div><h3>FRAD Empresarial Cajamarca con jóvenes de SENATI</h3><p>Cajamarca</p></div>
-        <span class="tag done">Realizado</span>
-      </article>
+<!-- ============ CTA FINAL ============ -->
+<section class="pad final" id="final" data-accent="#FFB020">
+  <div class="wrap">
+    <p class="eyebrow rv" style="color:#FFD27A">El próximo capítulo</p>
+    <h2 class="rv d1">¿Construimos juntos el próximo encuentro?</h2>
+    <p class="rv d2">Empresas, instituciones y jóvenes: cada alianza abre una puerta. Cuéntanos qué quieres lograr y diseñamos la experiencia contigo.</p>
+    <div class="row rv d3">
+      <a class="btn btn-primary magnet" href="#contacto">Hablemos <span class="arr">→</span></a>
+      <a class="btn btn-line magnet" href="https://wa.me/51951249852?text=Hola%20CAENE%2C%20quisiera%20informaci%C3%B3n" target="_blank" rel="noopener">WhatsApp</a>
     </div>
   </div>
 </section>
 
-<!-- Voces -->
-<section class="bg-soft" aria-labelledby="voces-t">
-  <div class="wrap">
-    <div class="head reveal"><div><p class="eyebrow">Respaldo</p><h2 id="voces-t">Líderes que acompañan a CAENE</h2></div></div>
-    <div class="voices">
-      <div class="voice reveal"><div class="ini">JV</div><b>Julio Velarde Flores</b><span>Presidente del BCRP</span></div>
-      <div class="voice reveal"><div class="ini">RB</div><b>Roque Benavides</b><span>Presidente de Buenaventura</span></div>
-      <div class="voice reveal"><div class="ini">PP</div><b>Paulo Pantigoso</b><span>Managing Partner, EY Perú</span></div>
-      <div class="voice reveal"><div class="ini">VO</div><b>Violeta Orozco</b><span>Presidenta de Líderes por la Diversidad, Konecta</span></div>
-      <div class="voice reveal"><div class="ini">DV</div><b>Débora Valle</b><span>PUCP</span></div>
-    </div>
-  </div>
-</section>
-
-<!-- Aliados -->
-<section id="aliados">
-  <div class="wrap">
-    <div class="head reveal"><div><p class="eyebrow">Aliados</p><h2>Empresas que auspician el ELE</h2></div>
-      <a class="btn btn-blue" href="#contacto" data-interes="Auspicio ELE">Quiero ser sponsor</a></div>
-    <div class="tier reveal"><h3><i style="background:#B8C2D9"></i>Platino</h3><div class="logos" data-tier="platino"></div></div>
-    <div class="tier reveal"><h3><i style="background:#E5B53A"></i>Oro</h3><div class="logos" data-tier="oro"></div></div>
-    <div class="tier reveal"><h3><i style="background:#A9AFBF"></i>Plata</h3><div class="logos" data-tier="plata"></div></div>
-  </div>
-</section>
-
-<!-- Noticias -->
-<section id="noticias" class="bg-soft">
-  <div class="wrap">
-    <div class="head reveal"><div><p class="eyebrow">Noticias</p><h2>Lo último de CAENE</h2></div>
-      <a class="more" style="font-weight:700;text-decoration:none" href="https://caene.org.pe/noticias/">Ver todas las noticias →</a></div>
-    <div class="news">
-      <a class="post reveal" href="https://caene.org.pe/frad-empresarial-en-cajamarca-reunio-a-jovenes-de-senati/">
-        <img src="img/frad-cajamarca.jpg" alt="Jóvenes de SENATI en el FRAD Empresarial de Cajamarca" loading="lazy" width="765" height="500">
-        <div><time datetime="2025-08-27">27/08/2025</time><h3>FRAD Empresarial en Cajamarca reunió a jóvenes de SENATI</h3></div>
-      </a>
-      <a class="post reveal" href="https://caene.org.pe/v-foro-de-mujeres-ejecutivas-y-empresarias-2025/">
-        <img src="img/foro-mujeres.png" alt="V Foro de Mujeres Ejecutivas y Empresarias" loading="lazy" width="768" height="508">
-        <div><time datetime="2025-08-22">22/08/2025</time><h3>V Foro de Mujeres Ejecutivas y Empresarias</h3></div>
-      </a>
-      <a class="post reveal" href="https://caene.org.pe/jovenes-que-inspiran-con-su-voluntariado/">
-        <img src="img/voluntariado.png" alt="Jóvenes voluntarios de CAENE" loading="lazy" width="768" height="508">
-        <div><time datetime="2025-08-18">18/08/2025</time><h3>Jóvenes voluntarios en la Casa Hogar Shama</h3></div>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Contacto -->
-<section id="contacto">
+<!-- ============ CONTACTO ============ -->
+<section id="contacto" class="pad" data-accent="#FFB020">
   <div class="wrap contact">
-    <aside class="cinfo reveal">
-      <div><p class="eyebrow" style="color:#B9C2FF">Contacto</p><h2>Conversemos</h2><p>Respondemos en un plazo de un día hábil.</p></div>
-      <div class="crow"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg><div><small>Correo</small><a href="mailto:contacto@caene.org.pe">contacto@caene.org.pe</a></div></div>
-      <div class="crow"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg><div><small>Teléfono y WhatsApp</small><a href="tel:+51951249852">+51 951 249 852</a></div></div>
-      <div class="crow"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg><div><small>Oficina</small>Av. Euterpe 155, Ate, Lima</div></div>
-      <div class="crow"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horario</small>Lunes a viernes, 8:00 a. m. a 10:00 p. m.</div></div>
+    <aside class="cinfo rv">
+      <div><p class="eyebrow" style="color:#AEB7F5">Contacto</p><h2>Conversemos</h2><p>Respondemos en un plazo de un día hábil.</p></div>
+      <div class="crow"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg></i><div><small>Correo</small><a href="mailto:contacto@caene.org.pe">contacto@caene.org.pe</a></div></div>
+      <div class="crow"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg></i><div><small>Teléfono y WhatsApp</small><a href="tel:+51951249852">+51 951 249 852</a></div></div>
+      <div class="crow"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12z"/><circle cx="12" cy="9" r="2.5"/></svg></i><div><small>Oficina</small>Av. Euterpe 155, Ate, Lima</div></div>
+      <div class="crow"><i><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></i><div><small>Horario</small>Lunes a viernes, 8:00 a. m. a 10:00 p. m.</div></div>
       <iframe class="map" title="Mapa de la oficina de CAENE" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Avenida%20Euterpe%20155%2C%20Ate%2C%20Lima&z=15&output=embed"></iframe>
     </aside>
-
-    <form class="card reveal" id="contactForm" novalidate>
-      <h3 style="font-size:24px">Cuéntanos qué necesitas</h3>
+    <form class="card rv d1" id="contactForm" novalidate>
+      <h3>Cuéntanos qué necesitas</h3>
       <p style="color:var(--muted)">Los campos con * son obligatorios.</p>
       <div class="fgrid">
-        <div class="field"><label for="f-nombre">Nombre y apellido *</label><input id="f-nombre" name="nombre" required autocomplete="name"></div>
-        <div class="field"><label for="f-correo">Correo *</label><input id="f-correo" name="correo" type="email" required autocomplete="email"></div>
-        <div class="field"><label for="f-tel">Celular</label><input id="f-tel" name="telefono" type="tel" autocomplete="tel" placeholder="9XX XXX XXX"></div>
-        <div class="field"><label for="f-org">Empresa o institución</label><input id="f-org" name="organizacion" autocomplete="organization"></div>
-        <div class="field"><label for="f-perfil">Soy *</label>
-          <select id="f-perfil" name="perfil" required><option value="">Selecciona</option><option>Empresa o sponsor</option><option>Organismo o institución</option><option>Universidad o instituto</option><option>Estudiante</option><option>Profesional</option></select></div>
-        <div class="field"><label for="f-int">Me interesa *</label>
-          <select id="f-int" name="interes" required><option value="">Selecciona</option><option>Auspicio ELE</option><option>Foro o FRAD para mi organización</option><option>Talentum: formación o reclutamiento</option><option>CAENE Data</option><option>Participar en un evento</option><option>Otro</option></select></div>
-        <div class="field full"><label for="f-msg">Mensaje</label><textarea id="f-msg" name="mensaje"></textarea></div>
-        <label class="check"><input type="checkbox" required id="f-pol"> <span>He leído y acepto la <a href="https://caene.org.pe/politica-privacidad/">Política de Privacidad</a> y autorizo el tratamiento de mis datos (Ley 29733).</span></label>
+        <div class="field"><input id="f-nombre" name="nombre" required autocomplete="name" placeholder=" "><label for="f-nombre">Nombre y apellido *</label></div>
+        <div class="field"><input id="f-correo" name="correo" type="email" required autocomplete="email" placeholder=" "><label for="f-correo">Correo *</label></div>
+        <div class="field"><input id="f-tel" name="telefono" type="tel" autocomplete="tel" placeholder=" "><label for="f-tel">Celular</label></div>
+        <div class="field"><input id="f-org" name="organizacion" autocomplete="organization" placeholder=" "><label for="f-org">Empresa o institución</label></div>
+        <div class="field"><select id="f-perfil" name="perfil" required><option value="">Selecciona</option><option>Empresa o sponsor</option><option>Organismo o institución</option><option>Universidad o instituto</option><option>Estudiante</option><option>Profesional</option></select><label for="f-perfil">Soy *</label></div>
+        <div class="field"><select id="f-int" name="interes" required><option value="">Selecciona</option><option>Auspicio ELE</option><option>Foro o FRAD para mi organización</option><option>Talentum: formación o reclutamiento</option><option>CAENE Data</option><option>Participar en un evento</option><option>Otro</option></select><label for="f-int">Me interesa *</label></div>
+        <div class="field full"><textarea id="f-msg" name="mensaje" placeholder=" "></textarea><label for="f-msg">Mensaje</label></div>
+        <label class="check"><input type="checkbox" required id="f-pol"> <span>He leído y acepto la <a href="https://caene.org.pe/politica-privacidad/" style="color:var(--blue)">Política de Privacidad</a> y autorizo el tratamiento de mis datos (Ley 29733).</span></label>
       </div>
-      <button class="btn btn-blue" type="submit" style="margin-top:20px">Enviar mensaje</button>
+      <button class="btn btn-blue" type="submit" style="margin-top:22px">Enviar mensaje <span class="arr">→</span></button>
       <p class="form-ok" id="formOk" role="status">Se abrió tu correo con el mensaje listo para enviar a contacto@caene.org.pe.</p>
     </form>
   </div>
 </section>
-
 </main>
 
 <footer>
   <div class="wrap">
+    <p class="fbig" aria-hidden="true">caene · ELE · caene</p>
     <div class="fcols">
       <div>
-        <img src="img/logo-blanco.png" alt="CAENE Educación Ejecutiva" width="160" style="height:auto;margin-bottom:16px" loading="lazy">
+        <img src="img/logo-blanco.png" alt="CAENE Educación Ejecutiva" width="170" style="margin-bottom:18px" loading="lazy">
         <p>Conectamos líderes y jóvenes para transformar el país.</p>
         <div class="social">
           <a href="https://www.linkedin.com/company/caene/" aria-label="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6.1V21h-4v-5.4c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a>
@@ -596,127 +974,172 @@ dialog::backdrop{background:rgba(6,11,58,.6);backdrop-filter:blur(3px)}
         <li><a href="https://caene.org.pe/politica-privacidad/">Política de privacidad</a></li>
         <li><a class="reclamos" href="https://caene.org.pe/libro-de-reclamaciones/"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/></svg>Libro de Reclamaciones</a></li></ul></div>
     </div>
-    <div class="legal"><span>© <span id="yr">2026</span> Corporación Caene S.A.C. · RUC 20607075272</span><span>Av. Euterpe 155, Ate, Lima, Perú</span></div>
+    <div class="legal"><span>© <span id="yr">2026</span> Corporación Caene S.A.C. · RUC 20607075272 · Av. Euterpe 155, Ate, Lima</span><span>Propuesta de rediseño, borrador para revisión interna. <button type="button" id="openDlg">Ver qué mejora</button></span></div>
   </div>
 </footer>
 
 <a class="wa" href="https://wa.me/51951249852?text=Hola%20CAENE%2C%20quisiera%20informaci%C3%B3n" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.5 3.9c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg></a>
 
-<dialog id="dlg" aria-labelledby="dlg-t">
+<dialog class="lightbox" id="lb" aria-label="Galería">
+  <div class="lb-in"><figure style="margin:0"><img id="lbImg" src="" alt=""><p id="lbCap"></p></figure></div>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 6l6 6-6 6"/></svg></button>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Cerrar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+</dialog>
+
+<dialog class="info" id="dlg" aria-labelledby="dlg-t">
   <div class="dlg">
-    <button class="close" type="button" aria-label="Cerrar" id="closeDlg">×</button>
+    <button class="x" type="button" aria-label="Cerrar" id="closeDlg">×</button>
     <h3 id="dlg-t">Qué mejora esta versión</h3>
     <table>
       <thead><tr><th>Sitio actual</th><th>Propuesta</th></tr></thead>
       <tbody>
-        <tr><td>Tres públicos compiten en la portada con botones “Contáctanos” que no llevan a ningún lado.</td><td>Selector “¿Quién eres?” en el hero: un mensaje y un CTA real por público, que además precarga el formulario.</td></tr>
-        <tr><td>Contadores en “+0” (dependen de una animación).</td><td>Cifras con valor final en el HTML y fuente indicada; la animación es solo decorativa.</td></tr>
-        <tr><td>“Próximos eventos” de 2025 aún publicados en 2026.</td><td>Agenda con pestañas Próximos / Realizados y captación de correos cuando no hay fechas.</td></tr>
-        <tr><td>Teléfono “Sin contacto por el momento” en la barra superior.</td><td>Un solo número válido, WhatsApp flotante, mapa y horario.</td></tr>
-        <tr><td>Formulario sin campos visibles de perfil o interés.</td><td>Formulario que califica el lead (perfil + interés) y cita la Ley 29733.</td></tr>
-        <tr><td>Consulting y Talentum con el mismo subtítulo.</td><td>Cuatro servicios diferenciados, con público objetivo y entregables.</td></tr>
-        <tr><td>Fechas de noticias sin año; logos de aliados sin nombre.</td><td>Fechas dd/mm/aaaa, aliados por nivel con texto alternativo y ELE con edición, sede y panelistas.</td></tr>
-        <tr><td>WordPress + Elementor con bloques duplicados y carga diferida por GIF.</td><td>Un solo HTML ligero, semántico, accesible (teclado, contraste, movimiento reducido) y con datos estructurados para Google.</td></tr>
+        <tr><td>Portada estática con tres públicos y botones que no llevan a ningún lado.</td><td>Hero con fotos reales en movimiento, titular animado y selector “¿Quién eres?” que precarga el formulario.</td></tr>
+        <tr><td>Contadores en “+0”.</td><td>Cifras verificadas con fuente; la animación es solo decorativa.</td></tr>
+        <tr><td>Modelo de impacto en texto plano.</td><td>Paletas interactivas con foto y color propio que se expanden solas o al pasar el cursor.</td></tr>
+        <tr><td>ELE como un bloque de texto.</td><td>Galería horizontal inmersiva con afiches, fotos, panelistas y cifras del ELEF 2025.</td></tr>
+        <tr><td>Testimonios sin jerarquía; eventos 2025 como “próximos”.</td><td>Carrusel de testimonios con retratos; línea de tiempo de eventos realizados y captación para 2027.</td></tr>
+        <tr><td>Voluntariado y equipo escondidos en otras páginas.</td><td>Galería de impacto social con visor y sección de equipo por áreas.</td></tr>
+        <tr><td>Teléfono “Sin contacto por el momento”; formulario sin campos.</td><td>WhatsApp, mapa, horario y formulario que califica el contacto (Ley 29733).</td></tr>
+        <tr><td>Un solo color en todo el sitio.</td><td>Paleta dinámica: el color de acento cambia según la sección que se recorre.</td></tr>
       </tbody>
     </table>
-    <p style="font-size:13px;color:var(--muted);margin-top:14px">Por validar con CAENE: asignación exacta de logos a cada nivel de auspicio, uso del número en WhatsApp y cifras para la memoria 2026.</p>
+    <p style="font-size:13px;color:var(--muted);margin-top:14px">Por validar con CAENE: asignación exacta de logos por nivel, uso del número en WhatsApp y cifras de la memoria 2026.</p>
   </div>
 </dialog>
 
 <script>
-// Selector de público del hero
-const AUD = {
-  empresa:{big:"Conecta tu marca con el talento y los líderes que transforman el país.",sub:"Auspicios del ELE, foros con tu sello y employer branding con impacto medible.",cta:"Quiero ser sponsor",interes:"Auspicio ELE",perfil:"Empresa o sponsor",alt:["Ver aliados","#aliados"]},
-  org:{big:"Un puente entre empresas, academia y Estado para el desarrollo sostenible.",sub:"Foros regionales (FRAD), estudios con CAENE Data y alianzas con impacto territorial.",cta:"Proponer una alianza",interes:"Foro o FRAD para mi organización",perfil:"Organismo o institución",alt:["Ver servicios","#servicios"]},
-  estudiante:{big:"Más que un instituto: una red que te abre puertas.",sub:"Aprende de CEOs en el ELE, certifícate y entra a la bolsa de talento de Talentum.",cta:"Quiero participar",interes:"Participar en un evento",perfil:"Estudiante",alt:["Verificar mi certificado","https://caene-verifica.vercel.app/"]}
-};
-const aud = document.getElementById('aud');
-function setAud(k){
-  const a = AUD[k];
-  aud.innerHTML = `<p class="big">${a.big}</p><p class="sub">${a.sub}</p><div class="actions"><a class="btn btn-primary" href="#contacto" data-interes="${a.interes}" data-perfil="${a.perfil}">${a.cta}</a><a class="btn btn-ghost" href="${a.alt[1]}">${a.alt[0]}</a></div>`;
-  document.querySelectorAll('.tabs button').forEach(b=>b.setAttribute('aria-selected', b.dataset.aud===k));
-}
-document.querySelectorAll('.tabs button').forEach(b=>b.addEventListener('click',()=>setAud(b.dataset.aud)));
-setAud('empresa');
+(()=>{
+const $=(s,c=document)=>c.querySelector(s), $$=(s,c=document)=>[...c.querySelectorAll(s)];
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const fine=matchMedia('(pointer:fine)').matches;
+const root=document.documentElement;
 
-// Los CTA precargan el formulario
-document.addEventListener('click',e=>{
-  const t = e.target.closest('[data-interes]');
-  if(!t) return;
-  document.getElementById('f-int').value = t.dataset.interes;
-  if(t.dataset.perfil) document.getElementById('f-perfil').value = t.dataset.perfil;
-});
+/* Telón de entrada (una vez por sesión) */
+const curtain=$('#curtain');
+const start=()=>root.classList.add('ready');
+if(reduce||sessionStorage.getItem('caene-intro')){curtain.remove();start();}
+else{sessionStorage.setItem('caene-intro','1');addEventListener('load',()=>setTimeout(()=>{curtain.classList.add('out');setTimeout(start,350);setTimeout(()=>curtain.remove(),1300)},700));setTimeout(()=>{if(document.body.contains(curtain)){curtain.classList.add('out');start();setTimeout(()=>curtain.remove(),1300)}},3500);}
 
-// Aliados ELE (orden de archivos del sitio actual: 11 platino, 7 oro, 6 plata)
-const ALI = {
-  platino:["Instituto Bicentenario","AJE","Fundación Romero","Hunt Oil","LATAM","Pluspetrol","Intercorp","Aris","Breca","EY","Egesa"],
-  oro:["Pacasmayo","Arca Continental Lindley","BCP","Yichang","AGAP","Grupo EFE","ComexPerú"],
-  plata:["Konecta","TDV Textil del Valle","Consejo Privado Anticorrupción","Belmond","Arcos Dorados","Cruz del Sur"]
-};
-let n = 4;
-for(const tier of ["platino","oro","plata"]){
-  const box = document.querySelector(`[data-tier="${tier}"]`);
-  box.innerHTML = ALI[tier].map(name=>`<figure><img src="img/aliado-${String(n++).padStart(2,'0')}.png" alt="${name}" loading="lazy" width="150" height="80"></figure>`).join('');
-}
+/* Aliados */
+const ALI={platino:["Instituto Bicentenario","AJE","Fundación Romero","Hunt Oil","LATAM","Pluspetrol","Intercorp","Aris","Breca","EY","Egesa"],oro:["Pacasmayo","Arca Continental Lindley","BCP","Yichang","AGAP","Grupo EFE","ComexPerú"],plata:["Konecta","TDV Textil del Valle","Consejo Privado Anticorrupción","Belmond","Arcos Dorados","Cruz del Sur"]};
+let n=4;const all=[];
+for(const t of ['platino','oro','plata']){const box=$(`[data-tier="${t}"]`);box.innerHTML=ALI[t].map(name=>{const src=`img/aliado-${String(n++).padStart(2,'0')}.webp`;all.push([src,name]);return `<figure><img src="${src}" alt="${name}" loading="lazy" width="150" height="80"></figure>`}).join('');}
+const mq=$('#mq');const items=all.map(([s,a])=>`<img src="${s}" alt="${a}" width="64" height="34">`).join('');mq.innerHTML=items+items.replace(/alt="[^"]*"/g,'alt="" aria-hidden="true"');
 
-// Pestañas de agenda
-document.querySelectorAll('.agenda-tabs button').forEach(b=>b.addEventListener('click',()=>{
-  document.querySelectorAll('.agenda-tabs button').forEach(x=>x.setAttribute('aria-selected', x===b));
-  document.getElementById('tab-prox').hidden = b.dataset.tab!=='prox';
-  document.getElementById('tab-real').hidden = b.dataset.tab!=='real';
-}));
+/* Selector de público */
+const AUD={
+ empresa:{big:"Conecta tu marca con el talento y los líderes que transforman el país.",sub:"Auspicios del ELE, foros con tu sello y employer branding con impacto medible.",cta:"Quiero ser sponsor",interes:"Auspicio ELE",perfil:"Empresa o sponsor",alt:["Ver aliados","#aliados"]},
+ org:{big:"Un puente entre empresas, academia y Estado para el desarrollo sostenible.",sub:"Foros regionales (FRAD), sondeos con CAENE Data y alianzas con impacto territorial.",cta:"Proponer una alianza",interes:"Foro o FRAD para mi organización",perfil:"Organismo o institución",alt:["Ver servicios","#servicios"]},
+ estudiante:{big:"Más que un instituto: una red que te abre puertas.",sub:"Aprende de CEOs en el ELE, certifícate y entra a la bolsa de talento de Talentum.",cta:"Quiero participar",interes:"Participar en un evento",perfil:"Estudiante",alt:["Verificar mi certificado","https://caene-verifica.vercel.app/"]}};
+const aud=$('#aud'),pill=$('.tabs .pill'),tabs=$$('.tabs button');
+function setAud(k){const a=AUD[k];aud.innerHTML=`<p class="big">${a.big}</p><p class="sub">${a.sub}</p><div class="actions"><a class="btn btn-primary magnet" href="#contacto" data-interes="${a.interes}" data-perfil="${a.perfil}">${a.cta} <span class="arr">→</span></a><a class="btn btn-line" href="${a.alt[1]}">${a.alt[0]}</a></div>`;
+ tabs.forEach(b=>{const on=b.dataset.aud===k;b.setAttribute('aria-selected',on);if(on){pill.style.width=b.offsetWidth+'px';pill.style.transform=`translateX(${b.offsetLeft-5}px)`}});}
+tabs.forEach(b=>b.addEventListener('click',()=>setAud(b.dataset.aud)));
+setAud('empresa');addEventListener('resize',()=>setAud(tabs.find(b=>b.getAttribute('aria-selected')==='true').dataset.aud));
+addEventListener('load',()=>setAud(tabs.find(b=>b.getAttribute('aria-selected')==='true').dataset.aud));
+document.addEventListener('click',e=>{const t=e.target.closest('[data-interes]');if(!t)return;$('#f-int').value=t.dataset.interes;if(t.dataset.perfil)$('#f-perfil').value=t.dataset.perfil;});
 
-// Suscripción (sin backend: abre el correo)
-document.getElementById('subForm').addEventListener('submit',e=>{
-  e.preventDefault();
-  const m = document.getElementById('subMail').value;
-  location.href = `mailto:contacto@caene.org.pe?subject=${encodeURIComponent('Avísenme de la agenda 2027')}&body=${encodeURIComponent('Quiero recibir la próxima convocatoria en: '+m)}`;
-  document.getElementById('subOk').style.display='block';
-});
+/* Palabra rotativa del titular */
+const rs=$$('#rot span');let ri=0;
+if(!reduce)setInterval(()=>{const cur=rs[ri];cur.classList.remove('on');cur.classList.add('off');ri=(ri+1)%rs.length;rs[ri].classList.remove('off');rs[ri].classList.add('on');setTimeout(()=>cur.classList.remove('off'),800)},3200);
 
-// Formulario de contacto (sin backend: arma el correo; reemplazar por endpoint o CRM)
-document.getElementById('contactForm').addEventListener('submit',e=>{
-  e.preventDefault();
-  const f = e.target;
-  if(!f.checkValidity()){ f.reportValidity(); return; }
-  const d = Object.fromEntries(new FormData(f));
-  const body = `Nombre: ${d.nombre}\nCorreo: ${d.correo}\nCelular: ${d.telefono||'-'}\nOrganización: ${d.organizacion||'-'}\nPerfil: ${d.perfil}\nInterés: ${d.interes}\n\n${d.mensaje||''}`;
-  location.href = `mailto:contacto@caene.org.pe?subject=${encodeURIComponent('Web CAENE: '+d.interes)}&body=${encodeURIComponent(body)}`;
-  document.getElementById('formOk').style.display='block';
-});
+/* Diapositivas del hero */
+const sl=$$('.slides div');let si=0;
+if(!reduce)setInterval(()=>{sl[si].classList.remove('on');si=(si+1)%sl.length;sl[si].classList.add('on')},6500);
 
-// Menú móvil
-const burger = document.getElementById('burger'), menu = document.getElementById('menu');
-burger.addEventListener('click',()=>{ const o = menu.classList.toggle('open'); burger.setAttribute('aria-expanded',o); });
-menu.addEventListener('click',e=>{ if(e.target.tagName==='A'){ menu.classList.remove('open'); burger.setAttribute('aria-expanded',false);} });
+/* Parallax del collage del hero con el mouse */
+const stack=$('#stack');
+if(fine&&!reduce){addEventListener('mousemove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;$$('[data-depth]',stack).forEach(el=>{const d=+el.dataset.depth;el.style.translate=`${-x*d}px ${-y*d}px`})},{passive:true});}
 
-// Encabezado con sombra al desplazar
-const hdr = document.querySelector('header.site');
-addEventListener('scroll',()=>hdr.classList.toggle('scrolled', scrollY>10),{passive:true});
+/* Revelado al entrar en pantalla */
+const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target)}}),{threshold:.15,rootMargin:'0px 0px -6% 0px'});
+$$('.rv,.clip,.hl,.stat').forEach(el=>io.observe(el));
 
-// Diálogo de mejoras
-const dlg = document.getElementById('dlg');
-document.getElementById('openDlg').onclick = ()=>dlg.showModal();
-document.getElementById('closeDlg').onclick = ()=>dlg.close();
-dlg.addEventListener('click',e=>{ if(e.target===dlg) dlg.close(); });
+/* Conteo de cifras */
+const fmt=v=>v.toLocaleString('es-PE').replace(/,/g,' ');
+const co=new IntersectionObserver(es=>es.forEach(en=>{if(!en.isIntersecting)return;co.unobserve(en.target);const el=en.target,end=+el.dataset.count,pre=el.dataset.prefix||'',suf=el.dataset.suffix||'';if(reduce)return;const t0=performance.now();const tick=t=>{const p=Math.min(1,(t-t0)/1800),v=Math.round(end*(1-Math.pow(1-p,4)));el.textContent=pre+fmt(v)+suf;if(p<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}),{threshold:.6});
+$$('[data-count]').forEach(el=>co.observe(el));
 
-document.getElementById('yr').textContent = new Date().getFullYear();
+/* Paleta dinámica: color de acento por sección + menú activo */
+const secs=$$('[data-accent]');
+const ao=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){root.style.setProperty('--accent',en.target.dataset.accent);const id=en.target.id;$$('.menu a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+id))}}),{rootMargin:'-45% 0px -50% 0px'});
+secs.forEach(s=>ao.observe(s));
 
-// Revelado y conteo (progresivo: sin JS, todo queda visible con su valor final)
-const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-if(!reduce && 'IntersectionObserver' in window){
-  const io = new IntersectionObserver(es=>es.forEach(en=>{ if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target);} }),{threshold:.12});
-  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
-  const co = new IntersectionObserver(es=>es.forEach(en=>{
-    if(!en.isIntersecting) return; co.unobserve(en.target);
-    const el = en.target, end = +el.dataset.count, pre = el.dataset.prefix||'', suf = el.dataset.suffix||'', t0 = performance.now();
-    const tick = t=>{ const p = Math.min(1,(t-t0)/1200), v = Math.round(end*(1-Math.pow(1-p,3))); el.textContent = pre+v+suf; if(p<1) requestAnimationFrame(tick); };
-    requestAnimationFrame(tick);
-  }),{threshold:.6});
-  document.querySelectorAll('[data-count]').forEach(el=>co.observe(el));
-} else {
-  document.querySelectorAll('.reveal').forEach(el=>el.classList.add('in'));
-}
+/* Paletas del modelo de impacto */
+const pals=$$('.pal');let pi=0,pTimer,pUser=false;
+function openPal(i,auto){pals.forEach((p,k)=>{p.classList.toggle('open',k===i);p.setAttribute('aria-expanded',k===i);const b=$('.bar',p);b.classList.remove('run');});pi=i;if(auto&&!pUser&&!reduce){const b=$('.bar',pals[i]);void b.offsetWidth;b.classList.add('run');}}
+function cycle(){clearTimeout(pTimer);if(pUser||reduce)return;pTimer=setTimeout(()=>{openPal((pi+1)%pals.length,true);cycle()},5000)}
+pals.forEach((p,i)=>{p.addEventListener('click',()=>{pUser=true;clearTimeout(pTimer);openPal(i)});if(fine)p.addEventListener('mouseenter',()=>{pUser=true;clearTimeout(pTimer);openPal(i)});p.addEventListener('focus',()=>{pUser=true;clearTimeout(pTimer);openPal(i)})});
+new IntersectionObserver((es,o)=>es.forEach(en=>{if(en.isIntersecting){openPal(0,true);cycle();o.disconnect()}}),{threshold:.4}).observe($('#palettes'));
+
+/* Tarjetas de servicio: inclinación 3D y foco */
+if(fine&&!reduce)$$('[data-tilt]').forEach(c=>{c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;c.style.setProperty('--mx',x*100+'%');c.style.setProperty('--my',y*100+'%');c.style.transform=`rotateY(${(x-.5)*10}deg) rotateX(${(.5-y)*8}deg) translateY(-6px)`});c.addEventListener('mouseleave',()=>{c.style.transform=''})});
+
+/* Botones magnéticos */
+if(fine&&!reduce)document.addEventListener('mousemove',e=>{const m=e.target.closest('.magnet');$$('.magnet').forEach(b=>{if(b!==m)b.style.transform=''});if(!m)return;const r=m.getBoundingClientRect();m.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.25}px,${(e.clientY-r.top-r.height/2)*.35}px)`},{passive:true});
+
+/* CTA final: brillo que sigue al cursor */
+const fin=$('#final');if(fine)fin.addEventListener('mousemove',e=>{const r=fin.getBoundingClientRect();fin.style.setProperty('--fx',(e.clientX-r.left)/r.width*100+'%');fin.style.setProperty('--fy',(e.clientY-r.top)/r.height*100+'%')});
+
+/* ELE: galería horizontal fijada al desplazamiento */
+const ele=$('#ele'),track=$('#eleTrack'),eprog=$('#eleProg');
+let eleOn=false;
+function setupEle(){eleOn=innerWidth>900&&!reduce;ele.classList.toggle('native',!eleOn);if(eleOn){ele.style.height=(track.scrollWidth-innerWidth+innerHeight)+'px'}else{ele.style.height='';track.style.transform=''}}
+
+/* Encabezado, progreso y efectos ligados al desplazamiento */
+const hdr=$('#hdr'),prog=$('#progress'),rail=$('#rail'),tl=$('#timeline'),hero=$('.hero');
+const speeds=$$('[data-speed]');let lastY=scrollY,ticking=false;
+function onScroll(){
+ const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+ prog.style.transform=`scaleX(${y/h})`;
+ hdr.classList.toggle('solid',y>hero.offsetHeight-90);
+ hdr.classList.toggle('hide',y>lastY&&y>600&&!$('#menu').classList.contains('open'));lastY=y;
+ if(eleOn){const p=Math.min(1,Math.max(0,(y-ele.offsetTop)/(ele.offsetHeight-innerHeight)));track.style.transform=`translate3d(${-p*(track.scrollWidth-innerWidth)}px,0,0)`;eprog.style.transform=`scaleX(${p})`}
+ const tr=tl.getBoundingClientRect();rail.style.transform=`scaleY(${Math.min(1,Math.max(0,(innerHeight*.6-tr.top)/tr.height))})`;
+ if(!reduce)speeds.forEach(el=>{const r=el.parentElement.getBoundingClientRect();const c=r.top+r.height/2-innerHeight/2;el.style.translate=`0 ${c*+el.dataset.speed}px`});
+ ticking=false;}
+addEventListener('scroll',()=>{if(!ticking){requestAnimationFrame(onScroll);ticking=true}},{passive:true});
+addEventListener('resize',()=>{setupEle();onScroll()});
+addEventListener('load',()=>{setupEle();onScroll()});
+$$('img',track).forEach(i=>i.addEventListener('load',()=>{setupEle();onScroll()}));
+setupEle();onScroll();
+
+/* Testimonios */
+const qs=$$('.q'),qd=$('#qdots'),qbox=$('#quotes');let qi=0,qT;
+qd.innerHTML=qs.map((_,i)=>`<button role="tab" aria-label="Testimonio ${i+1}"><i></i></button>`).join('');
+const qb=$$('button',qd);
+function showQ(i){qi=(i+qs.length)%qs.length;qs.forEach((q,k)=>q.classList.toggle('on',k===qi));qb.forEach((b,k)=>{b.classList.remove('on');b.classList.toggle('done',k<qi);b.setAttribute('aria-selected',k===qi)});void qb[qi].offsetWidth;qb[qi].classList.add('on');clearTimeout(qT);if(!reduce)qT=setTimeout(()=>{if(!qbox.parentElement.classList.contains('paused'))showQ(qi+1);else showQ(qi)},7000)}
+qb.forEach((b,i)=>b.onclick=()=>showQ(i));$('#qprev').onclick=()=>showQ(qi-1);$('#qnext').onclick=()=>showQ(qi+1);
+const vwrap=qbox.parentElement;vwrap.addEventListener('mouseenter',()=>{vwrap.classList.add('paused');clearTimeout(qT)});vwrap.addEventListener('mouseleave',()=>{vwrap.classList.remove('paused');showQ(qi)});
+let sx=0;qbox.addEventListener('touchstart',e=>sx=e.touches[0].clientX,{passive:true});qbox.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)showQ(qi+(d<0?1:-1))});
+showQ(0);
+
+/* Galería con visor */
+const gb=$$('#gallery button'),lb=$('#lb'),lbImg=$('#lbImg'),lbCap=$('#lbCap');let gi=0;
+function showG(i){gi=(i+gb.length)%gb.length;const im=$('img',gb[gi]);lbImg.src=im.src;lbImg.alt=im.alt;lbCap.textContent=gb[gi].dataset.cap;lbImg.style.animation='none';void lbImg.offsetWidth;lbImg.style.animation=''}
+gb.forEach((b,i)=>b.onclick=()=>{showG(i);lb.showModal()});
+$('#lbPrev').onclick=()=>showG(gi-1);$('#lbNext').onclick=()=>showG(gi+1);$('#lbClose').onclick=()=>lb.close();
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')showG(gi-1);if(e.key==='ArrowRight')showG(gi+1)});
+lb.addEventListener('click',e=>{if(e.target===lb||e.target.classList.contains('lb-in'))lb.close()});
+
+/* Equipo por áreas */
+const ab=$$('.areas button'),ti=$$('#teamPhoto img');
+ab.forEach(b=>b.onclick=()=>{ab.forEach(x=>x.setAttribute('aria-selected',x===b));ti.forEach((im,k)=>im.classList.toggle('on',k===+b.dataset.i))});
+
+/* Formularios (sin servidor: arman el correo) */
+$('#subForm').addEventListener('submit',e=>{e.preventDefault();const m=$('#subMail').value;location.href=`mailto:contacto@caene.org.pe?subject=${encodeURIComponent('Avísenme de la agenda 2027')}&body=${encodeURIComponent('Quiero recibir la próxima convocatoria en: '+m)}`;$('#subOk').style.display='block'});
+$('#contactForm').addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(!f.checkValidity()){f.reportValidity();return}const d=Object.fromEntries(new FormData(f));const body=`Nombre: ${d.nombre}\nCorreo: ${d.correo}\nCelular: ${d.telefono||'-'}\nOrganización: ${d.organizacion||'-'}\nPerfil: ${d.perfil}\nInterés: ${d.interes}\n\n${d.mensaje||''}`;location.href=`mailto:contacto@caene.org.pe?subject=${encodeURIComponent('Web CAENE: '+d.interes)}&body=${encodeURIComponent(body)}`;$('#formOk').style.display='block'});
+
+/* Menú móvil */
+const burger=$('#burger'),menu=$('#menu');
+burger.onclick=()=>{const o=menu.classList.toggle('open');burger.setAttribute('aria-expanded',o);hdr.classList.add('solid')};
+menu.addEventListener('click',e=>{if(e.target.tagName==='A'){menu.classList.remove('open');burger.setAttribute('aria-expanded',false)}});
+
+/* Diálogo de cambios */
+const dlg=$('#dlg');$('#openDlg').onclick=()=>dlg.showModal();$('#closeDlg').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$('#yr').textContent=new Date().getFullYear();
+})();
 </script>
 </body>
 </html>
