@@ -143,6 +143,7 @@ jobs:
           mkdir -p "$RUNNER_TEMP/build" _site
           cp -a proyectos/. "$RUNNER_TEMP/build/"
           cp index.html _site/
+          cp -a proyectos/caene-propuesta _site/caene-propuesta
           touch _site/.nojekyll
           python - <<'PY'
           import json, datetime
@@ -212,7 +213,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html taller-estadistica-garrita/dengue/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html; do
+          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html taller-estadistica-garrita/dengue/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html caene-propuesta/index.html; do
             test -s "_site/$page"
           done
       - uses: actions/configure-pages@v5
