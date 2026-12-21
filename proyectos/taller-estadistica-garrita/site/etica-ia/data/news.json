@@ -1,36 +1,49 @@
 {
- "checked": "2026-12-21T08:52:09.809170+00:00",
+ "checked": "2026-12-21T10:19:44.257384+00:00",
  "changes": {
-  "checked": "2026-12-21T08:52:09.809170+00:00",
-  "baseline": "2026-12-21T08:20:27.178320+00:00",
+  "checked": "2026-12-21T10:19:44.257384+00:00",
+  "baseline": "2026-12-21T10:07:14.189475+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-21T06:07:31.295707+00:00",
-  "baseline": "2026-12-21T05:18:20.296678+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
   "items": [
    {
-    "t": "Peruano funda startup que promueve uso de agentes de voz con IA en las empresas",
-    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWDRhQTNEU1NRR0hYTnAwOTZuUllQSDlUSXVBMW1pV2lPWm1JQl9IOHNPNEs0eFpadUFJaXBKaWVjcWQtRTJKWU9DTDlCQzZOOUZHUE8wdFJWcGRmelB0OUhGMnhUMnlfMUZhVTRMQ1dReUJ0ZTVXX0ZhNGF2SWVEdDBlMmpQNWdsWlhvdDBZc3JoWWdVTzBQRkNPUEtFMjZvVTdEY1A0Uzl5WlFUbWc?oc=5",
-    "d": "2026-12-21T05:24:10+00:00",
-    "f": "Agencia Andina",
-    "r": "Perú",
+    "t": "Trump y la inteligencia artificial: por qué rechaza una regulación mundial y qué hablaría con China",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRDBmblJfakdURnBrM0RyTndlVUxvRi1VV0tUZnpLQWlfbHNsc2xjZTJMVW5LZHE1dC04bldrdjE4dmJ6aGxUXzFlYnAzRVVWeDJKVlBia2x3Yk5sRHNNMHJFT0xkWG1aQkRtWnBQMlAtZGtfS3RPRXBEMUQtUW9aeHJRWTVZRGFJaDBKbVZWTzZaeGdEazBjV2tqZW1iRTRYUjk4OGVjeG00aU9VVEVrVHl5RW02QTBtZkdVUDlyNkY2TnZWYzJPSlJzWWltMUZ5OW1fRGpyRDM?oc=5",
+    "d": "2026-12-16T14:12:41+00:00",
+    "f": "Revista Mercado",
+    "r": "Mundo",
     "s": "",
-    "src": "andina",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-21T08:52:09.809170+00:00",
- "updated_lima": "21/12/2026 03:52",
+ "last_changes": {
+  "checked": "2026-12-21T10:19:44.257384+00:00",
+  "baseline": "2026-12-21T10:07:14.189475+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 0,
+  "items": [
+   {
+    "t": "Trump y la inteligencia artificial: por qué rechaza una regulación mundial y qué hablaría con China",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRDBmblJfakdURnBrM0RyTndlVUxvRi1VV0tUZnpLQWlfbHNsc2xjZTJMVW5LZHE1dC04bldrdjE4dmJ6aGxUXzFlYnAzRVVWeDJKVlBia2x3Yk5sRHNNMHJFT0xkWG1aQkRtWnBQMlAtZGtfS3RPRXBEMUQtUW9aeHJRWTVZRGFJaDBKbVZWTzZaeGdEazBjV2tqZW1iRTRYUjk4OGVjeG00aU9VVEVrVHl5RW02QTBtZkdVUDlyNkY2TnZWYzJPSlJzWWltMUZ5OW1fRGpyRDM?oc=5",
+    "d": "2026-12-16T14:12:41+00:00",
+    "f": "Revista Mercado",
+    "r": "Mundo",
+    "s": "",
+    "src": "normas-mundo",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   }
+  ]
+ },
+ "updated": "2026-12-21T10:19:44.257384+00:00",
+ "updated_lima": "21/12/2026 05:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -116,7 +129,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 27
+   "count": 28
   },
   {
    "id": "infobae",
@@ -156,7 +169,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 57
   },
   {
    "id": "uso-pe",
@@ -166,7 +179,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 39
+   "count": 40
   },
   {
    "id": "privacidad-pe",
@@ -186,7 +199,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 73
+   "count": 76
   },
   {
    "id": "normas-mundo",
@@ -590,6 +603,17 @@
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOMF9DV0NWNGxXY1JBa2ZXLWMwMGEwTHZIWHVYcDBzSVVyWXZPR3VreUJmaDR5U0tJZkVYWU5UWUp5MHpNZkhVbDUtUExYR1ZFWW1rcFRUZWdoMHA5WDc2M2xZX1hreWs1c1FOWWRpSmsyeE52RURhVDVYbHh1eThpM0pzdHFRMjlNQkVLUXFqYlh3R19aSTZKdDE2cjBZTXFqc2lj?oc=5",
    "d": "2026-12-16T15:06:42+00:00",
    "f": "Diario El Salvador",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
+   "t": "Trump y la inteligencia artificial: por qué rechaza una regulación mundial y qué hablaría con China",
+   "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNRDBmblJfakdURnBrM0RyTndlVUxvRi1VV0tUZnpLQWlfbHNsc2xjZTJMVW5LZHE1dC04bldrdjE4dmJ6aGxUXzFlYnAzRVVWeDJKVlBia2x3Yk5sRHNNMHJFT0xkWG1aQkRtWnBQMlAtZGtfS3RPRXBEMUQtUW9aeHJRWTVZRGFJaDBKbVZWTzZaeGdEazBjV2tqZW1iRTRYUjk4OGVjeG00aU9VVEVrVHl5RW02QTBtZkdVUDlyNkY2TnZWYzJPSlJzWWltMUZ5OW1fRGpyRDM?oc=5",
+   "d": "2026-12-16T14:12:41+00:00",
+   "f": "Revista Mercado",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
