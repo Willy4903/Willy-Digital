@@ -1,36 +1,36 @@
 {
- "checked": "2026-12-22T14:20:12.604842+00:00",
+ "checked": "2026-12-22T18:22:28.067854+00:00",
  "changes": {
-  "checked": "2026-12-22T14:20:12.604842+00:00",
-  "baseline": "2026-12-22T14:07:16.034215+00:00",
+  "checked": "2026-12-22T18:22:28.067854+00:00",
+  "baseline": "2026-12-22T18:07:16.977903+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
   "items": []
  },
  "last_changes": {
-  "checked": "2026-12-22T14:07:16.034215+00:00",
-  "baseline": "2026-12-22T12:19:52.290572+00:00",
+  "checked": "2026-12-22T17:34:45.513746+00:00",
+  "baseline": "2026-12-22T16:20:02.743570+00:00",
   "comparable": true,
-  "added_count": 0,
-  "revised_count": 1,
+  "added_count": 1,
+  "revised_count": 0,
   "items": [
    {
-    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
-    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
-    "d": "2026-12-10T05:01:18+00:00",
-    "f": "Alicia",
+    "t": "Estudio: uso constante de chatbots de IA se asocia a menor bienestar mental en Perú",
+    "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpKRnNnUlBfZXVQOGUxai15VVp2cnZiRjE0ZUdnVzFxVWNiU25STE44cmZYWVhpUlBqSDdhTkZiNkJ2bVFqMm4xeEM0YzJOX0xkbXhwYkI5Mmc5djhnYzIxaC1CMXVuM0ZXMFNkLXIxaUpHdHdNMWVXNDhvbkU4MFNoY0w2My1HU3BEVXV1U0pOWEdxVFAzREswYkZIUXVKd0o3Y2RZYVlSNW0wSHJESnBuRm4?oc=5",
+    "d": "2026-12-22T16:10:03+00:00",
+    "f": "Serperuano",
     "r": "Perú",
     "s": "",
-    "src": "gobpe",
-    "c": "etica",
-    "topic": "normativa",
-    "change": "revised"
+    "src": "uso-pe",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
    }
   ]
  },
- "updated": "2026-12-22T14:20:12.604842+00:00",
- "updated_lima": "22/12/2026 09:20",
+ "updated": "2026-12-22T18:22:28.067854+00:00",
+ "updated_lima": "22/12/2026 13:22",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -126,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 8
+   "count": 7
   },
   {
    "id": "cepal",
@@ -156,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 54
   },
   {
    "id": "uso-pe",
@@ -166,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 42
+   "count": 43
   },
   {
    "id": "privacidad-pe",
@@ -196,10 +196,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 91
   }
  ],
  "items": [
+  {
+   "t": "Estudio: uso constante de chatbots de IA se asocia a menor bienestar mental en Perú",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRHpKRnNnUlBfZXVQOGUxai15VVp2cnZiRjE0ZUdnVzFxVWNiU25STE44cmZYWVhpUlBqSDdhTkZiNkJ2bVFqMm4xeEM0YzJOX0xkbXhwYkI5Mmc5djhnYzIxaC1CMXVuM0ZXMFNkLXIxaUpHdHdNMWVXNDhvbkU4MFNoY0w2My1HU3BEVXV1U0pOWEdxVFAzREswYkZIUXVKd0o3Y2RZYVlSNW0wSHJESnBuRm4?oc=5",
+   "d": "2026-12-22T16:10:03+00:00",
+   "f": "Serperuano",
+   "r": "Perú",
+   "s": "",
+   "src": "uso-pe",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "El algoritmo no firma la historia clínica: responsabilidad del establecimiento de salud por el diagnóstico asistido por inteligencia artificial en el derecho peruano de protección al consumidor",
    "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOTjNhTlo1ZXlBdmpqbzVWenNuZTctVUNDelhBSUZabnNEQVU2RzV5OHVuOFViZElmc19CV1JpOE1LenFMdHdfTU5mclJkZzEyU1BJU2NDdDBMcUUtXzlpcUdFQm5LeUo3bDUtdEoxUjZVSGRSUThXNF9RanZKU1EzOE1BQVRlNlV2cGdJX0tkX1Z4SXJMTXdsLWMwLURZZVhjUlZJb0FLV1JyRDAtT011WGJTOXRRZDluZENkOE5pTzVPeS05b1ZScTJ0MG0wUUlPWlJVTThpb3R0QXdYaldQOTBvWGJIaVJtRUxYRnY5aGxYTjZHelBzeXpLeThfdVFXSG9ZaS1xbi1jQQ?oc=5",
@@ -394,7 +405,7 @@
    "f": "Infobae",
    "r": "Latam",
    "s": "",
-   "src": "infobae",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -449,7 +460,7 @@
    "f": "Comisión Económica para América Latina y el Caribe",
    "r": "Latam",
    "s": "",
-   "src": "cepal",
+   "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
   },
@@ -1491,7 +1502,7 @@
    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
    "d": "2026-12-10T05:01:18+00:00",
-   "f": "Alicia",
+   "f": "ALICIA (Concytec)",
    "r": "Perú",
    "s": "",
    "src": "gobpe",
