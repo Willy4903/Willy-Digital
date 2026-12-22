@@ -5,7 +5,7 @@ if (modo === 'glb') {
   const { NodeIO } = await import('@gltf-transform/core'), { ALL_EXTENSIONS, EXTMeshoptCompression } = await import('@gltf-transform/extensions'), { reorder } = await import('@gltf-transform/functions'), { MeshoptEncoder, MeshoptDecoder } = await import('meshoptimizer');
   await MeshoptEncoder.ready; await MeshoptDecoder.ready;
   const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.encoder': MeshoptEncoder, 'meshopt.decoder': MeshoptDecoder }), doc = await io.read(a);
-  await doc.transform(reorder({ encoder: MeshoptEncoder, target: 'size', cleanup: false }));
+  await doc.transform(reorder({ encoder: MeshoptEncoder, target: 'size', cleanup: true }));
   doc.createExtension(EXTMeshoptCompression).setRequired(true).setEncoderOptions({ method: EXTMeshoptCompression.EncoderMethod.QUANTIZE });
   await io.write(b, doc); console.log(b, (fs.statSync(a).size / 1e6).toFixed(2), '→', (fs.statSync(b).size / 1e6).toFixed(2), 'MB');
 } else {

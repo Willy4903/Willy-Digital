@@ -141,5 +141,15 @@ def letreros():
     k = alfa > .02; b = borra(np.where(k[..., None], col, 0).astype(np.float32), 9); w = borra(k.astype(np.float32), 9); col = np.where(k[..., None], col, b/np.maximum(w, 1e-3)[..., None])
     guarda('letreros_color', np.dstack([col, alfa]).astype(np.float32), True); json.dump(R, open(f'{SAL}/letreros.json', 'w'))
 
+def detalle():
+    """Microrrelieve repetible para ver de cerca: normales en RG, variación de color en B y de rugosidad en A, todo centrado en 0,5."""
+    N = 512; c = luma(lee('ph/texturas/concrete_wall_006/Diffuse.jpg', 2048, True)); n = lee('ph/texturas/concrete_wall_006/nor_gl.png', 2048)[..., :3]*2-1
+    def periodica(m):                                  # funde el borde con una copia desplazada para que repita sin costura
+        a = m[200:200+N, 300:300+N]; b = m[200+N//2:200+N//2+N, 300+N//2+400:300+N//2+N+400]; x = np.minimum(np.arange(N), np.arange(N)[::-1])/(N*.18); t = np.clip(np.minimum(x[None], x[:, None]), 0, 1); t = (t*t*(3-2*t))
+        b = np.roll(b, (N//2, N//2), (0, 1)); return a*(t[..., None] if a.ndim == 3 else t)+b*(1-(t[..., None] if a.ndim == 3 else t))
+    alto = lambda m, s: m-borra(m, s)
+    h = alto(periodica(c), 14); h /= h.std(); g = ruido(N, N, 5, 71, .9)-.5; h = h*.8+g/g.std()*.55; nn = normal_de(h, 1.1)[..., :2]*.55+alto(periodica(n[..., :2]), 14)*.9
+    o = np.dstack([np.clip(nn*.5+.5, 0, 1), np.clip(h*.075+.5, 0, 1), np.clip(-h*.07+.5, 0, 1)]); cv2.imwrite(f'{SAL}/detalle.png', (o[..., [2, 1, 0, 3]]*255+.5).astype(np.uint8)); print('detalle', o.std((0, 1)))
+
 if __name__ == '__main__':
     for a in sys.argv[1:]: globals()[a]()

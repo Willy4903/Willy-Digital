@@ -1,0 +1,6 @@
+// node simplifica.mjs entrada.bin salida.bin triángulos : reduce la malla del escultor con meshoptimizer, cuidando normales
+import fs from 'node:fs'; import { MeshoptSimplifier as M } from 'meshoptimizer'; await M.ready;
+const [, , a, b, n] = process.argv, d = fs.readFileSync(a), u = d.buffer.slice(d.byteOffset, d.byteOffset + d.length), [nv, nt] = new Uint32Array(u, 0, 2), P = new Float32Array(u, 8, nv * 3), N = new Float32Array(u, 8 + nv * 12, nv * 3), I = new Uint32Array(u, 8 + nv * 24, nt * 3);
+const [r, e] = M.simplifyWithAttributes(I, P, 3, N, 3, [.35, .35, .35], null, +n * 3, 1, []); const m = new Int32Array(nv).fill(-1); let k = 0; const o = new Uint32Array(r.length); for (let i = 0; i < r.length; i++) { if (m[r[i]] < 0) m[r[i]] = k++; o[i] = m[r[i]]; }
+const p = new Float32Array(k * 3), q = new Float32Array(k * 3); for (let i = 0; i < nv; i++) if (m[i] >= 0) for (let c = 0; c < 3; c++) { p[m[i] * 3 + c] = P[i * 3 + c]; q[m[i] * 3 + c] = N[i * 3 + c]; }
+fs.writeFileSync(b, Buffer.concat([Buffer.from(new Uint32Array([k, o.length / 3]).buffer), Buffer.from(p.buffer), Buffer.from(q.buffer), Buffer.from(o.buffer)])); console.log(b, nt, '→', o.length / 3, 'triángulos, error', (e * 100).toFixed(3), '%');
