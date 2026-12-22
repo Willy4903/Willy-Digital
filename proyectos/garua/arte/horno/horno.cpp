@@ -121,13 +121,13 @@ int main(int ac, char** av) {
   // Sondas de armónicos esféricos (L2) para personajes y arma
   { vector<float> o(sh.size()*9*G, 0.f); const int n = 25600;
     #pragma omp parallel for schedule(dynamic, 1)
-    for (size_t i = 0; i < sh.size(); i++) { Rng g(i+99); for (int k = 0; k < n; k++) { float z = 1-2*((k%160)+g.f())/160, a = 2*PI*((k/160)+g.f())/160, s = sqrtf(max(0.f, 1-z*z)); V d = {s*cosf(a), z, s*sinf(a)}; RTCRayHit h; rayo(h, sh[i].p, d, 0, 1e4f); float c[G] = {}; if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) { float q3[3]; cielo(d, q3); c[4] = q3[2]*3; } else { prim(h); saliente(h, d, c, false); }   // solo luz indirecta: el juego suma las lámparas
+    for (size_t i = 0; i < sh.size(); i++) { Rng g(i+99); for (int k = 0; k < n; k++) { float z = 1-2*((k%160)+g.f())/160, a = 2*PI*((k/160)+g.f())/160, s = sqrtf(max(0.f, 1-z*z)); V d = {s*cosf(a), z, s*sinf(a)}; RTCRayHit h; rayo(h, sh[i].p, d, 0, 1e4f); float c[G] = {}; if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) { float q3[3]; cielo(d, q3); c[4] = abierto ? q3[1]*2*escCielo : q3[2]*3; } else { prim(h); saliente(h, d, c, false); }   // solo luz indirecta: el juego suma las lámparas
       float Y[9] = {.282095f, .488603f*d.y, .488603f*d.z, .488603f*d.x, 1.092548f*d.x*d.y, 1.092548f*d.y*d.z, .315392f*(3*d.z*d.z-1), 1.092548f*d.x*d.z, .546274f*(d.x*d.x-d.y*d.y)}; for (int q2 = 0; q2 < 9; q2++) for (int c2 = 0; c2 < G; c2++) o[(i*9+q2)*G+c2] += c[c2]*Y[q2]*4*PI/n; } }
     q = sh.size(); fwrite(&q, 4, 1, f); fwrite(o.data(), 4, o.size(), f); }
   // Sondas de reflejo en proyección equirrectangular de 512 × 256, sin filtrar
   { const int A = 512, B = 256, n = 24; vector<float> o(rf.size()*A*B*G, 0.f);
     #pragma omp parallel for schedule(dynamic, 1) collapse(2)
-    for (size_t i = 0; i < rf.size(); i++) for (int y = 0; y < B; y++) for (int x = 0; x < A; x++) { Rng g((i*B+y)*A+x+5); float* s = &o[((i*B+y)*A+x)*G]; for (int k = 0; k < n; k++) { float th = PI*(y+g.f())/B, ph = 2*PI*(x+g.f())/A; V d = {sinf(th)*cosf(ph), cosf(th), sinf(th)*sinf(ph)}; RTCRayHit h; rayo(h, rf[i].p, d, 0, 1e4f); float c[G] = {}; if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) { float q3[3]; cielo(d, q3); c[4] = q3[2]*3; } else { prim(h); saliente(h, d, c, true); } for (int j = 0; j < G; j++) s[j] += c[j]/n; } }
+    for (size_t i = 0; i < rf.size(); i++) for (int y = 0; y < B; y++) for (int x = 0; x < A; x++) { Rng g((i*B+y)*A+x+5); float* s = &o[((i*B+y)*A+x)*G]; for (int k = 0; k < n; k++) { float th = PI*(y+g.f())/B, ph = 2*PI*(x+g.f())/A; V d = {sinf(th)*cosf(ph), cosf(th), sinf(th)*sinf(ph)}; RTCRayHit h; rayo(h, rf[i].p, d, 0, 1e4f); float c[G] = {}; if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) { float q3[3]; cielo(d, q3); c[4] = abierto ? q3[1]*2*escCielo*1.35f : q3[2]*3; } else { prim(h); saliente(h, d, c, true); } for (int j = 0; j < G; j++) s[j] += c[j]/n; } }
     q = rf.size(); fwrite(&q, 4, 1, f); fwrite(o.data(), 4, o.size(), f); }
   fclose(f); fprintf(stderr, "listo %.1f s\n", seg()); return 0;
 }

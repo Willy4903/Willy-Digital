@@ -1,5 +1,6 @@
 import * as THREE from 'three';
 import type { Lote } from './recursos';
+import type { IdArma } from '../arsenal';
 import type { Nivel3D, Clave } from './nivel3d';
 
 const u = <T>(value: T) => ({ value });
@@ -53,57 +54,99 @@ void main() {
   col *= uExpo; float m = max(col.r, max(col.g, col.b)); o = vec4(tono(col) + (ign(gl_FragCoord.xy) - .5) / 255., clamp((m - 1.6) * .07, 0., 1.) + emi * .12);
 }`;
 
-export interface EstadoArma { mira: number; recarga: number; vacia: boolean; vx: number; vy: number; bajada: number; fase: number; paso: number }
+export interface EstadoArma { mira: number; recarga: number; vacia: boolean; vx: number; vy: number; bajada: number; fase: number; paso: number; cambio: number; arma: IdArma; lapa: number; bomba: number }
 const suave = (a: number, b: number, x: number) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
-/** Arma y manos en primera persona con la geometría final. Lee el estado de la lógica y solo se ocupa de la pose. */
+/** Cómo se sostiene cada arma: pose de cadera (posición, giro y ángulo de visión), pose con la mira en el ojo, boca del cañón y ventana de expulsión. */
+interface Postura { x: number; y: number; z: number; rx: number; ry: number; rz: number; fov: number; my: number; mz: number; mrx: number; mfov: number; boca: number; fuego: number; expulsa: [number, number, number]; sombra: number; retro: number }
+const POSTURA: Record<IdArma, Postura> = {
+  vencejo: { x: .095, y: -.072, z: -.41, rx: .022, ry: .085, rz: -.04, fov: 42, my: -.0216, mz: -.335, mrx: 0, mfov: 41, boca: -.275, fuego: .16, expulsa: [.016, .012, -.02], sombra: .33, retro: 1 },
+  tordo: { x: .098, y: -.098, z: -.335, rx: .020, ry: .070, rz: -.035, fov: 46, my: -.0515, mz: -.215, mrx: 0, mfov: 40, boca: -.29, fuego: .26, expulsa: [.018, .007, -.02], sombra: .40, retro: .62 },
+  pelicano: { x: .100, y: -.092, z: -.350, rx: .024, ry: .075, rz: -.035, fov: 48, my: -.0322, mz: -.205, mrx: .0165, mfov: 42, boca: -.435, fuego: .34, expulsa: [.020, .004, .0], sombra: .44, retro: 1.9 },
+};
+const CARPETA: Record<IdArma, { glb: string; metal: string; manos: string }> = { vencejo: { glb: 'arma', metal: 'arma', manos: 'manos' }, tordo: { glb: 'tordo', metal: 'tordo', manos: 'manost' }, pelicano: { glb: 'pelicano', metal: 'peli', manos: 'manosp' } };
+interface Modelo { id: IdArma; cuerpo: THREE.Group; izq: THREE.Group; carga: THREE.Group; piezas: Record<string, THREE.Mesh>; base: Record<string, THREE.Vector3>; fogon: THREE.Mesh; punto?: THREE.Mesh }
+
+/** Armas, manos y Lapa en primera persona. Lee el estado de la lógica y solo se ocupa de la pose. La pistola llega con el juego; lo demás, en segundo plano. */
 export class Arma3D {
-  readonly grupo = new THREE.Group(); readonly cuerpo = new THREE.Group(); readonly piezas: Record<string, THREE.Mesh> = {}; private izq = new THREE.Group(); private carga = new THREE.Group(); private carga0 = new THREE.Vector3();
-  readonly proy = new THREE.PerspectiveCamera(46, 1, .02, 4); private U = { uProy: u(this.proy.projectionMatrix), uSomM: u(new THREE.Matrix4()), uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()), tSom: u(null as THREE.Texture | null), uFogon: u(0), uRelleno: u(0), uRelD: u(new THREE.Vector3()), uFocoArma: u(new THREE.Vector3()) };
+  readonly grupo = new THREE.Group(); private modelos = new Map<IdArma, Modelo>(); private act!: Modelo; readonly proy = new THREE.PerspectiveCamera(46, 1, .02, 4); private tramas: Record<string, THREE.Texture> = {};
+  private U = { uProy: u(this.proy.projectionMatrix), uSomM: u(new THREE.Matrix4()), uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()), tSom: u(null as THREE.Texture | null), uFogon: u(0), uRelleno: u(0), uRelD: u(new THREE.Vector3()), uFocoArma: u(new THREE.Vector3()) };
   private rtS = new THREE.WebGLRenderTarget(512, 512, { depthBuffer: true }); private camS = new THREE.OrthographicCamera(-.33, .33, .33, -.33, .01, 1.4); private matS = new THREE.MeshBasicMaterial({ colorWrite: false, side: THREE.DoubleSide }); private esS = new THREE.Scene();
-  /** Pose de cadera (posición y giro) y ángulo de visión del arma. */
-  readonly cadera = { x: .095, y: -.072, z: -.41, rx: .022, ry: .085, rz: -.04, fov: 42 };
-  private clave: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private tc: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private sh = new Float32Array(27); private th = new Float32Array(27); private nuevo = true; private golpe = 0; private vGolpe = 0; private corre = 0; private tFuego = 9; private corr0 = new THREE.Vector3(); private carg0 = new THREE.Vector3(); private gat0 = new THREE.Vector3(); private centro = new THREE.Vector3(); fogon: THREE.Mesh;
+  private clave: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private tc: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private sh = new Float32Array(27); private th = new Float32Array(27); private nuevo = true; private golpe = 0; private vGolpe = 0; private corre = 0; private tFuego = 9; private centro = new THREE.Vector3(); private uGiro = u(0);
+  private lapa: { grupo: THREE.Group; lienzo: HTMLCanvasElement; tex: THREE.CanvasTexture; t: number } | null = null; /** Lo que la Lapa muestra en su pantalla. */ readonly tarea = { nombre: '', avance: 0 };
 
   static async cargar(p: Nivel3D, c: Lote) {
-    const t: Record<string, THREE.Texture> = {}, L = ['arma_color', 'arma_normal', 'arma_orm', 'manos_color', 'manos_normal', 'manos_orm', 'tela', 'gamuza'];
-    const [g] = await Promise.all([c.modelo('arma/arma.glb'), ...L.map(n => c.textura(`arma/${n}.ktx2`, { aniso: 4 }).then(x => { t[n] = x; }))]); return new Arma3D(p, t, g.scene);
+    const a = new Arma3D(p), [x, y] = await Promise.all([c.textura('arma/tela.ktx2', { aniso: 4 }), c.textura('arma/gamuza.ktx2', { aniso: 4 })]); a.tramas = { tela: x, gamuza: y }; await a.traer('vencejo', c); a.act = a.modelos.get('vencejo')!; return a;
   }
-  constructor(readonly p: Nivel3D, t: Record<string, THREE.Texture>, raiz: THREE.Object3D) {
-    const d = this.rtS.depthTexture = new THREE.DepthTexture(512, 512, THREE.UnsignedIntType); d.compareFunction = THREE.LessEqualCompare; d.magFilter = d.minFilter = THREE.LinearFilter; this.U.tSom.value = d;
-    const M = (def: Record<string, string>, n?: string) => p.motor.propio({ vert: VERT, frag: 'uniform vec3 uFocoArma;\n' + FRAG, def, uni: { ...this.U, tTela: u(t.tela), tGam: u(t.gamuza), ...(n ? { tC: u(t[n + '_color']), tN: u(t[n + '_normal']), tO: u(t[n + '_orm']) } : {}) } });
-    const mA = M({}, 'arma'), mG = M({ GUANTE: '' }, 'manos'), mM = M({ MANGA: '' }); raiz.updateMatrixWorld(true);
-    for (const m of [...raiz.children] as THREE.Mesh[]) { const n = m.name; m.material = n.startsWith('manga') ? mM : n.startsWith('mano') ? mG : mA; m.frustumCulled = false; m.renderOrder = -10; this.piezas[n] = m; (n === 'mano_izq' || n === 'manga_izq' ? this.izq : n === 'mano_carga' || n === 'manga_carga' ? this.carga : this.cuerpo).add(m); }
-    this.cuerpo.add(this.izq, this.carga); this.grupo.add(this.cuerpo); this.grupo.matrixAutoUpdate = false; p.motor.escena.add(this.grupo); this.corr0.copy(this.piezas.corredera.position); this.carg0.copy(this.piezas.cargador.position); this.gat0.copy(this.piezas.gatillo.position); this.carga0.set(0, 0, 0); this.carga.visible = false;
-    this.fogon = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), p.motor.propio({ vert: 'precision highp float; uniform mat4 modelViewMatrix, uProy; in vec3 position; in vec2 uv; out vec2 q; void main() { q = uv * 2. - 1.; gl_Position = uProy * modelViewMatrix * vec4(position, 1.); gl_Position.z = gl_Position.z * .05 - gl_Position.w * .95; }', frag: 'in vec2 q; out vec4 o; uniform float uFogon, uGiro; void main() { float r = length(q), a = atan(q.y, q.x) + uGiro, k = pow(max(cos(a * 2.5), 0.), 6.) * .7 + pow(max(cos(a * 4. + 1.), 0.), 3.) * .35; float f = exp(-r * 7.) * 2.2 + k * exp(-r * 4.2) * (1. - r); o = vec4(vec3(1., .72, .38) * f * uFogon, f * uFogon * .5); if (r > 1.) discard; }', uni: { uProy: this.U.uProy, uFogon: this.U.uFogon, uGiro: u(0) }, transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor }));
-    this.fogon.position.set(0, 0, -.275); this.fogon.scale.setScalar(.16); this.fogon.frustumCulled = false; this.fogon.renderOrder = 9; this.fogon.visible = false; this.cuerpo.add(this.fogon);
+  constructor(readonly p: Nivel3D) { const d = this.rtS.depthTexture = new THREE.DepthTexture(512, 512, THREE.UnsignedIntType); d.compareFunction = THREE.LessEqualCompare; d.magFilter = d.minFilter = THREE.LinearFilter; this.U.tSom.value = d; this.grupo.matrixAutoUpdate = false; p.motor.escena.add(this.grupo); }
+  tiene(id: IdArma) { return this.modelos.has(id); }
+  get cuerpo() { return this.act.cuerpo; }
+  get expulsa() { return POSTURA[this.act.id].expulsa; }
+
+  private material(def: Record<string, string>, t: Record<string, THREE.Texture>, n?: string) { return this.p.motor.propio({ vert: VERT, frag: 'uniform vec3 uFocoArma;\n' + FRAG, def, uni: { ...this.U, tTela: u(this.tramas.tela), tGam: u(this.tramas.gamuza), ...(n ? { tC: u(t.c), tN: u(t.n), tO: u(t.o) } : {}) } }); }
+  private async atlas(c: Lote, n: string) { const [a, b, o] = await Promise.all(['color', 'normal', 'orm'].map(k => c.textura(`arma/${n}_${k}.ktx2`, { aniso: 4 }))); return { c: a, n: b, o }; }
+  async traer(id: IdArma, c: Lote) {
+    if (this.modelos.has(id)) return; const F = CARPETA[id], [g, metal, manos] = await Promise.all([c.modelo(`arma/${F.glb}.glb`), this.atlas(c, F.metal), this.atlas(c, F.manos)]), mA = this.material({}, metal, 'a'), mG = this.material({ GUANTE: '' }, manos, 'm'), mM = this.material({ MANGA: '' }, {}); (g as any).scene.updateMatrixWorld(true);
+    const m: Modelo = { id, cuerpo: new THREE.Group(), izq: new THREE.Group(), carga: new THREE.Group(), piezas: {}, base: {}, fogon: null as any }, S = POSTURA[id];
+    for (const x of [...(g as any).scene.children] as THREE.Mesh[]) {
+      const n = x.name.replace(/^(tordo|peli)_/, ''), mano = /^(mano_)?(der|izq|carga)$/.test(n); x.material = n.startsWith('manga') ? mM : mano ? mG : mA; x.frustumCulled = false; x.renderOrder = -10; const k = mano ? n.replace('mano_', 'mano_').replace(/^(?=der|izq|carga)/, 'mano_') : n; m.piezas[k] = x; m.base[k] = x.position.clone();
+      (k === 'mano_izq' || k === 'manga_izq' ? m.izq : k === 'mano_carga' || k === 'manga_carga' ? m.carga : m.cuerpo).add(x);
+    }
+    m.cuerpo.add(m.izq, m.carga); m.carga.visible = false; m.cuerpo.visible = false; this.grupo.add(m.cuerpo);
+    m.fogon = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), this.p.motor.propio({ vert: 'precision highp float; uniform mat4 modelViewMatrix, uProy; in vec3 position; in vec2 uv; out vec2 q; void main() { q = uv * 2. - 1.; gl_Position = uProy * modelViewMatrix * vec4(position, 1.); gl_Position.z = gl_Position.z * .05 - gl_Position.w * .95; }', frag: 'in vec2 q; out vec4 o; uniform float uFogon, uGiro; void main() { float r = length(q), a = atan(q.y, q.x) + uGiro, k = pow(max(cos(a * 2.5), 0.), 6.) * .7 + pow(max(cos(a * 4. + 1.), 0.), 3.) * .35; float f = exp(-r * 7.) * 2.2 + k * exp(-r * 4.2) * (1. - r); o = vec4(vec3(1., .72, .38) * f * uFogon, f * uFogon * .5); if (r > 1.) discard; }', uni: { uProy: this.U.uProy, uFogon: this.U.uFogon, uGiro: this.uGiro }, transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor }));
+    m.fogon.position.set(0, 0, S.boca); m.fogon.scale.setScalar(S.fuego); m.fogon.frustumCulled = false; m.fogon.renderOrder = 9; m.fogon.visible = false; m.cuerpo.add(m.fogon);
+    // Punto rojo de la mira: se ve solo con el ojo alineado, como en un visor réflex
+    if (id === 'tordo') { m.punto = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), this.p.motor.propio({ vert: 'precision highp float; uniform mat4 modelViewMatrix, uProy; in vec3 position; in vec2 uv; out vec2 q; out vec3 v; void main() { q = uv * 2. - 1.; vec4 p = modelViewMatrix * vec4(position, 1.); v = p.xyz; gl_Position = uProy * p; gl_Position.z = gl_Position.z * .05 - gl_Position.w * .9502; }', frag: 'in vec2 q; in vec3 v; out vec4 o; void main() { vec2 e = v.xy / -v.z; float r = length(e) * 900., a = exp(-r * r * .10) * 2.4 + exp(-r * .30) * .10; o = vec4(vec3(1., .09, .05) * a + vec3(.004, .008, .010), .03); }', uni: { uProy: this.U.uProy }, transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor })); m.punto.position.set(0, .0512, .001); m.punto.scale.set(.0272, .0252, 1); m.punto.frustumCulled = false; m.punto.renderOrder = 8.9; m.cuerpo.add(m.punto); }
+    this.modelos.set(id, m);
+  }
+  /** Dispositivo de intrusión con su pantalla viva. */
+  async traerLapa(c: Lote) {
+    if (this.lapa) return; const [g, metal, manos] = await Promise.all([c.modelo('arma/lapa.glb'), this.atlas(c, 'lapa'), this.atlas(c, 'manosl')]), G = new THREE.Group(), mA = this.material({}, metal, 'a'), mG = this.material({ GUANTE: '' }, manos, 'm'), mM = this.material({ MANGA: '' }, {}); (g as any).scene.updateMatrixWorld(true);
+    for (const x of [...(g as any).scene.children] as THREE.Mesh[]) { x.material = x.name.startsWith('manga') ? mM : x.name.includes('mano') ? mG : mA; x.frustumCulled = false; x.renderOrder = -10; G.add(x); }
+    const l = document.createElement('canvas'); l.width = 256; l.height = 364; const tex = new THREE.CanvasTexture(l); tex.colorSpace = THREE.NoColorSpace; const s = new THREE.Mesh(new THREE.PlaneGeometry(.0572, .0812), this.p.motor.propio({ vert: 'precision highp float; uniform mat4 modelViewMatrix, uProy; in vec3 position; in vec2 uv; out vec2 q; void main() { q = uv; gl_Position = uProy * modelViewMatrix * vec4(position, 1.); gl_Position.z = gl_Position.z * .05 - gl_Position.w * .95; }', frag: 'in vec2 q; out vec4 o; uniform sampler2D tP; void main() { vec3 c = texture(tP, q).rgb; c *= .94 + .06 * sin(q.y * 1140.); vec2 b = abs(q - .5); c *= 1. - smoothstep(.44, .5, max(b.x, b.y)) * .5; o = vec4(c + vec3(.012, .018, .018), .10); }', uni: { uProy: this.U.uProy, tP: u(tex) } }));
+    s.position.set(0, .009, .0083); s.frustumCulled = false; s.renderOrder = -9; G.add(s); G.visible = false; this.grupo.add(G); this.lapa = { grupo: G, lienzo: l, tex, t: 0 };
+  }
+  get conLapa() { return !!this.lapa; }
+  private pintarLapa(t: number) {
+    const { lienzo: l, tex } = this.lapa!, k = l.getContext('2d')!, a = Math.min(1, this.tarea.avance), W = 256, H = 364; k.fillStyle = '#061110'; k.fillRect(0, 0, W, H); k.fillStyle = '#0d2a26'; k.fillRect(0, 0, W, 34); k.fillStyle = '#8ff0cf'; k.font = '600 19px ui-monospace,Menlo,monospace'; k.textBaseline = 'middle'; k.fillText('LAPA 3', 10, 18); k.textAlign = 'right'; k.fillText(a >= 1 ? 'LISTO' : a > 0 ? 'EN LINEA' : 'BUSCA', W - 10, 18); k.textAlign = 'left';
+    // Señal: portadora que se ordena a medida que avanza
+    k.strokeStyle = '#1b4a41'; k.lineWidth = 1; for (let i = 0; i < 7; i++) { k.beginPath(); k.moveTo(10, 52 + i * 20); k.lineTo(W - 10, 52 + i * 20); k.stroke(); } k.strokeStyle = '#59e0b4'; k.lineWidth = 2.5; k.beginPath(); for (let i = 0; i <= 118; i++) { const x = 10 + i * 2, r = Math.sin(i * 12.9898 + Math.floor(t * 14) * 78.233) * 43758.5453, n = (r - Math.floor(r)) * 2 - 1, y = 112 + (Math.sin(i * .21 - t * 9) * 30 * (.35 + a * .65) + n * 34 * (1 - a)); i ? k.lineTo(x, y) : k.moveTo(x, y); } k.stroke();
+    k.font = '17px ui-monospace,Menlo,monospace'; k.fillStyle = '#4fae93'; for (let i = 0; i < 5; i++) { let s = ''; for (let j = 0; j < 8; j++) { const q = Math.sin((i * 8 + j) * 3.17 + (j / 8 < a ? 1 : Math.floor(t * 12))) * 9999; s += '0123456789ABCDEF'[Math.floor((q - Math.floor(q)) * 16)] + (j % 2 ? ' ' : ''); } k.fillText(s, 12, 200 + i * 21); }
+    k.strokeStyle = '#59e0b4'; k.strokeRect(12, 312, W - 24, 20); k.fillStyle = '#59e0b4'; k.fillRect(15, 315, (W - 30) * a, 14); k.fillStyle = '#d8fff1'; k.font = '600 17px ui-monospace,Menlo,monospace'; k.fillText(this.tarea.nombre.toUpperCase().slice(0, 17), 12, 349); k.textAlign = 'right'; k.fillText(Math.round(a * 100) + '%', W - 12, 349); k.textAlign = 'left'; tex.needsUpdate = true;
   }
   /** Deja el arma quieta: sin destello, retroceso ni corredera en marcha. */
-  reposo() { this.tFuego = 9; this.golpe = this.vGolpe = this.corre = this.U.uFogon.value = 0; this.fogon.visible = false; }
-  disparar() { this.vGolpe += 3.6; this.corre = 1; this.tFuego = 0; (this.fogon.material as THREE.RawShaderMaterial).uniforms.uGiro.value = Math.random() * 6; }
+  reposo() { this.tFuego = 9; this.golpe = this.vGolpe = this.corre = this.U.uFogon.value = 0; for (const m of this.modelos.values()) m.fogon.visible = false; }
+  disparar() { this.vGolpe += 3.6 * POSTURA[this.act.id].retro; this.corre = 1; this.tFuego = 0; this.uGiro.value = Math.random() * 6; }
 
   /** `recarga` va de 0 a 1 mientras dura la recarga, o -1 si no hay. */
   actualizar(dt: number, cam: THREE.PerspectiveCamera, e: EstadoArma) {
-    const m = e.mira, q = 1 - m, r = e.recarga, P = this.piezas; this.tFuego += dt;
-    // Retroceso con resorte amortiguado; la corredera va y vuelve en unas centésimas
-    const n = Math.ceil(dt / .004); for (let i = 0; i < n; i++) { const h = dt / n; this.vGolpe += (-this.golpe * 420 - this.vGolpe * 26) * h; this.golpe += this.vGolpe * h; } this.corre = Math.max(0, this.corre - dt * 13); const g = this.golpe * 9;
-    const abre = Math.max(Math.sin(Math.min(1, this.corre) * Math.PI) * .042, e.vacia || (r >= 0 && r < .80 && e.vacia) ? .038 : 0); P.corredera.position.copy(this.corr0); P.corredera.position.z += abre; P.gatillo.position.copy(this.gat0); P.gatillo.position.z += this.tFuego < .12 ? .004 : 0;
-    // Recarga: sale el cargador, la mano baja, vuelve con otro y lo empuja
-    const cae = suave(.08, .30, r), sube = suave(.36, .70, r), golpea = suave(.66, .70, r) * (1 - suave(.70, .78, r)), R = r < 0 ? 0 : 1, eje = -.30;
-    this.izq.visible = r < 0 || r < .20 || r > .82; const baja = r < 0 ? 0 : suave(.02, .18, r) * (1 - suave(.84, .99, r)); this.izq.position.set(-.05 * baja, -.26 * baja, .06 * baja); this.izq.rotation.set(.3 * baja, 0, .35 * baja);
-    P.cargador.position.copy(this.carg0); P.cargador.visible = !R || r < .30 || r > .36; const f = R ? (r < .33 ? cae * .30 : (1 - sube) * .17) : 0; P.cargador.position.y -= f; P.cargador.position.z -= f * eje;
-    this.carga.visible = R > 0 && r > .33 && r < .93; const v = suave(.74, .92, r) * .30, d = (1 - sube) * .17 + v; this.carga.position.set(-v * .4, -d, -d * eje); this.carga.rotation.z = v * .6;
-    const giro = R ? suave(.02, .22, r) * (1 - suave(.80, .98, r)) : 0, cos = Math.cos(e.fase), sen = Math.sin(e.fase), b = e.paso * (1 - m * .85);
-    const C = this.cadera; this.cuerpo.position.set(C.x * q + cos * b - e.vx * .22 - giro * .045, C.y * q - .0216 * m + Math.abs(sen) * b * 1.3 + e.vy * .18 - e.bajada * .13 + giro * .098 + golpea * .014, C.z * q - giro * .03 - .335 * m + g * .030 * (1 - m * .35));
-    this.cuerpo.rotation.set(C.rx * q + g * .115 * (1 - m * .55) - e.vy * .75 - e.bajada * .62 + giro * .52 + golpea * .06, C.ry * q - e.vx * 1.1 + giro * .30, C.rz * q - e.vx * .8 + giro * -.52 + cos * b * 1.5, 'YXZ');
-    const fu = Math.max(0, 1 - this.tFuego / .045); this.U.uFogon.value = fu; this.fogon.visible = fu > 0; this.grupo.matrix.copy(cam.matrixWorld); this.grupo.updateMatrixWorld(true); this.U.uFocoArma.value.set(0, 0, -.29).applyMatrix4(this.cuerpo.matrixWorld);
-    this.proy.aspect = cam.aspect; this.proy.fov = C.fov - (C.fov - 41) * m; this.proy.updateProjectionMatrix();
-    const o = this.centro.set(0, -.05, -.2).applyMatrix4(this.cuerpo.matrixWorld); this.p.luzEn(o, this.th, this.tc, .85); const qs = dt <= 0 || this.nuevo ? 1 : 1 - Math.exp(-10 * dt); this.nuevo = false; for (let i = 0; i < 27; i++) this.sh[i] += (this.th[i] - this.sh[i]) * qs; this.clave.color.lerp(this.tc.color, qs); this.clave.dir.lerp(this.tc.dir, qs).normalize(); for (let i = 0; i < 9; i++) this.U.uSH.value[i].fromArray(this.sh, i * 3); this.U.uClaveD.value.copy(this.clave.dir); this.U.uClaveC.value.copy(this.clave.color); const luz = this.sh[1] + this.clave.color.y * .35; this.U.uRelleno.value = .24 + .14 * Math.min(1, luz) + .34 * Math.max(0, 1 - luz / .6); this.U.uRelD.value.set(-.40, .74, .54).transformDirection(cam.matrixWorld);
+    const M = this.act = this.modelos.get(e.arma) ?? this.act, S = POSTURA[M.id]; for (const x of this.modelos.values()) x.cuerpo.visible = x === M; const m = e.mira, q = 1 - m, r = e.recarga, P = M.piezas, B = M.base, L = e.lapa; this.tFuego += dt;
+    // Retroceso con resorte amortiguado; el cierre va y vuelve en unas centésimas
+    const n = Math.ceil(dt / .004); for (let i = 0; i < n; i++) { const h = dt / n; this.vGolpe += (-this.golpe * 420 - this.vGolpe * 26) * h; this.golpe += this.vGolpe * h; } this.corre = Math.max(0, this.corre - dt * 13); const g = this.golpe * 9, ciclo = Math.sin(Math.min(1, this.corre) * Math.PI), pon = (k: string, z: number, y = 0) => { if (P[k]) { P[k].position.copy(B[k]); P[k].position.z += z; P[k].position.y += y; } };
+    M.izq.position.set(0, 0, 0); M.izq.rotation.set(0, 0, 0); M.izq.visible = L < .06; M.carga.visible = false; let giro = 0, golpea = 0;
+    pon('gatillo', this.tFuego < .12 ? .004 : 0);
+    if (M.id === 'pelicano') {
+      // Corredera: atrás y adelante después de cada disparo; al cargar, la mano lleva los cartuchos uno a uno a la boca de carga
+      const t = 1 - e.bomba, z = e.bomba > 0 ? (suave(.22, .46, t) - suave(.54, .80, t)) * .078 : 0; pon('bomba', z); M.izq.position.z = z; const c = P.cartucho; if (c) c.visible = false;
+      if (r >= 0) { const va = suave(0, .30, r) * (1 - suave(.82, 1, r)), mete = suave(.38, .72, r); M.izq.position.set(-.012 * va, -.050 * va + .026 * va * mete, .178 * va + .020 * va * mete * -1); M.izq.rotation.set(.10 * va, 0, .16 * va); if (c) { c.visible = r < .74 && r > .06; c.position.set(B.cartucho.x, -.066 + .026 * mete - (1 - va) * .05, .030 - .024 * mete); c.rotation.set(-.22 * (1 - mete), 0, 0); } giro = .55 * va; }
+    } else {
+      const largo = M.id === 'tordo', abre = Math.max(ciclo * (largo ? .034 : .042), !largo && (e.vacia || (r >= 0 && r < .80 && e.vacia)) ? .038 : 0, largo && r > .80 ? Math.sin(suave(.80, .97, r) * Math.PI) * .046 : 0); pon('corredera', abre); pon('cierre', abre);
+      // Recarga: sale el cargador, la mano baja, vuelve con otro y lo empuja
+      const cae = suave(.08, .30, r), sube = suave(.36, .70, r); golpea = suave(.66, .70, r) * (1 - suave(.70, .78, r)); const R = r < 0 ? 0 : 1, eje = largo ? .06 : -.30; if (L < .06) M.izq.visible = r < 0 || r < .20 || r > .82; const baja = r < 0 ? 0 : suave(.02, .18, r) * (1 - suave(.84, .99, r)); M.izq.position.set(-.05 * baja, -.26 * baja, .06 * baja); M.izq.rotation.set(.3 * baja, 0, .35 * baja);
+      const f = R ? (r < .33 ? cae * .30 : (1 - sube) * .17) : 0; pon('cargador', -f * eje, -f); P.cargador.visible = !R || r < .30 || r > .36; M.carga.visible = R > 0 && r > .33 && r < .93 && L < .06; const v = suave(.74, .92, r) * .30, d = (1 - sube) * .17 + v; M.carga.position.set(-v * .4, -d, -d * eje); M.carga.rotation.z = v * .6; giro = R ? suave(.02, .22, r) * (1 - suave(.80, .98, r)) : 0;
+    }
+    const cos = Math.cos(e.fase), sen = Math.sin(e.fase), b = e.paso * (1 - m * .85), bj = Math.max(e.bajada, e.cambio * 1.9, L * .55), lg = M.id === 'vencejo' ? 1 : .55;
+    M.cuerpo.position.set(S.x * q + cos * b - e.vx * .22 - giro * .045 * lg + L * .035, S.y * q + S.my * m + Math.abs(sen) * b * 1.3 + e.vy * .18 - bj * .13 + giro * .098 * lg + golpea * .014, S.z * q - giro * .03 + S.mz * m + g * .030 * (1 - m * .35));
+    M.cuerpo.rotation.set(S.rx * q + S.mrx * m + g * .115 * (1 - m * .55) * (M.id === 'vencejo' ? 1 : .6) - e.vy * .75 - bj * .62 + giro * .52 * lg + golpea * .06, S.ry * q - e.vx * 1.1 + giro * .30 * lg, S.rz * q - e.vx * .8 + giro * -.52 * lg + cos * b * 1.5, 'YXZ');
+    if (M.punto) M.punto.visible = true; const fu = Math.max(0, 1 - this.tFuego / .045); this.U.uFogon.value = fu; M.fogon.visible = fu > 0; this.grupo.matrix.copy(cam.matrixWorld); this.grupo.updateMatrixWorld(true); this.U.uFocoArma.value.set(0, 0, S.boca - .015).applyMatrix4(M.cuerpo.matrixWorld);
+    if (this.lapa) { const G = this.lapa.grupo; G.visible = L > .02; if (G.visible) { const s = suave(0, 1, L); G.position.set(-.082 + cos * b, -.175 + .128 * s + Math.abs(sen) * b, -.335); G.rotation.set(-.42 + .20 * s, .26, .06 + (1 - s) * .3, 'YXZ'); G.updateMatrixWorld(true); if ((this.lapa.t -= dt) <= 0) { this.lapa.t = .08; this.pintarLapa(performance.now() / 1000); } } }
+    this.proy.aspect = cam.aspect; this.proy.fov = S.fov - (S.fov - S.mfov) * m; this.proy.updateProjectionMatrix(); const o = this.centro.set(0, -.05, -.2).applyMatrix4(M.cuerpo.matrixWorld); this.p.luzEn(o, this.th, this.tc, .85); const qs = dt <= 0 || this.nuevo ? 1 : 1 - Math.exp(-10 * dt); this.nuevo = false; for (let i = 0; i < 27; i++) this.sh[i] += (this.th[i] - this.sh[i]) * qs; this.clave.color.lerp(this.tc.color, qs); this.clave.dir.lerp(this.tc.dir, qs).normalize(); for (let i = 0; i < 9; i++) this.U.uSH.value[i].fromArray(this.sh, i * 3);
+    this.U.uClaveD.value.copy(this.clave.dir); this.U.uClaveC.value.copy(this.clave.color); const luz = this.sh[1] + this.clave.color.y * .35; this.U.uRelleno.value = .24 + .14 * Math.min(1, luz) + .34 * Math.max(0, 1 - luz / .6); this.U.uRelD.value.set(-.40, .74, .54).transformDirection(cam.matrixWorld);
   }
-  /** Las mallas cuelgan de la escena del motor y se liberan con ella; aquí, solo lo propio de la sombra. */
-  liberar() { this.rtS.depthTexture?.dispose(); this.rtS.dispose(); this.matS.dispose(); }
+  /** Las mallas cuelgan de la escena del motor y se liberan con ella; aquí, solo lo propio. */
+  liberar() { this.rtS.depthTexture?.dispose(); this.rtS.dispose(); this.matS.dispose(); this.lapa?.tex.dispose(); }
   /** Sombra que el arma y las manos se hacen a sí mismas, vista desde el foco principal. */
   sombras() {
-    const R = this.p.motor.render, C = this.camS, c = this.centro.set(0, -.05, .0).applyMatrix4(this.cuerpo.matrixWorld), d = this.clave.dir; C.position.copy(c).addScaledVector(d, .7); C.up.set(Math.abs(d.y) > .9 ? 1 : 0, Math.abs(d.y) > .9 ? 0 : 1, 0); C.lookAt(c); C.updateMatrixWorld(); this.U.uSomM.value.multiplyMatrices(C.projectionMatrix, C.matrixWorldInverse);
-    const padre = this.grupo.parent; this.esS.overrideMaterial = this.matS; this.esS.add(this.grupo); const f = this.fogon.visible; this.fogon.visible = false; R.setRenderTarget(this.rtS); R.autoClear = false; R.clear(true, true, false); R.render(this.esS, C); this.fogon.visible = f; padre?.add(this.grupo);
+    const R = this.p.motor.render, C = this.camS, M = this.act, s = POSTURA[M.id].sombra; if (C.right !== s) { C.left = C.bottom = -s; C.right = C.top = s; C.updateProjectionMatrix(); } const c = this.centro.set(0, -.05, M.id === 'vencejo' ? 0 : -.05).applyMatrix4(M.cuerpo.matrixWorld), d = this.clave.dir; C.position.copy(c).addScaledVector(d, .7); C.up.set(Math.abs(d.y) > .9 ? 1 : 0, Math.abs(d.y) > .9 ? 0 : 1, 0); C.lookAt(c); C.updateMatrixWorld(); this.U.uSomM.value.multiplyMatrices(C.projectionMatrix, C.matrixWorldInverse);
+    const padre = this.grupo.parent, f = M.fogon.visible, p = M.punto; M.fogon.visible = false; if (p) p.visible = false; this.esS.overrideMaterial = this.matS; this.esS.add(this.grupo); R.setRenderTarget(this.rtS); R.autoClear = false; R.clear(true, true, false); R.render(this.esS, C); M.fogon.visible = f; if (p) p.visible = true; padre?.add(this.grupo);
   }
 }

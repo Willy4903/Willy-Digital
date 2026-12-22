@@ -1,5 +1,5 @@
 """Segunda lámina de rótulos (letrerosB, RGBA de 2048²): placas de las salas nuevas, carta náutica, pantallas, etiquetas y estarcidos.
-Las pantallas de las cámaras se rellenan con capturas reales del juego si existen (arte/camaras/camN.png)."""
+Las pantallas de las cámaras se rellenan con capturas reales del juego si existen (arte/camaras/camN.jpg)."""
 import sys, json; sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from comun import *
 from tex_varios import fuente
@@ -66,7 +66,7 @@ def nerea(w=1024, h=512):
     for k in range(7): y = 104+k*36; f = k in (1, 3, 6); d.rectangle([X, y, w-16, y+30], fill='#3a2410' if f else '#0a2530'); d.text((X+10, y+15), f'B-{k+1}', '#e9fbff', fuente('t', 20), anchor='lm'); d.text((X+86, y+15), ['fija', 'desvío 2,4 mi', 'fija', 'desvío 1,9 mi', 'fija', 'fija', 'desvío 3,1 mi'][k], A if f else C, fuente('m', 21), anchor='lm'); d.text((w-26, y+15), f'{92-k*3} %', '#e9fbff', fuente('t', 19), anchor='rm')
     d.text((X, 376), 'ENLACE SATELITAL', C, fuente('c', 24), anchor='lm'); pts = [(X+k*4, 440-26*abs(np.sin(k*.21))*rng.random()-6) for k in range(82)]; d.line(pts, fill='#8dffb0', width=2); d.text((X, 474), 'Próximo barco: 02:40 · MN Aurora', A, fuente('m', 22), anchor='lm'); return i
 def camara(k, w=256, h=192):
-    f = f'{AQUI}/camaras/cam{k}.png'; t = ['MUELLE', 'VESTÍBULO', 'PASILLO SUR', 'PASILLO OESTE', 'PASILLO NORTE', 'HANGAR'][k-1]
+    f = f'{AQUI}/camaras/cam{k}.jpg'; t = ['MUELLE', 'VESTÍBULO', 'PASILLO SUR', 'PASILLO OESTE', 'PASILLO NORTE', 'HANGAR'][k-1]
     if os.path.exists(f): i = Image.open(f).convert('L').resize((w, h), Image.LANCZOS); a = np.asarray(i).astype(np.float32)/255; a = np.clip((a-a.min())/(np.percentile(a, 99.5)-a.min()+1e-3), 0, 1)**.8
     else:                                        # provisional: perspectiva simple de un pasillo
         y, x = np.mgrid[0:h, 0:w].astype(np.float32); u, v = (x-w/2)/w*2, (y-h*.42)/h*2; p = np.maximum(np.abs(u), np.abs(v)*1.1)+.05; a = np.clip(.12+.5*p+.25*np.exp(-((u*3)**2+(v*4)**2)), 0, 1)*(.8+.4*ruido(h, w, 40, 80+k))

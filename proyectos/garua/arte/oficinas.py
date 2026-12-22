@@ -18,7 +18,7 @@ objeto('reloj', V.en('n', -7.9, 2.15))
 corcho(V.en('o', -2.9, 1.62), 1.5, .95, [('plano', -.70, -.32, .78), ('calendario', .16, -.10, .26), ('seguridad', .47, -.28, .22), ('carta', .10, -.43, .32)])
 cartel(V.e, 'bajamar2', -4.85, -1.35, 1.52, 2.12); poner('banca', -2.48, -2.1, -PI/2, caja=(1.16, .5, .5), opaca=False); poner('banca', -2.48, -3.5, -PI/2+.02, caja=(1.16, .5, .5), opaca=False)
 ventana(V.en('s', -3.05, 1.95), 1.1, .62, 16); ventana(V.en('s', -8.6, 1.95), 1.3, .62, 16)
-poner('tacho', -2.62, -5.35, .3, caja=(.6, .92, .55)); poner('aviso', -4.75, -1.75, .7, caja=(.4, .6, .4), opaca=False); poner('carton', -9.45, -5.45, .1, caja=(.42, .34, .5)); poner('carton', -9.43, -5.42, .35, y=.325, esc=.9); poner('carton', -9.0, -5.50, -.2, esc=1.05, caja=(.42, .34, .5))
+poner('tacho', -2.62, -.62, .3, caja=(.6, .92, .55)); poner('aviso', -4.75, -1.75, .7, caja=(.4, .6, .4), opaca=False); poner('carton', -9.45, -5.45, .1, caja=(.42, .34, .5)); poner('carton', -9.43, -5.42, .35, y=.325, esc=.9); poner('carton', -9.0, -5.50, -.2, esc=1.05, caja=(.42, .34, .5))
 objeto('extintor', V.en('n', -4.55, .62, .085)); placa(V.en('n', -4.55), 'extintor', 0, 1.62, .21, .294); panel_alarma(V.en('n', -2.75)); baliza(V.en('n', -7.15, 2.40)); camara(V.en('e', -5.35, 2.36), 'vestibulo', .55)
 objeto('gabinete', Marco((-9.60, .02, -.62), PI/2)); choque(-9.85, -9.35, 0, 1.15, -.95, -.25); bajante(V.en('o', -.62), 1.12, 3.0); placa(V.en('s', -7.35), 'nofumar', 0, 1.62, .22, .22); placa(V.en('n', -7.25), 'riesgo', 0, 1.62, .26, .26)
 tuberia([(-9.62, 2.66, -5.84), (-9.62, 2.66, -.16)], .06, VERDE, lados=12, bridas=(2.6,)); [soporte((-9.83, z), (-9.45, z), 2.598) for z in (-4.6, -1.4)]

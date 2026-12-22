@@ -1,7 +1,7 @@
 import type { Zona } from './final/plano';
 import type { Temple } from './guardia';
 
-export type IdObjetivo = 'entrar' | 'radio' | 'camaras' | 'baliza' | 'expediente' | 'nerea' | 'rastreador' | 'compuerta' | 'lancha';
+export type IdObjetivo = 'entrar' | 'radio' | 'camaras' | 'baliza' | 'expediente' | 'respaldoA' | 'respaldoB' | 'nerea' | 'rastreador' | 'compuerta' | 'lancha';
 /** `x, y, z` es el punto que marca la pantalla; `r`, a qué distancia se puede usar; `lapa`, si se hace con el dispositivo. */
 export interface Objetivo { id: IdObjetivo; zona: Zona; texto: string; accion: string; dura: number; x: number; y: number; z: number; r: number; dif: number; lapa?: boolean; pide?: IdObjetivo[]; piso?: number; radio: string }
 export const OBJETIVOS: Objetivo[] = [
@@ -10,7 +10,9 @@ export const OBJETIVOS: Objetivo[] = [
   { id: 'camaras', zona: 'base', texto: 'Apaga las cámaras en la sala de guardia', accion: 'Apagar cámaras', dura: 3, x: .75, y: 1.2, z: -12.6, r: 1.9, dif: 1, lapa: true, radio: 'Faro: Ya no te graban. Tienes el edificio a ciegas.' },
   { id: 'baliza', zona: 'base', texto: 'Escanea la baliza B-3 en el laboratorio', accion: 'Escanear baliza', dura: 3, x: 4.6, y: 1.4, z: -21.2, r: 1.8, dif: 1, lapa: true, radio: 'Faro: Es una baliza ciega: emite como faro y miente la posición. Buen trabajo.' },
   { id: 'expediente', zona: 'base', texto: 'Roba el expediente Bajamar del archivo', accion: 'Robar expediente', dura: 1.6, x: -3.92, y: .85, z: -20.72, r: 1.7, dif: 0, radio: 'Faro: Lo tienes. La clave de la sala de servidores viene en la primera hoja.' },
-  { id: 'nerea', zona: 'servidores', texto: 'Desactiva el servidor NEREA', accion: 'Cortar NEREA', dura: 4, x: -9, y: 1.05, z: -42.85, r: 1.7, dif: 0, radio: 'Faro: NEREA está fuera de línea. La puerta del hangar perdió corriente: sal por ahí.' },
+  { id: 'respaldoA', zona: 'servidores', texto: 'Desconecta el respaldo oeste de NEREA', accion: 'Desconectar respaldo', dura: 2.2, x: -15.6, y: 1.5, z: -45.0, r: 1.9, dif: 1, lapa: true, radio: 'Faro: Un respaldo menos.' },
+  { id: 'respaldoB', zona: 'servidores', texto: 'Desconecta el respaldo este de NEREA', accion: 'Desconectar respaldo', dura: 2.2, x: 1.1, y: 1.5, z: -36.4, r: 1.9, dif: 1, lapa: true, radio: 'Faro: Ese equipo ya no puede levantar a NEREA.' },
+  { id: 'nerea', zona: 'servidores', texto: 'Desactiva el servidor NEREA', accion: 'Cortar NEREA', dura: 4, x: -9, y: 1.05, z: -42.85, r: 1.7, dif: 0, pide: ['respaldoA', 'respaldoB'], radio: 'Faro: NEREA está fuera de línea. La puerta del hangar perdió corriente: sal por ahí.' },
   { id: 'rastreador', zona: 'hangar', texto: 'Deja un rastreador en el contenedor abierto', accion: 'Dejar rastreador', dura: 2.4, x: 21.6, y: 1.0, z: -36.6, r: 1.8, dif: 2, lapa: true, radio: 'Faro: Señal limpia. Sabremos adónde llevan las demás balizas.' },
   { id: 'compuerta', zona: 'hangar', texto: 'Abre la compuerta desde la cabina del altillo', accion: 'Abrir compuerta', dura: 1.8, x: 4.2, y: 4.7, z: -60.8, r: 1.9, dif: 0, piso: 3.6, radio: 'Faro: ¡La compuerta está subiendo! Todos la van a oír. Corre a la lancha.' },
   { id: 'lancha', zona: 'hangar', texto: 'Escapa en la lancha', accion: 'Abordar', dura: .7, x: 24.3, y: .7, z: -52.5, r: 1.8, dif: 0, pide: ['compuerta', 'rastreador'], radio: '' },
@@ -21,8 +23,8 @@ export const DIFICULTADES: Dificultad[] = [
   { nombre: 'Garúa', lema: 'Cinco objetivos: también las cámaras y la baliza B-3.', temple: { vista: 1, punteria: 1, dano: 1, tiradores: 2, vida: 1 }, refuerzos: 2, alarma: 45 },
   { nombre: 'Temporal', lema: 'Siete objetivos: además el registro de radio y el rastreador. Más guardias y mejor vista.', temple: { vista: 1.3, punteria: 1.2, dano: 1.35, tiradores: 3, vida: 1.1 }, refuerzos: 3, alarma: 60 },
 ];
-/** Los que cuentan en el menú: forzar la entrada y abrir la compuerta son pasos, no objetivos. */
-export const PASOS: IdObjetivo[] = ['entrar', 'compuerta'];
+/** Pasos intermedios: no cuentan como objetivos en el menú. */
+export const PASOS: IdObjetivo[] = ['entrar', 'respaldoA', 'respaldoB', 'compuerta'];
 
 /** Avance de la misión. No sabe de pantallas ni de modelos. */
 export class Mision {

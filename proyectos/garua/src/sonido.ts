@@ -1,74 +1,90 @@
-/** Efectos provisionales sintetizados. La fase 4 los reemplaza por muestras, eco y música. */
+import type { Suelo } from './final/plano';
+import type { IdArma } from './arsenal';
+
+interface P2 { x: number; z: number; y?: number }
+interface Indice { bucles: Record<string, number>; musica: Record<string, number>; [tira: string]: any }
+const B = import.meta.env.BASE_URL + 'audio/';
+/** Acústica de cada lugar: duración de la cola, brillo y cuánto se oye, más el primer rebote. */
+const ECO: Record<string, [cola: number, brillo: number, nivel: number, rebote: number]> = { muelle: [1.1, 2600, .10, .17], sala: [.55, 4200, .22, .011], pasillo: [1.15, 3800, .34, .019], servidores: [.75, 3000, .22, .015], hangar: [2.9, 2700, .42, .062] };
+/** Mezcla de ambientes por lugar. */
+const FONDO: Record<string, Record<string, number>> = { muelle: { lluvia: .85, mar: .75, viento: .5 }, sala: { techo: .42, pasillo: .35 }, pasillo: { techo: .5, pasillo: .7 }, servidores: { servidores: .95, techo: .12 }, hangar: { hangar: .9, techo: .55 } };
+const lugarDe = (sala: string) => sala === 'muelle' || sala === 'servidores' || sala === 'hangar' ? sala : ['sur', 'norte', 'oeste'].includes(sala) ? 'pasillo' : 'sala';
+
+/** Audio espacial. Los efectos vienen en tiras (varios clips por archivo) y se cortan al reproducir; ambientes y música son bucles exactos.
+ *  Todo pasa por el eco del lugar, y lo que ocurre detrás de un muro llega apagado. */
 export class Sonido {
-  private ctx?: AudioContext; private sal!: GainNode; private ruido!: AudioBuffer;
-  private sirena?: { o: OscillatorNode; g: GainNode };
+  private ctx?: AudioContext; private sal!: GainNode; private fx!: GainNode; private mus!: GainNode; private amb!: GainNode; private envio!: GainNode; private ecos: { c: ConvolverNode; g: GainNode }[] = []; private turno = 0; private lugar = ''; private ind: Indice | null = null; private tiras = new Map<string, { b: AudioBuffer; d: number }>(); private bucles = new Map<string, { g: GainNode; s: AudioBufferSourceNode }>(); private buf = new Map<string, Promise<AudioBuffer | null>>(); private ultimos = new Map<string, number>(); private o = { x: 0, y: 0, z: 0 };
+  private tension = { calma: 0, tension: 0, accion: 0 }; private pausado = false; private vol = { efectos: 1, musica: 1 }; /** Comprueba si un muro tapa la fuente: lo pone el juego. */ visible: (ax: number, ay: number, az: number, bx: number, by: number, bz: number) => boolean = () => true;
 
   /** Safari exige crear o reanudar el audio dentro de un gesto. */
   activar() {
     if (!this.ctx) {
-      const C = window.AudioContext ?? (window as any).webkitAudioContext;
-      if (!C) return;
-      this.ctx = new C() as AudioContext;
-      const comp = this.ctx.createDynamicsCompressor();
-      this.sal = this.ctx.createGain(); this.sal.gain.value = 0.7; this.sal.connect(comp).connect(this.ctx.destination);
-      this.ruido = this.ctx.createBuffer(1, this.ctx.sampleRate, this.ctx.sampleRate);
-      const d = this.ruido.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+      const C = window.AudioContext ?? (window as any).webkitAudioContext; if (!C) return; const c = this.ctx = new C({ latencyHint: 'interactive' }) as AudioContext, comp = c.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 5; comp.attack.value = .003; comp.release.value = .18;
+      const g = (v: number, d: AudioNode) => { const n = c.createGain(); n.gain.value = v; n.connect(d); return n; }; this.sal = g(.9, comp); comp.connect(c.destination); this.fx = g(this.vol.efectos, this.sal); this.amb = g(.55 * this.vol.efectos, this.sal); this.mus = g(.5 * this.vol.musica, this.sal); this.envio = g(1, this.sal); this.envio.disconnect();
+      for (let i = 0; i < 2; i++) { const v = c.createConvolver(), q = g(0, this.fx); this.envio.connect(v); v.connect(q); this.ecos.push({ c: v, g: q }); } this.cargar();
     }
-    if (this.ctx.state !== 'running') this.ctx.resume().catch(() => {});
+    if (this.ctx.state !== 'running') this.ctx.resume().then(() => { if (this.pausado) return; }).catch(() => {}); this.pausado = false;
   }
-  pausar() { this.ctx?.suspend().catch(() => {}); }
+  private async traer(n: string) { let p = this.buf.get(n); if (!p) this.buf.set(n, p = fetch(B + n + '.mp3').then(r => { if (!r.ok) throw new Error(n + ' ' + r.status); return r.arrayBuffer(); }).then(b => new Promise<AudioBuffer>((ok, no) => this.ctx!.decodeAudioData(b, ok, no))).catch(() => { this.buf.delete(n); return null; })); return p; }
+  private async cargar() {
+    try { this.ind = await (await fetch(B + 'indice.json')).json(); } catch { setTimeout(() => this.cargar(), 5000); return; }
+    // La tira empieza con un pulso a los 50 ms: su posición real dice cuánto retraso agregó el códec
+    await Promise.all(['pasos', 'armas', 'avisos', 'radio'].map(async n => { const b = await this.traer(n); if (!b) return; const d = b.getChannelData(0); let i = 0; const m = Math.min(d.length, b.sampleRate * .16); let p = 0; for (let k = 0; k < m; k++) p = Math.max(p, Math.abs(d[k])); while (i < m && Math.abs(d[i]) < p * .5) i++; this.tiras.set(n, { b, d: i / b.sampleRate }); })); if (this.menuPide) this.menu(true);
+  }
+  volumen(efectos: number, musica: number) { this.vol = { efectos, musica }; if (!this.ctx) return; const t = this.ctx.currentTime; this.fx.gain.setTargetAtTime(efectos, t, .05); this.amb.gain.setTargetAtTime(.55 * efectos, t, .05); this.mus.gain.setTargetAtTime(.5 * musica, t, .05); }
+  pausar() { this.pausado = true; this.ctx?.suspend().catch(() => {}); }
   oyente(x: number, y: number, z: number, yaw: number) {
-    const l = this.ctx?.listener; if (!l) return;
-    const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
-    if (l.positionX) { l.positionX.value = x; l.positionY.value = y; l.positionZ.value = z; l.forwardX.value = fx; l.forwardY.value = 0; l.forwardZ.value = fz; }
-    else { l.setPosition(x, y, z); l.setOrientation(fx, 0, fz, 0, 1, 0); }
+    const l = this.ctx?.listener; this.o.x = x; this.o.y = y; this.o.z = z; if (!l) return; const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
+    if (l.positionX) { l.positionX.value = x; l.positionY.value = y; l.positionZ.value = z; l.forwardX.value = fx; l.forwardY.value = 0; l.forwardZ.value = fz; } else { l.setPosition(x, y, z); l.setOrientation(fx, 0, fz, 0, 1, 0); }
   }
-  private salida(pos?: { x: number; y?: number; z: number }): AudioNode {
-    if (!pos) return this.sal;
-    const p = this.ctx!.createPanner(); p.panningModel = 'equalpower'; p.distanceModel = 'inverse'; p.refDistance = 2.5; p.rolloffFactor = 1.3;
-    if (p.positionX) { p.positionX.value = pos.x; p.positionY.value = pos.y ?? 1.2; p.positionZ.value = pos.z; } else p.setPosition(pos.x, pos.y ?? 1.2, pos.z);
-    p.connect(this.sal); return p;
+
+  /** Reproduce un clip al azar de una tira, sin repetir el último. `p` lo ubica en el espacio. */
+  private clip(tira: string, n: string, vol = 1, o: { p?: P2; tono?: number; seco?: boolean; eco?: number; t?: number; dist?: number } = {}) {
+    const c = this.ctx, T = this.tiras.get(tira), l = this.ind?.[tira]?.[n] as [number, number][] | undefined; if (!c || c.state !== 'running' || !T || !l) return null; let k = Math.floor(Math.random() * l.length); if (l.length > 1 && k === this.ultimos.get(n)) k = (k + 1) % l.length; this.ultimos.set(n, k);
+    const s = c.createBufferSource(), g = c.createGain(), t = c.currentTime + (o.t ?? 0); s.buffer = T.b; s.playbackRate.value = (o.tono ?? 1) * (.97 + Math.random() * .06); g.gain.value = vol; s.connect(g); let fin: AudioNode = g;
+    if (o.p) {
+      const y = o.p.y ?? 1.2, d = Math.hypot(o.p.x - this.o.x, y - this.o.y, o.p.z - this.o.z), tapa = d > 1.5 && !this.visible(this.o.x, this.o.y, this.o.z, o.p.x, y, o.p.z), f = c.createBiquadFilter(); f.type = 'lowpass'; f.frequency.value = Math.max(260, (tapa ? 900 : 16000) / (1 + d / (tapa ? 14 : 60))); g.gain.value = vol * (tapa ? .55 : 1);
+      const q = c.createPanner(); q.panningModel = d < 22 ? 'HRTF' : 'equalpower'; q.distanceModel = 'inverse'; q.refDistance = o.dist ?? 2.2; q.rolloffFactor = 1.15; if (q.positionX) { q.positionX.value = o.p.x; q.positionY.value = y; q.positionZ.value = o.p.z; } else q.setPosition(o.p.x, y, o.p.z); g.connect(f).connect(q); fin = q;
+    }
+    fin.connect(this.fx); if (!o.seco) { const e = c.createGain(); e.gain.value = o.eco ?? 1; fin.connect(e).connect(this.envio); s.onended = () => { fin.disconnect(); e.disconnect(); }; } else s.onended = () => fin.disconnect(); const [a, b] = l[k]; s.start(t, T.d + a, b + .02); return s;
   }
-  private ruidito(vol: number, dur: number, tipo: BiquadFilterType, f0: number, f1: number, pos?: { x: number; y?: number; z: number }) {
-    const c = this.ctx; if (!c || c.state !== 'running') return;
-    const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(), t = c.currentTime;
-    s.buffer = this.ruido; f.type = tipo; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, t + dur);
-    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
-    s.connect(f).connect(g).connect(this.salida(pos)); s.start(t, Math.random() * 0.5, dur);
+
+  // ---------- Bucles, lugar y música ----------
+  private async bucle(n: string, vol: number, a: GainNode, f = 1.2) {
+    const c = this.ctx; if (!c) return; let b = this.bucles.get(n); if (!b) { if (vol <= 0) return; const q = { g: c.createGain(), s: null as any as AudioBufferSourceNode }; q.g.gain.value = 0; q.g.connect(a); this.bucles.set(n, b = q); const x = await this.traer(n); if (!x || this.bucles.get(n) !== q) { if (!x) this.bucles.delete(n); return; } const L = this.ind?.bucles[n] ?? this.ind?.musica[n] ?? x.duration - .4; q.s = c.createBufferSource(); q.s.buffer = x; q.s.loop = true; q.s.loopStart = .12; q.s.loopEnd = .12 + L; q.s.connect(q.g); const cero = this.t0 ??= c.currentTime + .05; q.s.start(c.currentTime, .12 + (this.ind?.musica[n] ? (c.currentTime - cero + L * 8) % L : Math.random() * L)); }
+    b.g.gain.cancelScheduledValues(c.currentTime); b.g.gain.setTargetAtTime(vol, c.currentTime, f / 3);
   }
-  private tono(vol: number, dur: number, f0: number, f1: number, tipo: OscillatorType = 'sine', pos?: { x: number; z: number }) {
-    const c = this.ctx; if (!c || c.state !== 'running') return;
-    const o = c.createOscillator(), g = c.createGain(), t = c.currentTime;
-    o.type = tipo; o.frequency.setValueAtTime(f0, t); o.frequency.exponentialRampToValueAtTime(f1, t + dur);
-    g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
-    o.connect(g).connect(this.salida(pos)); o.start(t); o.stop(t + dur);
+  private t0?: number;
+  private corta(n: string, f = .6) { const b = this.bucles.get(n), c = this.ctx; if (!b || !c) return; this.bucles.delete(n); b.g.gain.cancelScheduledValues(c.currentTime); b.g.gain.setTargetAtTime(0, c.currentTime, f / 3); setTimeout(() => { try { b.s?.stop(); } catch { /* ya paró */ } b.g.disconnect(); }, f * 1000 + 300); }
+  /** Cambia el eco y los ambientes al entrar a otra sala. */
+  enLugar(sala: string) {
+    const c = this.ctx, l = lugarDe(sala); if (!c || !this.ind || l === this.lugar) return; this.lugar = l; const [cola, brillo, nivel, reb] = ECO[l], fs = c.sampleRate, N = Math.ceil(fs * cola), b = c.createBuffer(2, N, fs);
+    for (let k = 0; k < 2; k++) { const d = b.getChannelData(k); let y = 0; const a = 1 - Math.exp(-6.283 * brillo / fs); for (let i = 0; i < N; i++) { const t = i / fs; y += ((Math.random() * 2 - 1) * Math.exp(-t * 6.2 / cola) - y) * a; d[i] = y * Math.min(1, t / .004); } for (let r = 1; r < 5; r++) { const i = Math.floor((reb * r * (1 + k * .07)) * fs); if (i < N) d[i] += (r % 2 ? 1 : -1) * .5 / r; } }
+    const n = this.ecos[this.turno ^= 1], v = this.ecos[this.turno ^ 1], t = c.currentTime; n.c.buffer = b; n.g.gain.setTargetAtTime(nivel * 1.6, t, .12); v.g.gain.setTargetAtTime(0, t, .12); const F = FONDO[l]; for (const q of ['lluvia', 'mar', 'viento', 'techo', 'pasillo', 'servidores', 'hangar']) if (F[q]) this.bucle(q, F[q], this.amb); else if (this.bucles.has(q)) this.corta(q, 1.4);
   }
-  golpe() { this.ruidito(.5, .12, 'lowpass', 500, 90); }
-  apagon() { this.tono(.4, 1.6, 220, 30, 'sawtooth'); }
-  compuerta(p: { x: number; z: number }) { this.ruidito(.8, 3, 'lowpass', 300, 200, p); }
-  recoger() { this.ruidito(.3, .08, 'bandpass', 2600, 1400); }
-  cambio() { this.ruidito(.25, .1, 'bandpass', 1600, 900); }
-  cartucho() { this.ruidito(.3, .05, 'bandpass', 2000, 1200); }
-  hackeo(_si: boolean) {}
-  disparo(_a = 'vencejo') { this.ruidito(0.7, 0.13, 'lowpass', 3800, 500); this.tono(0.5, 0.09, 190, 55); }
-  disparoGuardia(p: { x: number; z: number }) { this.ruidito(1.4, 0.24, 'lowpass', 6500, 350, p); }
-  impacto(p: { x: number; y: number; z: number }, _metal = false) { this.ruidito(0.5, 0.07, 'bandpass', 2600, 900, p); }
-  casquillo(p: { x: number; y: number; z: number }) { this.tono(0.10, 0.12, 5200 + Math.random() * 900, 4300, 'triangle', p); setTimeout(() => this.tono(0.05, 0.07, 5600 + Math.random() * 900, 4700, 'triangle', p), 110); }
-  carne() { this.tono(0.35, 0.08, 1300, 700, 'triangle'); }
-  herido() { this.ruidito(0.6, 0.2, 'lowpass', 700, 120); }
-  paso(vol: number, suelo: string, p?: { x: number; z: number }) { const m = suelo === 'metal' || suelo === 'madera'; this.ruidito(vol, 0.09, 'bandpass', m ? 900 : 380, m ? 420 : 130, p && { x: p.x, z: p.z, y: 0 }); }
-  puerta(p: { x: number; z: number }, _abre = true) { this.ruidito(0.5, 0.45, 'bandpass', 500, 1100, p); }
-  vacio() { this.tono(0.2, 0.04, 1800, 900, 'square'); }
-  recarga(_a = 'vencejo') { this.ruidito(0.4, 0.05, 'bandpass', 2300, 1500); setTimeout(() => this.ruidito(0.5, 0.06, 'bandpass', 1700, 1000), 900); }
-  aviso() { this.tono(0.25, 0.5, 330, 660, 'triangle'); }
-  exito() { this.tono(0.2, 0.18, 660, 660); setTimeout(() => this.tono(0.2, 0.35, 990, 990), 140); }
-  alarma(on: boolean) {
-    const c = this.ctx;
-    if (on && !this.sirena && c) {
-      const o = c.createOscillator(), l = c.createOscillator(), lg = c.createGain(), g = c.createGain();
-      o.type = 'sawtooth'; o.frequency.value = 520; l.frequency.value = 0.8; lg.gain.value = 130; g.gain.value = 0.05;
-      l.connect(lg).connect(o.frequency); o.connect(g).connect(this.sal); o.start(); l.start();
-      this.sirena = { o, g };
-    } else if (!on && this.sirena) { this.sirena.o.stop(); this.sirena.g.disconnect(); this.sirena = undefined; }
-  }
+  /** Baja un ambiente puntual: los ventiladores al cortar NEREA. */
+  atenuar(n: string, v: number) { const b = this.bucles.get(n); if (b && this.ctx) b.g.gain.setTargetAtTime(v, this.ctx.currentTime, .8); }
+  private menuPide = false;
+  menu(si: boolean) { this.menuPide = si; if (!this.ind) return; if (si) { for (const n of ['calma', 'tension', 'accion', 'lluvia', 'mar', 'viento', 'techo', 'pasillo', 'servidores', 'hangar', 'motor']) this.corta(n, .8); this.lugar = ''; this.bucle('menu', .9, this.mus, 2); this.bucle('lluvia', .35, this.amb, 2); } else this.corta('menu', 1.6); }
+  /** Capas de la música según el peligro: 0 a 1 de sospecha y de combate. */
+  musica(sospecha: number, combate: number) { const m = this.tension, a = { calma: .75 - combate * .35, tension: Math.max(sospecha, combate * .8), accion: combate }; for (const k of ['calma', 'tension', 'accion'] as const) if (Math.abs(a[k] - m[k]) > .04 || (a[k] > 0 && !this.bucles.has(k))) { m[k] = a[k]; if (this.ind) this.bucle(k, a[k], this.mus, a[k] > m[k] ? .8 : 3); } }
+
+  // ---------- Efectos ----------
+  disparo(a: IdArma) { this.clip('armas', a, a === 'vencejo' ? .55 : a === 'tordo' ? .75 : 1.15, { eco: a === 'vencejo' ? .5 : 1.5 }); if (a === 'pelicano') this.clip('armas', 'bomba', .6, { t: .16 }); }
+  disparoGuardia(p: P2) { this.clip('armas', 'lejos', 1.7, { p: { ...p, y: 1.4 }, eco: 1.6, dist: 5 }); }
+  impacto(p: P2, metal = false) { this.clip('armas', metal ? 'metal' : 'concreto', .55, { p }); if (Math.random() < .14) this.clip('armas', 'silba', .3, { p }); }
+  casquillo(p: P2) { this.clip('armas', 'casquillo', .22, { p }); }
+  carne() { this.clip('armas', 'carne', .4, { seco: true }); } golpe() { this.clip('avisos', 'golpe', .7); setTimeout(() => this.clip('avisos', 'caida', .55), 380); } caida(p: P2) { this.clip('avisos', 'caida', .9, { p: { ...p, y: .3 }, t: .42 }); }
+  herido() { this.clip('avisos', 'herido', .75, { seco: true }); }
+  paso(v: number, s: Suelo, p?: P2) { this.clip('pasos', s, v * (p ? 1.25 : .62), p ? { p: { ...p, y: .1 }, eco: .8 } : { eco: .7 }); if (!p && Math.random() < .3) this.clip('avisos', 'tela', v * .3, { seco: true }); }
+  puerta(p: P2, abre = true) { this.clip('avisos', abre ? 'abre' : 'cierra', .75, { p }); }
+  vacio() { this.clip('armas', 'vacio', .5); } recarga(a: IdArma) { if (a !== 'pelicano') this.clip('armas', 'recarga_' + a, .5, { eco: .5 }); } cartucho() { this.clip('armas', 'cartucho', .5, { eco: .5 }); }
+  cambio() { this.clip('avisos', 'cambio', .4, { eco: .4 }); } recoger() { this.clip('avisos', 'recoger', .5, { eco: .4 }); } tela() { this.clip('avisos', 'tela', .3, { seco: true }); }
+  aviso() { this.clip('avisos', 'aviso', .7, { seco: true }); } sospecha() { this.clip('avisos', 'sospecha', .35, { seco: true }); } exito() { this.clip('avisos', 'exito', .5, { seco: true }); } listo() { this.clip('avisos', 'listo', .5, { seco: true }); } toca() { this.clip('avisos', 'toca', .35, { seco: true }); }
+  camara(p: P2) { this.clip('avisos', 'camara', .8, { p }); } apagon() { this.clip('avisos', 'apagon', 1.1, { eco: 1.2 }); this.atenuar('servidores', .10); } compuerta(p: P2) { this.clip('avisos', 'compuerta', 2.4, { p: { ...p, y: 5 }, dist: 9, eco: 1.3 }); } lancha() { this.clip('avisos', 'lancha', .9); }
+  /** Goteras y crujidos sueltos alrededor del jugador. */
+  detalle() { const l = this.lugar; if (l === 'muelle' || !l) return; const a = Math.random() * 6.28, r = 3 + Math.random() * 7, p = { x: this.o.x + Math.cos(a) * r, z: this.o.z + Math.sin(a) * r, y: l === 'hangar' ? 5 : 1 }; if (l === 'servidores') return; this.clip('avisos', l === 'hangar' && Math.random() < .5 ? 'cruje' : 'gotera', .4, { p, eco: 1.6 }); }
+  voz(quien: 'guardia' | 'faro', p?: P2) { this.clip('radio', quien, quien === 'faro' ? .24 : .7, p ? { p: { ...p, y: 1.6 } } : { seco: true }); }
+  hackeo(si: boolean) { if (si) this.bucle('hackeo', .5, this.fx, .1); else this.corta('hackeo', .1); }
+  alarma(on: boolean) { if (on) this.bucle('alarma', .42, this.amb, .2); else this.corta('alarma', .4); }
 }

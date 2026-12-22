@@ -4,7 +4,7 @@ import { Nav, type Punto } from '../nav';
 import { CamaraVig } from '../camara';
 import type { Guardia } from '../guardia';
 import type { Jugador } from '../jugador';
-import type { Arsenal } from '../arsenal';
+import type { Arsenal, IdArma } from '../arsenal';
 import { Nivel3D, type Clave } from './nivel3d';
 import { Ambiente } from './ambiente';
 import { Exterior } from './exterior';
@@ -40,6 +40,8 @@ export class Escena {
   async preparar(avance: (f: number) => void) {
     const l = this.personajes; l.avance = avance; const [a, m, v] = await Promise.all([Arma3D.cargar(this.n, l), ModeloGuardia.cargar(this.n, l), Vigias.cargar(this.n, l)]); this.arma3d = a; this.modelo = m; this.vigias = v; this.efectos = new Efectos(this.n, this.mundo);
   }
+  /** Las otras armas y la Lapa llegan con la partida en marcha. */
+  async traerArmas() { const l = this.personajes, a = this.arma3d; l.avance = () => {}; if (a.conLapa && a.tiene('pelicano')) return; await a.traerLapa(l); await a.traer('tordo', l); await a.traer('pelicano', l); }
   /** Trae una zona. Con el juego en marcha, `suave` reparte el trabajo entre cuadros. */
   async traer(z: Zona, cam: THREE.Camera, avance: (f: number) => void = () => {}) { if (this.listas.has(z)) return; await this.n.cargarZona(z, avance); if (!this.n.zonas.has(z)) return; await this.n.motor.compilar(cam); await this.n.subirMallas(z); this.nav.recalcular(); this.listas.add(z); }
   tiene(z: Zona) { return this.listas.has(z); }
@@ -72,7 +74,7 @@ export class Escena {
   // ---------- Disparos ----------
   impacto(p: THREE.Vector3, n: THREE.Vector3) { const s = this.n.salaEn(p.x, p.z).d.id, metal = s === 'hangar' || s === 'servidores' || s === 'muelle' ? n.y < .5 && !(s === 'hangar' && p.y < 2.4 && (p.x < 2.3 || p.x > 33.6)) && !(s === 'muelle' && p.z < .4) : n.y < -.5 || this.puertas.some(q => Math.abs(p.x - q.x) < (q.eje === 'x' ? q.w / 2 : .3) && Math.abs(p.z - q.z) < (q.eje === 'z' ? q.w / 2 : .3)); this.efectos.impacto(p, n, metal, this.n.motor.U.uT.value); return metal; }
   golpe(p: THREE.Vector3, d: THREE.Vector3) { this.efectos.roce(p, d, this.n.motor.U.uT.value); }
-  disparoJugador(cam: THREE.PerspectiveCamera) { const a = this.arma3d; a.disparar(); this.tFuego = 0; this.efectos.casquillo(cam, a.cuerpo.matrixWorld, a.proy.fov); }
+  disparoJugador(cam: THREE.PerspectiveCamera, arma: IdArma = 'vencejo') { const a = this.arma3d; a.disparar(); this.tFuego = 0; this.efectos.casquillo(cam, a.cuerpo.matrixWorld, a.proy.fov, a.expulsa, arma === 'pelicano' ? 2.1 : 1); }
   disparoGuardia(g: Guardia, b: THREE.Vector3) { const c = this.cuerpos.find(c => c.de === g); if (c) this.efectos.disparoLejano(c.g.boca, b); }
 
   tamano(w: number, h: number, maxima: number, techo = maxima) { this.max = techo; this.n.motor.tamano(w, h, maxima, techo); }

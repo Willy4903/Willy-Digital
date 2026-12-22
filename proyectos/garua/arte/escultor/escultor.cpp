@@ -3,10 +3,14 @@
 //   escultor hornea PIEZA puntos.bin salida.bin     por punto: posición, normal, curvatura, hueco y material
 //   escultor ve salida.ppm ancho alto ex ey ez bx by bz fov PIEZA...
 #include "manos.h"
+#include "armas2.h"
 #include "tordo.h"
 struct Pieza { const char* n; R (*f)(V); V a, b; };
 static const Pieza P[] = { {"corredera", corredera, {-17, -15, -104}, {17, 27, 90}}, {"armazon", armazon2, {-20, -124, -266}, {20, 20, 128}}, {"gatillo", gatillo, {-7, -57, -4}, {7, -24, 18}}, {"cargador", cargador, {-18, -131, 34}, {18, -6, 126}},
-  {"mano_der", mano_der, {-46, -130, -18}, {66, 6, 215}}, {"mano_izq", mano_izq, {-100, -150, -14}, {58, -8, 210}}, {"mano_carga", mano_carga, {-100, -260, 28}, {50, -44, 205}}, {"tordo", tordo, {-40, -190, -276}, {24, 72, 312}} };
+  {"mano_der", mano_der, {-46, -130, -18}, {66, 6, 215}}, {"mano_izq", mano_izq, {-100, -150, -14}, {58, -8, 210}}, {"mano_carga", mano_carga, {-100, -260, 28}, {50, -44, 205}}, {"tordo", tordo, {-40, -190, -276}, {24, 72, 312}},
+  {"tordo_cuerpo", tordo_cuerpo, {-22, -120, -276}, {22, 72, 312}}, {"tordo_cargador", tordo_cargador, {-15, -188, -92}, {15, -26, -20}}, {"tordo_cierre", tordo_cierre, {-38, -2, -66}, {17, 21, 4}}, {"tordo_gatillo", tordo_gatillo, {-6, -51, -2}, {6, -17, 20}}, {"tordo_der", tordo_der, {-46, -130, -14}, {70, 0, 220}}, {"tordo_izq", tordo_izq, {-110, -150, -225}, {42, 8, 30}}, {"tordo_carga", tordo_carga, {-102, -316, -134}, {50, -98, 46}},
+  {"peli_cuerpo", peli_cuerpo, {-42, -122, -424}, {26, 44, 308}}, {"peli_bomba", peli_bomba, {-28, -58, -256}, {28, -2, -136}}, {"peli_gatillo", peli_gatillo, {-6, -51, -2}, {6, -17, 20}}, {"peli_der", peli_der, {-46, -130, -14}, {70, 0, 220}}, {"peli_izq", peli_izq, {-84, -112, -262}, {52, 16, 0}}, {"cartucho", cartucho, {-13, -13, -36}, {13, 13, 36}},
+  {"lapa", lapa, {-44, -70, -22}, {44, 96, 18}}, {"lapa_mano", lapa_mano, {-78, -186, -66}, {60, 44, 34}} };
 static const Pieza& busca(const char* n) { for (auto& p : P) if (!strcmp(p.n, n)) return p; fprintf(stderr, "pieza desconocida %s\n", n); exit(1); }
 static V grad(R (*f)(V), V p, float e) { static const V k[4] = {{1, -1, -1}, {-1, -1, 1}, {-1, 1, -1}, {1, 1, 1}}; V g = {0, 0, 0}; for (auto& q : k) g = g+q*f(p+q*e).d; return uni(g); }
 int main(int ac, char** av) {

@@ -44,9 +44,9 @@ export const GUARDIAS: { id: string; zona: Zona; dif: number; ronda: Parada[] }[
   { id: 'b2', zona: 'base', dif: 0, ronda: [{ x: 4.2, z: -7.7, pausa: 2 }, { x: -1.4, z: -7.3, pausa: 2.4, dir: 0 }, { x: -13.6, z: -7.5, pausa: 2.2 }, { x: 14.4, z: -7.6, pausa: 2.4 }] },
   { id: 'b3', zona: 'base', dif: 0, ronda: [{ x: -16.5, z: -12.2, pausa: 2 }, { x: -16.5, z: -26.3, pausa: 1.6 }, { x: -2.4, z: -26.3, pausa: 2.2 }, { x: 7.2, z: -26.1, pausa: 2.4 }] },
   { id: 'b4', zona: 'base', dif: 0, ronda: [{ x: -13.7, z: -20.0, pausa: 2 }, { x: -8.45, z: -20.0, pausa: 1.2 }, { x: -8.45, z: -23.8, pausa: 3, dir: 0 }, { x: -5.3, z: -21.6, pausa: 3.4, dir: -PI / 2 }] },
-  { id: 'b5', zona: 'base', dif: 0, ronda: [{ x: 2.15, z: -12.6, pausa: 9, dir: PI / 2 }, { x: 10.4, z: -11.2, pausa: 3, dir: -PI / 2 }, { x: 12.2, z: -15.3, pausa: 2 }] },
+  { id: 'b5', zona: 'base', dif: 0, ronda: [{ x: 2.6, z: -12.6, pausa: 9, dir: PI / 2 }, { x: 10.4, z: -11.2, pausa: 3, dir: -PI / 2 }, { x: 12.2, z: -15.3, pausa: 2 }] },
   { id: 'b6', zona: 'base', dif: 1, ronda: [{ x: 2.6, z: -23.2, pausa: 5, dir: 0 }, { x: 10.2, z: -23.2, pausa: 4, dir: 0 }, { x: 10.4, z: -19.3, pausa: 2 }] },
-  { id: 'b7', zona: 'base', dif: 2, ronda: [{ x: -12.8, z: -11.4, pausa: 3 }, { x: -7.4, z: -11.2, pausa: 1.5 }, { x: -7.2, z: -14.2, pausa: 2.4 }] },
+  { id: 'b7', zona: 'base', dif: 2, ronda: [{ x: -12.8, z: -11.4, pausa: 3 }, { x: -8.1, z: -11.2, pausa: 1.5 }, { x: -7.2, z: -14.2, pausa: 2.4 }] },
   { id: 's1', zona: 'servidores', dif: 0, ronda: [{ x: -9, z: -31.6, pausa: 2.2, dir: PI }, { x: -9, z: -41.0, pausa: 2.6, dir: 0 }] },
   { id: 's2', zona: 'servidores', dif: 0, ronda: [{ x: -15.15, z: -31.0, pausa: 1.6 }, { x: -15.15, z: -41.4, pausa: 2 }, { x: -2.85, z: -41.4, pausa: 1.8 }, { x: -2.85, z: -31.0, pausa: 1.4 }] },
   { id: 's3', zona: 'servidores', dif: 1, ronda: [{ x: -11.6, z: -43.4, pausa: 5, dir: PI }, { x: -6.2, z: -43.4, pausa: 4, dir: PI }] },
@@ -60,12 +60,12 @@ export const GUARDIAS: { id: string; zona: Zona; dif: number; ronda: Parada[] }[
 /** Por dónde entran los refuerzos cuando suena la alarma: solo donde el jugador no los vea aparecer. */
 export const REFUERZOS: Record<Zona, { x: number; z: number }[]> = {
   muelle: [{ x: 20.3, z: 2.2 }, { x: -20.4, z: 2.4 }, { x: 13.6, z: 22.0 }], base: [{ x: 16.4, z: -7.5 }, { x: 7.8, z: -26.4 }, { x: -13.6, z: -14.6 }, { x: 13.6, z: -10.6 }],
-  servidores: [{ x: -16.9, z: -29.4 }, { x: .9, z: -44.6 }, { x: .8, z: -29.6 }], hangar: [{ x: 32.6, z: -36.0 }, { x: 13.0, z: -29.8 }, { x: 8.6, z: -60.4 }, { x: 22.6, z: -31.0 }],
+  servidores: [{ x: -16.9, z: -29.4 }, { x: .9, z: -44.6 }, { x: -2.9, z: -29.8 }], hangar: [{ x: 32.6, z: -36.0 }, { x: 13.0, z: -29.8 }, { x: 8.6, z: -60.4 }, { x: 22.6, z: -31.0 }],
 };
 
 /** Cajas de munición y el armero de la sala de guardia. */
 export const MUNICION: { id: string; zona: Zona; x: number; y: number; z: number; escopeta?: boolean }[] = [
-  { id: 'armero', zona: 'base', x: 14.5, y: 1.0, z: -11.9, escopeta: true }, { id: 'cm', zona: 'base', x: 8.95, y: .85, z: -12.62 }, { id: 'cs', zona: 'servidores', x: -12.0, y: .9, z: -29.2 }, { id: 'ch', zona: 'hangar', x: 14.6, y: .95, z: -49.6 }, { id: 'ch2', zona: 'hangar', x: 17.4, y: .95, z: -28.7 },
+  { id: 'armero', zona: 'base', x: 14.5, y: 1.0, z: -11.9, escopeta: true }, { id: 'cm', zona: 'base', x: 8.95, y: .85, z: -12.62 }, { id: 'cs', zona: 'servidores', x: -13.9, y: .9, z: -29.1 }, { id: 'ch', zona: 'hangar', x: 14.6, y: .95, z: -49.6 }, { id: 'ch2', zona: 'hangar', x: 17.4, y: .95, z: -28.7 },
 ];
 export type Suelo = 'madera' | 'mojado' | 'baldosa' | 'concreto' | 'metal' | 'tecnico';
 /** Qué se pisa en cada lugar, para que los pasos suenen distinto. */

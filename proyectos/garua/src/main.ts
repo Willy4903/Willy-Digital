@@ -38,20 +38,21 @@ async function entrar(p: Partida | null): Promise<boolean> {
     if (esc) { for (const z of [...esc.n.zonas]) esc.soltar(z); esc.n.rec.suave = false; await esc.traer(zona, camara, f => barra(f * .97)); }
     else {
       const e = new Escena(render); let a = 0, b = 0; const ver = () => barra((a * .32 + b * .66)); ajustarTamano(); e.tamano(innerWidth, innerHeight, 1, 1); esc = e; e.n.motor.U.uExpo.value = expo();
-      await Promise.all([e.preparar(f => { a = f; ver(); }), e.traer(zona, camara, f => { b = f; ver(); })]); e.efectos.alCaer = q => sonido.casquillo(q); juego = new Juego(e, entrada, sonido, camara);
+      await Promise.all([e.preparar(f => { a = f; ver(); }), e.traer(zona, camara, f => { b = f; ver(); })]); e.efectos.alCaer = q => sonido.casquillo(q); juego = new Juego(e, entrada, sonido, camara); sonido.visible = (a, b, c, d, f, g) => e.mundo.visible(a, b, c, d, f, g);
     }
     const prep = performance.now(); ajustarTamano(); juego!.empezar(p?.dif ?? ajustes.dif, p); ubicar(); await esc.n.motor.compilar(camara); esc.calentar(camara, juego!.jugador, juego!.arma); barra(1); carga = { ms: performance.now() - ini, prep: performance.now() - prep, mb: (performance.getEntriesByType('resource').slice(n) as PerformanceResourceTiming[]).reduce((s, r) => s + r.encodedBodySize, 0) / 1e6 }; return true;
   } catch (e) {
     console.warn('No se pudo cargar', zona, e); salir(); menu('menu'); texto('#m-datos', `No se pudo cargar (${e instanceof Error ? e.message : e}). Revisa la conexión y vuelve a intentarlo.`); return false;
   } finally { $('#portada').hidden = !!esc; if (!esc) $('#carga').hidden = true; }
 }
+const volumen = () => sonido.volumen(ajustes.efectos / 100, ajustes.musica / 100); volumen();
 function salir() { sonido.alarma(false); esc?.liberar(); esc = null; juego = null; render.setRenderTarget(null); render.renderLists.dispose(); }
 /** Pone la cámara en los ojos del jugador. */
 function ubicar() { const j = juego!.jugador, m = modo === 'muerte'; camara.position.set(j.p.x, j.p.y + (m ? .3 : j.ojo), j.p.z); camara.rotation.set(j.pitch, j.yaw, m ? .5 : 0); camara.updateMatrixWorld(); }
 
 // ---------- Partida ----------
 function reanudar() {
-  modo = 'juego'; entrada.limpiar(); $('#menu').hidden = $('#portada').hidden = true; $('#hud').hidden = false; rend.reiniciar(); if (vertical.matches) return menu('pausa');
+  sonido.menu(false); modo = 'juego'; entrada.limpiar(); $('#menu').hidden = $('#portada').hidden = true; $('#hud').hidden = false; rend.reiniciar(); if (vertical.matches) return menu('pausa');
   if (matchMedia('(pointer:fine)').matches && !navigator.maxTouchPoints) { try { (lienzo.requestPointerLock() as any)?.catch?.(() => {}); } catch { /* solo computadora */ } }
 }
 /** La pantalla de carga se quita cuando ya se dibujó la partida: antes se alcanzaría a ver el último cuadro de la preparación. */
@@ -74,7 +75,7 @@ let medicion: { cancelada: boolean } | null = null, ultima = '';
 const reloj = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 type Boton = [id: string, nombre: string, f: () => void];
 function botones(...l: Boton[]) {
-  $('#m-botones').replaceChildren(...l.map(([id, n, f], i) => { const b = document.createElement('button'); b.id = id; b.textContent = n; if (!i) b.className = 'principal'; b.addEventListener('click', () => { sonido.activar(); if (ajustes.giro) entrada.giro.encender(); f(); }); return b; }));
+  $('#m-botones').replaceChildren(...l.map(([id, n, f], i) => { const b = document.createElement('button'); b.id = id; b.textContent = n; if (!i) b.className = 'principal'; b.addEventListener('click', () => { sonido.activar(); sonido.toca(); if (ajustes.giro) entrada.giro.encender(); f(); }); return b; }));
 }
 $('#m-dif').replaceChildren(...DIFICULTADES.map((d, i) => { const b = document.createElement('button'); b.setAttribute('role', 'radio'); b.textContent = d.nombre; b.addEventListener('click', () => { sonido.activar(); ajustes.dif = i; guardarAjustes(); verDif(); }); return b; }));
 const verDif = () => { document.querySelectorAll('#m-dif button').forEach((b, i) => b.setAttribute('aria-checked', String(i === ajustes.dif))); if (modo === 'menu') texto('#m-datos', DIFICULTADES[ajustes.dif].lema); };
@@ -99,7 +100,7 @@ function menu(m: 'menu' | 'pausa' | 'muerte' | 'final') {
     datos = `Rango: ${g.rango()}. Dificultad ${g.reglas.nombre}. Tiempo ${reloj(g.tiempo)}. Veces detectado: ${g.detecciones}. Alarmas: ${g.alarmas}. Guardias neutralizados: ${g.bajas}. Puntería: ${g.disparos ? Math.round(100 * g.aciertos / g.disparos) : 0} %. Caídas: ${g.muertes}. Fecha: ${new Date().toLocaleDateString('es-PE', { day: '2-digit', month: '2-digit', year: 'numeric' })}.`;
     botones(['m-nueva', 'Jugar de nuevo', () => jugar()], AJUSTES, SALIR);
   }
-  texto('#m-datos', datos); verDif();
+  texto('#m-datos', datos); verDif(); sonido.menu(m === 'menu' || m === 'final'); if (m === 'pausa' || m === 'muerte') sonido.musica(0, 0);
 }
 const clic = (s: string, f: () => void) => $(s).addEventListener('click', () => { sonido.activar(); f(); });
 clic('#a-volver', () => { $('#m-panel').hidden = true; $('#m-contenido').hidden = false; });
@@ -113,11 +114,11 @@ clic('#medida-copiar', async () => {
 });
 clic('#medida-salir', () => { if (medicion) medicion.cancelada = true; else { $('#medida').hidden = true; menu('menu'); } });
 let tBrillo = 0;
-for (const k of ['sens', 'sensmira', 'asist', 'brillo', 'sensgiro'] as const) {
+for (const k of ['sens', 'sensmira', 'asist', 'brillo', 'sensgiro', 'efectos', 'musica'] as const) {
   const i = $<HTMLInputElement>('#a-' + k), o = document.querySelector(`label[for=a-${k}] output`)!;
   const ver = () => { o.textContent = ajustes[k] + ' %'; }; i.value = String(ajustes[k]); ver();
   i.addEventListener('input', () => {
-    ajustes[k] = +i.value; ver(); guardarAjustes(); if (k !== 'brillo' || !esc) return;
+    ajustes[k] = +i.value; ver(); guardarAjustes(); if (k === 'efectos' || k === 'musica') { volumen(); if (k === 'efectos') sonido.toca(); } if (k !== 'brillo' || !esc) return;
     // Mientras se mueve el brillo, el fondo del menú se aclara para ver el resultado
     esc.n.motor.U.uExpo.value = expo(); $('#menu').classList.add('viendo'); clearTimeout(tBrillo); tBrillo = window.setTimeout(() => $('#menu').classList.remove('viendo'), 1200);
   });
@@ -167,7 +168,7 @@ function cuadro(ahora: number) {
   if (modo === 'juego' && pruebas.pasos) { for (let i = 0; i < pruebas.pasos && !G.fin; i++) { pruebas.alPaso?.(); if ((modo as Modo) !== 'juego') break; G.simular(.033, entrada.mirada(entrada.apuntar)); G.puertas(.033); ubicar(); } if (G.fin) terminar(G.fin); }
   else if (modo === 'juego') { const mira = entrada.mirada(entrada.apuntar), n = Math.ceil(dt / .034); for (let i = 0; i < n && !G.fin; i++) G.simular(dt / n, i ? { x: 0, y: 0 } : mira); if (G.fin) terminar(G.fin); }
   if (modo === 'zarpando') { if (G.zarpar(dt, camara)) menu('final'); } else if (modo !== 'final') ubicar(); if (modo !== 'pausa' && modo !== 'final') G.puertas(dt);
-  const fov = 52 - G.arma.mira * G.arma.ficha.zoom; if (Math.abs(camara.fov - fov) > .05) { camara.fov = fov; camara.updateProjectionMatrix(); } sonido.oyente(j.p.x, j.p.y + 1.6, j.p.z, j.yaw); camara.updateMatrixWorld(); if (modo !== 'pausa') G.tDano = Math.max(0, G.tDano - dt); if (modo === 'juego') hud(dt);
+  const fov = 52 - G.arma.mira * G.arma.ficha.zoom; if (Math.abs(camara.fov - fov) > .05) { camara.fov = fov; camara.updateProjectionMatrix(); } sonido.oyente(j.p.x, j.p.y + 1.6, j.p.z, j.yaw); sonido.enLugar(esc.n.actual.d.id); camara.updateMatrixWorld(); if (modo !== 'pausa') G.tDano = Math.max(0, G.tDano - dt); if (modo === 'juego') hud(dt);
   render.info.reset(); esc.dibujar({ dt, t: ahora / 1000, cam: camara, jugador: j, arma: G.arma, conArma: modo === 'juego' || modo === 'pausa', mover: modo !== 'pausa', dano: heridas() }); rend.llamadas = render.info.render.calls; rend.triangulos = render.info.render.triangles; rend.cpu += (performance.now() - ini - rend.cpu) * .05;
   if (rend.cuadro(ahora) && !pruebas.congelarEscala) esc.escala(rend.escala); $('#depuracion').classList.toggle('menu', !$('#menu').hidden);
   if (ver) rend.mostrar(ahora, `zona ${G.zona}${esc.n.cargando ? ' (cargando otra)' : ''}  sala ${esc.n.actual.d.id}  x ${j.p.x.toFixed(1)}  y ${j.p.y.toFixed(1)}  z ${j.p.z.toFixed(1)}\nguardias ${G.guardias.filter(g => g.vivo).length}  penumbra ${j.sombra.toFixed(2)}`, esc.memoria());

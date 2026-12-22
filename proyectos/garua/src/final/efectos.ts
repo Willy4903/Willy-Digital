@@ -6,7 +6,7 @@ const NM = 40, NP = 110, NC = 8;
 /** Marcas de bala, polvo, chispas, casquillos y trazadoras. Todo en cuatro llamadas de dibujo y sin crear objetos al disparar. */
 export class Efectos {
   private marcas: THREE.InstancedBufferGeometry; private iM = 0; private part: THREE.InstancedBufferGeometry; private iP = 0; private cas: THREE.InstancedMesh; private iC = 0; private traza: THREE.Mesh; private tTraza = 0; private uT = { uA: { value: new THREE.Vector3() }, uB: { value: new THREE.Vector3() }, uK: { value: 0 } };
-  private vuelo = Array.from({ length: NC }, () => ({ t: 9, p: new THREE.Vector3(), v: new THREE.Vector3(), e: new THREE.Euler(), w: new THREE.Vector3(), rebotes: 0 })); private mallas: THREE.Mesh[] = [];
+  private vuelo = Array.from({ length: NC }, () => ({ t: 9, p: new THREE.Vector3(), v: new THREE.Vector3(), e: new THREE.Euler(), w: new THREE.Vector3(), rebotes: 0, tam: 1 })); private mallas: THREE.Mesh[] = [];
   private sh = new Float32Array(27); private cl: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private E = new THREE.Vector3(); private q = new THREE.Vector3(); private m4 = new THREE.Matrix4(); private qu = new THREE.Quaternion(); private uno = new THREE.Vector3(1, 1, 1); private y = new Float32Array(9); private arriba = new THREE.Vector3(0, 1, 0);
   /** Se llama cuando un casquillo toca el piso. */
   alCaer: (p: THREE.Vector3) => void = () => {};
@@ -51,9 +51,9 @@ export class Efectos {
   /** Polvo sin marca, para impactos en el uniforme del guardia. */
   roce(p: THREE.Vector3, d: THREE.Vector3, t: number) { const e = this.luz(p, this.arriba, new THREE.Vector3()), r = () => Math.random() - .5; for (let i = 0; i < 3; i++) { this.escribe(this.part, this.iP, { iP: p.toArray(), iV: [-d.x * 1.2 + r() * .8, .3 + r() * .6, -d.z * 1.2 + r() * .8], iT: [t, .4 + Math.random() * .35, 0, Math.random()], iL: [e.x * .55, e.y * .55, e.z * .6] }); this.iP = (this.iP + 1) % NP; this.part.instanceCount = Math.max(this.part.instanceCount, this.iP || NP); } }
   /** Sale de la ventana de la corredera. La posición se corrige porque el arma se dibuja con otro ángulo de visión. */
-  casquillo(cam: THREE.PerspectiveCamera, cuerpo: THREE.Matrix4, fovArma: number) {
-    const v = this.vuelo[this.iC]; this.iC = (this.iC + 1) % NC; const k = Math.tan(cam.fov * Math.PI / 360) / Math.tan(fovArma * Math.PI / 360); v.p.set(.016, .012, -.02).applyMatrix4(cuerpo).applyMatrix4(cam.matrixWorldInverse); v.p.x *= k; v.p.y *= k; v.p.applyMatrix4(cam.matrixWorld);
-    v.v.set(1.5 + Math.random() * .7, 1.35 + Math.random() * .6, .35 + Math.random() * .5).applyQuaternion(cam.quaternion); v.e.set(Math.random() * 3, cam.rotation.y, 1.57); v.w.set(22 + Math.random() * 16, Math.random() * 14, 12 - Math.random() * 24); v.t = 0; v.rebotes = 0;
+  casquillo(cam: THREE.PerspectiveCamera, cuerpo: THREE.Matrix4, fovArma: number, boca: [number, number, number] = [.016, .012, -.02], tam = 1) {
+    const v = this.vuelo[this.iC]; this.iC = (this.iC + 1) % NC; const k = Math.tan(cam.fov * Math.PI / 360) / Math.tan(fovArma * Math.PI / 360); v.p.set(...boca).applyMatrix4(cuerpo).applyMatrix4(cam.matrixWorldInverse); v.p.x *= k; v.p.y *= k; v.p.applyMatrix4(cam.matrixWorld);
+    v.v.set(1.5 + Math.random() * .7, 1.35 + Math.random() * .6, .35 + Math.random() * .5).applyQuaternion(cam.quaternion); v.e.set(Math.random() * 3, cam.rotation.y, 1.57); v.w.set(22 + Math.random() * 16, Math.random() * 14, 12 - Math.random() * 24); v.t = 0; v.rebotes = 0; v.tam = tam;
   }
   disparoLejano(a: THREE.Vector3, b: THREE.Vector3) { this.uT.uA.value.copy(a).lerp(b, .12); this.uT.uB.value.copy(a).lerp(b, .92); this.tTraza = .05; }
   actualizar(dt: number) {
@@ -61,7 +61,7 @@ export class Efectos {
     for (const v of this.vuelo) {
       if (v.t > 7) continue; v.t += dt;
       if (v.rebotes < 3) { v.v.y -= 9.81 * dt; v.p.addScaledVector(v.v, dt); v.e.x += v.w.x * dt; v.e.y += v.w.y * dt; v.e.z += v.w.z * dt; const l = v.v.length() * dt + .01, w = this.mundo.rayo(v.p.x, v.p.y, v.p.z, v.v.x * dt / l, v.v.y * dt / l, v.v.z * dt / l, l); if (w && !w.ny) { v.p.addScaledVector(v.v, -dt); if (w.nx) v.v.x *= -.4; else v.v.z *= -.4; } const suelo = Math.max(-1.2, this.mundo.suelo(v.p.x, v.p.z, v.p.y + .3, 0)) + .005; if (v.p.y < suelo) { v.p.y = suelo; if (v.rebotes === 0) this.alCaer(v.p); v.rebotes++; v.v.set(v.v.x * .45, Math.abs(v.v.y) * .32, v.v.z * .45); v.w.multiplyScalar(.5); if (v.rebotes === 3) v.e.set(0, v.e.y, Math.PI / 2); } }
-      this.cas.setMatrixAt(n++, this.m4.compose(v.p, this.qu.setFromEuler(v.e), this.uno));
+      this.cas.setMatrixAt(n++, this.m4.compose(v.p, this.qu.setFromEuler(v.e), this.uno.setScalar(v.tam)));
     }
     this.cas.count = n; this.cas.visible = n > 0; if (n) { this.cas.instanceMatrix.needsUpdate = true; this.luz(this.vuelo[(this.iC + NC - 1) % NC].p, this.arriba, this.E); }
   }
