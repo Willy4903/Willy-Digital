@@ -43,6 +43,8 @@ Menú, "Medir rendimiento". Dura cerca de un minuto y termina en una tabla con e
 
 Al empezar se baja lo común y el muelle. La zona siguiente llega en segundo plano mientras se juega, con un tope de 3 ms por cuadro para subirla a la GPU. La puerta entre dos zonas se traba al cruzarla y la anterior sale de la memoria: nunca hay más de dos a la vez. Las texturas que comparten dos zonas no se vuelven a pedir.
 
+Peso medido con `jugar-chromium.mjs descarga`: 36,7 MB antes de poder jugar; ya jugando, 9,2 MB de armas y música, 50,6 MB de la estación, 8,8 MB de servidores y 10,1 MB del hangar.
+
 ## Luz
 
 La luz está precalculada con un trazador de rayos propio (Embree) y se guarda en cuatro grupos: lámparas, luz secundaria que parpadea, cielo y alarma. El juego los mezcla en cada cuadro, así que la alarma, un parpadeo o cortar la corriente de los servidores cambian la luz rebotada real sin el costo de luces dinámicas. Cada sala tiene además una malla de sondas para lo que se mueve y una línea de sondas de reflejo. Las luces dinámicas son solo tres: dos linternas y el fogonazo.

@@ -401,8 +401,9 @@ def escalera(m, n, sube=.30, huella=.42, ancho=1.2, col=OSC, lados='id'):
         a, b = m.p((g*(ancho/2+.02), sube*.5-.1, .1)), m.p((g*(ancho/2+.02), n*sube-.12, -(n-1)*huella-.35)); viga(a, b, .22, .06, col)
         if ('i' if g < 0 else 'd') in lados:
             c = tinte('b8962e', 1.7); T.pieza('metal', 'V'); h = lambda i, v: m.p((g*(ancho/2+.02), (i+1)*sube+v, -i*huella-.1))
-            for i in range(0, n, 3): T.tubo([h(i, -.1), h(i, .5), h(i, 1.0)], .018, 7, c, 2)
-            for v in (1.0, .55): T.tubo([h(i, v) for i in np.linspace(0, n-1, 7)], .020, 8, c, 2)
+            for i in range(3, n, 3): T.tubo([h(i, -.1), h(i, .5), h(i, 1.0)], .018, 7, c, 2)
+            T.tubo([h(0, -.1), h(0, .45), h(0, .84), h(.02, .92), h(.09, .975), h(.22, 1.0)]+[h(i, 1.0) for i in np.linspace(1, n-1, 7)], .020, 9, c, 2)      # el primer poste y el pasamanos son un solo tubo doblado
+            T.tubo([h(i, .55) for i in np.linspace(0, n-1, 7)], .016, 8, c, 2)
     A = [m.p((x, y, z)) for x in (-ancho/2, ancho/2) for y, z in ((0, 0), (0, -huella))]
     for i in range(n): P = np.array([m.p((x, 0, z)) for x in (-ancho/2, ancho/2) for z in (-i*huella+.001, -(i+1)*huella-.02)]); lo, hi = P.min(0), P.max(0); choque(lo[0], hi[0], m.o[1]+(i+1)*sube-.12, m.o[1]+(i+1)*sube, lo[2], hi[2])
     for g in (-1, 1): P = np.array([m.p((g*(ancho/2+x), 0, z)) for x in (.0, .05) for z in (0, -n*huella)]); lo, hi = P.min(0), P.max(0); choque(lo[0], hi[0], m.o[1], m.o[1]+n*sube+1.0, lo[2], hi[2], opaca=False)

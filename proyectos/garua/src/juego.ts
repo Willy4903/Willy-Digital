@@ -65,8 +65,9 @@ export class Juego {
   private armas = false;
   private zonas() {
     const e = this.esc; if (!this.armas) { this.armas = true; e.n.rec.suave = true; e.traerArmas().catch(() => { setTimeout(() => { this.armas = false; }, 5000); }); }
-    const  z = this.zona, s = SIGUIENTE[z];
-    if (s && !e.tiene(s) && !this.cargando && !this.noEsta.has(s)) { this.cargando = s; e.n.rec.suave = true; e.traer(s, this.camara).then(() => { if (SIGUIENTE[this.zona] === s) { this.poblar(s); this.cerraduras(); this.estadoNivel(); } }, x => { this.noEsta.add(s); this.fallo = x instanceof Error ? x.message : String(x); setTimeout(() => { this.noEsta.delete(s); this.fallo = null; }, 6000); }).finally(() => { this.cargando = null; }); }
+    const z = this.zona, s = SIGUIENTE[z];
+    // Primero sale la zona anterior: nunca hay tres en memoria
+    if (s && !e.tiene(s) && !this.sale && !this.cargando && !this.noEsta.has(s)) { this.cargando = s; e.n.rec.suave = true; e.traer(s, this.camara).then(() => { if (SIGUIENTE[this.zona] === s) { this.poblar(s); this.cerraduras(); this.estadoNivel(); } }, x => { this.noEsta.add(s); this.fallo = x instanceof Error ? x.message : String(x); setTimeout(() => { this.noEsta.delete(s); this.fallo = null; }, 6000); }).finally(() => { this.cargando = null; }); }
     // Cruzó: la puerta se traba detrás y la zona anterior sale de la memoria
     if (s && e.tiene(s) && PASO[s as keyof typeof PASO].dentro(this.jugador.p.x, this.jugador.p.z) && zonaDe(this.jugador.p.x, this.jugador.p.z) === s) {
       const p = PASO[s as keyof typeof PASO]; this.zona = s; this.guardias = this.guardias.filter(g => g.zona === s); e.asignar(this.guardias); this.cerraduras(); this.sale = { puerta: p.puerta, zona: z }; if (this.alarma > 0) this.alarma = Math.min(this.alarma, 12); this.guardar(); this.rotular(NOMBRE_ZONA[s] + '|' + HORA[s]); const o = this.mision.pendientes(s)[0]; if (o) this.radio('Faro: La puerta se trabó detrás de ti. ' + o.texto + '.', 5);
