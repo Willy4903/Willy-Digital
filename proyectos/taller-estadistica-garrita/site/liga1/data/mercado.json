@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-21T15:19-05:00",
+ "updated_at": "2026-12-21T19:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -37,6 +37,28 @@
    "status": "confirmado",
    "note": "",
    "altas": [
+    {
+     "player": "Ricardo Adé",
+     "type": "alta",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-21",
+     "sources": [
+      {
+       "title": "Ricardo Adé es nuevo fichaje de Universitario de cara a la Liga 1 2027: \"Llega libre\"",
+       "outlet": "Diario Libero",
+       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPS3gzM3BiN2cwX1dEbG1DX0Nrb0NHOTk3V3kzM2owQlZISnYwblV4UHBFcTQ1Zi1fNDFFRkswTXVNeU1yZkk4V1Njd251aXlNdzcwVmdKQS1ielljaHR2YXRBbWVLQTFUM0x4R1pYWk5EQ2g2ekdzVWhSU3dVU1lwS01sbngtRkpqUUR6Wnh5UkJzRW9uWGZ6eDRhVjhUQzdlMjlUUTN6anpDR0s5NlJISElRWFpDcXc5RTBvVXRsMThldjJlQXFkMTNLM3JXRXlJVWxWSk9iQi16Z9IB3wFBVV95cUxOeTZxeFhMWVNjSDZjeEw2TzZZclBVNFEydWNHdENPbVMwa0ZFLURXdGg1cTBCbWJyMUdXTDJmV3JpSGFOam5Zb1FZNEJMZGo1aVJLSGZQY2hjNmNrVlYyQXlfbkl6dndFWkF5WTRYUTB1Y0xMUkZLbW9HSGxQUVpZV0IxRlpxRlZHZGNfMmU2LWpvVnBGU1BPeGFnYTYzeXBkN0ZIc1M3RHFUZy1qM0dXZG1hYUdZc3Z2eU1OTVBjYWZ2R1hLZU1GQ1RzOTdfaDZvUko1NV9kRWkyendpVGE0?oc=5",
+       "date": "2026-12-21T17:50-05:00"
+      },
+      {
+       "title": "Refuerzo de peso: Ricardo Adé será nuevo jugador de Universitario",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORWxxXzRvM0UwZE5DMnhqT1N5R19aQUZFVmgzOEs4SzJvbV9tdDdiOEVSLVc4MGVEX0RwNUl1RzZQMVFFSDcyVWMydXdFUGxseTJ3d2tLS0dfT1VjSFF3d25ZYUMtSFZ1MndINE4xSWRuU0FQUnJtalZOSjAtaWlHV0ZlRDFYdm04V29MNV9OVDIteEtlX3pFb1JzTUp2Rm54WUlrVmNxcVpyaDNmdGFYbFFfX2R3Zk5zcmtZTUhoVzd5U2pw?oc=5",
+       "date": "2026-12-21T18:27-05:00"
+      }
+     ],
+     "auto": true
+    },
     {
      "type": "alta",
      "player": "Carlos Gruezo",
@@ -250,6 +272,28 @@
    ],
    "renovaciones": [
     {
+     "player": "Andy Polo",
+     "type": "renovacion",
+     "status": "prensa",
+     "detail": "",
+     "date": "2026-12-20",
+     "sources": [
+      {
+       "title": "Capitán para rato: Universitario anunció la renovación de Andy Polo hasta 2029",
+       "outlet": "RPP Noticias",
+       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQTVCTVZ6UzRMUmpzbU9oTndHZnBldWNZOTVwS0lGR1EtdHRia1VfMGxHZ25JeFJ5a0dUVGZrcEh6QW1YUGlOWTFqNl96X09ESkRVdGtONGRDa1U2VnlFVVZnRTZJRXZrUUpHd210bFloMlZYam9DbzBUSXZQc05YSUJITFVYcU5YMlFqaUNjVTRuUEtTbDBTZHRJdlI4VkpOX3dWODBlZENLb3ljc0JFWjJsQmJMOWpMdHI5X29odEdSdFBQVTlqRzZmR3k?oc=5",
+       "date": "2026-12-20T20:15-05:00"
+      },
+      {
+       "title": "Andy Polo renovó con Universitario y seguirá siendo parte del proyecto crema hasta 2029",
+       "outlet": "Futbolperuano.com",
+       "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQdnowRzBCd2FZZTJrdnJkdVU0d1FWbzhfc0ZKQlRsanF3WUJFOHhjTmt6a3d3NkdPbVFUWUpmb08tenJ0WU1xcVRyTWxtSURydzJTNHZJblUwSlluWWphcElzeFRodkpXTzczU01yZFVUanlxNXN5ZzNsZFFHWHZiSnVKd0s4c01uVnFXOWJPZ3g5eTNGa0RLVXdGSTZxeEtFLWxkZGxyRHFlQ0gtRXNNaWpJaTMyV2FEazJNajNScWZJc3RkTG5oOG8yaEhXc2RrS1E?oc=5",
+       "date": "2026-12-21T08:19-05:00"
+      }
+     ],
+     "auto": true
+    },
+    {
      "type": "renovacion",
      "player": "Horacio Calcaterra",
      "status": "oficial",
@@ -412,6 +456,12 @@
        "date": "2026-12-20T20:06-05:00"
       },
       {
+       "title": "Eryc Castillo renovó con Alianza Lima hasta el 2029",
+       "outlet": "Diario Ahora",
+       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5ET1FDSkJkNFJQZ3VwTXNkcWNPR3hmOF9pYTNlTTRXTlpZcE5vR3RyRVVsUHNoS2x0VVk2ZThiN3hlVXpsV0pIR2JZWGwxNVJsUmJWRGhrQ0hreWU1aWJZS3JpQXBTSzJGOXVILV90eVhCTHluckNv?oc=5",
+       "date": "2026-12-20T20:23-05:00"
+      },
+      {
        "title": "Alianza Lima renueva a Eryc Castillo con un contrato a largo plazo (VIDEO)",
        "outlet": "Yahoo",
        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdW0wc1hBNjdsQ2RKZ3ZjN3c0Yk8waXdIdzNwVS1wSExSSkhubDJ3Rk5rd0U2RlRrTFREdTdyWkhZN1N2cTU4M2RsRElHZVFsaXlzTjN4dzdEV3RmTURtTjJvYnh3UlJpTGVUY0s3NFMyUW1IeVhSR3NuVDZQVVgyYlBFc1l0NU5zVmZXZ3BaS1dmWWNHRlE?oc=5",
@@ -424,12 +474,6 @@
        "date": "2026-12-20T20:38-05:00"
       },
       {
-       "title": "Habrá 'Culebra' para rato: el goleador Eryc Castillo renovó con Alianza Lima hasta el 2029",
-       "outlet": "Exitosa Noticias",
-       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYU5vaWZzVzBNVDdFTHhENVc2bWhNS1dwbkR6QWctQzJPeWhWaFhadFBKanhLRkd1a1A3bjllRFJ5MUpYT3dNTURFUFhJbEhLektxaXNaYXBfVjJmWG1MU2g2SXVlUDdjOFJjVVBhNHg0WGZJQWpOc0FZcnRPV1N5WE01RVJVWXF2WTk4ckk1dlhpbkxBbkxxTjZfUEdkVVUxQWtITkpvcWtYMEtCdXpkRGhOZmU?oc=5",
-       "date": "2026-12-21T06:36-05:00"
-      },
-      {
        "title": "¡‘Culebra’ para rato! Alianza Lima anunció la renovación de Eryc Castillo hasta el 2029",
        "outlet": "Depor",
        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPM216LUhsN3lyZ1Z5WlpUZEF2ZlI2OHFFMHUzcWhLUklyQ3AwNEJnTHVydG9Cb0xHQkp5VEE5SE5ab1BhSnNuaWpnWjRhR1B0RzJ2T2V3bVg3dFZXc1J2VldTSk9jNGJ0OHpib2lkSW1EVzYycUlGUXhGVTRlYTVxWTUwREozQU9VVE5nS1ZsekxwMHBSeElLdm5GT05OYzFHM0FRVy03bml3QU5LekpvdnpKTm5meUxlUkVQakVOb2ZpemFTa3o1VUgxaGNzNVRycUhWNXRWVEVSOGFHV3JWcDZEY0ZNTU3SAfsBQVVfeXFMUHlITEF3bkZNRGp6NkdjSjAzRE1ReGE4cmd5a2piOFBjbFdfLWVtOUdRMHU4VnBMSlpOVnFxQXh5Z0Fwenl3STlqVWFOVDNieDVjR2lybloyRXJKcVZNVXdMZ2lETGxZZ25pWk1yalBDNzdadHdCWE5QeWZWU0dRMmNMbDEtV0hOU0JuUUNDQU1fTEsyT0lJenlTb29BUDUweExEbUo0S0RGNVppZlNpRjlEcTVYWmpMMEZ5ZFpqaC0zd0hvSnh1X0h3ZUtwUGp3eHlDcXpEeURFY1FlNlYxV3VMaVNNaTBvQURkN2pCNHNyTlpMWFdMQW92Ync?oc=5",
@@ -439,7 +483,7 @@
        "title": "Alianza Lima renovó a Eryc Castillo hasta 2029 tras ser goleador de la Liga 1",
        "outlet": "DIARIO VIRAL",
        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNEFtVmNvM3R6MW1fYl9xa0xIZXozMm5GcS00a0xobjZ3WE5taGhQelBkaENvbTFocjh0WnBhVnJDdG9nbFNxRVRwaGg3cGNMZW5iTUZFeHRNTE04NW9xQ0hJcEZuTGdPWWRqa2lDb3g1dm1idWlWaEJKaGNkRzQ2Vk9kWXlNT2p4MVI1d0JhS1R3LW1MZGdZX0ZweUNJV2NLa2tKcDJldjk3NXcwYzAydGtoM1k?oc=5",
-       "date": "2026-12-21T10:36-05:00"
+       "date": "2026-12-21T11:15-05:00"
       }
      ],
      "auto": true
@@ -465,22 +509,10 @@
      "date": "2026-12-20T09:50-05:00"
     },
     {
-     "title": "Guillermo Viscarra, ex Alianza Lima, es pretendido por dos clubes grandes para 2027: \"Interés\"",
-     "outlet": "Diario Libero",
-     "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQMld3djZZM083cFZoUUVLNUhsMnZOMVlFazl2ZEFISEZGUUlINEZpQk51bDllcmNoaElWUnZFdC02ZlJDVkJsMmtuS2JFZ0plLVZ3eGF2V1FKWmJHaXFTOEZ4ZXlhSDVrVi1aMHFQUWZ4R3FET21hb1E3NlloamVwcS05Njh4bWZWZklSN1J0QllVck9kSUttZ3k3dlRPR1FEeFg4ZEc3QTZCajk1cGQwUVNxVFpOcTRGNGU4WDI5eXloOWk3Z2dmcURQRnJ6T1ctWmx6ck5iRGtKTG1QVWZPYmtVX19Ha1pfT3fSAe8BQVVfeXFMTk10bUplZGhlU1gtcjBfVVloY1Jqa3JVNXMyb0xuYWI4SzItel8wMkVudXVGOGE5SWQ4VDdlUHVyUlZlbDF2eHBJbXA2OXBTN2VwTktPYUNpVlJST2FUUWRDb2I4VDI2d1g0dlVBUk9scEtjRXhoNlA5NWV3Q2l2QnZzcmp0bk02d28wMnVHejZvMkpNN2ktSTVMd0d5czFRNTVZMGJiNm92U0pYdkMwbXNxU0MxMThSSTRvSXhhRkgtWnpBSDNPTWxOeWJfaDJWSVBuZk1vRnAyekFranM3T3Q1RTFWWUliUEhEbHp1ZjA?oc=5",
-     "date": "2026-12-19T12:47-05:00"
-    },
-    {
      "title": "¿Cómo avanza la renovación de Pablo Guede en Alianza Lima? Franco Navarro Mandayo reveló detalles",
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOckpnblU1WkNCV3JrU3YtR09XTFlOTktQaW82S1pfdGdHbncwQ0hydk5QdTFRR01LZ1llNExJSnZ6NVhLYmp5eFlnWFZTSTl2TVFVU3BRbzczN2xKaDI3REtVLTRHZloxMjZxQkVHMmxEeGVOaDB3el9vS2JqVWVFclp6dEVMVUdRaFR4alBiV2FTRENjOFpfUXdVVlRnNW1LMV9wd2RZZEd2US02VlJiUDlaNklzWVkwaDJJNUtHemwycWY4VzhILVJ4Y3loWVR3cWVmWjZkMlhmT21icUQyME5ucTM1Sk5UZlJFeV96V2R2UjZCTDB3MGN4cEJ6M3BTODRiNkttengzeV9XLS1CdDJudzNObXVTQWwwVWl1Q3JwRjjSAbcCQVVfeXFMT2M2azNUa1BJV3l1bTBZMkMxdWVUS24wUHNreFJndlEzN09fZHViN2M3T1hvU1djcm5taXZaa3RXTEdKVUdVM2gyRTZURWhGSThVWGdpNkRZemprYzZ0NkFnbktkTk1NNlZNM085MXZFWTZkYWJ6dldVOS1veWJpVWlnS0RGWTRxLWp3bkRkN1RSQjlhX2NzQXZVNHFOMXREV2trdXNZRll0ZVo0SHBqTHFYXzY3MGlaU2pzWWw2OFFYekdjeGd2V0o5TkxIeXBMUUxDcXJCVU5UQWJlb0NxaDlqYXV4dm5YdXFteHh5Y1dMUWJwYXZnZnZLdW9aU3Zadms2dVhtYklNemM4YjZiWW9TOUdJTjdUS1U1Mi1LT3IzYTRVSjNhWTVqZmltc1FBWHY4OUhfTUk?oc=5",
      "date": "2026-12-18T20:41-05:00"
-    },
-    {
-     "title": "Alianza Lima está cerca de concretar una importante incorporación para la temporada 2027: “Vuelve”",
-     "outlet": "Diario Libero",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOLVhZMEhtUElLbGEzZVhoejdLeWtfNTdFUDgzeEhVa01td3dmZ2xGdDY1U1Z5LW5tODM1V2VLS0hzRE5VVTBZTVpqMG9FTkI2WDZOdXBIbm9Gb3JnY29lbjFZY1M3V1JzS0FxYU51UWZaMTlXVEEtTEhzdWZZSjJDcVZUWDFRS19xZ1JELXRpTEhxaHA3czNwa0l4aVFqZzVDYnI5bVhoUnZkbXNfWFRxNEMzNHJYalFKb282T0wwelZESHlkNng5YVIxUWlnQnJYUVBnc2RnNWZjSDjSAeABQVVfeXFMUGwyTGhGYTRmUHFaSWtSTVdNVkNmVVFNV3djTzJRS1hKNjBZbmdkUFNvVE1nbk5wNG9fVGt5cTFBMTRlbk5jdWR4bzZGLVJSc1J5Q05XOVpRVllSQlVCc1JST0pQVTJ4RmVQZkMyenIzVWdFYlN6T2phRWZ3dFRHdUMwOG5xd05GRUY4OXJ4Znl0eUJHR1U0eFpLTWh4QzVObmxHdmNIa29QaUQ1NkxNVTQwRFFiVHdRaldpMzNYeHpqZzcwWHRsdGNXS2tPQjZ0YWtjMHhfYjNGYlZPdTZwVzY?oc=5",
-     "date": "2026-12-17T13:01-05:00"
     },
     {
      "title": "Noticias de Alianza Lima hoy: la renovación de Jesús Castillo, la continuidad de Eryc Castillo y el interés...",
@@ -489,10 +521,22 @@
      "date": "2026-12-16T18:10-05:00"
     },
     {
-     "title": "Nicolás Díaz suena fuerte para dejar Alianza Lima y firmar por club campeón de Chile",
-     "outlet": "Diario Libero",
-     "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPWmpYd05nWG9seFZlNkdFT1JmQVlHTUlPNFprbUpCVHloUDliSmY4N2hySWJnTVYtdFNJakw5UXRjYV9oZGVjOVpQM3Z1RGppZkFlam9CSHJzTFdWR1J6SE5TeFNMT1dtcjA5YUh2U3pSZWxSSDJhWjdiTVpMbGJqSGhpMUdPV2RiMjl6bUNHVUlEUVRrWXN2QkQwaGdkdXpDS3QyTDk5bnpPUWlzczBNbVVKVTRNeV85RlhJZUI0Yks5QjdpUGsxM0JKRFlhVUhnOF9tQ2lzSmpaNUxEYkpHedIB5gFBVV95cUxNanhweEJjWTlNelhpbTBhUDhkVXRpczVWLVlkczI2TG42T0J4SGFQSnhSNUsyUzNhWHY1M3RVeFprZE82OGd4VHRubVU1eHlXczZWcGNPaGtsQllPbHhObjI1djU4UFpQOFNkMzBWZV9tTzZEOEdZbll3c3RudUFsMUpqUFNZMklJUnFkUGlZelJHMzBvRmJZSnF3QXh1cDg4bW5RZF9CZURobV81b2JTaTR2aW92ZW1ReUVIRW1na0QxT3YtanFLOTdReHRCRnN6UmVmSUtlSFFCN28xZEhLZWVzT2ExQQ?oc=5",
-     "date": "2026-12-16T06:58-05:00"
+     "title": "¿Carlos Zambrano volverá a Alianza Lima en 2027? Se conoció la postura de Pablo Guede",
+     "outlet": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPanhkRmpacUxRREphM3UxMTF6SUpWWkw3QXlDOU1URHFkRVU4Z2lhUjhacXdMT3FpNVZ5ZmR2YjdsbGdmMW83NlhaUW1heUJicUhBQXJCZ3U5REJFVlQzcWFuQnBGeEpYN1IyaWVvR2tyVkpCUGs1MVdKYXFhRGRrTVI3SFNYYUlWWm5LTXJCX2RlMExSajUxU0JRbFFRLTdZN2ZWcXh3V0lIUTkyRzhZUnVldEJKYi1Id2pxMnhJa1FQRUV0bFA4OGdEcmF4Yms1blBMNFNROA?oc=5",
+     "date": "2026-12-15T19:24-05:00"
+    },
+    {
+     "title": "⚪ ¡Se pone la blanquiazul! 🔵\n\nWilder Cartagena será nuevo jugador de Alianza Lima pensando en disputar Liga 1 y Copa Libertadores 2027. ¿Qué falta para ser anunciado? 👀😯 - Facebook",
+     "outlet": "Facebook",
+     "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxONGFnX1RBelRyN3Q3MEx4SHhIb1JVNV9lamozeHoyVDU1V2lQSzBublU0RnR1LUx2Wk1zazVOSmQtclVhaEZKOVF4WE5hbVpFN3VhX210bG9WQXZQQ3N2dy1jSTJYRU9SNUk0V1hWLXF0YWJMRmkyWFpOZmFvNFRmN091S1l2Q0dmb2lZRGZMQURFRVppemNTcDZtaHVBQzRKVVpJR0FyUkNUaFl5czFOb3dJMXFfTE1WNmFfSmN2a2EzTmdfNlN6VUg1S2loMlhQMTFkU0hxSzhobnlUVGpraVVrQQ?oc=5",
+     "date": "2026-12-15T12:15-05:00"
+    },
+    {
+     "title": "¿Alianza Lima podría tener dos equipos en una misma división luego de su ascenso a la Liga 2?",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQSGNveEc3aVZLRWpHRWxFQnp6ejV5STQ3Ulc5QktrOTZQSW5ueTNFdDhRU184b19WN3FnU1FNR21vdXh2NjVpTDZ2YVNsb3RLZVFZUFVCWjFEYXRzNk05U1NfbW5XdS1xdjBQWjYtWG9uNzJjNVVZTWNibmtua1pPd21GYjBxdkNoWjZ6ZTJyTnlKSE5fcWY1VVZYU2YzWGVETXFsTzVzZjl0ZnZLTEJtbElVaUZWN284QXRCWUplMWZOZWZLeGNsMmlrVHJicmttcVE?oc=5",
+     "date": "2026-12-15T11:50-05:00"
     }
    ]
   },
@@ -1177,12 +1221,6 @@
      "date": "2026-12-14T22:56-05:00"
     },
     {
-     "title": "Melgar confirma salida de Matías Sarue por nueva oferta laboral: iría al Racing Club",
-     "outlet": "Exitosa Noticias",
-     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnZwUXpQZFFuc2RZTmdyWG96ZkxTZkJ5Z21ybjItZ2lrVlVONmFVVUpJbG9WYVlId0lQQ0tSNWFUdFhnZ01JNGFCNTZmTEJ2Y0JTakF5RV9EMjV3YVV2YTRZODJDVUJ5Tng5WUVzam9SQlRyX19tbTFaYjRNcVZHazh5LTNJUWNReGxuc3I0V1daZHJNbEtOd0xTOWhtaXZDZXAxVkJPZkQ5WEp5bXdFTXViSDVjNEs2T3g2eG13?oc=5",
-     "date": "2026-12-08T03:00-05:00"
-    },
-    {
      "title": "Piero Magallanes fichó por Melgar con un extenso contrato, pese a interés de Universitario y Alianza Lima para la Liga 1 2027",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQmRMcWtfblhTMXk1bzZrU294bVpGMUZ0aEMyeVZkRm1MeVZkMF92OTFGa1JDVHNnWmFjWWd4NmJ3cU9kTFNzb2RNU0w1QnNtaV9mcDUtTUZDZXNWT3BFc3R0NXFoVWdxd0JUS0RWcDdKSU82QWxsM3lMcmM4M1FPMTg4M0hqMno3UjZaZEw1NEZnMGtxR2JTS1l3RFZncURTQ1h2OXY2Mm1rbTA2ZXM2Y3N1TWpMYnZUU29yQUN6RlpzZmZsc25QUk1BRDNCcmZBYWFnUWJuN3JfS0NtX01HNXVvcTkxYjZMbEtNQWxXdTI1Z1ZVaHhBM0tiYi1iZFF3MTR3bNIBnwJBVV95cUxOcFhlNll1ZndiTWk0dlhxZHlibERNb3p6Zmk1d2RKZ2dzN3E5OUtZZFN2MUtialZZNjEzcDBLOUh6S2QwcVdnVEdOekZRVkpqS3B0OUVBb28zZTRtci1JSUxuN21EdTVhUmhIVTN2RGVLa05OUkxqS0ZyOEFuUWRiU3BvTlk0TnVKN2cwMWdhUVZSNENMRkJ5RkxScWRMR3lxZmhDOUJObkpZV2FEVWVRMnhUam8yMWVMakxlT2d0Z2F5aTRGejBXSmdPbGdVdkFjai01N3dqVF9PeEdDdTRlT09uR0picW1kcl9PcWFQa3gtajRRaXp3NEI3eHVtZFJUR0dqMlNEZ0tGNlhzMjVuNXZ6eHJJSVpWb0Q0N0VJOA?oc=5",
@@ -1211,6 +1249,12 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd215bUZvVVB2ZlpqdGR4cUtwb2NXUEthMHI0aWpnSEw3RHlSNW1iZjhHSE1PSllqdk8zUUNVWXA5NllCQ0c1TkNRcUpYM3VxMktFTkR0ZXBUSWRzUmRaUU55QnduczFXZHpHU3A1Vm5YUml6b3Rpa09KWXotVTcxNHA3OTFzdEtuQklCeHZNYm9NdTQ3NjBCWWdhRm5JTF96NG5ZS3dhenMtbkJTUXduU2QyMGhsdjda?oc=5",
      "date": "2026-11-21T03:00-05:00"
+    },
+    {
+     "title": "Carlos Cáceda llegaría a un grande de la capital tras acabar contrato con Melgar: \"Interesa\"",
+     "outlet": "América TV",
+     "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZTMybll5eEgtaTFMd1VLUjE4TkFWWmZXZ0JKcmRqT0tfbm9hbWpkSXRDVWNnNzBrV3p6Tk5qSmFYX3RMX1RUUnYtU2tYUzFqWmt1UDQ5STZmM0VPUU45YzVKaFN2UGh1SDE4UHJhTWVEVEEwdkJtdmhFWndoS0hqbS15bU5TU0pNT0lySXpScUpOVHhmNWFvREtwamhnMkRqUFhKd3l1OFFzMmpoRkRjaEl3aEpRTTFLNjdVRnFvMVBtdVFVMnByR3IyOHFSeFBSUF9aeFZTZEVSOUlKcVpNNl9UaGJCRnItSzktbHZIRFRLTURadTNHVTR0TzJhSFRQVFJZd05B?oc=5",
+     "date": "2026-11-20T03:00-05:00"
     }
    ]
   },
@@ -1389,6 +1433,12 @@
      "date": "2026-12-17T11:30-05:00"
     },
     {
+     "title": "Jugó contra Perú y ahora podría fichar por Cienciano para la Liga 1 2027",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOejdLRWJycWpJMXJhalFpMDRGUFoxRVZYclE4RVpjTGtUSTc4bHZGSzVabVh0cW5hdjFPalFKTk9uNW1DOU5lYnB0QXdENF90MU53aVlnZUVjdUEwR2ZSc3NZbUlneS13MVhpUmNfQzlUMW5iZjVqSEMwN2lidHZKRHAydWdGcUdQQmRUMVFha2lKd0dsY1VnT3ZCd1N0OFBLTGtFQzhTMmU2R0p3MENsTlpoS3pMRW9uc1lzeWcwbnVuRHdTWDdHNDdHeXVGc0FBc1YzZ0pNZURjNnZVUFpDN1RoVndwZw?oc=5",
+     "date": "2026-12-10T03:00-05:00"
+    },
+    {
      "title": "Cienciano fichó a lateral peruano que destacó en la Liga 1 y apunta a la temporada 2027",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUlg1cTFVRDJyamFEb3I0dm1sVjBwVEMycVJvbkl6OEpJMjVwSWJvcmNKX0gzaWRSVWhoTTIwQTRfaFRMX2FYZ0lUQjRkZ0JFdy1DWVM2RE4zT1VQQnFFZHQ2cjBITEFQdndGYjNIZGk0SmZvODV3bHYzM2ptWDc1cEQ5dDRCMHBHdVlJc3J1b0VJaTY4bFRvc05CanVBUHRzUXBXa0xiNUI4bEFkQVZReXJZdlNNTzFSUl91LTVKbFpYMzVuaGc?oc=5",
@@ -1423,12 +1473,6 @@
      "outlet": "Depor",
      "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNWGJFeFhudy03WlNrZzVOWlVZTWJlZjdZU1h6aFJTSnpqWXBKQl85ZG1jLXNIVzlHeTBWdkpPcy1udV9COWxPZnU2aDQ5ZW9Pd1ZneHVBR21zbm9xZndYSXJQSTNoLTdQNDZ5RDZGN2RfUGZHb21IVU92VzRUa25pODdmM0Y1emRKMU40YzY1SlppNFQtR3BEeGo4d2NIU2dXcXduR3BTX3N1U2FfRVhBQk5tRDJKZDRDR01XS0ptOVFqSFlHVm1zckNUTzVrWkNlZ1loZFJpRy1pRWl1VGwzVXJXaS1QUnBvOHVMeW50ZGd6dTdTT3hoYmNHTDN5ZERVVEVlR0FKVHJjTVF2eHllZ2pockvSAagCQVVfeXFMUDFvM19DYTZEX1J3cGRKY05fTGZFRmNjQUZsTzQ5ajZEUjc3SERsRWs1UlcxZHJXZC1pcmhKalZBd1dicWRCQkdLQmJXZnZXcVNlbGpaSU9LMm5nd29LUzZPb2Z1bzNPS09fa2h2NU1qQXgwa0hRckY1YmZBQ1NFMnNGRGRkMER0aEVZcU1wTXU5Y2tuRC1vZWNfYU9MYjJZX1lOV0kwRTBULTRiTUI2RG91anEzdU1JZS1nMThGRkxsdEpOMGRYdkNwUFJ1UWFZek9OMDMzdUxJMnhWY0xuZU83eEV2c2ZDc19VRmI2YlZsYkJndHJVaW9UNkVPX2RsYTVJUUVuYVZLNnpmaERNUTRmOTdQNUY4Y2c1amNnODJpOFhicWNIMXA?oc=5",
      "date": "2026-11-26T03:00-05:00"
-    },
-    {
-     "title": "Cienciano pasó página tras salida de Horacio Melgarejo: Claudio Biaggio sería el nuevo director técnico para 2027",
-     "outlet": "Evidencia.pe",
-     "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQczV2cXAxU2RNdmd4RGNfa2RlSTN1RW5KdE9EazVCRW1SY21yZUItQWczY2d0VzhmX256TEJiVTRaalpnbFRvVDc1QTdEMmJkU0Y5QWpwQTF0dnJNT2JxNjdMcnpmVTRPakZnTllyeEU5ZGxLM09XM1BpMWllWjBFSjFDdllONXA0NW9TclRCVXFYcm5vdDRSYXA3VGdrczAzVElBUklXaE5IRUFmYkIwUjRRcUZBNDBDcDBxUEg0eXJ0Y1g1czBOX0ZSdF9CMzDSAdQBQVVfeXFMTnpsWXcxdHM0ZnZ4c1B6OUdzbzJ6blBxUnVzaWtCSUxZR2dVWWtjX2FrdWpfLXJHenBvNi1LZmRnTHd4V09lVmd5eUotV0JSUnhBWjZBT3ZmRV9Md2xFMDdmMVZvNUtmekVTYk9WZ0JOWlZCbjBIc3RPOE9EeGtZbGNBcXB5RGk0UUxvZkFTZWZuVzR5OWl5MDczaVZiZXNzNHRIOHhWTlpMNEdta0liZEppUmNqQTFQUGo1WnFOTHVXdV91RTFoY2dTYWxIMVoyOGNNTE8?oc=5",
-     "date": "2026-11-25T03:00-05:00"
     }
    ]
   },
@@ -2361,6 +2405,12 @@
      "date": "2026-12-04T23:09-05:00"
     },
     {
+     "title": "CD Moquegua quiere dar el batacazo firmando a bicampeón con Alianza Lima: \"Interesa\"",
+     "outlet": "Diario Libero",
+     "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPR1F3OGtqbFBRTERReElxZmlUWmltd19zdlBTczhjb0kyMWlFUXRuZzhnbUtnZVA3b2ZrbUZuS21wT3BOZS1OLUtKWUwxYmE5ajJaaGlTcERVcWEyYWhGMVFfM1Nyb1h0TmJzQ2tjNU5NLXN2cXF2VTVUeDhOdGt6SzFqaWlnbG1SWWtSdDV2RVNpZDhJMThoM1A1VS04MU9zRFJCMlhGLTFiSV80YzFaY2dWZkNjZ0RPQkpScWE5NUI4eFFGVE91bG1PNNIB0AFBVV95cUxQVWhXZ1ZNdWVPTWp1ZVlGTWExa29qRVVZVVFSLXA1OTZmZTNzbUJueHhBVmd5TGt3ZWFzZHpkSUNDQlBkczNGSlc0ZzhWZzhwWTBKSWRHdnJjODJ5VDZqcklrNERJZkYtMTdSaHMzdEFJWmRBVUFidWo5bkhSQUFkMlNPZ2ZZaEdHei1YUF9GbllVT1FUeTVKUUdNV005MlFOWkxUTmRPaDJuUkhlZXZwUFlWM2pxaVcyWUE4T0pJcHhDa01GbEtTMHFXQ2ZrcGdY?oc=5",
+     "date": "2026-11-28T03:00-05:00"
+    },
+    {
      "title": "🚨 ¡Atención! 🚨\n\nSporting Cristal tuvo una reunión con un futbolista de Deportivo Moquegua para ficharlo en el 2027 😳 ¿Quién es? 👇🏼 - Facebook",
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZDBVSkFReWlaQlRmOE52NFZYOEdxSU1JVFdESHItaFNiSnNWM3FyRENLcGQyeDZ0OWxDMFdMN1k3Wm1ZTU9GZ1ZmTzA2YWhGbllxNENsRkgwY2JLRUZ5TGxlWUpNUVVOLVlTVnpoUTUxa050STZ1NnBZQU5fVnZUMjNwWlh3dWZsUjFvZVAwMk51SVVJamJRdm5JX0h0bFlRSmpoRWhhSVBydE5SNGgtb3F2aDFVQmczZHBSSGs3NDBUZElCVTd6WUx1T2xlYXVQa2tFcTdTUzk3dXlsaTBCVEo0WllNeEhHZUE?oc=5",
@@ -2620,16 +2670,16 @@
    "renovaciones": [],
    "rumores": [
     {
-     "title": "La razón por la que Sport Boys descartó a Yuriel Celi para su centenario: ¿Quién será su reemplazo para la Liga 1 2027?",
-     "outlet": "Infobae",
-     "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNeUlwZjhEX1EweElxUFEtS21fd2VJWEF2R3dTa3paUGlNSFlkMVhGMDBuQk9la1ljX1pNQTc5aExkbkt6cFJSRVdROEh0WHd1M1BEcjRiOExDTjN6SEZPVzNvb2I2QVVPb1lwX2xSRHZ0c3ZDYS1ucWgzRlJpWFhXeGlvNllIdDl1RTRyV0pNQ2RSdlk1b2VGR3o4dmVKU2IyUkl1NmhDZXJOT1g0aWczSTlHbUpfTDNpTUJMQm5ScnQ1MFVuWDNWampuc1Bpa0tjVWRidF84SElxOEtISnNUN2FfVTdKR3F1djNCVGtBRWh4RGVwbklSd0hB0gGUAkFVX3lxTE9xWWR2VWxhNGFPQWdGTGp5TmRXLTE2bUl4ZXpfSEc5SExNZ0R1eVNQaGZWUW85MlQ0aHVqdkVWT054bW1VcUpzNzZ2UWhtcHdVRTVETHFrdGI2MnNHUEpNTGNpeXhUTE5ZZ2V5cEtheUFqdFQ1Ri0ycllIQW9GaGpHSjdNbzhtSVkybUNiXzdZVFEzemdPTlNrcWtkSTVnMFZkdUk0OUtVUENfQkl4aFV5WEZvZGZPX3VzeHVhUE1vcHZYWUxkclltb1ZJcjRWNUsyZWw3WFBpNDd0SC0wVDZGdGJ5LThkTUFRRTI4Ums2cmFyNVZWdmtRTV90MURvdHFKUFpERE9tdXp3c3M1QVQzbk9mMQ?oc=5",
-     "date": "2026-12-20T17:31-05:00"
-    },
-    {
      "title": "¿Carlos Zambrano continuará en Sport Boys para el centenario?",
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNNV9zTmFXcjNTT3NFUmQ5S05qaDNsTDRIb1B2bU4yaUtkZXd0Vkw2TmhTbERJOVYxLVNIOFBJZ3RxdmVsd0Zhei05NFVXWnlBaEF6WmxleDFyQVBsaDZ4cGlaNEJZcU9iUEF2a3Jsd3ZRR1NPSTlrZ1hWWGhEU2FxUldOci05a0FFZGt2aFc1MC1GbzQyeWZRRTBvQkpVSW1ibVRfdVZvQU5LNnZpU0pzZFNVTTJMcEE4UDM5X0szZ0Z0aVRoemVBb0hTUDVfVGZPWXhyR0s0aFFMNUVYMHRWUEY1VWpmckVhV2tMZQ?oc=5",
      "date": "2026-12-19T12:51-05:00"
+    },
+    {
+     "title": "¿Goles asegurados? Administrador de Sport Boys confirmó acuerdo con delantero Lucas Pratto",
+     "outlet": "Futbolperuano.com",
+     "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0tKeERLUkc1SXpDZktJeS00Rk9BZWhlT2JkSHlOQlZYUm5FdUxZWXFXTktHaDZkbXFBVU9mbGZpMUNtSFIxWnJYRFF5NE1oU2psRTY1TXVNR2FNZXZSUDZmT2VLV1FmYnJJMXFxUVhiZnhsTUIxWGh5eElHaUFlRmZDMGxsZ1ZyY0lZZ0YyYkNtQ3RoUTZKZWw4WFZiZGppV2dSdWdvQXp5U2RzcUpKaDE5UnVYdVI0cDZNRy13cFRiZw?oc=5",
+     "date": "2026-12-18T16:48-05:00"
     },
     {
      "title": "Sport Boys estaría cerca de reforzarse con campeón de CONMEBOL Libertadores",
@@ -2674,92 +2724,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 59,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 60,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "CUS": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 68,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 72,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "CHA": {
    "ok": true,
-   "items": 66,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 70,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "JPI": {
    "ok": true,
    "items": 60,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "MOQ": {
    "ok": true,
-   "items": 67,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 71,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 46,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "USM": {
    "ok": true,
-   "items": 76,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 75,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "MAN": {
    "ok": true,
-   "items": 61,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "items": 64,
+   "retrieved_at": "2026-12-21T19:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-21T15:19-05:00"
+   "retrieved_at": "2026-12-21T19:19-05:00"
   }
  }
 }

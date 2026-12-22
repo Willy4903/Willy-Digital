@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-20T17:00:50-05:00",
+ "corte": "2026-12-21T15:00:06-05:00",
  "peliculas": [
   {
    "id": "avengers doomsday 3d",
@@ -13,9 +13,6 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-3d-dob-r",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -31,9 +28,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1103",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -62,102 +56,80 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/avengers-doomsday-dob-r",
      "dias": {
-      "2026-12-20": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
       "2026-12-21": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
        "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
+       "Pisco"
       ],
       "2026-12-22": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
        "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
+       "Pisco"
       ],
       "2026-12-23": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
        "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
+       "Pisco"
       ]
      }
     },
     {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/avengers-doomsday-dob-r",
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
      "dias": {
-      "2026-12-20": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
       "2026-12-21": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
        "Lima",
-       "Pisco"
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
       ],
       "2026-12-22": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
        "Lima",
-       "Pisco"
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
       ],
       "2026-12-23": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Huaral",
-       "Iquitos",
-       "Jaén",
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
        "Lima",
-       "Pisco"
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
       ]
      }
     },
@@ -165,9 +137,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -201,14 +170,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/avengers-doomsday",
      "dias": {
-      "2026-12-20": [
-       "Arequipa",
-       "Huancayo",
-       "Huanuco",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-12-21": [
        "Arequipa",
        "Huancayo",
@@ -252,56 +213,9 @@
      }
     },
     {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/avengers-doomsday",
-     "dias": {
-      "2026-12-20": [
-       "Arequipa",
-       "Cajamarca",
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Huánuco",
-       "Juliaca",
-       "Lima",
-       "Piura",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2026-12-21": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2026-12-22": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2026-12-23": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ]
-     }
-    },
-    {
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1085",
      "dias": {
-      "2026-12-20": [
-       "Ilo",
-       "Lima",
-       "Tumbes"
-      ],
       "2026-12-21": [
        "Ilo",
        "Lima",
@@ -320,92 +234,17 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/b25e0e7a-c555-4333-849f-5209e857b848.jpeg",
-   "fuente_sinopsis": "Cine Star"
-  },
-  {
-   "id": "avengers doomsday infinity vision",
-   "titulo": "Avengers: Doomsday Infinity Vision",
-   "generos": [
-    "Acción"
-   ],
-   "sinopsis": "Avengers: Doomsday, los queridos héroes de tres universos distintos se verán envueltos en un curso de colisión mortal y deberán enfrentar una amenaza existencial como ninguna que hayan conocido antes.",
-   "reparto": [],
-   "origen": "",
-   "cines": [
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/avengers-doomsday-infinity-vision",
-     "dias": {
-      "2026-12-20": [
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Lima",
-       "Piura"
-      ],
-      "2026-12-21": [
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Lima",
-       "Piura"
-      ],
-      "2026-12-22": [
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Lima",
-       "Piura"
-      ],
-      "2026-12-23": [
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Lima",
-       "Piura"
-      ],
-      "2026-12-25": [
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Lima"
-      ]
-     }
-    }
-   ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003137?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/b25e0e7a-c555-4333-849f-5209e857b848.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
    "id": "bts world tour arirang in jakarta live viewing",
    "titulo": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
-   "generos": [
-    "Concierto"
-   ],
-   "sinopsis": "Termina el año con un final espectacular: BTS LIVE en el cine. El viaje que bate récords sigue adelante, ya que la gira de BTS por Asia, que está haciendo historia, llega a la pantalla grande.",
+   "generos": [],
+   "sinopsis": "(R) PELÍCULA CON RESTRICCIÓN POR EL DISTRIBUIDOR BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING Termina el año con un final espectacular: BTS LIVE en el cine.",
    "reparto": [],
    "origen": "",
    "cines": [
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/bts-world-tour-arirang-in-jakarta-live-viewing",
-     "dias": {
-      "2026-12-29": [
-       "Arequipa",
-       "Cajamarca",
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Huánuco",
-       "Juliaca",
-       "Lima",
-       "Piura",
-       "Tacna",
-       "Trujillo"
-      ]
-     }
-    },
     {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/bts-world-tour-arirang-in-jakarta-live-viewing-r",
@@ -416,8 +255,8 @@
      }
     }
    ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003156?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/19b32f94-dddd-44e5-97f5-0d108b2bfa79.jpeg",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-12-16"
   },
   {
@@ -479,22 +318,48 @@
    "origen": "Perú",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/coquito-la-pelicula",
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
-      "2026-12-20": [
-       "Lima",
-       "Tarapoto"
+      "2026-12-21": [
+       "Lima"
+      ],
+      "2026-12-22": [
+       "Lima"
+      ],
+      "2026-12-23": [
+       "Lima"
       ]
      }
     },
     {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
-      "2026-12-20": [
-       "Lima"
+      "2026-12-21": [
+       "Lima",
+       "Tarapoto"
       ],
+      "2026-12-22": [
+       "Lima"
+      ]
+     }
+    }
+   ],
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/8f3cdda6-f9ce-4246-9b1e-23685d98b5b7.jpeg"
+  },
+  {
+   "id": "duna parte 3",
+   "titulo": "DUNA PARTE 3",
+   "generos": [],
+   "sinopsis": "La última parte de la trilogía de Dune.",
+   "reparto": [],
+   "origen": "",
+   "cines": [
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-sub",
+     "dias": {
       "2026-12-21": [
        "Lima"
       ],
@@ -507,81 +372,85 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/8f3cdda6-f9ce-4246-9b1e-23685d98b5b7.jpeg"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/a155fd13-2cfb-4b89-b14b-e4bfc2e1f7fe.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
-   "id": "duna parte 3",
-   "titulo": "DUNA PARTE 3 (DOB)",
+   "id": "duna parte 3 dob",
+   "titulo": "DUNA PARTE 3 (DOB",
    "generos": [],
-   "sinopsis": "( R ) Película con restricción del distribuidor. La última parte de la trilogía de Dune.",
+   "sinopsis": "La última parte de la trilogía de Dune.",
    "reparto": [],
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-3-dob-r",
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-dob",
      "dias": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2026-12-22": [
+       "Barranca",
+       "Cajamarca",
+       "Iquitos",
+       "Lima"
+      ],
+      "2026-12-23": [
+       "Cajamarca",
+       "Huaral",
+       "Iquitos",
+       "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/duna-parte-3-dob",
+     "dias": {
+      "2026-12-21": [
        "Ayacucho",
        "Callao",
        "Chimbote",
        "Ilo",
        "Lima",
        "Moquegua",
-       "Sullana",
        "Tarapoto",
        "Tingo María"
       ],
-      "2026-12-21": [
-       "Ayacucho",
-       "Chimbote",
-       "Lima"
-      ],
       "2026-12-22": [
        "Ayacucho",
+       "Callao",
        "Chimbote",
+       "Ilo",
        "Lima"
       ],
       "2026-12-23": [
        "Ayacucho",
+       "Callao",
        "Chimbote",
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-dob-r",
-     "dias": {
-      "2026-12-20": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Iquitos",
-       "Jaén",
+       "Ilo",
        "Lima",
-       "Pisco"
-      ],
-      "2026-12-21": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-22": [
-       "Iquitos",
-       "Lima"
-      ],
-      "2026-12-23": [
-       "Lima"
+       "Tingo María"
       ]
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/6fcb22f7-6e84-4c71-9c22-e7e3ba15a7a7.jpeg",
-   "fuente_sinopsis": "Cine Star"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/6fcb22f7-6e84-4c71-9c22-e7e3ba15a7a7.jpeg",
+   "fuente_sinopsis": "Movie Time",
+   "nueva_desde": "2026-12-21"
   },
   {
    "id": "duna parte tres",
-   "titulo": "Duna Parte Tres",
+   "titulo": "Duna: Parte tres",
    "generos": [
     "Acción"
    ],
@@ -590,54 +459,9 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/duna-parte-tres",
-     "dias": {
-      "2026-12-20": [
-       "Arequipa",
-       "Cajamarca",
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Huánuco",
-       "Juliaca",
-       "Lima",
-       "Piura",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2026-12-21": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2026-12-22": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2026-12-23": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ]
-     }
-    },
-    {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -653,14 +477,6 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/duna-parte-tres",
      "dias": {
-      "2026-12-20": [
-       "Arequipa",
-       "Huancayo",
-       "Huanuco",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2026-12-21": [
        "Arequipa",
        "Huancayo",
@@ -699,11 +515,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1080",
      "dias": {
-      "2026-12-20": [
-       "Ilo",
-       "Lima",
-       "Tumbes"
-      ],
       "2026-12-21": [
        "Ilo",
        "Lima"
@@ -719,49 +530,13 @@
      }
     }
    ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003090?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet"
-  },
-  {
-   "id": "ebenezer los fantasmas de la navidad",
-   "titulo": "Ebenezer: Los fantasmas de la Navidad",
-   "generos": [
-    "Drama"
-   ],
-   "sinopsis": "El avaro Ebenezer Scrooge recibe la visita de espíritus que lo obligan a revisar su pasado y afrontar las consecuencias de sus decisiones.",
-   "reparto": [
-    "Johnny Depp",
-    "Andrea Riseborough",
-    "Ian McKellen",
-    "Rupert Grint"
-   ],
-   "origen": "Internacional",
-   "cines": [
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/ebenezer-los-fantasmas-de-la-navidad",
-     "dias": {
-      "2026-12-21": [
-       "Lima"
-      ],
-      "2026-12-22": [
-       "Lima"
-      ],
-      "2026-12-23": [
-       "Lima"
-      ]
-     }
-    }
-   ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003070?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "nueva_desde": "2026-12-20"
+   "poster": "https://cdn.cinemark-peru.com/content/posters/HO00009597.jpg",
+   "fuente_sinopsis": "Cinemark"
   },
   {
    "id": "el conjuro de la novia",
    "titulo": "El conjuro de la novia",
-   "generos": [
-    "Terror"
-   ],
+   "generos": [],
    "sinopsis": "La historia se centra en Yến, una joven vietnamita que viaja a una zona rural de Tailandia para casarse con Bank, su prometido perteneciente a una familia rica y prestigiosa.",
    "reparto": [],
    "origen": "",
@@ -782,35 +557,20 @@
      }
     },
     {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/el-conjuro-de-la-novia",
-     "dias": {
-      "2026-12-21": [
-       "Lima",
-       "Tacna"
-      ],
-      "2026-12-22": [
-       "Lima",
-       "Tacna"
-      ],
-      "2026-12-23": [
-       "Lima",
-       "Tacna"
-      ]
-     }
-    },
-    {
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/el-conjuro-de-la-novia-dob",
      "dias": {
-      "2026-12-20": [
+      "2026-12-21": [
+       "Lima"
+      ],
+      "2026-12-22": [
        "Lima"
       ]
      }
     }
    ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003121?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet"
+   "poster": "https://www.cinestar.com.pe/bucket/images/cine/30e65e0d-70d9-49b6-8065-45b6331d4db3.jpeg",
+   "fuente_sinopsis": "Cine Star"
   },
   {
    "id": "el gato con sombrero",
@@ -828,9 +588,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-21": [
-       "Lima"
-      ],
       "2026-12-22": [
        "Lima"
       ],
@@ -854,9 +611,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -873,10 +627,8 @@
   {
    "id": "hechizo bienvenidos a hexe",
    "titulo": "Hechizo: Bienvenidos a Hexe",
-   "generos": [
-    "Animación"
-   ],
-   "sinopsis": "Billie descubre habilidades mágicas secretas que, una vez develadas, la conducen fuera de los suburbios y hacia un reino mágico llamado Hexe, donde es recibida por Ms.",
+   "generos": [],
+   "sinopsis": "",
    "reparto": [],
    "origen": "",
    "cines": [
@@ -884,9 +636,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -895,36 +644,10 @@
       ],
       "2026-12-23": [
        "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/hechizo-bienvenidos-a-hexe",
-     "dias": {
-      "2026-12-21": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna"
-      ],
-      "2026-12-22": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna"
-      ],
-      "2026-12-23": [
-       "Lima",
-       "Pucallpa",
-       "Puno",
-       "Tacna"
       ]
      }
     }
-   ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002982?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet"
+   ]
   },
   {
    "id": "la caja del demonio",
@@ -955,9 +678,7 @@
   {
    "id": "la gran sangre ojo x ojo",
    "titulo": "La Gran Sangre: Ojo x Ojo",
-   "generos": [
-    "Acción"
-   ],
+   "generos": [],
    "sinopsis": "Dragón, Mandril y Tony Blades salen de prisión y se reúnen para enfrentarse a una red de extorsión que tiene en vilo a Lima.",
    "reparto": [
     "Carlos Alcántara",
@@ -970,9 +691,6 @@
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -987,21 +705,6 @@
     {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
-     "dias": {
-      "2026-12-21": [
-       "Lima"
-      ],
-      "2026-12-22": [
-       "Lima"
-      ],
-      "2026-12-23": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/la-gran-sangre-ojo-x-ojo",
      "dias": {
       "2026-12-21": [
        "Lima"
@@ -1021,9 +724,7 @@
   {
    "id": "la nueva focker",
    "titulo": "La nueva Focker",
-   "generos": [
-    "Comedia"
-   ],
+   "generos": [],
    "sinopsis": "Los Focker vuelven a poner a prueba su círculo de confianza cuando la familia recibe a una nueva integrante.",
    "reparto": [
     "Ben Stiller",
@@ -1036,24 +737,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
-      "2026-12-21": [
-       "Lima"
-      ],
-      "2026-12-22": [
-       "Lima"
-      ],
-      "2026-12-23": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/la-nueva-focker",
-     "dias": {
       "2026-12-21": [
        "Lima"
       ],
@@ -1065,8 +748,7 @@
       ]
      }
     }
-   ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003079?referenceScheme=HeadOffice&allowPlaceHolder=true"
+   ]
   },
   {
    "id": "la posesion de la bruja",
@@ -1096,9 +778,7 @@
   {
    "id": "los juegos del hambre amanecer en la cosecha",
    "titulo": "Los juegos del hambre: Amanecer en la cosecha",
-   "generos": [
-    "Acción"
-   ],
+   "generos": [],
    "sinopsis": "Veinticuatro años antes de que Katniss llegue a la arena, el joven Haymitch es elegido para una edición de los Juegos del Hambre que duplica el número de tributos.",
    "reparto": [
     "Joseph Zada",
@@ -1111,9 +791,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -1121,33 +798,6 @@
        "Lima"
       ],
       "2026-12-23": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha",
-     "dias": {
-      "2026-12-21": [
-       "Lima",
-       "Tacna"
-      ],
-      "2026-12-22": [
-       "Lima",
-       "Tacna"
-      ],
-      "2026-12-23": [
-       "Lima",
-       "Tacna"
-      ]
-     }
-    },
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
-     "dias": {
-      "2026-12-20": [
        "Lima"
       ]
      }
@@ -1156,9 +806,6 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -1169,57 +816,53 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
+     "dias": {
+      "2026-12-21": [
+       "Lima"
+      ],
+      "2026-12-22": [
+       "Lima"
+      ]
+     }
     }
    ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00002922?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/140890c1-a443-4c8f-874d-badd49aeaae5.jpeg",
    "recomendada": "Para seguir la historia de Panem desde la perspectiva del joven Haymitch."
   },
   {
    "id": "noche sin paz 2",
    "titulo": "Noche Sin Paz 2",
-   "generos": [
-    "Acción"
-   ],
-   "sinopsis": "Santa Claus deja atrás la tranquilidad del Polo Norte para enfrentarse a una amenaza que pone en peligro a toda una comunidad.",
+   "generos": [],
+   "sinopsis": "Varado en un centro comercial en ruinas de Nueva Jersey y aislado del Polo Norte, Papá Noel está atrapado haciendo justicia violenta a un despiadado señor del crimen y a sus secuaces que invaden el centro comercial de la ciudad.",
    "reparto": [],
    "origen": "",
    "cines": [
     {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/noche-sin-paz-2",
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/noche-sin-paz-2-dob",
      "dias": {
       "2026-12-21": [
        "Lima"
       ],
       "2026-12-22": [
        "Lima"
-      ],
-      "2026-12-23": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/noche-sin-paz-2-dob",
-     "dias": {
-      "2026-12-20": [
-       "Lima"
       ]
      }
     }
    ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003071?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet",
+   "poster": "https://www.cinestar.com.pe/bucket/images/cine/95596078-1d84-4829-a522-6a25e8738c9c.jpeg",
+   "fuente_sinopsis": "Cine Star",
    "nueva_desde": "2026-12-17"
   },
   {
    "id": "olaya",
    "titulo": "Olaya",
-   "generos": [
-    "Drama"
-   ],
-   "sinopsis": "José Olaya, el héroe nacional que desafió al mar por la Independencia del Perú. Un humilde pescador acepta la misión de atravesar 23 kilómetros de mar abierto llevando mensajes decisivos para la causa de la libertad.",
+   "generos": [],
+   "sinopsis": "",
    "reparto": [],
    "origen": "",
    "cines": [
@@ -1227,9 +870,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -1238,126 +878,19 @@
       ],
       "2026-12-23": [
        "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/olaya",
-     "dias": {
-      "2026-12-21": [
-       "Tacna"
-      ],
-      "2026-12-22": [
-       "Tacna"
-      ],
-      "2026-12-23": [
-       "Tacna"
       ]
      }
     }
-   ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet"
+   ]
   },
   {
    "id": "puedes verlo todo",
    "titulo": "Puedes verlo todo",
-   "generos": [
-    "Documental"
-   ],
-   "sinopsis": "Treinta y cuatro días antes de ingresar en prisión, la notoria fundadora de una empresa de Silicon Valley, Elizabeth Holmes, invita a un equipo de rodaje (que se muestra escéptico) a documentar cada uno de sus movimientos.",
-   "reparto": [],
-   "origen": "",
-   "cines": [
-    {
-     "cadena": "Cinépolis",
-     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
-     "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
-      "2026-12-21": [
-       "Lima"
-      ],
-      "2026-12-22": [
-       "Lima"
-      ],
-      "2026-12-23": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/puedes-verlo-todo",
-     "dias": {
-      "2026-12-21": [
-       "Lima"
-      ],
-      "2026-12-22": [
-       "Lima"
-      ],
-      "2026-12-23": [
-       "Lima"
-      ]
-     }
-    }
-   ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet",
-   "nueva_desde": "2026-12-17"
-  },
-  {
-   "id": "shaun el cordero el monstruo de mossy bottom funcion matine",
-   "titulo": "Shaun el Cordero: El Monstruo de Mossy Bottom (FUNCIÓN MATINÉ)",
    "generos": [],
-   "sinopsis": "¡ DISFRÚTALA A UN SÚPER PRECIO EN FUNCIÓN MATINÉ ! En la víspera de Halloween en Mossy Bottom Farm, la emoción se convierte en consternación cuando el torpe granjero arruina el huerto de calabazas.",
+   "sinopsis": "",
    "reparto": [],
    "origen": "",
    "cines": [
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/shaun-el-cordero-el-monstruo-de-mossy-bottom-funcion-matine",
-     "dias": {
-      "2026-12-20": [
-       "Lima"
-      ]
-     }
-    }
-   ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/11aeb0a8-e546-4b27-981f-c80bd43daef4.png",
-   "fuente_sinopsis": "Cine Star",
-   "nueva_desde": "2026-12-20"
-  },
-  {
-   "id": "spider man un nuevo nuevo dia",
-   "titulo": "Spider man Un nuevo nuevo dia",
-   "generos": [
-    "Re-estrenos"
-   ],
-   "sinopsis": "Spider-Man: Un Nuevo Nuevo Día regresa a la pantalla grande con una edición especial que amplía la historia de Peter Parker, incluyendo escenas inéditas, momentos extendidos de acción y más detalles sobre su nueva etapa como…",
-   "reparto": [],
-   "origen": "",
-   "cines": [
-    {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/spider-man-un-nuevo-nuevo-dia",
-     "dias": {
-      "2026-12-21": [
-       "Lima",
-       "Tacna"
-      ],
-      "2026-12-22": [
-       "Lima",
-       "Tacna"
-      ],
-      "2026-12-23": [
-       "Lima",
-       "Tacna"
-      ]
-     }
-    },
     {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
@@ -1374,9 +907,7 @@
      }
     }
    ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003188?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet",
-   "nueva_desde": "2026-12-16"
+   "nueva_desde": "2026-12-17"
   },
   {
    "id": "spider man un nuevo nuevo dia bonus",
@@ -1390,9 +921,6 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/spider-man-un-nuevo-nuevo-dia-bonus-dob",
      "dias": {
-      "2026-12-20": [
-       "Lima"
-      ],
       "2026-12-21": [
        "Lima"
       ],
@@ -1409,25 +937,17 @@
    "fuente_sinopsis": "Movie Time"
   },
   {
-   "id": "yo soy rocky",
-   "titulo": "Yo soy Rocky",
-   "generos": [
-    "Drama"
-   ],
-   "sinopsis": "Sylvester Stallone escribe el guion de Rocky cuando su carrera está estancada y lucha para que el estudio lo deje interpretar al protagonista.",
-   "reparto": [
-    "Anthony Ippolito",
-    "Stephan James"
-   ],
-   "origen": "Internacional",
+   "id": "spider man un nuevo nuevo dia",
+   "titulo": "Spider-Man: Un Nuevo (Nuevo) Día",
+   "generos": [],
+   "sinopsis": "",
+   "reparto": [],
+   "origen": "",
    "cines": [
     {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/yo-soy-rocky",
+     "cadena": "Cinépolis",
+     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-21": [
-       "Lima"
-      ],
       "2026-12-22": [
        "Lima"
       ],
@@ -1437,8 +957,7 @@
      }
     }
    ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003143?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "nueva_desde": "2026-12-19"
+   "nueva_desde": "2026-12-16"
   }
  ]
 }
