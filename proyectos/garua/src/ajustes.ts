@@ -1,6 +1,6 @@
 const CLAVE = 'garua.ajustes', PARTIDA = 'garua.partida';
-/** `escala` es la resolución que dejó la última medición (0: sin medir). */
-export const ajustes = { sens: 100, sensmira: 70, asist: 60, brillo: 100, invertir: false, debug: false, escala: 0 };
+/** `escala` es la resolución que dejó la última medición (0: sin medir). `giro`: 0 apagado, 1 solo al apuntar, 2 siempre; al 100 % la mira gira lo mismo que el teléfono. */
+export const ajustes = { sens: 100, sensmira: 70, asist: 60, brillo: 100, giro: 0, sensgiro: 200, invertir: false, debug: false, escala: 0 };
 export interface Partida { v: 1; etapa: number; x: number; z: number; yaw: number; vida: number; carga: number; reserva: number; tiempo: number; detecciones: number; disparos: number; bajas: number; guardiaVivo: boolean }
 
 const leer = (k: string) => { try { return JSON.parse(localStorage.getItem(k) ?? 'null'); } catch { return null; } };

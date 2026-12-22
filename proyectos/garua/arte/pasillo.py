@@ -160,7 +160,7 @@ def cerradura(m, x, abierta=False):
 def puerta(m, n, cod, w=1.6, h=2.4, col=PUERTA, ventana=True, lado=1, luz=None, letrero=True):
     marcop(m, w, h); hoja(m, -w/2+.012, w/2-.012, h-.01, -.115, col, (-.02-.21, -.02+.21) if ventana else None, lado, luz); cerradura(m, lado*(w/2+.20))
     cartel(m, cod, -w/2+.14, -w/2+.44, 2.06, 2.21, -.112)
-    if letrero: placa(m, n, 0, h+.23, .92, .23)
+    if letrero: placa(m, n, .20, 2.12, .80, .20, z=-.115)      # en la hoja y no sobre el marco: arriba lo tapan la bandeja y los tubos
 puerta(N_(-9), 'vestuario', 'p01'); puerta(N_(6), 'guardia', 'p02', luz=(1.5, .95, .42)); puerta(S_(-14), 'almacen', 'p03', ventana=False); puerta(S_(8), 'taller', 'p04'); puerta(S_(-6), 'salida', 'p05', col=tinte('4f6f5c'), letrero=False)
 
 # Cierres de los extremos: portón doble de acero en un muro retranqueado
@@ -310,7 +310,7 @@ choque(-1.25, .12, 0, 1.12, -6.86, -6.15)
 objeto('barril', Marco((13.10, 0, -6.52), .4)); objeto('barril', Marco((13.76, 0, -6.50), 2.1), col=(1., .55, .42, 1)); objeto('jaba', Marco((13.12, .932, -6.52), .35)); choque(12.78, 14.10, 0, 1.15, -6.86, -6.15)
 objeto('jaba', Marco((14.45, 0, -6.45), 1.35)); choque(14.2, 14.7, 0, .3, -6.75, -6.15, opaca=False)
 objeto('gabinete', Marco((17.56, .10, -8.1), -PI/2)); objeto('gabinete', Marco((17.56, .10, -7.52), -PI/2)); T.pieza('techo', 'V'); T.caja(MUNDO, 17.3, XE, 0, .10, -8.42, -7.2, .012, 'x+ y-', tinte('6d706d', 1.6), esc=3); choque(17.3, 17.85, 0, 1.25, -8.42, -7.2)
-objeto('tablero', N_(12.75, 1.55, .048)); placa(N_(13.35), 'placa', 0, 1.50, .30, .107); placa(N_(12.68), 'alta', 0, 2.03, .24, .32)
+objeto('tablero', N_(12.75, 1.55, .048)); placa(N_(13.35), 'placa', 0, 1.50, .30, .107); placa(N_(13.35), 'alta', 0, 1.80, .24, .32)
 T.pieza('acero', 'V'); [T.tubo([(12.62+i*.05, 1.80, ZN+.02), (12.62+i*.05, YC-.02, ZN+.02), (12.62+i*.05, YC+.04, ZN+.30), (12.62+i*.05, YC+.04, ZC0)], .011, 7) for i in range(4)]
 objeto('camara', Marco((3.0, 2.28, ZS-.002), PI-.55)); T.pieza('emisivo', 'V'); mm = Marco((3.0, 2.28, ZS-.002), PI-.55); T.torno(ACOST(mm, (.028, .07, .372)), [(.0035, 0), (.0035, .003), (0, .003)], 8, (5, .1, .05, 1)); placa(S_(3.55), 'camara', 0, 1.78, .40, .20)
 objeto('extintor', Marco((-4.45, .62, ZS-.085), PI)); T.pieza('metal', 'V'); T.caja(S_(-4.45), -.05, .05, .98, 1.06, 0, .03, .003, 'z-', OSC, esc=2); T.caja(S_(-4.45), -.09, .09, .66, .68, 0, .16, .003, 'z-', OSC, esc=2); placa(S_(-4.45), 'extintor', 0, 1.62, .21, .294)

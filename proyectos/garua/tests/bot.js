@@ -1,41 +1,17 @@
-// Jugador automático: usa la interfaz táctil real (eventos de puntero), no atajos internos del juego.
+// Juega la misión de cajas grises de inicio a fin. Necesita manos.js.
 (function (modo) {
-  const G = window.__garua, R = window.__bot = { modo, errores: [], eventos: [], fin: false, minVida: 100, zonas: {}, estados: {} };
+  const G = window.__garua, { $, ang, mover, mirar, mantener, toque } = window.__manos, R = window.__bot = { modo, errores: [], eventos: [], fin: false, minVida: 100, zonas: {}, estados: {} };
   addEventListener('error', e => R.errores.push(String(e.message)));
   const ce = console.error; console.error = (...a) => { R.errores.push(a.join(' ')); ce(...a); };
   G.pruebas.congelarEscala = true;
-  const $ = s => document.querySelector(s);
-  const ev = (el, tipo, id, x, y) => el.dispatchEvent(new PointerEvent(tipo, { pointerId: id, pointerType: 'touch', isPrimary: id === 1, clientX: x, clientY: y, bubbles: true, cancelable: true }));
-  const presos = new Set();
-  const mantener = (sel, id, si) => {
-    const b = $(sel);
-    if (si && !presos.has(id) && !b.hidden) { presos.add(id); ev(b, 'pointerdown', id, 700, 300); }
-    if (!si && presos.has(id)) { presos.delete(id); ev(b, 'pointerup', id, 700, 300); }
-  };
-  const toque = (sel, id) => { ev($(sel), 'pointerdown', id, 700, 300); ev($(sel), 'pointerup', id, 700, 300); };
-  const ang = a => Math.atan2(Math.sin(a), Math.cos(a));
-  let palanca = false, mx = 500;
-  const PX = 160, PY = 280;
-  const mover = (x, y, correr) => {
-    const m = Math.hypot(x, y);
-    if (m < 0.05) { if (palanca) { ev(window, 'pointerup', 1, PX, PY); palanca = false; } return; }
-    if (!palanca) { ev($('#zona-izq'), 'pointerdown', 1, PX, PY); palanca = true; }
-    ev(window, 'pointermove', 1, PX + x * (correr ? 85 : 50), PY - y * (correr ? 85 : 50));
-  };
-  const mirar = (dy, dp) => {
-    const k = 0.0046 * G.ajustes.sens / 100;
-    const px = Math.max(-60, Math.min(60, -dy / k * 0.45)), py = Math.max(-40, Math.min(40, -dp / (k * 0.8) * 0.45));
-    if (Math.abs(px) + Math.abs(py) < 0.4) return;
-    ev($('#zona-der'), 'pointerdown', 2, 500, 200); ev(window, 'pointermove', 2, 500 + px, 200 + py); ev(window, 'pointerup', 2, 500 + px, 200 + py);
-  };
-  let ruta = null, tRuta = 0, etapaPrev = -1, espera = modo === 'sigilo' ? 'esclusa' : null, tFuego = 0, muertes = 0;
-  $('#m-nueva').click(); R.t0 = performance.now();
+  let ruta = null, tRuta = 0, etapaPrev = -1, espera = modo === 'sigilo' ? 'esclusa' : null, muertes = 0;
+  $('#m-nueva').click();
   const id = setInterval(() => {
-    const e = G.estado, j = G.jugador, g = G.guardia;
+    const e = G.estado, j = G.jugador, g = G.guardia; if (!g || e.modo === 'carga') return;
     R.zonas[e.zona] = 1; R.estados[e.guardia] = 1; R.minVida = Math.min(R.minVida, e.vida); R.estado = e;
     R.pos = [+j.p.x.toFixed(1), +j.p.z.toFixed(1)]; R.g = [+g.p.x.toFixed(1), +g.p.z.toFixed(1)];
     if (e.modo === 'final') { R.fin = true; R.muertes = muertes; R.resumen = $('#m-datos').textContent; clearInterval(id); return; }
-    if (e.modo === 'muerte' && !$('#menu').hidden) { muertes++; ($('#m-seguir').hidden ? $('#m-nueva') : $('#m-seguir')).click(); return; }
+    if (e.modo === 'muerte' && !$('#menu').hidden) { muertes++; ($('#m-seguir') ?? $('#m-nueva')).click(); return; }
     if (e.modo !== 'juego' || R.congelar) { mover(0, 0); return; }
     if (e.etapa !== etapaPrev) { etapaPrev = e.etapa; ruta = null; R.eventos.push(`etapa ${e.etapa} a los ${e.tiempo.toFixed(0)} s, vida ${e.vida.toFixed(0)}`); }
     const oy = j.p.y + j.ojo, dx = g.p.x - j.p.x, dz = g.p.z - j.p.z, dg = Math.hypot(dx, dz);
@@ -52,11 +28,8 @@
       meta = { x: -6, z: -3 };
       if (g.p.z > -9 && g.p.x > -3 && Math.abs(ang(g.dir + Math.PI / 2)) < 0.4) { espera = null; R.eventos.push('el guardia pasó de largo'); ruta = null; }
     }
-    const boton = !$('#b-usar').hidden;
     const d = Math.hypot(meta.x - j.p.x, meta.z - j.p.z);
-    if (boton && !espera) {
-      mover(0, 0); mirar(ang(Math.atan2(j.p.x - meta.x, j.p.z - meta.z) - j.yaw), -0.3 - j.pitch); mantener('#b-usar', 4, true); return;
-    }
+    if (!$('#b-usar').hidden && !espera) { mover(0, 0); mirar(ang(Math.atan2(j.p.x - meta.x, j.p.z - meta.z) - j.yaw), -0.3 - j.pitch); mantener('#b-usar', 4, true); return; }
     mantener('#b-usar', 4, false);
     if (espera && d < 0.6) { mover(0, 0); return; }
     if (!ruta || performance.now() - tRuta > 1500) { ruta = G.nav.ruta(j.p.x, j.p.z, meta.x, meta.z); tRuta = performance.now(); }

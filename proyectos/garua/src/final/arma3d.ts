@@ -22,7 +22,7 @@ void main() {
 }`;
 const FRAG = /* glsl */`
 ${LUZ_MOVIL}
-in vec3 vP, vN, vS; in vec4 vT; in vec2 vU; in float vAO; out vec4 o; uniform sampler2DShadow tSom; uniform sampler2D tTela, tGam; uniform float uFogon, uRelleno;
+in vec3 vP, vN, vS; in vec4 vT; in vec2 vU; in float vAO; out vec4 o; uniform sampler2DShadow tSom; uniform sampler2D tTela, tGam; uniform float uFogon, uRelleno; uniform vec3 uRelD;
 #ifndef MANGA
 uniform sampler2D tC, tN, tO;
 #endif
@@ -34,7 +34,8 @@ void main() {
 #else
   vec4 c = texture(tC, vU); vec3 q = texture(tO, vU).rgb; nx = texture(tN, vU).ga * 2. - 1.; alb = c.rgb; ao = q.r; rug = q.g; emi = 1. - c.a;
   #ifdef GUANTE
-  vec4 te = texture(tTela, vU * 21.) - .5, ga = texture(tGam, vU * 34.) - .5; alb *= vec3(2.15, 2.05, 1.85); float t = 1. - smoothstep(.15, .35, q.b), g = smoothstep(.2, .4, q.b) * (1. - smoothstep(.65, .85, q.b)); nx += te.rg * t * 1.0 + ga.rg * g * .75; alb *= 1. + te.b * t * 2.2 + ga.b * g * 1.6; rug += te.a * t * .6 + ga.a * g * .6; felpa = t * .8 + g * .5;
+  // La tela es gris neutra: se descarta el color, donde la compresión deja líneas violetas
+  vec4 te = texture(tTela, vU * 21.) - .5, ga = texture(tGam, vU * 34.) - .5; alb = luma(alb) * vec3(2.15, 2.05, 1.85); float t = 1. - smoothstep(.15, .35, q.b), g = smoothstep(.2, .4, q.b) * (1. - smoothstep(.65, .85, q.b)); nx += te.rg * t * 1.0 + ga.rg * g * .75; alb *= 1. + te.b * t * 2.2 + ga.b * g * 1.6; rug += te.a * t * .6 + ga.a * g * .6; felpa = t * .8 + g * .5;
   #else
   met = q.b;
   #endif
@@ -42,7 +43,7 @@ void main() {
   vec3 nt = vec3(nx, sqrt(max(1. - dot(nx, nx), .03))); vec3 G = N; N = normalize(T * nt.x + B * nt.y + N * nt.z);
   float nv = clamp(dot(N, V), .03, 1.), nl = max(dot(N, uClaveD), 0.), som = sombra(G) * smoothstep(-.05, .15, dot(G, uClaveD)); float a2 = ao * ao;
   vec3 E = armonicos(N) * mix(a2, ao, .5) + uClaveC * nl * som * mix(1., ao, .35); E += vec3(9., 5.2, 2.2) * uFogon * max(dot(N, normalize(uFocoArma - vP)), 0.) * ao;
-  E += vec3(.92, 1., .97) * uRelleno * (.45 + .55 * nv) * ao; E /= 1. + .28 * luma(E);                                    // relleno desde la cámara: en zonas oscuras las manos no se vuelven una mancha
+  E += vec3(.92, 1., .97) * uRelleno * (.32 + .30 * nv + .75 * max(dot(N, uRelD), 0.)) * ao; E /= 1. + .28 * luma(E);   // relleno que acompaña a la cámara desde arriba a la izquierda: en zonas oscuras las manos conservan volumen
   vec3 f0 = mix(vec3(.04), alb, met); vec2 ab = brdf(rug, nv); float so = clamp(pow(nv + ao, exp2(-16. * rug - 1.)) - 1. + ao, 0., 1.);
   vec3 R = reflect(-V, N); R = mix(R, N, rug * rug * .5); vec3 rf = reflejo(vP, R, rug), col = alb * (1. - met) * E * .31830989 + mix(rf, vec3(luma(rf)), .45) * (f0 * ab.x + ab.y) * so * (1. - .5 * felpa);
   // Brillo directo del foco principal, con su sombra
@@ -57,11 +58,11 @@ const suave = (a: number, b: number, x: number) => { const t = Math.min(1, Math.
 /** Arma y manos en primera persona con la geometría final. Lee el estado de la lógica y solo se ocupa de la pose. */
 export class Arma3D {
   readonly grupo = new THREE.Group(); readonly cuerpo = new THREE.Group(); readonly piezas: Record<string, THREE.Mesh> = {}; private izq = new THREE.Group(); private carga = new THREE.Group(); private carga0 = new THREE.Vector3();
-  readonly proy = new THREE.PerspectiveCamera(46, 1, .02, 4); private U = { uProy: u(this.proy.projectionMatrix), uSomM: u(new THREE.Matrix4()), uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()), tSom: u(null as THREE.Texture | null), uFogon: u(0), uRelleno: u(0), uFocoArma: u(new THREE.Vector3()) };
+  readonly proy = new THREE.PerspectiveCamera(46, 1, .02, 4); private U = { uProy: u(this.proy.projectionMatrix), uSomM: u(new THREE.Matrix4()), uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()), tSom: u(null as THREE.Texture | null), uFogon: u(0), uRelleno: u(0), uRelD: u(new THREE.Vector3()), uFocoArma: u(new THREE.Vector3()) };
   private rtS = new THREE.WebGLRenderTarget(512, 512, { depthBuffer: true }); private camS = new THREE.OrthographicCamera(-.33, .33, .33, -.33, .01, 1.4); private matS = new THREE.MeshBasicMaterial({ colorWrite: false, side: THREE.DoubleSide }); private esS = new THREE.Scene();
   /** Pose de cadera (posición y giro) y ángulo de visión del arma. */
   readonly cadera = { x: .095, y: -.072, z: -.41, rx: .022, ry: .085, rz: -.04, fov: 42 };
-  private clave: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private sh = new Float32Array(27); private golpe = 0; private vGolpe = 0; private corre = 0; private tFuego = 9; private corr0 = new THREE.Vector3(); private carg0 = new THREE.Vector3(); private gat0 = new THREE.Vector3(); fogon: THREE.Mesh;
+  private clave: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private sh = new Float32Array(27); private golpe = 0; private vGolpe = 0; private corre = 0; private tFuego = 9; private corr0 = new THREE.Vector3(); private carg0 = new THREE.Vector3(); private gat0 = new THREE.Vector3(); private centro = new THREE.Vector3(); fogon: THREE.Mesh;
 
   static async cargar(p: Pasillo, c: Cargador) {
     const t: Record<string, THREE.Texture> = {}, L = ['arma_color', 'arma_normal', 'arma_orm', 'manos_color', 'manos_normal', 'manos_orm', 'tela', 'gamuza'];
@@ -76,6 +77,8 @@ export class Arma3D {
     this.fogon = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), p.motor.propio({ vert: 'precision highp float; uniform mat4 modelViewMatrix, uProy; in vec3 position; in vec2 uv; out vec2 q; void main() { q = uv * 2. - 1.; gl_Position = uProy * modelViewMatrix * vec4(position, 1.); gl_Position.z = gl_Position.z * .05 - gl_Position.w * .95; }', frag: 'in vec2 q; out vec4 o; uniform float uFogon, uGiro; void main() { float r = length(q), a = atan(q.y, q.x) + uGiro, k = pow(max(cos(a * 2.5), 0.), 6.) * .7 + pow(max(cos(a * 4. + 1.), 0.), 3.) * .35; float f = exp(-r * 7.) * 2.2 + k * exp(-r * 4.2) * (1. - r); o = vec4(vec3(1., .72, .38) * f * uFogon, f * uFogon * .5); if (r > 1.) discard; }', uni: { uProy: this.U.uProy, uFogon: this.U.uFogon, uGiro: u(0) }, transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor }));
     this.fogon.position.set(0, 0, -.275); this.fogon.scale.setScalar(.16); this.fogon.frustumCulled = false; this.fogon.renderOrder = 9; this.fogon.visible = false; this.cuerpo.add(this.fogon);
   }
+  /** Deja el arma quieta: sin destello, retroceso ni corredera en marcha. */
+  reposo() { this.tFuego = 9; this.golpe = this.vGolpe = this.corre = this.U.uFogon.value = 0; this.fogon.visible = false; }
   disparar() { this.vGolpe += 3.6; this.corre = 1; this.tFuego = 0; (this.fogon.material as THREE.RawShaderMaterial).uniforms.uGiro.value = Math.random() * 6; }
 
   /** `recarga` va de 0 a 1 mientras dura la recarga, o -1 si no hay. */
@@ -94,11 +97,13 @@ export class Arma3D {
     this.cuerpo.rotation.set(C.rx * q + g * .115 * (1 - m * .55) - e.vy * .75 - e.bajada * .62 + giro * .52 + golpea * .06, C.ry * q - e.vx * 1.1 + giro * .30, C.rz * q - e.vx * .8 + giro * -.52 + cos * b * 1.5, 'YXZ');
     const fu = Math.max(0, 1 - this.tFuego / .045); this.U.uFogon.value = fu; this.fogon.visible = fu > 0; this.grupo.matrix.copy(cam.matrixWorld); this.grupo.updateMatrixWorld(true); this.U.uFocoArma.value.set(0, 0, -.29).applyMatrix4(this.cuerpo.matrixWorld);
     this.proy.aspect = cam.aspect; this.proy.fov = C.fov - (C.fov - 41) * m; this.proy.updateProjectionMatrix();
-    const o = new THREE.Vector3(0, -.05, -.2).applyMatrix4(this.cuerpo.matrixWorld); this.p.luzEn(o, this.sh, this.clave, .85); for (let i = 0; i < 9; i++) this.U.uSH.value[i].fromArray(this.sh, i * 3); this.U.uClaveD.value.copy(this.clave.dir); this.U.uClaveC.value.copy(this.clave.color); this.U.uRelleno.value = .26 + .16 * Math.min(1, this.sh[1] + this.clave.color.y * .12);
+    const o = this.centro.set(0, -.05, -.2).applyMatrix4(this.cuerpo.matrixWorld); this.p.luzEn(o, this.sh, this.clave, .85); for (let i = 0; i < 9; i++) this.U.uSH.value[i].fromArray(this.sh, i * 3); this.U.uClaveD.value.copy(this.clave.dir); this.U.uClaveC.value.copy(this.clave.color); const luz = this.sh[1] + this.clave.color.y * .35; this.U.uRelleno.value = .24 + .14 * Math.min(1, luz) + .34 * Math.max(0, 1 - luz / .6); this.U.uRelD.value.set(-.40, .74, .54).transformDirection(cam.matrixWorld);
   }
+  /** Las mallas cuelgan de la escena del motor y se liberan con ella; aquí, solo lo propio de la sombra. */
+  liberar() { this.rtS.depthTexture?.dispose(); this.rtS.dispose(); this.matS.dispose(); }
   /** Sombra que el arma y las manos se hacen a sí mismas, vista desde el foco principal. */
   sombras() {
-    const R = this.p.motor.render, C = this.camS, c = new THREE.Vector3(0, -.05, .0).applyMatrix4(this.cuerpo.matrixWorld), d = this.clave.dir; C.position.copy(c).addScaledVector(d, .7); C.up.set(Math.abs(d.y) > .9 ? 1 : 0, Math.abs(d.y) > .9 ? 0 : 1, 0); C.lookAt(c); C.updateMatrixWorld(); this.U.uSomM.value.multiplyMatrices(C.projectionMatrix, C.matrixWorldInverse);
+    const R = this.p.motor.render, C = this.camS, c = this.centro.set(0, -.05, .0).applyMatrix4(this.cuerpo.matrixWorld), d = this.clave.dir; C.position.copy(c).addScaledVector(d, .7); C.up.set(Math.abs(d.y) > .9 ? 1 : 0, Math.abs(d.y) > .9 ? 0 : 1, 0); C.lookAt(c); C.updateMatrixWorld(); this.U.uSomM.value.multiplyMatrices(C.projectionMatrix, C.matrixWorldInverse);
     const padre = this.grupo.parent; this.esS.overrideMaterial = this.matS; this.esS.add(this.grupo); const f = this.fogon.visible; this.fogon.visible = false; R.setRenderTarget(this.rtS); R.autoClear = false; R.clear(true, true, false); R.render(this.esS, C); this.fogon.visible = f; padre?.add(this.grupo);
   }
 }

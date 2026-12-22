@@ -29,6 +29,10 @@ in vec3 vP, vN; in vec4 vT; in vec2 vU; out vec4 o; uniform sampler2D tC, tN, tO
 void main() {
   vec3 V = uOjo - vP; float dist = length(V); V /= dist; vec3 G = normalize(vN), T = normalize(vT.xyz - G * dot(vT.xyz, G)), B = cross(G, T) * sign(vT.w);
   vec3 alb = texture(tC, vU).rgb, q = texture(tO, vU).rgb; vec2 nx = texture(tN, vU).ga * 2. - 1.; float ao = q.r, rug = q.g, met = q.b, tela = smoothstep(.70, .84, rug), cerca = tela * (1. - smoothstep(1.3, 3.2, dist));
+  // El cuero y el metal son casi grises: ahí se descarta el matiz, donde la compresión deja vetas violetas
+  float cx = max(alb.r, max(alb.g, alb.b)); alb = mix(luma(alb) * vec3(.94, 1.01, 1.07), alb, smoothstep(.21, .28, (cx - min(alb.r, min(alb.g, alb.b))) / max(cx, 1e-4)));
+  // Por las rendijas entre piezas se ve el interior de la malla: se pinta casi negro para que no asome la niebla de atrás
+  if (!gl_FrontFacing) { o = salida(alb * sh(-G, vP) * .03, vP); return; }
   if (cerca > 0.) { vec4 d = texture(tTela, vU * vec2(150., 75.)) - .5; nx += d.rg * cerca * .8; alb *= 1. + d.b * cerca * 1.5; }
   vec3 N = normalize(T * nx.x + B * nx.y + G * sqrt(max(1. - dot(nx, nx), .03)));
   // La garúa deja húmedos hombros y casco
@@ -52,7 +56,7 @@ void main() {
   vec3 V = normalize(uOjo - vP), N = normalize(vN); if (!gl_FrontFacing) N = -N; float nv = clamp(dot(N, V), .03, 1.), rug = texture(tO, vU).g; vec3 s = texture(tC, vU).rgb; float F = .045 + .955 * pow(1. - nv, 5.);
   vec3 L = uClaveP.xyz - vP; float d2 = dot(L, L); L *= inversesqrt(d2); float nh = max(dot(N, normalize(L + V)), 0.), a = .06, k = nh * nh * (a * a - 1.) + 1.;
   vec3 col = reflejo(vP, reflect(-V, N), rug * .6) * F * 1.25 + s * sh(N, vP) * .25 + uClaveC * min(uClaveP.w / d2, 2.6) * max(dot(N, L), 0.) * .045 * min(a * a / (3.14159 * k * k), 40.) * .25;
-  if (uLin[0].w + uLin[1].w + uDes.w > 0.) col += moviles(vP, N, V, s * .4, vec3(.05), .12);
+  if (uLin[0].w + uLin[1].w + uDes.w > 0.) col += min(moviles(vP, N, V, s * .4, vec3(.05), .12), vec3(.22));   // su propia linterna está a un palmo: sin tope, el canto del visor sería una línea blanca
   // La niebla que hay delante tapa el visor igual que al resto del casco
   float n = luma(niebla(vec3(0.), vP)) * uExpo, k2 = .06 / (.06 + n); o = vec4(tono(col * uExpo), .30 + F * .6 + s.r * .5) * k2;
 }`;
@@ -90,7 +94,7 @@ export class Guardia3D {
   constructor(readonly mod: ModeloGuardia) {
     const M = this.M = mod.p.motor, d = mod.d, [tC, tN, tO, tTela] = mod.tex; this.U.uCaja.value.set(d.centro[0], d.centro[1], d.centro[2], d.escala);
     const malla = (n: number, o: Parameters<Motor['propio']>[0], esc: THREE.Object3D, orden: number) => { const m = new THREE.Mesh(mod.geometria(n), M.propio(o)); m.frustumCulled = false; m.renderOrder = orden; esc.add(m); return m; }, uni = { ...this.U, tC: u(tC), tN: u(tN), tO: u(tO), tTela: u(tTela) };
-    this.cuerpo = malla(0, { vert: VERT, frag: FRAG, uni }, this.grupo, -1); this.reflejo = malla(2, { vert: VERT, frag: FRAG_ESPEJO, uni, side: THREE.BackSide }, M.espejo, 0);
+    this.cuerpo = malla(0, { vert: VERT, frag: FRAG, uni, side: THREE.DoubleSide }, this.grupo, -1); this.reflejo = malla(2, { vert: VERT, frag: FRAG_ESPEJO, uni, side: THREE.BackSide }, M.espejo, 0);
     this.visor = malla(3, { vert: VERT, frag: FRAG_VISOR, uni, transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.ZeroFactor, blendDstAlpha: THREE.OneFactor }, this.grupo, 5);
     const suma: Partial<THREE.ShaderMaterialParameters> = { transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneFactor }, quad = new THREE.PlaneGeometry(2, 2);
     // Destello de la lámpara: disco siempre de cara a la cámara, más grande cuando el guardia te apunta con la cabeza
@@ -103,7 +107,7 @@ export class Guardia3D {
       frag: 'uniform vec3 uZP, uZD; uniform float uZK; in vec3 vP, vN; in float h; out vec4 o; void main() { vec3 V = normalize(uOjo - vP); vec3 w = normalize(V - uZD * dot(V, uZD)); float e = abs(dot(normalize(vN), w)); e = e * e * e; float n = .8 + .2 * sin(vP.x * 5. + uT * .7) * sin(vP.y * 7. - uT * .5) ; float a = e * n * uZK / (1. + h * h * .9) * smoothstep(7., 3., h) * smoothstep(.0, .25, h) * smoothstep(.15, 1.2, distance(uOjo, vP)); o = vec4(vec3(.95, .97, .92) * a + (ign(gl_FragCoord.xy) - .5) / 255., 0.); }', uni: this.uZ, ...suma })); this.haz.frustumCulled = false; this.haz.renderOrder = 8; this.grupo.add(this.haz);
     this.fogon = new THREE.Mesh(quad, M.propio({ vert: 'precision highp float; uniform mat4 viewMatrix, projectionMatrix; uniform vec3 uOjo, uFP; in vec3 position; out vec2 q; void main() { q = position.xy; vec3 f = normalize(uOjo - uFP), r = normalize(vec3(f.z, 0., -f.x)); gl_Position = projectionMatrix * viewMatrix * vec4(uFP + f * .05 + (r * q.x + cross(f, r) * q.y) * .34, 1.); }', frag: 'uniform float uFK, uGiro; in vec2 q; out vec4 o; void main() { float r = length(q), a = atan(q.y, q.x) + uGiro; if (r > 1.) discard; float k = pow(max(cos(a * 2.5), 0.), 6.) * .8 + pow(max(cos(a * 4. + 1.), 0.), 3.) * .4, f = exp(-r * 6.) * 2.4 + k * exp(-r * 3.6) * (1. - r); o = vec4(vec3(1., .74, .40) * f * uFK, clamp(f * uFK * .5, 0., 1.)); }', uni: this.uF, ...suma })); this.fogon.frustumCulled = false; this.fogon.renderOrder = 9; this.grupo.add(this.fogon); M.escena.add(this.grupo);
   }
-  liberar() { for (const m of [this.cuerpo, this.visor, this.reflejo, this.brillo, this.brilloR, this.haz, this.fogon]) { (m.material as THREE.Material).dispose(); m.removeFromParent(); } this.grupo.removeFromParent(); }
+  liberar() { for (const m of [this.cuerpo, this.visor, this.reflejo, this.brillo, this.brilloR, this.haz, this.fogon]) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); m.removeFromParent(); } this.grupo.removeFromParent(); }
 
   /** Vuelve a la pose inicial, sin fundidos ni restos de la vida anterior. */
   reiniciar(e: EstadoGuardia) { this.capas = []; this.caido = ''; this.tiros = e.tiros; this.golpes = e.golpes; this.emp = this.vEmp = this.tor = this.vTor = this.pat = this.vPat = this.pun = 0; this.cab = [0, 0]; this.linterna = 1; this.giroPrev = e.dir; this.tFuego = 9; }

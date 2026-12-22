@@ -11,6 +11,8 @@ import { Guardia3D, ModeloGuardia, type EstadoGuardia } from './guardia3d';
 import { Efectos } from './efectos';
 
 const PI = Math.PI, LEJOS = 15.6;
+/** Ronda del pasillo: se detiene ante la cortina metálica y en cada extremo. */
+const RONDA = () => [{ x: 4.2, z: -7.7 }, { x: -1.4, z: -7.3 }, { x: -LEJOS, z: -7.5 }, { x: 9.4, z: -7.6 }];
 interface Cuerpo { g: Guardia3D; e: EstadoGuardia; libre: boolean }
 const estado0 = (): EstadoGuardia => ({ p: { x: 0, y: -9, z: -7.5 }, dir: 0, vel: 0, estado: 'patrulla', alerta: false, agachado: 0, quieto: 0, tiros: 0, golpes: 0, golpeDir: 0, foco: null });
 /** El pasillo sur con acabado final, jugable: colisiones, guardia, arma, efectos y dibujo. */
@@ -28,13 +30,13 @@ export class EscenaFinal implements Escenario {
   constructor(readonly render: THREE.WebGLRenderer, readonly pasillo: Pasillo, readonly arma3d: Arma3D, readonly modelo: ModeloGuardia) {
     const m = this.mundo, A = (x0: number, x1: number, y0: number, y1: number, z0: number, z1: number, op = true) => m.agregar(x0, x1, y0, y1, z0, z1, op); A(-19, 19, -.4, 0, -11, -5); A(-19, 19, 3, 3.4, -11, -5); A(-19, -2.85, 0, 3, -9.4, -8.85); A(-.15, 19, 0, 3, -9.4, -8.85); A(-2.85, -.15, 0, 3, -10.3, -9.72); A(-2.85, -.15, 2.7, 3, -9.72, -8.85); A(-19, 19, 0, 3, -6.15, -5.6); A(-18.4, -17.85, 0, 3, -9.4, -5.6); A(17.85, 18.4, 0, 3, -9.4, -5.6);
     for (const x of [-11.6, 2.4, 11]) A(x - .25, x + .25, 0, 3, -8.85, -8.40); for (const c of pasillo.luz.choques) A(c[0], c[1], c[2], c[3], c[4], c[5], c[6]); this.nav = new Nav(m, []);
-    this.guardia = new Guardia([{ x: 4.2, z: -7.7 }, { x: -LEJOS, z: -7.5 }, { x: 9.4, z: -7.6 }]); this.efectos = new Efectos(pasillo); for (let i = 0; i < 3; i++) { const g = new Guardia3D(modelo); g.visible = false; g.linterna = 0; this.cuerpos.push({ g, e: estado0(), libre: true }); }
+    this.guardia = new Guardia(RONDA()); this.efectos = new Efectos(pasillo); for (let i = 0; i < 3; i++) { const g = new Guardia3D(modelo); g.visible = false; g.linterna = 0; this.cuerpos.push({ g, e: estado0(), libre: true }); }
   }
   zonaDe() { return 'pasillos' as const; } aplicarEtapa() {} puertas() { return null; }
 
   /** Pone un guardia nuevo en otro cuerpo; el anterior se queda donde cayó. */
   private relevo() { const a = this.cuerpos[this.vivo]; if (a.e.estado === 'caido' && a.e.p.y > -5) this.caidos.push({ x: a.g.centro.x, z: a.g.centro.z, visto: false }); if (this.caidos.length > this.cuerpos.length - 1) this.caidos.shift(); a.libre = false; this.vivo = (this.vivo + 1) % this.cuerpos.length; const c = this.cuerpos[this.vivo]; c.libre = false; this.copia(c.e, null); c.g.visible = true; c.g.reiniciar(c.e); this.guardia.cuerpo = c.g; }
-  reiniciar(vivo: boolean) { const g = this.guardia; g.ronda = [{ x: 4.2, z: -7.7 }, { x: -LEJOS, z: -7.5 }, { x: 9.4, z: -7.6 }]; for (const c of this.cuerpos) { c.g.visible = false; c.g.linterna = 0; c.e.p.y = -9; } g.colocar(vivo); this.caidos.length = 0; this.cuerpos[this.vivo].e.estado = 'patrulla'; this.relevo(); this.efectos.limpiar(); this.figurantes = 0; this.pasillo.alarma = 0; }
+  reiniciar(vivo: boolean) { const g = this.guardia; g.ronda = RONDA(); for (const c of this.cuerpos) { c.g.visible = false; c.g.linterna = 0; c.e.p.y = -9; } g.colocar(vivo); this.caidos.length = 0; this.cuerpos[this.vivo].e.estado = 'patrulla'; this.relevo(); this.efectos.limpiar(); this.arma3d.reposo(); this.tFuego = 9; this.figurantes = 0; this.pasillo.alarma = 0; }
   /** Los extremos del pasillo hacen de puerta: solo entra alguien por el que quede lejos y fuera de la vista. */
   relevar(cam: THREE.PerspectiveCamera) {
     this.fr.setFromProjectionMatrix(this.m4.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse)); const o = cam.position, op = [-LEJOS, LEJOS - 1].filter(x => Math.abs(x - o.x) > 7 && !this.fr.intersectsSphere(this.esf.set(this.esf.center.set(x, .9, -7.5), 1.25))); if (!op.length) return null;
@@ -48,7 +50,7 @@ export class EscenaFinal implements Escenario {
   disparoGuardia(b: THREE.Vector3) { this.efectos.disparoLejano(this.cuerpos[this.vivo].g.boca, b); }
 
   private copia(e: EstadoGuardia, foco: EstadoGuardia['foco']) { const g = this.guardia; e.p.x = g.p.x; e.p.y = g.p.y; e.p.z = g.p.z; e.dir = g.dir; e.vel = g.vel; e.estado = g.estado; e.alerta = g.alerta; e.agachado = g.agachado; e.quieto = g.quieto; e.tiros = g.tiros; e.golpes = g.golpes; e.golpeDir = g.golpeDir; e.foco = foco; }
-  tamano(w: number, h: number, maxima: number) { this.max = maxima; this.pasillo.motor.tamano(w, h, maxima); }
+  tamano(w: number, h: number, maxima: number, techo = maxima) { this.max = techo; this.pasillo.motor.tamano(w, h, maxima, techo); }
   escala(s: number) { this.pasillo.motor.op.escala = Math.min(s, this.max); }
   /** Dibuja una vez todo lo que puede aparecer, para que Safari prepare los sombreadores durante la carga y no en pleno juego. */
   calentar(cam: THREE.PerspectiveCamera, jugador: Jugador, arma: Arma) {
@@ -68,5 +70,5 @@ export class EscenaFinal implements Escenario {
     this.efectos.actualizar(d); M.acabado.uniforms.uF.value.w = dano; M.dibujar(cam);
   }
   memoria() { return this.pasillo.cargador.bytes + this.pasillo.motor.bytes + 512 * 512 * 8; }
-  liberar() { for (const c of this.cuerpos) c.g.liberar(); this.efectos.liberar(); this.pasillo.liberar(); }
+  liberar() { for (const c of this.cuerpos) c.g.liberar(); this.efectos.liberar(); this.arma3d.liberar(); this.pasillo.liberar(); }
 }

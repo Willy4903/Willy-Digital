@@ -6,7 +6,7 @@ const NM = 40, NP = 110, NC = 8;
 export class Efectos {
   private marcas: THREE.InstancedBufferGeometry; private iM = 0; private part: THREE.InstancedBufferGeometry; private iP = 0; private cas: THREE.InstancedMesh; private iC = 0; private traza: THREE.Mesh; private tTraza = 0; private uT = { uA: { value: new THREE.Vector3() }, uB: { value: new THREE.Vector3() }, uK: { value: 0 } };
   private vuelo = Array.from({ length: NC }, () => ({ t: 9, p: new THREE.Vector3(), v: new THREE.Vector3(), e: new THREE.Euler(), w: new THREE.Vector3(), rebotes: 0 })); private mallas: THREE.Mesh[] = [];
-  private sh = new Float32Array(27); private cl: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private E = new THREE.Vector3(); private q = new THREE.Vector3(); private m4 = new THREE.Matrix4(); private qu = new THREE.Quaternion(); private uno = new THREE.Vector3(1, 1, 1);
+  private sh = new Float32Array(27); private cl: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private E = new THREE.Vector3(); private q = new THREE.Vector3(); private m4 = new THREE.Matrix4(); private qu = new THREE.Quaternion(); private uno = new THREE.Vector3(1, 1, 1); private y = new Float32Array(9); private arriba = new THREE.Vector3(0, 1, 0);
   /** Se llama cuando un casquillo toca el piso. */
   alCaer: (p: THREE.Vector3) => void = () => {};
 
@@ -39,7 +39,7 @@ export class Efectos {
     this.traza = pon(quad, { vert: 'precision highp float; uniform mat4 viewMatrix, projectionMatrix; uniform vec3 uOjo, uA, uB; in vec3 position; out vec2 q; void main() { q = position.xy; vec3 p = mix(uA, uB, q.y * .5 + .5), s = normalize(cross(uB - uA, uOjo - p)); p += s * q.x * max(.006, distance(p, uOjo) * .0011); gl_Position = projectionMatrix * viewMatrix * vec4(p, 1.); }', frag: 'in vec2 q; out vec4 o; uniform float uK; void main() { float a = exp(-q.x * q.x * 5.) * smoothstep(-1., .6, q.y) * uK; o = vec4(vec3(1., .80, .48) * a, a * .3); }', uni: this.uT, transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor }, 8.6); this.traza.visible = false;
   }
   /** Irradiancia en un punto y una normal, para que marcas y polvo tomen la luz del lugar. */
-  private luz(p: THREE.Vector3, n: THREE.Vector3, o: THREE.Vector3) { this.p.luzEn(p, this.sh, this.cl, 0); const s = this.sh, y = [1, n.y, n.z, n.x, n.x * n.y, n.y * n.z, 3 * n.z * n.z - 1, n.x * n.z, n.x * n.x - n.y * n.y]; o.set(0, 0, 0); for (let i = 0; i < 9; i++) { o.x += s[i * 3] * y[i]; o.y += s[i * 3 + 1] * y[i]; o.z += s[i * 3 + 2] * y[i]; } return o.max(this.q.set(0, 0, 0)); }
+  private luz(p: THREE.Vector3, n: THREE.Vector3, o: THREE.Vector3) { this.p.luzEn(p, this.sh, this.cl, 0); const s = this.sh, y = this.y; y[0] = 1; y[1] = n.y; y[2] = n.z; y[3] = n.x; y[4] = n.x * n.y; y[5] = n.y * n.z; y[6] = 3 * n.z * n.z - 1; y[7] = n.x * n.z; y[8] = n.x * n.x - n.y * n.y; o.set(0, 0, 0); for (let i = 0; i < 9; i++) { o.x += s[i * 3] * y[i]; o.y += s[i * 3 + 1] * y[i]; o.z += s[i * 3 + 2] * y[i]; } return o.max(this.q.set(0, 0, 0)); }
   private escribe(g: THREE.InstancedBufferGeometry, i: number, v: Record<string, number[]>) { for (const k in v) { const a = g.getAttribute(k) as THREE.InstancedBufferAttribute; a.array.set(v[k], i * a.itemSize); a.needsUpdate = true; } }
 
   impacto(p: THREE.Vector3, n: THREE.Vector3, metal: boolean, t: number) {
@@ -48,7 +48,7 @@ export class Efectos {
     for (let i = 0; i < (metal ? 1 : 4); i++) nueva([n.x * (1.2 + Math.random() * 1.4) + r() * .7, n.y * 1.4 + r() * .7 + .15, n.z * (1.2 + Math.random() * 1.4) + r() * .7], .55 + Math.random() * .7, 0); for (let i = 0; i < (metal ? 9 : 4); i++) { const k = 2 + Math.random() * 4; nueva([(n.x + r() * 1.5) * k, (n.y + r() * 1.5) * k + .8, (n.z + r() * 1.5) * k], .10 + Math.random() * .22, 1); }
   }
   /** Polvo sin marca, para impactos en el uniforme del guardia. */
-  roce(p: THREE.Vector3, d: THREE.Vector3, t: number) { const e = this.luz(p, this.q.set(0, 1, 0).clone(), new THREE.Vector3()), r = () => Math.random() - .5; for (let i = 0; i < 3; i++) { this.escribe(this.part, this.iP, { iP: p.toArray(), iV: [-d.x * 1.2 + r() * .8, .3 + r() * .6, -d.z * 1.2 + r() * .8], iT: [t, .4 + Math.random() * .35, 0, Math.random()], iL: [e.x * .55, e.y * .55, e.z * .6] }); this.iP = (this.iP + 1) % NP; this.part.instanceCount = Math.max(this.part.instanceCount, this.iP || NP); } }
+  roce(p: THREE.Vector3, d: THREE.Vector3, t: number) { const e = this.luz(p, this.arriba, new THREE.Vector3()), r = () => Math.random() - .5; for (let i = 0; i < 3; i++) { this.escribe(this.part, this.iP, { iP: p.toArray(), iV: [-d.x * 1.2 + r() * .8, .3 + r() * .6, -d.z * 1.2 + r() * .8], iT: [t, .4 + Math.random() * .35, 0, Math.random()], iL: [e.x * .55, e.y * .55, e.z * .6] }); this.iP = (this.iP + 1) % NP; this.part.instanceCount = Math.max(this.part.instanceCount, this.iP || NP); } }
   /** Sale de la ventana de la corredera. La posición se corrige porque el arma se dibuja con otro ángulo de visión. */
   casquillo(cam: THREE.PerspectiveCamera, cuerpo: THREE.Matrix4, fovArma: number) {
     const v = this.vuelo[this.iC]; this.iC = (this.iC + 1) % NC; const k = Math.tan(cam.fov * Math.PI / 360) / Math.tan(fovArma * Math.PI / 360); v.p.set(.016, .012, -.02).applyMatrix4(cuerpo).applyMatrix4(cam.matrixWorldInverse); v.p.x *= k; v.p.y *= k; v.p.applyMatrix4(cam.matrixWorld);
@@ -62,9 +62,9 @@ export class Efectos {
       if (v.rebotes < 3) { v.v.y -= 9.81 * dt; v.p.addScaledVector(v.v, dt); v.e.x += v.w.x * dt; v.e.y += v.w.y * dt; v.e.z += v.w.z * dt; const Z = 1.33; if (v.p.z < -7.5 - Z || v.p.z > -7.5 + Z) { v.p.z = THREE.MathUtils.clamp(v.p.z, -7.5 - Z, -7.5 + Z); v.v.z *= -.4; } if (v.p.y < .005) { v.p.y = .005; if (v.rebotes === 0) this.alCaer(v.p); v.rebotes++; v.v.set(v.v.x * .45, Math.abs(v.v.y) * .32, v.v.z * .45); v.w.multiplyScalar(.5); if (v.rebotes === 3) v.e.set(0, v.e.y, Math.PI / 2); } }
       this.cas.setMatrixAt(n++, this.m4.compose(v.p, this.qu.setFromEuler(v.e), this.uno));
     }
-    this.cas.count = n; this.cas.visible = n > 0; if (n) { this.cas.instanceMatrix.needsUpdate = true; this.luz(this.vuelo[(this.iC + NC - 1) % NC].p, this.q.set(0, 1, 0).clone(), this.E); }
+    this.cas.count = n; this.cas.visible = n > 0; if (n) { this.cas.instanceMatrix.needsUpdate = true; this.luz(this.vuelo[(this.iC + NC - 1) % NC].p, this.arriba, this.E); }
   }
-  limpiar() { this.marcas.instanceCount = this.part.instanceCount = this.iM = this.iP = 0; for (const v of this.vuelo) v.t = 9; }
+  limpiar() { this.tTraza = 0; this.traza.visible = false; this.marcas.instanceCount = this.part.instanceCount = this.iM = this.iP = 0; for (const v of this.vuelo) v.t = 9; }
   liberar() { for (const m of this.mallas) { m.removeFromParent(); m.geometry.dispose(); (m.material as THREE.Material).dispose(); } }
 }
 function unir(a: THREE.BufferGeometry, b: THREE.BufferGeometry) {

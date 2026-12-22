@@ -29,7 +29,7 @@ export interface Escenario {
   /** Mueve puertas; devuelve la que empezó a abrirse, para que suene. */
   puertas(dt: number, cerca: Punto[]): Punto | null;
   /** Reserva los búferes para la mayor resolución. `escala` luego dibuja en una parte de ellos, sin volver a pedir memoria. */
-  tamano(w: number, h: number, maxima: number): void;
+  tamano(w: number, h: number, maxima: number, techo?: number): void;
   escala(s: number): void;
   dibujar(c: Cuadro): void;
   /** Memoria gráfica estimada, en bytes. */

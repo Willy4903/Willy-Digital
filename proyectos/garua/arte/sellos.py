@@ -1,7 +1,7 @@
 """Convierte textos y el dibujo del vencejo en campos de distancia para grabarlos en el arma."""
 import os, struct, sys, numpy as np; sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from PIL import Image, ImageDraw, ImageFont; from scipy import ndimage as nd
-F = os.environ.get('GARUA_FUENTES_TEXTO', '/tmp/claude-0/s/498401455095/scratchpad/npm/node_modules/@fontsource')
+F = os.environ.get('GARUA_FUENTES_TEXTO', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'node_modules/@fontsource'))
 def fuente(n): return f'{F}/{n}.woff'
 def campo(m, mm): a = np.asarray(m) > 127; return ((nd.distance_transform_edt(~a)-nd.distance_transform_edt(a))*mm).astype(np.float32)
 def texto(t, n, alto, mm=.05, esp=0):

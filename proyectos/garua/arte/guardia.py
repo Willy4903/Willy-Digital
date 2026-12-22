@@ -2,7 +2,7 @@
 guardia.py [arma] [texturas] [exporta]   Antes: guardia_bl.py en Blender y la malla `tordo` del escultor (ver README)."""
 import sys, os, json, zlib, subprocess; sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from comun import *; import guardia_poses as gp; from guardia_poses import C, H, HUESOS, PADRE, BR0, BP0, OFF, nor; import arma as ar; from PIL import Image, ImageDraw, ImageFont
-A, SA = f'{FUENTE}/arma', f'{FUENTE}/guardia'; RB = os.environ.get('ROCKETBOX', '/home/user/microsoft/microsoft-rocketbox')+'/Assets/Avatars/Professions/Police_Female_01/Textures/'; LET = os.environ.get('GARUA_FUENTES_TEXTO', '/tmp/claude-0/s/498401455095/scratchpad/npm/node_modules/@fontsource')
+A, SA = f'{FUENTE}/arma', f'{FUENTE}/guardia'; RB = os.environ.get('ROCKETBOX', '/home/user/microsoft/microsoft-rocketbox')+'/Assets/Avatars/Professions/Police_Female_01/Textures/'; LET = os.environ.get('GARUA_FUENTES_TEXTO', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'node_modules/@fontsource'))
 AW, AH = 4096, 2048; ZONA = dict(body=(0, 0, 2048), helmet=(2048, 0, 1024), equipment=(3072, 0, 1024), tordo=(2048, 1024, 1024), head=(3072, 1024, 512), opacity=(3584, 1024, 512))
 
 def geometria():

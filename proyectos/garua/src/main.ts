@@ -22,12 +22,12 @@ const render = new THREE.WebGLRenderer({ canvas: lienzo, antialias: false, depth
 render.autoClear = false; render.info.autoReset = false;
 const camara = new THREE.PerspectiveCamera(52, 1, 0.06, 160); camara.rotation.order = 'YXZ';
 const jugador = new Jugador(), arma = new Arma(), sonido = new Sonido(), rend = new Rendimiento(render);
-let modo: Modo = 'menu', esc: Escenario | null = null, carga = { ms: 0, mb: 0 };
+let modo: Modo = 'menu', esc: Escenario | null = null, carga = { ms: 0, prep: 0, mb: 0 };
 const entrada = new Entrada(() => modo === 'juego');
 
 function ajustarTamano() {
   const w = innerWidth, h = innerHeight; camara.aspect = w / h; camara.updateProjectionMatrix(); if (!esc) return;
-  const max = Math.min(devicePixelRatio, esc.tipo === 'pasillo' ? 2 : 2.5); esc.tamano(w, h, max); rend.configurar(max, esc.tipo === 'pasillo' && ajustes.escala ? ajustes.escala : max); esc.escala(rend.escala);
+  const pasillo = esc.tipo === 'pasillo', max = Math.min(devicePixelRatio, pasillo ? 2 : 2.5), techo = pasillo && ajustes.escala ? Math.min(max, ajustes.escala) : max; esc.tamano(w, h, max, techo); rend.configurar(max, techo); esc.escala(rend.escala);
 }
 addEventListener('resize', ajustarTamano);
 
@@ -39,15 +39,19 @@ async function entrar(tipo: Escenario['tipo']): Promise<boolean> {
     const ini = performance.now(), n = performance.getEntriesByType('resource').length;
     if (tipo === 'cajas') esc = new (await import('./cajas')).EscenarioCajas(render);
     else {
-      const e = await (await import('./final/escena')).EscenaFinal.cargar(render, f => barra(f * 0.96)); e.pasillo.motor.U.uExpo.value = expo(); e.efectos.alCaer = p => sonido.casquillo(p); esc = e; ajustarTamano(); await new Promise(r => requestAnimationFrame(r)); e.calentar(camara, jugador, arma); barra(1);
-      carga = { ms: performance.now() - ini, mb: (performance.getEntriesByType('resource').slice(n) as PerformanceResourceTiming[]).reduce((s, r) => s + r.encodedBodySize, 0) / 1e6 };
+      const e = await (await import('./final/escena')).EscenaFinal.cargar(render, f => barra(f * 0.96)); e.pasillo.motor.U.uExpo.value = expo(); e.efectos.alCaer = p => sonido.casquillo(p); esc = e; ajustarTamano(); const prep = performance.now(); await e.pasillo.motor.compilar(camara); barra(.99); await new Promise(r => requestAnimationFrame(r)); e.calentar(camara, jugador, arma); barra(1);
+      carga = { ms: performance.now() - ini, prep: performance.now() - prep, mb: (performance.getEntriesByType('resource').slice(n) as PerformanceResourceTiming[]).reduce((s, r) => s + r.encodedBodySize, 0) / 1e6 };
     }
     ajustarTamano(); arma.durRecarga = tipo === 'pasillo' ? 1.9 : 1.5; return true;
   } catch (e) {
     console.warn('No se pudo cargar', tipo, e); salir(); menu('menu'); texto('#m-datos', `No se pudo cargar esta parte (${e instanceof Error ? e.message : e}). Revisa la conexión y vuelve a intentarlo.`); return false;
-  } finally { $('#carga').hidden = true; $('#portada').hidden = !!esc; }
+  } finally { $('#portada').hidden = !!esc; if (!esc) $('#carga').hidden = true; }
 }
-function salir() { esc?.liberar(); esc = null; render.setRenderTarget(null); render.renderLists.dispose(); }
+function salir() {
+  esc?.liberar(); esc = null; render.setRenderTarget(null); render.renderLists.dispose();
+  // El arma de cajas sigue viva entre escenarios: suelta su copia en la GPU y se vuelve a subir sola si hace falta
+  arma.escena.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); } });
+}
 const expo = () => 1.65 * ajustes.brillo / 100;
 
 // ---------- Misión ----------
@@ -88,7 +92,8 @@ function accionCercana(): Accion | null {
     return d < r && (d < 0.7 || Math.abs(angulo(Math.atan2(-dx, -dz) - jugador.yaw)) < 0.95);
   };
   if (guardia.vivo && !guardia.alerta && cerca(guardia.p, 1.7)) {
-    const detras = Math.abs(angulo(Math.atan2(guardia.p.x - j.x, guardia.p.z - j.z) - guardia.dir)) < 1.25;
+    // A la espalda: el jugador mira hacia el guardia en el mismo sentido en que mira él
+    const detras = Math.abs(angulo(Math.atan2(j.x - guardia.p.x, j.z - guardia.p.z) - guardia.dir)) < 1.25;
     if (detras) return { nombre: 'Neutralizar', dura: 0.35, hacer() { guardia.golpeDir = jugador.yaw; guardia.caer(); mision.bajas++; sonido.herido(); radio('Faro: Limpio. Sin ruido.', 2.5); } };
   }
   if (metas.length) {
@@ -103,7 +108,7 @@ const RADIO_ETAPA = [
   'Faro: Zarcillo, la lluvia te cubre. El expediente está en el archivo, ala oeste.',
   'Faro: Lo tienes. La tarjeta del expediente abre la sala de servidores, al norte.',
   'Faro: NEREA está fuera de línea. La compuerta del hangar se está abriendo. Sal de ahí.'];
-const RADIO_PRACTICA = 'Faro: Pasillo sur. Un guardia lo recorre de punta a punta. Agachado y por la espalda no te oirá.';
+const RADIO_PRACTICA = 'Faro: Pasillo sur. Un guardia lo recorre. Acércate agachado y por la espalda.';
 
 function avanzarEtapa() { mision.etapa++; prepararEtapa(); sonido.exito(); guardar(); }
 function prepararEtapa() {
@@ -124,7 +129,8 @@ function empezar(p: Partida | null) {
   prepararEtapa(); reanudar();
 }
 function reanudar() {
-  modo = 'juego'; entrada.limpiar(); $('#menu').hidden = true; $('#hud').hidden = false; rend.reiniciar();
+  modo = 'juego'; entrada.limpiar(); $('#menu').hidden = $('#portada').hidden = true; $('#hud').hidden = false; rend.reiniciar();
+  if (vertical.matches) return menu('pausa');
   if (matchMedia('(pointer:fine)').matches && !navigator.maxTouchPoints) { try { (lienzo.requestPointerLock() as any)?.catch?.(() => {}); } catch { /* solo computadora */ } }
 }
 function terminar(m: 'muerte' | 'zarpando') {
@@ -132,14 +138,16 @@ function terminar(m: 'muerte' | 'zarpando') {
   modo = m; entrada.limpiar(); $('#hud').hidden = true; sonido.alarma(false);
   if (m === 'muerte') setTimeout(() => menu('muerte'), 900); else { guardarPartida(null); sonido.exito(); }
 }
-const jugar = async (tipo: Escenario['tipo'], p: Partida | null = null) => { if (await entrar(tipo)) empezar(p); };
+/** La pantalla de carga se quita cuando ya se dibujó la partida: antes se alcanzaría a ver el último cuadro de la preparación. */
+const destapar = async () => { for (let i = 0; i < 3; i++) await new Promise(r => requestAnimationFrame(r)); $('#carga').hidden = true; };
+const jugar = async (tipo: Escenario['tipo'], p: Partida | null = null) => { if (await entrar(tipo)) { empezar(p); await destapar(); } };
 
 // ---------- Medición ----------
 async function medir(breve = false) {
   if (!await entrar('pasillo')) return null; const { Medicion } = await import('./final/medicion');
-  modo = 'medir'; $('#menu').hidden = true; $('#medida').hidden = false; $('#medida').classList.remove('lista'); $('#medida-tabla').replaceChildren(); let bloqueo: { release(): Promise<void> } | null = null; try { bloqueo = await (navigator as any).wakeLock?.request('screen'); } catch { /* sin permiso: la pantalla puede apagarse */ }
+  modo = 'medir'; $('#menu').hidden = $('#portada').hidden = true; $('#medida').hidden = false; $('#carga').hidden = true; $('#medida').classList.remove('lista'); $('#medida-tabla').replaceChildren(); let bloqueo: { release(): Promise<void> } | null = null; try { bloqueo = await (navigator as any).wakeLock?.request('screen'); } catch { /* sin permiso: la pantalla puede apagarse */ }
   const m = medicion = new Medicion(esc as any, camara, jugador, arma, carga, breve), r = await m.correr(innerWidth, innerHeight, (t, f) => { texto('#medida p', t); $('#medida i').style.transform = `scaleX(${f})`; }); bloqueo?.release().catch(() => {}); medicion = null;
-  if (m.cancelada) { $('#medida').hidden = true; menu('menu'); return null; }
+  if (!r) { $('#medida').hidden = true; ajustarTamano(); menu('menu'); return null; }
   ajustes.escala = r.escala; guardarAjustes(); ajustarTamano(); $('#medida').classList.add('lista'); texto('#medida p', 'Medición terminada. Copia el resultado y pégalo en el chat.'); ultima = r.texto;
   for (const [a, b] of r.filas) { const t = document.createElement('tr'), x = document.createElement('th'), y = document.createElement('td'); x.textContent = a; y.textContent = b; t.append(x, y); $('#medida-tabla').append(t); } return r;
 }
@@ -149,12 +157,17 @@ let medicion: { cancelada: boolean } | null = null, ultima = '';
 const reloj = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 type Boton = [id: string, nombre: string, f: () => void];
 function botones(...l: Boton[]) {
-  $('#m-botones').replaceChildren(...l.map(([id, n, f], i) => { const b = document.createElement('button'); b.id = id; b.textContent = n; if (!i) b.className = 'principal'; b.addEventListener('click', () => { sonido.activar(); f(); }); return b; }));
+  $('#m-botones').replaceChildren(...l.map(([id, n, f], i) => { const b = document.createElement('button'); b.id = id; b.textContent = n; if (!i) b.className = 'principal'; b.addEventListener('click', () => { sonido.activar(); if (ajustes.giro) entrada.giro.encender(); f(); }); return b; }));
 }
 const AJUSTES: Boton = ['m-ajustes', 'Ajustes', () => { $('#m-panel').hidden = false; $('#m-contenido').hidden = true; }], SALIR: Boton = ['m-salir', 'Menú principal', () => { salir(); menu('menu'); }];
+let perdida = false; const vertical = matchMedia('(orientation:portrait) and (max-width:700px)');
 function menu(m: 'menu' | 'pausa' | 'muerte' | 'final') {
   modo = m; entrada.limpiar(); document.exitPointerLock?.();
-  $('#hud').hidden = true; $('#menu').hidden = false; $('#m-panel').hidden = true; $('#m-contenido').hidden = false; $('#portada').hidden = !!esc;
+  $('#hud').hidden = true; $('#menu').hidden = false; $('#m-panel').hidden = true; $('#m-contenido').hidden = false; $('#portada').hidden = !!esc && m !== 'menu' && !perdida;
+  if (perdida) {
+    texto('#m-titulo', 'Se perdió la imagen'); texto('#m-texto', 'Safari liberó la memoria gráfica del juego. Vuelve a cargarlo para seguir: tu avance está guardado.'); texto('#m-datos', '');
+    botones(['m-recargar', 'Volver a cargar', () => location.reload()]); return;
+  }
   const p = leerPartida(), practica = esc?.tipo === 'pasillo'; let datos = '';
   if (m === 'menu') {
     texto('#m-titulo', 'Garúa');
@@ -177,26 +190,39 @@ function menu(m: 'menu' | 'pausa' | 'muerte' | 'final') {
 }
 const clic = (s: string, f: () => void) => $(s).addEventListener('click', () => { sonido.activar(); f(); });
 clic('#a-volver', () => { $('#m-panel').hidden = true; $('#m-contenido').hidden = false; });
+$('#a-licencias').addEventListener('toggle', async () => {
+  const p = $('#a-licencias pre'); if (p.textContent) return; p.textContent = 'Cargando…';
+  try { const r = await fetch(import.meta.env.BASE_URL + 'licencias.txt'); if (!r.ok) throw r.status; p.textContent = await r.text(); } catch { p.textContent = ''; ($('#a-licencias') as HTMLDetailsElement).open = false; }
+});
 clic('#medida-copiar', async () => {
   try { await navigator.clipboard.writeText(ultima); texto('#medida-copiar', 'Copiado'); } catch { const t = document.createElement('textarea'); t.value = ultima; document.body.append(t); t.select(); const ok = document.execCommand('copy'); t.remove(); texto('#medida-copiar', ok ? 'Copiado' : 'No se pudo copiar'); }
   setTimeout(() => texto('#medida-copiar', 'Copiar resultado'), 2500);
 });
 clic('#medida-salir', () => { if (medicion) medicion.cancelada = true; else { $('#medida').hidden = true; menu('menu'); } });
-for (const k of ['sens', 'sensmira', 'asist', 'brillo'] as const) {
+let tBrillo = 0;
+for (const k of ['sens', 'sensmira', 'asist', 'brillo', 'sensgiro'] as const) {
   const i = $<HTMLInputElement>('#a-' + k), o = document.querySelector(`label[for=a-${k}] output`)!;
   const ver = () => { o.textContent = ajustes[k] + ' %'; }; i.value = String(ajustes[k]); ver();
-  i.addEventListener('input', () => { ajustes[k] = +i.value; ver(); guardarAjustes(); if (k === 'brillo' && esc?.tipo === 'pasillo') (esc as any).pasillo.motor.U.uExpo.value = expo(); });
+  i.addEventListener('input', () => {
+    ajustes[k] = +i.value; ver(); guardarAjustes(); if (k !== 'brillo' || esc?.tipo !== 'pasillo') return;
+    // Mientras se mueve el brillo, el fondo del menú se aclara para ver el resultado
+    (esc as any).pasillo.motor.U.uExpo.value = expo(); $('#menu').classList.add('viendo'); clearTimeout(tBrillo); tBrillo = window.setTimeout(() => $('#menu').classList.remove('viendo'), 1200);
+  });
 }
 for (const k of ['invertir', 'debug'] as const) {
   const i = $<HTMLInputElement>('#a-' + k); i.checked = ajustes[k];
   i.addEventListener('change', () => { ajustes[k] = i.checked; guardarAjustes(); });
 }
+// Giroscopio: el permiso de Safari solo aparece dentro de un toque, por eso son botones
+const giros = [...document.querySelectorAll<HTMLButtonElement>('#a-giro button')], verGiro = (t = '') => { giros.forEach((b, i) => b.setAttribute('aria-checked', String(i === ajustes.giro))); texto('#a-giro-aviso', t); };
+giros.forEach((b, i) => b.addEventListener('click', async () => { ajustes.giro = i; guardarAjustes(); verGiro(); if (!i) entrada.giro.apagar(); else if (!await entrada.giro.encender() && ajustes.giro) { ajustes.giro = 0; guardarAjustes(); verGiro('sin permiso o no disponible aquí'); } })); verGiro();
 // El primer toque activa el audio; Safari lo suspende al salir y hay que reanudarlo con otro toque
 addEventListener('pointerup', () => sonido.activar());
 const pausar = () => { if (modo === 'juego') menu('pausa'); };
 document.addEventListener('visibilitychange', () => { if (document.hidden) { pausar(); if (medicion) medicion.cancelada = true; sonido.pausar(); } });
-matchMedia('(orientation:portrait) and (max-width:700px)').addEventListener('change', e => { if (e.matches) pausar(); });
-lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); pausar(); texto('#m-datos', 'Safari liberó la memoria gráfica. Recarga la página: tu avance está guardado.'); });
+vertical.addEventListener('change', () => { if (vertical.matches) pausar(); });
+// Las texturas no se guardan en memoria después de subirlas: si Safari las suelta, hay que volver a cargar
+lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); perdida = true; if (medicion) medicion.cancelada = true; else if (modo !== 'carga') menu('pausa'); });
 
 // ---------- Disparo y asistencia ----------
 const frente = new THREE.Vector3(), blanco = new THREE.Vector3();

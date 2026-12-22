@@ -49,5 +49,5 @@ export class EscenarioCajas implements Escenario {
     const r = this.render; r.autoClear = false; r.setRenderTarget(this.rt); r.clear(); r.render(this.escena, cam); if (conArma) { arma.camara.aspect = cam.aspect; arma.camara.updateProjectionMatrix(); r.clearDepth(); r.render(arma.escena, arma.camara); } r.setRenderTarget(null); r.render(this.plano, this.camP);
   }
   memoria() { return this.rt.width * this.rt.height * 44; }
-  liberar() { this.rt.dispose(); this.pleno.geometry.dispose(); this.pleno.material.dispose(); this.escena.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { m.geometry.dispose(); for (const x of Array.isArray(m.material) ? m.material : [m.material]) { (x as THREE.MeshLambertMaterial).map?.dispose(); x.dispose(); } } }); }
+  liberar() { this.marcas.dispose(); this.rt.dispose(); this.pleno.geometry.dispose(); this.pleno.material.dispose(); this.escena.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { m.geometry.dispose(); for (const x of Array.isArray(m.material) ? m.material : [m.material]) { (x as THREE.MeshLambertMaterial).map?.dispose(); x.dispose(); } } }); }
 }

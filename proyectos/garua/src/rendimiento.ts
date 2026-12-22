@@ -2,13 +2,14 @@ import type * as THREE from 'three';
 
 /** Resolución dinámica y panel de medición. */
 export class Rendimiento {
-  escala = 1; private max = 1; private techo = 1; private tiempos: number[] = []; private anterior = 0;
+  escala = 1; private inicio = 1; private techo = 1; private tiempos: number[] = []; private anterior = 0;
   private fijo = 0; private inutiles = 0; private antesDe = 0; private tPanel = 0;
   cpu = 0; llamadas = 0; triangulos = 0;
   private panel = document.querySelector('#depuracion') as HTMLElement;
 
   constructor(private r: THREE.WebGLRenderer) {}
-  configurar(maxima: number, inicial = maxima) { this.max = this.techo = maxima; this.escala = Math.min(maxima, Math.max(1, inicial)); this.inutiles = 0; this.fijo = 0; this.reiniciar(); }
+  /** `inicial` es la escala que dejó la medición: se usa como punto de partida y como techo. */
+  configurar(maxima: number, inicial = maxima) { this.inicio = this.escala = this.techo = Math.min(maxima, Math.max(1, inicial)); this.inutiles = 0; this.fijo = 0; this.reiniciar(); }
 
   /** Devuelve true si cambió la escala. */
   cuadro(ahora: number): boolean {
@@ -21,7 +22,7 @@ export class Rendimiento {
       // Si bajar la resolución no ayuda, el límite es otro (modo de bajo consumo o CPU): se restaura la nitidez
       if (m > this.antesDe * 0.95 && m > 18) this.inutiles++; else this.inutiles = 0;
       this.antesDe = 0;
-      if (this.inutiles >= 3) { this.escala = this.max; this.fijo = Infinity; return true; }
+      if (this.inutiles >= 3) { this.escala = this.inicio; this.fijo = Infinity; return true; }
     }
     if (m > 17.9 && this.escala > 1) { this.antesDe = m; this.techo = Math.max(1, this.escala * 0.96); this.escala = Math.max(1, this.escala * 0.9); this.tiempos.length = 0; return true; }
     // Sube de a poco y nunca por encima de donde ya falló

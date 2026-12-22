@@ -77,7 +77,11 @@ h2{margin:0 0 8px;font-size:24px}
 #m-panel label{display:flex;justify-content:space-between;margin-top:10px}
 #m-panel label.fila{justify-content:start;gap:10px;align-items:center;min-height:44px;margin:0}
 #m-panel input[type=range]{width:100%;height:34px;accent-color:var(--sodio);touch-action:none;margin:0}
+#a-giro{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:4px}#a-giro button{min-height:44px;min-width:0;padding:0 6px;font-size:15px;font-weight:500}#a-giro button[aria-checked=true]{background:var(--sodio);color:#1b1206}
 #m-panel input[type=checkbox]{width:22px;height:22px;accent-color:var(--sodio)}
+#m-panel details{grid-column:1/-1;margin-top:6px}#m-panel summary{min-height:44px;display:flex;align-items:center;font-size:15px;color:#c5cfcc;text-decoration:underline;text-underline-offset:3px;list-style:none}#m-panel summary::-webkit-details-marker{display:none}
+#m-panel pre{margin:0;white-space:pre-wrap;font:13px/1.45 ui-monospace,Menlo,monospace;color:#c5cfcc}
+#menu:has(#m-panel:not([hidden])){background:#0b0f12e6}#menu.viendo:has(#m-panel:not([hidden])){background:#0b0f1230;text-shadow:0 1px 4px #000}
 #portada{position:fixed;inset:0;background:#0b0f12 url(/portada.webp) 60% 50%/cover}
 .barra{height:4px;border-radius:2px;background:#ffffff26;overflow:hidden}
 .barra i{display:block;height:100%;background:var(--sodio);transform:scaleX(0);transform-origin:0 0}

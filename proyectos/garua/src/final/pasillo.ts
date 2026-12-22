@@ -7,7 +7,8 @@ const TEX = ['pared', 'piso', 'techo', 'metal', 'acero', 'franjas', 'objetos'];
 const ORDEN: Record<string, number> = { pared: 2, piso: 1, techo: 3, metal: 0, objetos: 0, acero: 0, liso: 0, franjas: 1, emisivo: 0, letreroLuz: 0, letreros: 6 };
 // Orden de las bandas de armónicos esféricos ya convolucionadas con el coseno
 const PI = Math.PI, A = [PI * .282095, 2 * PI / 3 * .488603, 2 * PI / 3 * .488603, 2 * PI / 3 * .488603, PI / 4 * 1.092548, PI / 4 * 1.092548, PI / 4 * .315392, PI / 4 * 1.092548, PI / 4 * .546274];
-const Y = (x: number, y: number, z: number) => [.282095, .488603 * y, .488603 * z, .488603 * x, 1.092548 * x * y, 1.092548 * y * z, .315392 * (3 * z * z - 1), 1.092548 * x * z, .546274 * (x * x - y * y)];
+const base = (x: number, y: number, z: number, o: Float32Array) => { o[0] = .282095; o[1] = .488603 * y; o[2] = .488603 * z; o[3] = .488603 * x; o[4] = 1.092548 * x * y; o[5] = 1.092548 * y * z; o[6] = .315392 * (3 * z * z - 1); o[7] = 1.092548 * x * z; o[8] = .546274 * (x * x - y * y); };
+const tramo = (v: number, a: number[]) => { let i = 0; while (i < a.length - 2 && v > a[i + 1]) i++; return i; }, parte = (v: number, a: number[], i: number) => Math.min(1, Math.max(0, (v - a[i]) / (a[i + 1] - a[i])));
 
 export interface Clave { dir: THREE.Vector3; color: THREE.Vector3; pos: THREE.Vector3 }
 /** Escena del pasillo final: geometría, luz por grupos, lluvia bajo la reja y luz para objetos móviles. */
@@ -26,6 +27,7 @@ export class Pasillo {
       if (tipo === 'piso' || tipo === 'franjas') continue; const e = new THREE.Mesh(p.geometry, M.material(tipo, clase === 'M', tex, true)); e.matrixAutoUpdate = false; e.matrix.copy(p.matrixWorld); e.matrixWorld.copy(p.matrixWorld); e.frustumCulled = false; e.renderOrder = m.renderOrder; M.espejo.add(e);
     }
     for (const l of luz.luces) { const c = l.grupo === 3 ? V([l.L[0], l.L[0] * .06, l.L[0] * .03]) : V(l.L); if (l.tipo === 'tubo') this.lamparas.push({ a: V(l.a!).add(V(l.b!)).multiplyScalar(.5), u: V(l.b!).sub(V(l.a!)), r: l.r!, c, g: l.grupo }); else { const area = 4 * V(l.u!).length() * V(l.v!).length(); this.lamparas.push({ a: V(l.c!), u: new THREE.Vector3(), r: area * (l.volumen ? .7 : .5), c, g: l.grupo }); } }
+    const L = this.lamparas; this.T = new Float32Array(L.length); this.pares = L.map((l, i) => { const k = L.findIndex(o => o.a.distanceTo(l.a) < .3); return k < 0 ? i : k; });
     this.lluvia(); this.patio();
   }
 
@@ -33,9 +35,8 @@ export class Pasillo {
   private patio() {
     const M = this.motor, g = new THREE.BufferGeometry(), V: number[] = [], I: number[] = [], c = (a: number[], b: number[], d: number[], e: number[]) => { const n = V.length / 3; V.push(...a, ...b, ...d, ...e); I.push(n, n + 1, n + 2, n, n + 2, n + 3); };
     c([-8, 0, -10.6], [5, 0, -10.6], [5, .7, -10.6], [-8, .7, -10.6]); for (const [a, b] of [[-8, -2.84], [-.16, 5]]) c([a, .0005, -9.8], [b, .0005, -9.8], [b, .0005, -10.6], [a, .0005, -10.6]); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(V), 3)); g.setIndex(I);
-    const m = new THREE.Mesh(g, M.propio({ side: THREE.DoubleSide, vert: 'precision highp float; uniform mat4 viewMatrix, projectionMatrix; in vec3 position; out vec3 vP; void main() { vP = position; gl_Position = projectionMatrix * viewMatrix * vec4(position, 1.); }', frag: 'in vec3 vP; out vec4 o; void main() { float d = max(abs(vP.x + 1.5) - 1.2, 0.); vec3 c = vec3(.20, .125, .055) * exp(-d * .8) * (1. - vP.y * .9) * uGrupo.x + vec3(.010, .016, .024); o = salida(c, vP); }' })); m.frustumCulled = false; m.renderOrder = 4; M.escena.add(m); this.propios.push(g);
+    const m = new THREE.Mesh(g, M.propio({ side: THREE.DoubleSide, vert: 'precision highp float; uniform mat4 viewMatrix, projectionMatrix; in vec3 position; out vec3 vP; void main() { vP = position; gl_Position = projectionMatrix * viewMatrix * vec4(position, 1.); }', frag: 'in vec3 vP; out vec4 o; void main() { float d = max(abs(vP.x + 1.5) - 1.2, 0.); vec3 c = vec3(.20, .125, .055) * exp(-d * .8) * (1. - vP.y * .9) * uGrupo.x + vec3(.010, .016, .024); o = salida(c, vP); }' })); m.frustumCulled = false; m.renderOrder = 4; M.escena.add(m);
   }
-  private propios: THREE.BufferGeometry[] = [];
 
   private lluvia() {
     const M = this.motor, quad = new THREE.PlaneGeometry(1, 1), inst = (n: number) => { const g = new THREE.InstancedBufferGeometry(); g.index = quad.index; g.setAttribute('position', quad.attributes.position); const a = new Float32Array(n * 4); for (let i = 0; i < a.length; i++) a[i] = Math.random(); g.setAttribute('s', new THREE.InstancedBufferAttribute(a, 4)); g.instanceCount = n; return g; };
@@ -52,24 +53,24 @@ export class Pasillo {
     for (const m of [gotas, salpica]) { m.frustumCulled = false; m.renderOrder = 8; M.escena.add(m); } void ONDAS;
   }
 
-  /** Luz ambiente (27 coeficientes) y foco principal en un punto. El foco dominante se separa para dar volumen y sombra; al cambiar de foco pasa por cero y no salta. */
+  /** Luz ambiente (27 coeficientes) y foco principal en un punto. El foco dominante se separa para dar volumen y sombra; al cambiar de foco pasa por cero y no salta.
+   *  Se llama varias veces por cuadro: no crea objetos, para no provocar pausas del recolector de memoria. */
   luzEn(p: THREE.Vector3, sh: Float32Array, clave: Clave, suave = 1) {
-    const S = this.luz.sh, G = this.motor.U.uGrupo.value, C = S.c, ny = S.ys.length, nz = S.zs.length; sh.fill(0); const fx = Math.min(Math.max(p.x - S.x0, 0), S.nx - 1.001), ix = Math.floor(fx);
-    const eje = (v: number, a: number[]) => { let i = 0; while (i < a.length - 2 && v > a[i + 1]) i++; return [i, Math.min(1, Math.max(0, (v - a[i]) / (a[i + 1] - a[i])))]; }, [iy, ty] = eje(p.y, S.ys), [iz, tz] = eje(p.z, S.zs);
+    const S = this.luz.sh, G = this.motor.U.uGrupo.value, C = S.c, ny = S.ys.length, nz = S.zs.length, L = this.lamparas, n = L.length, T = this.T, P = this.pares; sh.fill(0); const fx = Math.min(Math.max(p.x - S.x0, 0), S.nx - 1.001), ix = Math.floor(fx);
+    const iy = tramo(p.y, S.ys), iz = tramo(p.z, S.zs), ty = parte(p.y, S.ys, iy), tz = parte(p.z, S.zs, iz);
     for (let a = 0; a < 8; a++) {
       const w = ((a & 1) ? fx - ix : 1 - fx + ix) * ((a & 2) ? ty : 1 - ty) * ((a & 4) ? tz : 1 - tz); if (w < 1e-4) continue; const b = ((ix + (a & 1)) * ny * nz + (iy + (a >> 1 & 1)) * nz + iz + (a >> 2 & 1)) * 54;
       for (let l = 0; l < 9; l++) { const o = b + l * 6, k = w * A[l], f = C[o + 3] * G.y, c = C[o + 4] * G.z, r = C[o + 5] * G.w; sh[l * 3] += k * (C[o] * G.x + .838 * f + .46 * c + r); sh[l * 3 + 1] += k * (C[o + 1] * G.x + f + .70 * c + .055 * r); sh[l * 3 + 2] += k * (C[o + 2] * G.x + .892 * f + c + .03 * r); }
     }
-    let m1 = 0, m2 = 0, im = -1; const d = new THREE.Vector3(), E: number[] = [];
-    const flujo = (i: number) => { const l = this.lamparas[i]; d.copy(l.a).sub(p); const q = Math.max(d.lengthSq(), .05); d.multiplyScalar(1 / Math.sqrt(q)); let s = l.r; const n = l.u.length(); if (n > 0) { const c = d.dot(l.u) / n; s = 2 * l.r * n * Math.sqrt(Math.max(0, 1 - c * c)); } return s / q * (l.g === 0 ? G.x : l.g === 1 ? G.y : G.w * .6); };
-    for (let i = 0; i < this.lamparas.length; i += 1) { const v = flujo(i) * (this.lamparas[i].g === 3 ? this.lamparas[i].c.x : this.lamparas[i].c.y); E.push(v); }
     // Los tubos van de a pares: se suman para elegir el foco dominante
-    const par = (i: number) => { let j = i; for (let k = 0; k < i; k++) if (this.lamparas[k].a.distanceTo(this.lamparas[i].a) < .3) { j = k; break; } return j; }, T: Record<number, number> = {}; for (let i = 0; i < E.length; i++) { const j = this.pares[i] ??= par(i); T[j] = (T[j] ?? 0) + E[i]; }
-    for (const k in T) { if (T[k] > m1) { m2 = m1; m1 = T[k]; im = +k; } else if (T[k] > m2) m2 = T[k]; } const parte = m1 > 0 ? Math.min(1, (m1 - m2) / m1 * 2.5) * suave : 0;
-    clave.color.set(0, 0, 0); clave.pos.copy(im < 0 ? p : this.lamparas[im].a); clave.dir.copy(clave.pos).sub(p).normalize();
-    for (let i = 0; i < this.lamparas.length; i++) { const f = flujo(i), l = this.lamparas[i], es = this.pares[i] === im ? 1 - parte : 1, y = Y(d.x, d.y, d.z); if (es < 1) clave.color.addScaledVector(l.c, f * parte); if (es > 0) for (let q = 0; q < 9; q++) { const k = y[q] * A[q] * f * es * (q > 3 ? .8 : 1); sh[q * 3] += k * l.c.x; sh[q * 3 + 1] += k * l.c.y; sh[q * 3 + 2] += k * l.c.z; } }
+    let m1 = 0, m2 = 0, im = -1; T.fill(0); for (let i = 0; i < n; i++) T[P[i]] += this.flujo(i, p) * (L[i].g === 3 ? L[i].c.x : L[i].c.y);
+    for (let i = 0; i < n; i++) { if (T[i] > m1) { m2 = m1; m1 = T[i]; im = i; } else if (T[i] > m2) m2 = T[i]; } const parteC = m1 > 0 ? Math.min(1, (m1 - m2) / m1 * 2.5) * suave : 0;
+    clave.color.set(0, 0, 0); clave.pos.copy(im < 0 ? p : L[im].a); clave.dir.copy(clave.pos).sub(p).normalize(); const d = this.d, y = this.y;
+    for (let i = 0; i < n; i++) { const f = this.flujo(i, p), l = L[i], es = P[i] === im ? 1 - parteC : 1; if (es < 1) clave.color.addScaledVector(l.c, f * parteC); if (es > 0) { base(d.x, d.y, d.z, y); for (let q = 0; q < 9; q++) { const k = y[q] * A[q] * f * es * (q > 3 ? .8 : 1); sh[q * 3] += k * l.c.x; sh[q * 3 + 1] += k * l.c.y; sh[q * 3 + 2] += k * l.c.z; } } }
   }
-  private pares: number[] = [];
+  private pares: number[] = []; private T = new Float32Array(0); private d = new THREE.Vector3(); private y = new Float32Array(9);
+  /** Luz que llega a p desde la lámpara i; deja en `d` la dirección hacia ella. */
+  private flujo(i: number, p: THREE.Vector3) { const l = this.lamparas[i], d = this.d, G = this.motor.U.uGrupo.value; d.copy(l.a).sub(p); const q = Math.max(d.lengthSq(), .05), n = l.u.length(); d.multiplyScalar(1 / Math.sqrt(q)); let s = l.r; if (n > 0) { const c = d.dot(l.u) / n; s = 2 * l.r * n * Math.sqrt(Math.max(0, 1 - c * c)); } return s / q * (l.g === 0 ? G.x : l.g === 1 ? G.y : G.w * .6); }
 
   actualizar(dt: number, t: number) {
     const U = this.motor.U; U.uT.value = t; this.tP -= dt;
@@ -78,5 +79,5 @@ export class Pasillo {
   }
   /** Con alarma la luz principal baja a emergencia y mandan las balizas. */
   poner(parp: number, al: number) { this.motor.U.uGrupo.value.set(1 - .58 * al, parp * (1 - .58 * al), 1, al * 7); }
-  liberar() { for (const g of this.propios) g.dispose(); this.motor.liberarRT(); this.motor.escena.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { (m.material as THREE.Material).dispose(); } }); this.cargador.liberar(); }
+  liberar() { this.motor.liberar(); this.cargador.liberar(); }
 }

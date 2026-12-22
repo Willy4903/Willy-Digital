@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join, extname, normalize } from 'node:path';
 const raiz = fileURLToPath(new URL('../dist/', import.meta.url));
-const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.json': 'application/json' };
+const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png', '.json': 'application/json', '.wasm': 'application/wasm', '.webp': 'image/webp', '.webmanifest': 'application/manifest+json' };
 export const servir = () => new Promise(ok => {
   const s = createServer(async (q, r) => {
     const p = normalize(new URL(q.url, 'http://x').pathname).replace(/\/$/, '/index.html');

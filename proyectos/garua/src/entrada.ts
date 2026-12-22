@@ -1,10 +1,11 @@
 import { ajustes } from './ajustes';
+import { Giro } from './giro';
 const $ = (s: string) => document.querySelector(s) as HTMLElement;
 
 /** Controles táctiles con eventos de puntero; teclado y ratón solo para pruebas en computadora. */
 export class Entrada {
   movX = 0; movY = 0; correr = false;
-  fuego = false; usar = false; apuntar = false;
+  fuego = false; usar = false; apuntar = false; readonly giro = new Giro();
   private dx = 0; private dy = 0;
   private pulsos = new Set<string>();
   private teclas = new Set<string>();
@@ -96,11 +97,12 @@ export class Entrada {
     const k = 0.0046 * (ajustes.sens / 100) * (apuntando ? ajustes.sensmira / 100 : 1);
     const r = { x: this.dx * k, y: this.dy * k * (ajustes.invertir ? -1 : 1) * 0.8 };
     this.dx = this.dy = 0;
-    return r;
+    if (ajustes.giro === 2 || ajustes.giro === 1 && apuntando) { const g = ajustes.sensgiro / 100 * (apuntando ? .7 : 1); r.x += this.giro.x * g; r.y += this.giro.y * g; }
+    this.giro.x = this.giro.y = 0; return r;
   }
   pulso(n: string) { return this.pulsos.delete(n); }
   limpiar() {
     this.soltarPalanca(); this.miradas.clear(); this.pulsos.clear(); this.teclas.clear();
-    this.fuego = this.usar = this.apuntar = false; this.dx = this.dy = 0;
+    this.fuego = this.usar = this.apuntar = false; this.dx = this.dy = 0; this.giro.soltar();
   }
 }

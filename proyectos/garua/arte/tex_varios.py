@@ -69,7 +69,7 @@ def franjas():
     guarda('franjas_color', col.astype(np.float32), True); guarda_n('franjas_normal', n_suma(normal_de(borra(h, 1.0), 5.), normal_de(g, .7))); guarda('franjas_orm', np.dstack([ao, np.clip(rug, .2, 1), met]).astype(np.float32))
 
 # ---------- Letreros ----------
-F = os.environ.get('GARUA_FUENTES_TEXTO', '/tmp/claude-0/s/498401455095/scratchpad/npm/node_modules/@fontsource')
+F = os.environ.get('GARUA_FUENTES_TEXTO', os.path.join(os.path.dirname(os.path.abspath(__file__)), 'node_modules/@fontsource'))
 def fuente(n, t): return ImageFont.truetype({'c': f'{F}/barlow-condensed/files/barlow-condensed-latin-700-normal.woff', 'm': f'{F}/barlow-condensed/files/barlow-condensed-latin-600-normal.woff',
     's': f'{F}/saira-stencil-one/files/saira-stencil-one-latin-400-normal.woff', 't': f'{F}/share-tech-mono/files/share-tech-mono-latin-400-normal.woff'}[n], t)
 def letreros():
@@ -133,7 +133,13 @@ def letreros():
     im.paste(v, (1700, 1712)); R['visor'] = [1702/N, 1-2030/N, 2018/N, 1-1714/N]
     a = np.asarray(im).astype(np.float32)/255; col, alfa = lin(a[..., :3]), a[..., 3]; e = np.asarray(est).astype(np.float32)/255
     f, g2, l = ruido(N, N, 14, 91, 1.05), ruido(N, N, 260, 92, 1.6), ruido(N, N, 90, 93, 1.3)
-    gasto = pasa(g2*.62+f*.38, .575, .63); gasto[1240:1480, 500:1100] *= .45; alfa = alfa*np.where(e > .5, (1-gasto)*(.80+.2*l), 1)
+    grano = g2*.62+f*.38; gasto = pasa(grano, .575, .63)
+    # Ninguna letra pierde más de la quinta parte: donde el desgaste se ensaña, el umbral sube solo para esa pieza y el rótulo se sigue leyendo
+    npz, pz, est_, _ = cv2.connectedComponentsWithStats(((alfa > .5) & (e > .5)).astype(np.uint8), connectivity=8)
+    for i in range(1, npz):
+        x0, y0, w0, h0 = est_[i, :4]; c = np.s_[y0:y0+h0, x0:x0+w0]; m = cv2.dilate((pz[c] == i).astype(np.uint8), np.ones((3, 3), np.uint8)) > 0
+        if gasto[c][m].mean() > .20: q = np.quantile(grano[c][m], .83); gasto[c][m] = pasa(grano[c][m], q-.012, q+.043)
+    gasto[1240:1480, 500:1100] *= .45; alfa = alfa*np.where(e > .5, (1-gasto)*(.80+.2*l), 1)
     # Los rótulos rígidos se ensucian: velo, bordes oxidados y escurridos
     suc = (ruido(N, N, 420, 94, 1.7)*.5+ruido(N, N, 200, 95, 1.3, ex=1.8, ey=.2)*.5); sal = pasa(ruido(N, N, 60, 96, 1.2), .74, .80); sal[1712:2032, 1700:2020] = 0; suc[1712:2032, 1700:2020] = 0
     col = np.where((e > .5)[..., None], col, mezcla(col*(1-pasa(suc, .45, .75)[..., None]*np.array([.38, .42, .5], np.float32)), hexa('5b3a24')*np.ones_like(col), sal*.75))

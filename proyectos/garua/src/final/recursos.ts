@@ -12,6 +12,9 @@ export interface DatosLuz {
 }
 
 const B = import.meta.env.BASE_URL;
+// three abre el lector de Zstandard con fetch('data:…'), que una página con política de seguridad estricta bloquea: aquí se resuelve sin pasar por la red
+const red = window.fetch.bind(window), WASM = 'data:application/wasm;base64,';
+window.fetch = (r, o) => typeof r === 'string' && r.startsWith(WASM) ? Promise.resolve(new Response(Uint8Array.from(atob(r.slice(WASM.length)), c => c.charCodeAt(0)))) : red(r, o);
 /** Descarga y decodifica los recursos de una zona, con avance. Todo queda en `propios` para liberarlo al salir. */
 export class Cargador {
   readonly ktx: KTX2Loader; readonly gltf = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder); hechos = 0; total = 0; bytes = 0; propios: { dispose(): void }[] = [];

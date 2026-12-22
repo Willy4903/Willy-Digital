@@ -6,6 +6,15 @@ const u = <T>(value: T) => ({ value });
 type Uniformes = Record<string, { value: any }>;
 export interface Opciones { reflejo: boolean; resplandor: boolean; msaa: number; escala: number }
 
+/** En los bordes suavizados la GPU puede calcular el color fuera del triángulo y leer otra parte de la textura (puntos de colores); `centroid` la obliga a quedarse dentro. */
+let centroide = true;
+const dentro = (s: string, v: 'in' | 'out') => !centroide ? s : s.replace(new RegExp(`(^|[;}\\n]\\s*)${v} (?=(?:vec[234]|float) )`, 'g'), `$1centroid ${v} `);
+/** Compila un programa mínimo: si algún controlador rechaza `centroid`, el juego sigue sin él en vez de quedarse sin imagen. */
+const admiteCentroide = (gl: WebGL2RenderingContext) => {
+  const p = gl.createProgram()!, s = (t: number, c: string) => { const h = gl.createShader(t)!; gl.shaderSource(h, '#version 300 es\nprecision highp float; ' + c); gl.compileShader(h); gl.attachShader(p, h); gl.deleteShader(h); };
+  s(gl.VERTEX_SHADER, 'in vec2 a; centroid out vec2 v; void main() { v = a; gl_Position = vec4(a, 0., 1.); }'); s(gl.FRAGMENT_SHADER, 'centroid in vec2 v; out vec4 o; void main() { o = vec4(v, 0., 1.); }');
+  gl.linkProgram(p); const ok = !!gl.getProgramParameter(p, gl.LINK_STATUS); gl.deleteProgram(p); return ok;
+};
 /** Canal de dibujo: reflejo del piso, escena con MSAA, resplandor y acabado de cine. */
 export class Motor {
   readonly escena = new THREE.Scene(); readonly espejo = new THREE.Scene();
@@ -19,10 +28,11 @@ export class Motor {
   op: Opciones = { reflejo: true, resplandor: true, msaa: 4, escala: 1.5 };
   readonly acabado: THREE.RawShaderMaterial;
   private rt!: Record<'p' | 'r' | 'r1' | 'r2' | 'b0' | 'b1' | 'b2' | 'b3', THREE.WebGLRenderTarget>; private W = 0; private H = 0; private w = 0;
-  private camR = new THREE.PerspectiveCamera(); private camP = new THREE.OrthographicCamera(); private pleno: THREE.Mesh; private esPleno = new THREE.Scene(); private mats: Record<string, THREE.RawShaderMaterial> = {};
+  private camR = new THREE.PerspectiveCamera(); private vuelta = new THREE.Matrix4().makeScale(1, -1, 1); private camP = new THREE.OrthographicCamera(); private pleno: THREE.Mesh; private esPleno = new THREE.Scene(); private mats: Record<string, THREE.RawShaderMaterial> = {};
   private focos: { p: THREE.Vector3; c: THREE.Vector3; g: number }[] = [];
 
   constructor(readonly render: THREE.WebGLRenderer, readonly luz: DatosLuz) {
+    centroide = admiteCentroide(render.getContext() as WebGL2RenderingContext);
     const U = this.U, R = luz.reflejo; U.tR1.value = R.t1; U.tR2.value = R.t2; U.uSonda.value.set(R.x[0], R.x[1] - R.x[0], R.x.length); U.uReja.value.fromArray(luz.reja);
     let nb = 0; for (const l of luz.luces) {
       const p = l.tipo === 'tubo' ? new THREE.Vector3().fromArray(l.a!).add(new THREE.Vector3().fromArray(l.b!)).multiplyScalar(.5) : new THREE.Vector3().fromArray(l.c!);
@@ -31,6 +41,9 @@ export class Motor {
       if (v) v.c.add(c); else this.focos.push({ p, c, g: l.grupo });
     }
     this.camR.matrixAutoUpdate = this.camR.matrixWorldAutoUpdate = false; const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), 3)); this.pleno = new THREE.Mesh(g); this.pleno.frustumCulled = false; this.esPleno.add(this.pleno);
+    // Triángulo vacío que se dibuja al final: marca el momento justo, antes de que three reúna las muestras, para descartar la profundidad
+    const cierre = new THREE.Mesh(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(new Float32Array(9), 3)), new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: 'precision highp float; in vec3 position; void main() { gl_Position = vec4(position, 1.); }', fragmentShader: 'precision highp float; out vec4 o; void main() { o = vec4(0.); }', transparent: true, depthTest: false, depthWrite: false, colorWrite: false }));
+    cierre.frustumCulled = false; cierre.renderOrder = 1e6; cierre.onAfterRender = () => this.olvida(); this.escena.add(cierre);
     const paso = (frag: string, uni: Uniformes = {}, extra: Partial<THREE.ShaderMaterialParameters> = {}) => new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: VERT_PLENO, fragmentShader: 'precision highp float; in vec2 u; out vec4 o;\n' + frag, uniforms: { t: u(null), uE: u(new THREE.Vector4()), ...uni }, depthTest: false, depthWrite: false, ...extra });
     // uE: escala activa de la textura (xy) y tamaño de un texel (zw). lee() evita salir de la zona dibujada
     const LEE = 'uniform sampler2D t; uniform vec4 uE; vec4 lee(vec2 p) { return texture(t, clamp(p, uE.zw * .5, uE.xy - uE.zw * .5)); }\n';
@@ -57,29 +70,44 @@ export class Motor {
     const luzPropia = tipo === 'emisivo' || tipo === 'letreroLuz', liso = tipo === 'liso', D: Record<string, string> = {}; const uni: Uniformes = { ...this.U };
     if (mapa) { D.MAPA = ''; uni.tLA = u(tex.luzA); uni.tLB = u(tex.luzB); uni.tLC = u(tex.luzC); } if (liso) D.LISO = ''; if (tipo === 'piso') D.PISO = ''; if (tipo === 'metal') D.METAL = ''; if (tipo === 'letreros') D.CALCO = ''; if (['acero', 'franjas', 'objetos'].includes(tipo)) D.CROMO = ''; if (tipo === 'letreroLuz') D.LETRERO = ''; if (espejo) D.BARATO = '';
     if (!liso && tipo !== 'emisivo') { const n = tipo.startsWith('letrero') ? 'letreros' : tipo; uni.tC = u(tex[n + '_color']); uni.tN = u(tex[n + '_normal'] ?? tex.pared_normal); uni.tO = u(tex[n + '_orm'] ?? tex.pared_orm); uni.tD = u(tex.detalle); uni.uTex = u(new THREE.Vector3(...({ pared: [1, 17, .5], piso: [1, 15, .45], techo: [1, 9, .5], metal: [1, 7, .22], acero: [1, 4, .2], franjas: [1, 4, .15], objetos: [1, 1, 0], letreros: [0, 1, 0] } as Record<string, number[]>)[n] as [number, number, number])); }
-    const m = new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, defines: D, uniforms: uni, vertexShader: luzPropia ? VERT_LUZ : VERT_FIJO, fragmentShader: luzPropia ? FRAG_LUZ : espejo ? FRAG_BARATO : FRAG_FIJO, side: espejo ? THREE.BackSide : THREE.FrontSide });
+    const m = new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, defines: D, uniforms: uni, vertexShader: dentro(luzPropia ? VERT_LUZ : VERT_FIJO, 'out'), fragmentShader: dentro(luzPropia ? FRAG_LUZ : espejo ? FRAG_BARATO : FRAG_FIJO, 'in'), side: espejo ? THREE.BackSide : THREE.FrontSide });
     if (tipo === 'letreros' && !espejo) Object.assign(m, { transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, blending: THREE.CustomBlending, blendSrc: THREE.SrcAlphaFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.ZeroFactor, blendDstAlpha: THREE.OneFactor });
     return m;
   }
   /** Material libre que usa los uniformes globales (lluvia, personajes, arma). */
   propio(o: { vert: string; frag: string; uni?: Uniformes; def?: Record<string, string> } & Partial<THREE.ShaderMaterialParameters>) {
-    const { vert, frag, uni, def, ...r } = o; return new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: vert, fragmentShader: COMUN + frag, uniforms: { ...this.U, ...uni }, defines: def ?? {}, ...r });
+    const { vert, frag, uni, def, ...r } = o; return new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: dentro(vert, 'out'), fragmentShader: COMUN + dentro(frag, 'in'), uniforms: { ...this.U, ...uni }, defines: def ?? {}, ...r });
   }
 
-  tamano(w: number, h: number, maxEscala = 2) {
-    const W = Math.ceil(w * maxEscala / 8) * 8, H = Math.ceil(h * maxEscala / 8) * 8; this.w = w; this.render.setPixelRatio(1); this.render.setSize(Math.round(w * maxEscala), Math.round(h * maxEscala), false); this.acabado.uniforms.uLado.value.set(w, h);
+  /** `maxEscala` da el tamaño del lienzo; `techo`, la mayor escala a la que se dibujará: los búferes no reservan más que eso. */
+  tamano(w: number, h: number, maxEscala = 2, techo = maxEscala) {
+    const W = Math.ceil(w * techo / 8) * 8, H = Math.ceil(h * techo / 8) * 8; this.w = w; this.render.setPixelRatio(1); this.render.setSize(Math.round(w * maxEscala), Math.round(h * maxEscala), false); this.acabado.uniforms.uLado.value.set(w, h);
     if (this.rt && W === this.W && H === this.H && this.rt.p.samples === this.op.msaa) return; this.liberarRT(); this.W = W; this.H = H;
-    const rt = (k: number, o: THREE.RenderTargetOptions = {}) => { const t = new THREE.WebGLRenderTarget(Math.ceil(W / k), Math.ceil(H / k), { depthBuffer: false, generateMipmaps: false, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, ...o }); t.scissorTest = true; return t; };
+    const rt = (k: number, o: THREE.RenderTargetOptions = {}) => { const t = new THREE.WebGLRenderTarget(Math.ceil(W / k), Math.ceil(H / k), { depthBuffer: false, generateMipmaps: false, minFilter: THREE.LinearFilter, magFilter: THREE.LinearFilter, resolveDepthBuffer: false, ...o }); return t; };
     this.rt = { p: rt(1, { depthBuffer: true, samples: this.op.msaa }), r: rt(2, { depthBuffer: true }), r1: rt(4), r2: rt(8), b0: rt(4), b1: rt(8), b2: rt(16), b3: rt(32) };
     this.U.tPl0.value = this.rt.r.texture; this.U.tPl1.value = this.rt.r1.texture; this.U.tPl2.value = this.rt.r2.texture; this.U.uRes.value.set(W, H, 1 / W, 1 / H);
   }
   /** Memoria aproximada de los búferes de dibujo, incluidas las muestras de suavizado. */
   get bytes() { if (!this.rt) return 0; let b = this.render.domElement.width * this.render.domElement.height * 8; for (const t of Object.values(this.rt)) b += t.width * t.height * (4 + (t.samples ? t.samples * 8 : t.depthBuffer ? 4 : 0)); return b; }
   liberarRT() { if (this.rt) for (const t of Object.values(this.rt)) t.dispose(); }
-  private destino(rt: THREE.WebGLRenderTarget, f: number) { const a = Math.max(2, Math.round(rt.width * f)), b = Math.max(2, Math.round(rt.height * f)); rt.viewport.set(0, 0, a, b); rt.scissor.set(0, 0, a, b); this.render.setRenderTarget(rt); }
+  /** Compila todos los sombreadores a la vez y sin congelar la página; el primer cuadro ya los encuentra listos. */
+  async compilar(cam: THREE.Camera) {
+    const pases = new THREE.Scene(); for (const m of Object.values(this.mats)) pases.add(new THREE.Mesh(this.pleno.geometry, m));
+    const R = this.render, l: [THREE.Object3D, THREE.Camera][] = [[this.escena, cam], [this.espejo, cam], [pases, this.camP]];
+    if (R.extensions.has('KHR_parallel_shader_compile')) await Promise.all(l.map(([o, c]) => R.compileAsync(o, c))); else for (const [o, c] of l) { R.compile(o, c); await new Promise(r => setTimeout(r)); }
+  }
+  /** Suelta todo lo que el motor y sus escenas dejaron en la GPU. */
+  liberar() {
+    this.liberarRT(); this.pleno.geometry.dispose(); for (const m of Object.values(this.mats)) m.dispose();
+    for (const e of [this.escena, this.espejo]) e.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); } });
+  }
+  // Sin recorte a propósito: en una GPU por mosaicos, borrar el búfer entero evita traer de la memoria la imagen anterior; borrar solo una parte obliga a leerla
+  private destino(rt: THREE.WebGLRenderTarget, f: number) { const a = Math.max(2, Math.round(rt.width * f)), b = Math.max(2, Math.round(rt.height * f)); rt.viewport.set(0, 0, a, b); this.render.setRenderTarget(rt); }
   private pase(m: THREE.RawShaderMaterial, src: THREE.WebGLRenderTarget, dst: THREE.WebGLRenderTarget | null, f: number) {
     m.uniforms.t.value = src.texture; m.uniforms.uE.value.set(src.viewport.z / src.width, src.viewport.w / src.height, 1 / src.width, 1 / src.height); this.pleno.material = m; if (dst) this.destino(dst, f); else this.render.setRenderTarget(null); this.render.render(this.esPleno, this.camP);
   }
+  /** La profundidad solo sirve mientras se dibuja: descartarla ahorra escribirla en memoria en cada cuadro (con suavizado 4×, unos 20 MB). */
+  private olvida() { const gl = this.render.getContext() as WebGL2RenderingContext; gl.invalidateFramebuffer(gl.DRAW_FRAMEBUFFER, [gl.DEPTH_ATTACHMENT]); }
   private orden = [0, 0, 0, 0, 0].map(() => ({ w: 0, i: -1 }));
   /** Elige los cuatro focos que más iluminan el aire cercano. Se resta el quinto para que ninguno aparezca de golpe. */
   private aire(cam: THREE.Camera) {
@@ -88,15 +116,15 @@ export class Motor {
       const f = this.focos[i], dx = f.p.x - o.x, dy = f.p.y - o.y, dz = f.p.z - o.z, d = Math.hypot(dx, dy, dz), at = -(dx * e[8] + dy * e[9] + dz * e[10]); const k = f.g === 0 ? G.x : f.g === 1 ? G.y : G.w;
       const w = f.c.y > f.c.x ? f.c.y : f.c.x, v = w * k * Math.max(0, 1 - d / 26) ** 2 * Math.min(1, Math.max(0, (at + 3) / 3)); if (v <= L[4].w) continue; L[4].w = v; L[4].i = i; for (let j = 4; j > 0 && L[j].w > L[j - 1].w; j--) { const a = L[j]; L[j] = L[j - 1]; L[j - 1] = a; }
     }
-    for (let j = 0; j < 4; j++) { const x = L[j]; if (x.i < 0) { U.uFocoC.value[j].set(0, 0, 0); U.uFoco.value[j].set(0, 99, 0, 1); continue; } const f = this.focos[x.i], w = Math.max(f.c.x, f.c.y); U.uFoco.value[j].set(f.p.x, f.p.y - .05, f.p.z, f.g === 0 && f.c.y > 1 ? .10 : .02); U.uFocoC.value[j].copy(f.c).multiplyScalar((x.w - L[4].w) / w); }
+    for (let j = 0; j < 4; j++) { const x = L[j]; if (x.i < 0) { U.uFocoC.value[j].set(0, 0, 0); U.uFoco.value[j].set(0, 99, 0, 1); continue; } const f = this.focos[x.i], w = Math.max(f.c.x, f.c.y); U.uFoco.value[j].set(f.p.x, f.p.y - .05, f.p.z, f.g === 0 && f.c.y > 1 ? .10 : .02); const c = Math.min(1, Math.max(0, (f.p.distanceTo(o) - .9) / 2.3)); U.uFocoC.value[j].copy(f.c).multiplyScalar((x.w - L[4].w) / w * (.35 + .65 * c * c * (3 - 2 * c))); }   // bajo la lámpara el velo se aligera para no aplanar la imagen
   }
   dibujar(cam: THREE.PerspectiveCamera) {
     const R = this.render, U = this.U, op = this.op, rt = this.rt, f = Math.min(1, op.escala * this.w / this.W); cam.updateMatrixWorld(); U.uOjo.value.setFromMatrixPosition(cam.matrixWorld); this.aire(cam); R.autoClear = false;
     // El piso solo se ve si el borde inferior de la imagen mira hacia abajo
     const verPiso = op.reflejo && cam.rotation.x - cam.fov * Math.PI / 360 < -.01;
     if (verPiso) {
-      const E = new THREE.Matrix4().makeScale(1, -1, 1); this.camR.matrixWorldInverse.multiplyMatrices(cam.matrixWorldInverse, E); this.camR.matrixWorld.multiplyMatrices(E, cam.matrixWorld); this.camR.projectionMatrix.copy(cam.projectionMatrix); this.camR.projectionMatrixInverse.copy(cam.projectionMatrixInverse);
-      this.destino(rt.r, f); R.setClearColor(0, 0); R.clear(); R.render(this.espejo, this.camR); this.mats.reflejo.uniforms.uS.value.set(1.3, 2.2); this.pase(this.mats.reflejo, rt.r, rt.r1, f); this.mats.reflejo.uniforms.uS.value.set(1.6, 3.4); this.pase(this.mats.reflejo, rt.r1, rt.r2, f);
+      const E = this.vuelta; this.camR.matrixWorldInverse.multiplyMatrices(cam.matrixWorldInverse, E); this.camR.matrixWorld.multiplyMatrices(E, cam.matrixWorld); this.camR.projectionMatrix.copy(cam.projectionMatrix); this.camR.projectionMatrixInverse.copy(cam.projectionMatrixInverse);
+      this.destino(rt.r, f); R.setClearColor(0, 0); R.clear(); R.render(this.espejo, this.camR); this.olvida(); this.mats.reflejo.uniforms.uS.value.set(1.3, 2.2); this.pase(this.mats.reflejo, rt.r, rt.r1, f); this.mats.reflejo.uniforms.uS.value.set(1.6, 3.4); this.pase(this.mats.reflejo, rt.r1, rt.r2, f);
     } else if (!op.reflejo) { this.destino(rt.r2, f); R.setClearColor(0x40484a, 0); R.clear(); this.destino(rt.r1, f); R.clear(); this.destino(rt.r, f); R.clear(); }
     this.destino(rt.p, f); R.setClearColor(0x020304, 0); R.clear(); R.render(this.escena, cam);
     if (op.resplandor) { const m = this.mats; this.pase(m.brillo, rt.p, rt.b0, f); this.pase(m.baja, rt.b0, rt.b1, f); this.pase(m.baja, rt.b1, rt.b2, f); this.pase(m.baja, rt.b2, rt.b3, f); m.sube.uniforms.uK.value = 1.1; this.pase(m.sube, rt.b3, rt.b2, f); this.pase(m.sube, rt.b2, rt.b1, f); m.sube.uniforms.uK.value = .9; this.pase(m.sube, rt.b1, rt.b0, f); }
