@@ -18,7 +18,7 @@ export const VISTAS = [
   ['muelle-inicio', 'muelle', 0, 0, 46.4, 0, 0], ['muelle-tablas', 'muelle', 2.2, 0, 33, .22, -.03], ['patio', 'muelle', 1.6, 0, 20.2, .35, -.02], ['patio-grua', 'muelle', 5.6, 0, 9.6, -2.2, .16], ['patio-contenedores', 'muelle', -8.6, 0, 14.6, 1.1, .02], ['fachada', 'muelle', -5.6, 0, 6.2, .04, .05], ['mar', 'muelle', 3.1, 0, 46, -1.2, -.05],
   ['vestibulo', 'base', -6.4, 0, -.9, .5, -.10], ['pasillo-sur', 'base', 10, 0, -7.5, 1.57, -.03], ['pasillo-oeste', 'base', -16.5, 0, -10.6, 0, -.03], ['vestuario', 'base', -8.4, 0, -9.9, -.35, -.06], ['archivo', 'base', -14.2, 0, -19.6, -.75, -.10], ['guardia', 'base', 5.6, 0, -9.9, -.8, -.08], ['laboratorio', 'base', 12, 0, -17.9, .75, -.12], ['pasillo-norte', 'base', -14, 0, -26.5, -1.57, -.03],
   ['servidores', 'servidores', -9, 0, -29.8, 0, .02], ['servidores-calle', 'servidores', -15.2, 0, -30.4, 0, -.02], ['nerea', 'servidores', -11.6, 0, -40.6, -.75, -.04],
-  ['hangar', 'hangar', 3.8, 0, -40, -1.2, .06], ['hangar-lancha', 'hangar', 21.4, 0, -47.6, -.85, -.10], ['hangar-altillo', 'hangar', 4.0, 3.0, -58, -2.2, -.16], ['hangar-taller', 'hangar', 11.5, 0, -33.5, -.9, -.05],
+  ['hangar', 'hangar', 3.8, 0, -40, -1.2, .06], ['hangar-lancha', 'hangar', 21.4, 0, -47.6, -.85, -.10], ['hangar-altillo', 'hangar', 4.9, 3.6, -53.5, -1.75, -.24], ['hangar-taller', 'hangar', 11.5, 0, -33.5, -.9, -.05],
 ];
 /** Partida guardada al entrar a una zona, con lo anterior ya cumplido. */
 const HECHOS = { muelle: [], base: ['entrar'], servidores: ['entrar', 'radio', 'camaras', 'baliza', 'expediente'], hangar: ['entrar', 'radio', 'camaras', 'baliza', 'expediente', 'frioA', 'frioB', 'nerea', 'rastreador'] };

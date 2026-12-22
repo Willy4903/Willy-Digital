@@ -51,11 +51,11 @@ await zona('servidores'); await p.evaluate(() => { const J = __garua.juego; J.so
 await p.waitForSelector('#b-usar:not([hidden])'); await T('touchStart', usar); a = await hasta(e => e.alarma <= 0, 8); await T('touchEnd', []); ver('se corta la alarma en el panel', a.alarma <= 0);
 
 // Escalera del altillo, compuerta y salida en lancha
-await zona('hangar'); await poner({ x: 3.85, z: -46.6, yaw: 0 }); await T('touchStart', [[1, 120, 300]]); await T('touchMove', [[1, 120, 250]]); a = await hasta(e => e.y > 2.9 && e.z < -57, 14); await T('touchEnd', []); ver('sube la escalera del hangar', a.y > 2.9, `altura ${a.y.toFixed(2)}`);
+await zona('hangar'); await poner({ x: 3.75, z: -40.7, yaw: 0 }); await T('touchStart', [[1, 120, 300]]); await T('touchMove', [[1, 120, 250]]); a = await hasta(e => e.y > 3.4 && e.z < -47, 30); await T('touchEnd', []); ver('sube la escalera del hangar', a.y > 3.4, `altura ${a.y.toFixed(2)} en ${a.x.toFixed(1)}, ${a.z.toFixed(1)}`);
 
 // Caída y reintento
 await p.evaluate(() => { const G = __garua, J = G.juego; G.jugador.vida = 1; J.ctx.disparoGuardia(J.guardias[0], true, 20); });
-await p.waitForSelector('#menu:not([hidden])'); await p.screenshot({ path: carpeta + 'muerte.png' }); await p.tap('#m-seguir'); a = await hasta(e => e.modo === 'juego', 8); ver('reintenta desde el último punto guardado', a.modo === 'juego' && a.zona === 'hangar' && a.vida === 100);
+await p.waitForSelector('#menu:not([hidden])'); await p.screenshot({ path: carpeta + 'muerte.png' }); await p.tap('#m-seguir'); a = await hasta(e => e.modo === 'juego', 8); ver('reintenta desde el último punto guardado', a.modo === 'juego' && a.zona === 'hangar' && a.vida === 100, `${a.modo}, ${a.zona}, vida ${a.vida}`);
 
 // Vertical: avisa y pausa
 await p.setViewportSize({ width: 393, height: 852 }); await p.waitForTimeout(500); a = await est();

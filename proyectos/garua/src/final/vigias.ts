@@ -31,7 +31,7 @@ export class Vigias {
   /** Escopeta en el armero de la sala de guardia, con el mismo modelo que después se lleva en la mano. */
   private escopeta: { m: THREE.Mesh[]; S: ReturnType<typeof uniSala>; U: Vista['U'] } | null = null; /** El juego lo apaga cuando el jugador la toma. */ hayEscopeta = true;
   armero(piezas: THREE.Mesh[], tex: { c: THREE.Texture; n: THREE.Texture; o: THREE.Texture }) {
-    const S = uniSala(), U = { uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()) }, mat = materialMovil(this.n, tex, { ...S, ...U }), base = new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(Math.PI / 2 - .10, 0, 0, 'YXZ')).premultiply(new THREE.Matrix4().makeRotationY(-Math.PI / 2)).setPosition(14.60, .62, -11.9);
+    const S = uniSala(), U = { uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()) }, mat = materialMovil(this.n, tex, { ...S, ...U }), base = new THREE.Matrix4().makeRotationZ(-.06).multiply(new THREE.Matrix4().makeRotationX(Math.PI / 2)).setPosition(14.62, .41, -11.92)   /* de pie, de perfil a la sala y recostada en el riel */;
     this.escopeta = { S, U, m: piezas.map(p => { const m = new THREE.Mesh(p.geometry, mat); m.frustumCulled = false; m.matrixAutoUpdate = m.matrixWorldAutoUpdate = false; p.updateMatrix(); m.matrixWorld.multiplyMatrices(base, new THREE.Matrix4().compose(p.position, p.quaternion, p.scale)); m.visible = false; this.n.motor.escena.add(m); return m; }) };
   }
   private crea(cam: CamaraVig): Vista {

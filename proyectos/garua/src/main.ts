@@ -177,7 +177,7 @@ function cuadro(ahora: number) {
   const fov = 52 - G.arma.mira * G.arma.ficha.zoom; if (Math.abs(camara.fov - fov) > .05) { camara.fov = fov; camara.updateProjectionMatrix(); } sonido.oyente(j.p.x, j.p.y + 1.6, j.p.z, j.yaw); sonido.enLugar(esc.n.actual.d.id); camara.updateMatrixWorld(); if (modo !== 'pausa') G.tDano = Math.max(0, G.tDano - dt); if (modo === 'juego') hud(dt);
   render.info.reset(); esc.dibujar({ dt, t: ahora / 1000, cam: camara, jugador: j, arma: G.arma, conArma: modo === 'juego' || modo === 'pausa', mover: modo !== 'pausa', dano: heridas() }); rend.llamadas = render.info.render.calls; rend.triangulos = render.info.render.triangles; rend.cpu += (performance.now() - ini - rend.cpu) * .05;
   if (rend.cuadro(ahora) && !pruebas.congelarEscala) esc.escala(rend.escala);
-  if (ver) rend.mostrar(ahora, `zona ${G.zona}${esc.n.cargando ? ' (cargando otra)' : ''}  sala ${esc.n.actual.d.id}  x ${j.p.x.toFixed(1)}  y ${j.p.y.toFixed(1)}  z ${j.p.z.toFixed(1)}\nguardias ${G.guardias.filter(g => g.vivo).length}  penumbra ${j.sombra.toFixed(2)}`, esc.memoria());
+  if (ver) rend.mostrar(ahora, `zona ${G.zona}${esc.n.cargando ? ' (cargando otra)' : ''}  sala ${esc.n.actual.d.id}\nx ${j.p.x.toFixed(1)}  y ${j.p.y.toFixed(1)}  z ${j.p.z.toFixed(1)}  guardias ${G.guardias.filter(g => g.vivo).length}  penumbra ${j.sombra.toFixed(2)}`, esc.memoria());
 }
 
 // ---------- Acceso para las pruebas automáticas, solo en modo de depuración ----------

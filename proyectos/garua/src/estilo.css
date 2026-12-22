@@ -41,7 +41,7 @@ button{font:inherit;color:inherit;border:0;background:none;touch-action:none}
 #deteccion.visto i{background:var(--rojo)}
 #radio{left:50%;bottom:calc(var(--sb) + 18px);width:min(42%,400px);transform:translateX(-50%);text-align:center;font-size:15px;opacity:0;transition:opacity .3s;pointer-events:none;background:var(--humo);padding:7px 12px;border-radius:4px}
 #aviso{left:50%;top:34%;transform:translateX(-50%);font-size:15px;font-weight:600;opacity:0;transition:opacity .25s;pointer-events:none;text-shadow:0 1px 4px #000;color:#ffe2b8}
-#rotulo{left:calc(var(--sl) + 196px);bottom:calc(var(--sb) + 78px);opacity:0;transition:opacity .7s;pointer-events:none;text-shadow:0 1px 6px #000}#rotulo b{display:block;font-size:30px;font-weight:700;letter-spacing:-.01em;line-height:1.1}#rotulo span{font-size:16px;color:#ffe2b8;font-variant-numeric:tabular-nums}
+#rotulo{left:50%;top:calc(var(--st) + 52px);transform:translateX(-50%);text-align:center;white-space:nowrap;opacity:0;transition:opacity .7s;pointer-events:none;text-shadow:0 1px 6px #000}#rotulo b{display:block;font-size:30px;font-weight:700;letter-spacing:-.01em;line-height:1.1}#rotulo span{font-size:16px;color:#ffe2b8;font-variant-numeric:tabular-nums}
 #estado{right:calc(var(--sr) + 72px);top:calc(var(--st) + 14px);pointer-events:none;display:flex;align-items:center;gap:14px;text-shadow:0 1px 3px #000}
 #vida{width:104px;height:7px;background:#000a;border-radius:4px;overflow:hidden}
 #vida i{display:block;height:100%;background:var(--tinta);transform-origin:0 0}
@@ -113,4 +113,4 @@ h2{margin:0 0 8px;font-size:24px}
 #girar svg{width:96px;fill:none;stroke:var(--sodio);stroke-width:2.5;stroke-linecap:round}
 #girar p{margin:0}
 @media (orientation:portrait) and (max-width:700px){#girar{display:grid}}
-#depuracion{position:fixed;left:calc(var(--sl) + 14px);top:calc(var(--st) + 84px);margin:0;padding:6px 8px;background:#000b;font:12px/1.35 ui-monospace,Menlo,monospace;color:#b9f5c4;pointer-events:none;z-index:8;border-radius:4px}
+#depuracion{position:fixed;left:calc(var(--sl) + 14px);top:calc(var(--st) + 84px);margin:0;padding:6px 8px;background:#000b;font:11px/1.35 ui-monospace,Menlo,monospace;color:#b9f5c4;pointer-events:none;z-index:8;border-radius:4px}
