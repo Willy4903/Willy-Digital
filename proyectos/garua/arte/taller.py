@@ -16,10 +16,10 @@ def marco_eje(o, eje, giro=0.):
     c, n = math.cos(giro), math.sin(giro); return Marco(o, m=np.stack([x*c+z*n, y, z*c-x*n], 1))
 
 class Taller:
-    def __init__(s): s.piezas = []; s.act = None
+    def __init__(s): s.piezas = []; s.act = None; s.celda = ''; s.movil = ''   # celda: sala a la que pertenece; movil: puerta u objeto que el juego mueve
     def pieza(s, mat, clase='V', prio=1., grupo=0):
         """Abre una pieza: todo lo que se agregue después pertenece a ella hasta abrir otra."""
-        s.act = dict(mat=mat, clase=clase, prio=prio, grupo=grupo, v=[], n=[], uv=[], c=[], f=[], k=0); s.piezas.append(s.act); return s.act
+        s.act = dict(mat=mat, clase=clase, prio=prio, grupo=grupo, celda=s.celda, movil=s.movil, v=[], n=[], uv=[], c=[], f=[], k=0); s.piezas.append(s.act); return s.act
     def poli(s, P, N, UV, col):
         a = s.act; k = a['k']; m = len(P); a['v'].append(np.asarray(P, float)); a['n'].append(np.asarray(N, float)); a['uv'].append(np.asarray(UV, float)); a['c'].append(np.tile(np.asarray(col, float), (m, 1))); a['f'].append(np.arange(k, k+m)); a['k'] += m
     def malla(s, V, N, UV, F, col):

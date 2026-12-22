@@ -43,4 +43,43 @@ def main():
         C[y:y+s, x:x+s] = i(c); Nn[y:y+s, x:x+s] = i(m['nor_gl']); O[y:y+s, x:x+s] = i(m['arm'])
     for n, m in (('objetos_color', C), ('objetos_normal', Nn), ('objetos_orm', cv2.resize(O, (AN//2, AL//2), interpolation=cv2.INTER_AREA))): cv2.imwrite(f'{SAL}/{n}.png', m, [cv2.IMWRITE_PNG_COMPRESSION, 1])
     json.dump({k: [x/AN, 1-(y+s)/AL, s/AN, s/AL] for k, (x, y, s) in SITIO.items()}, open(f'{SAL}/objetos.json', 'w'))
-if __name__ == '__main__': main()
+# ---------- Fase 3: enseres (interiores) y equipos (hangar y muelle) ----------
+def reparte(filas):
+    """filas = [(alto, [(textura, lado), ...])]: coloca los cuadros de izquierda a derecha; los de 256 se apilan de a dos."""
+    S = {}; y = 0
+    for alto, l in filas:
+        x = 0; pend = None
+        for n, k in l:
+            if k == alto: S[n] = (x, y, k); x += k
+            elif pend is None: S[n] = (x, y, k); pend = (x, y+k); x += k
+            else: S[n] = (*pend, k); pend = None
+        y += alto
+    return S, y
+ENSERES = reparte([(1024, [('metal_office_desk', 1024), ('worn_metal_rack', 1024)]), (1024, [('ocean_buoy', 1024)]), (512, [('metal_tool_chest', 512), ('drill_press_01', 512), ('tool_cart', 512), ('painted_wooden_bench', 512)]),
+  (512, [(n, 256) for n in 'plastic_monobloc_chair_01 metal_stool_02 wall_clock metal_trash_can desk_lamp_arm_01 binder_notebook fire_alarm industrial_microscope bench_vice_01 hanging_industrial_lamp metal_toolbox ammo_box vintage_radio_transceiver_accessories'.split()])])
+ENSERES[0].update(cardboard_box_01=(1024, 1024, 512), television_02=(1536, 1024, 512), classic_laptop=(1024, 1536, 512), vintage_radio_transceiver=(1536, 1536, 512))
+EQUIPOS = reparte([(1024, [('overhead_crane', 1024), ('overhead_crane_trim', 1024)]), (1024, [('ocean_buoy', 1024), ('concrete_road_barrier', 1024)]), (512, [('portable_generator', 512), ('flood_lights', 512), ('wooden_crate_01', 512), ('wooden_military_crate', 512)]),
+  (512, [('utility_box_02', 512), ('portable_welding_cart', 512)]+[(n, 256) for n in 'old_tyre hand_truck metal_jerrycan_green propane_tank industrial_pastic_container security_light ladder_sectioned_01'.split()])])
+OTRA = {'vintage_radio_transceiver_accessories': 'vintage_radio_transceiver', 'overhead_crane_trim': 'overhead_crane'}; ALIAS = {'ocean_buoy': ['buoy']}
+def arregla(a, c):
+    T = lambda t, tinta, w=600, h=160, tam=120, f='c': texto(w, h, [(t, h/2, tam, f)], tinta)
+    if a == 'fire_alarm':
+        tapa(c, (3, 8, 82, 48), (165, 26, 46, 80), (430, 108, 32, 134), (462, 132, 42, 126)); pega(c, T('ALARMA', '#f4f1e6'), 6, 14, 76, 34, 2); pega(c, T('JALAR', '#a3201c', 520, 170, 150), 432, 118, 28, 116, 3)
+    elif a == 'classic_laptop': tapa(c, (246, 260, 32, 24), (308, 420, 22, 36), (20, 216, 156, 78))
+    elif a == 'metal_tool_chest': tapa(c, (150, 176, 18, 62))
+    elif a == 'wall_clock': tapa(c, (136, 332, 34, 30)); pega(c, T('TALASA', '#3a3f42', 520, 150, 110), 134, 338, 38, 11)
+    elif a == 'ammo_box': tapa(c, (34, 276, 56, 218)); pega(c, T('TALASA  9 mm', '#a59a3c', 900, 150, 120), 48, 296, 30, 180, 1, .8)
+    elif a == 'propane_tank': tapa(c, (150, 274, 72, 56), (236, 286, 22, 42))
+    elif a == 'utility_box_02': tapa(c, (226, 376, 40, 42), (212, 506, 22, 44)); pega(c, rotulo('alta'), 228, 378, 34, 40, 1)
+    elif a == 'wooden_military_crate': tapa(c, (282, 388, 22, 140), (0, 378, 14, 150))
+def atlas(n, sitio, AL):
+    AN = 2048; C = np.zeros((AL, AN, 3), np.uint8); Nn = np.full((AL, AN, 3), (255, 128, 128), np.uint8); O = np.zeros((AL, AN, 3), np.uint8)
+    for a, (x, y, s) in sitio.items():
+        d = f'{FUENTE}/ph/modelos/{OTRA.get(a, a)}/textures/{a}_'; r = '2k' if os.path.exists(f'{d}diff_2k.jpg') else '1k'; m = {k: cv2.imread(f'{d}{k}_{r}.jpg') for k in ('diff', 'nor_gl', 'arm')}; arregla(a, m['diff']); i = lambda t: cv2.resize(t, (s, s), interpolation=cv2.INTER_AREA)
+        C[y:y+s, x:x+s] = i(m['diff']); Nn[y:y+s, x:x+s] = i(m['nor_gl']); O[y:y+s, x:x+s] = i(m['arm'])
+    for k, m in (('color', C), ('normal', Nn), ('orm', cv2.resize(O, (AN//2, AL//2), interpolation=cv2.INTER_AREA))): cv2.imwrite(f'{SAL}/{n}_{k}.png', m, [cv2.IMWRITE_PNG_COMPRESSION, 1])
+    U = {k: [x/AN, 1-(y+s)/AL, s/AN, s/AL] for k, (x, y, s) in sitio.items()}; U.update({b: U[a] for a, l in ALIAS.items() if a in U for b in l}); json.dump(U, open(f'{SAL}/{n}.json', 'w')); print(n, AN, AL)
+def enseres(): atlas('enseres', *ENSERES)
+def equipos(): atlas('equipos', *EQUIPOS)
+if __name__ == '__main__':
+    for a in sys.argv[1:] or ['main']: globals()[a]()

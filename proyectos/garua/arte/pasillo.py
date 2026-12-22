@@ -1,58 +1,22 @@
 """Pasillo sur de la Estación Bajamar con la geometría final. Mismas medidas que el nivel de cajas grises.
-Salida: escena.npz con las mallas por material, luces.json para el horneado y el juego."""
-import json, os, sys; sys.path.insert(0, __file__.rsplit('/', 1)[0])
-from taller import *
-from comun import hexa, FUENTE, SAL
-rng = np.random.default_rng(7); PI = math.pi
+Las piezas comunes están en kit.py. Uso: python3 pasillo.py (deja escena_sur.npz y luces_sur.json)"""
+import sys; sys.path.insert(0, __file__.rsplit('/', 1)[0])
+from kit import *
+rng = np.random.default_rng(7)
 XW, XE, ZN, ZS, H = -17.85, 17.85, -8.85, -6.15, 3.0
 VIGAS = [-15., -11.6, -7.5, -3.5, 2.4, 6.9, 11., 15.]
 REJA = (-2.9, -.1, -7.9, -6.75)                        # hueco del techo: x0, x1, z0, z1
 CANAL = (-6.62, -6.42)
-LET, OBJ = json.load(open(f'{SAL}/letreros.json')), json.load(open(f'{SAL}/objetos.json'))
-T = Taller(); luces = []
+T.celda = 'sur'
 N_, S_, O_, E_ = (lambda x, y=0, d=0: Marco((x, y, ZN+d), 0)), (lambda x, y=0, d=0: Marco((x, y, ZS-d), PI)), (lambda z, y=0, d=0: Marco((XW+d, y, z), PI/2)), (lambda z, y=0, d=0: Marco((XE-d, y, z), -PI/2))
-def tinte(h, k=2., a=1.): c = hexa(h)*k; return (*c, a)
-BLANCO = (1, 1, 1, 1); PUERTA, MARCO, RIEL = tinte('5d6d70'), tinte('3b4648'), tinte('4a5552'); ROJO, AZUL, VERDE = tinte('8c2a22'), tinte('3f5f6e'), tinte('3c6a55'); OSC = tinte('23282a'); GALV = (1, 1, 1, 1)
 
 # ---------- Muros, techo y piso ----------
-k_seg = [0]
-def tramo(m, a, b, y0=0., y1=H, z=0.):
-    """Paño de muro entre a y b (local). Cada tramo toma otro sector de la textura, a veces en espejo."""
-    if b-a < .02: return
-    k_seg[0] += 1; u0 = (k_seg[0]*.37) % 1; g = -1 if k_seg[0] % 3 == 0 else 1
-    T.pieza('pared', 'M'); T.panel(m, a, b, y0, y1, z, uv=(u0, y0/H, u0+g*(b-a)/6, y1/H))
-def uv_pared(e, g, p, lim):
-    if e == 1: return np.array([p[0]/6, .9+p[2]/3])
-    return np.array([(p[0] if e == 2 else -g*p[2])/6+.31*lim[0][0], p[1]/H])
-def muro(lado, a, b, vanos):
-    u = a
-    for c, w, h in sorted(vanos, key=lambda v: v[0]): tramo(lado, u, c-w/2); tramo(lado, c-w/2, c+w/2, h, H); u = c+w/2
-    tramo(lado, u, b)
 N0, S0 = N_(0), S_(0)
 VN = [(-9, 1.6, 2.4), (-1.5, 2.7, 2.7), (6, 1.6, 2.4)]; VS = [(-14, 1.6, 2.4), (-6, 1.6, 2.4), (8, 1.6, 2.4)]
-def corta(lado, a, b, vanos, cortes):
-    """Divide el muro en las pilastras para que cada paño sea independiente."""
-    c = [a]+[q for q in sorted(cortes) if a < q < b]+[b]
-    for i in range(len(c)-1): muro(lado, c[i], c[i+1], [v for v in vanos if c[i] < v[0] < c[i+1]])
 corta(N0, -15.15, 15.15, VN, [-11.6, -7.5, -3.5, 2.4, 11.]); corta(S0, -XE, -XW, [(-c, w, h) for c, w, h in VS], [-q for q in [-11.6, -7.5, -3.5, 2.4, 6.9, 11., 15.]])
 for m in (O_(0), E_(0)): 
     a, b = (6.15, 9.25) if m.R[0, 2] > 0 else (-9.25, -6.15); tramo(m, a, b)
 
-def curbado(m, a, b, z=0.):                              # zócalo de concreto oscuro
-    T.pieza('techo', 'M', .7); T.caja(m, a, b, 0, .10, z, z+.028, .008, 'z- y-', tinte('4c4f4d', 1.), esc=3)
-def baranda(m, a, b):                                    # riel de protección contra carros
-    T.pieza('metal', 'M', .8); T.caja(m, a, b, .84, .99, .035, .062, .006, 'z-', RIEL, esc=2)
-    T.pieza('metal', 'V'); n = max(2, round((b-a)/1.15))
-    for i in range(n):
-        x = a+.12+(b-a-.24)*i/(n-1); T.caja(m, x-.03, x+.03, .86, .97, 0, .036, .003, 'z- z+', OSC, esc=2)
-        for y in (.885, .945): T.perno(Marco(m.p((x, y, .062)), m=np.stack([m.R[:, 0], m.R[:, 2], -m.R[:, 1]], 1)), .010, .006, OSC)
-def libres(a, b, bloqueos):
-    o = []; u = a
-    for c, d in sorted(bloqueos):
-        if c > u: o.append((u, min(c, b)))
-        u = max(u, d)
-    if u < b: o.append((u, b))
-    return [(p, q) for p, q in o if q-p > .25]
 PIL_N, PIL_S = [-7.5, -3.5], [-11.6, -7.5, -3.5, 2.4, 6.9, 11., 15.]; COL = [-11.6, 2.4, 11.]
 bn = [(c-w/2-.09, c+w/2+.09) for c, w, h in VN]+[(x-.15, x+.15) for x in PIL_N]+[(x-.25, x+.25) for x in COL]
 bs = [(c-w/2-.09, c+w/2+.09) for c, w, h in VS]+[(x-.15, x+.15) for x in PIL_S]
@@ -66,12 +30,6 @@ for m, a, b in ((O_(0), 6.15, 8.85), (E_(0), -8.85, -6.15)): curbado(m, a, b)
 
 for x in PIL_N: T.pieza('pared', 'M'); T.caja(N0, x-.15, x+.15, 0, H, 0, .07, .014, 'z- y- y+', uv=uv_pared); curbado(N0, x-.165, x+.165, .07)
 for x in PIL_S: T.pieza('pared', 'M'); T.caja(S0, -x-.15, -x+.15, 0, H, 0, .07, .014, 'z- y- y+', uv=uv_pared); curbado(S0, -x-.165, -x+.165, .07)
-def uv_fr(fila, L=.8, A=.2, eje=1):
-    """Franja horizontal del atlas: se repite a lo largo y ocupa una fila de alto."""
-    def f(e, g, p, lim): 
-        lo, hi = lim; a, b = ((p[1], p[0]) if eje == 1 else (p[0], p[1])) if e != 1 else (p[0], p[2]); c = ({1: 0, 0: 1}[eje] if e != 1 else 2)
-        t = np.clip((b-lo[c])/max(hi[c]-lo[c], 1e-6), .02, .98) if e != 0 or eje == 0 else np.clip((p[2]-lo[2])/max(hi[2]-lo[2], 1e-6), .02, .98); return np.array([a/L, (fila+t)/4])
-    return f
 for x in COL:
     T.pieza('pared', 'M'); T.caja(N0, x-.25, x+.25, 0, H, 0, .45, .02, 'z- y- y+', uv=uv_pared)
     T.pieza('techo', 'M', .7); T.caja(N0, x-.27, x+.27, 0, .12, 0, .47, .01, 'z- y-', tinte('4c4f4d', 1.), esc=3)
@@ -94,7 +52,6 @@ for i in range(len(xs)-1):
     if i == 4: x0, x1, za, zb = REJA; losa(a, x0, z0, z1); losa(x1, b, z0, z1); losa(x0, x1, z0, za); losa(x0, x1, zb, z1)
     else: losa(a, b, z0, z1)
 for g in (-1, 1): x0, x1 = (XW, -15.15) if g < 0 else (15.15, XE); losa(x0, x1, -9.25, ZN)
-SUELO = [[1, 0, 0], [0, 0, 1], [0, -1, 0]]
 def piso(x0, x1, z0, z1, prio=1.):
     T.pieza('piso', 'M', prio); v = lambda z: (ZS-z)/2.7; T.panel(Marco((0, 0, 0), m=SUELO), x0, x1, -z1, -z0, 0, uv=(x0/5.4, v(z1), x1/5.4, v(z0)))
 js = [XW]+VIGAS+[XE]
@@ -116,57 +73,12 @@ for z in CANAL:
     for i in range(24): a = XW+i*35.7/24; T.caja(MUNDO, a, a+35.7/24, -.03, .002, z-.007, z+.007, .001, 'y- x- x+', tinte('5a5f60', 1.))
 
 # ---------- Puertas ----------
-def ACOST(m, p): return Marco(m.p(p), m=np.stack([m.R[:, 0], m.R[:, 2], -m.R[:, 1]], 1))      # Y local sale del muro
-def cartel(m, n, x0, x1, y0, y1, z=.004, mat='letreros', col=BLANCO, clase='M', prio=1.):
-    u = LET[n]; T.pieza(mat, clase, prio); T.panel(m, x0, x1, y0, y1, z, col, uv=u)
-def placa(m, n, cx, cy, w, h, z=.0, esp=.012):              # letrero rígido con canto y cuatro tornillos
-    T.pieza('metal', 'V'); T.caja(m, cx-w/2, cx+w/2, cy-h/2, cy+h/2, z, z+esp, .003, 'z- z+', OSC, esc=2); cartel(m, n, cx-w/2, cx+w/2, cy-h/2, cy+h/2, z+esp+.0006)
-    T.pieza('acero', 'V')
-    for a in (-1, 1):
-        for b in (-1, 1): T.perno(ACOST(m, (cx+a*(w/2-.02), cy+b*(h/2-.02), z+esp)), .006, .003)
-def hoja(m, x0, x1, h, z, col, ventana=None, manija=1, luz=None):
-    """Hoja de acero: plancha, bastidor perimetral, travesaños, pernos, visor y tirador."""
-    w = x1-x0; T.pieza('metal', 'M'); T.caja(m, x0, x1, .012, h, z-.05, z, .004, 'z- y+', col, esc=2)
-    r = z+.016; b = .095
-    T.pieza('metal', 'M', .9); [T.caja(m, a, c, .012, h, z, r, .005, 'z-', col, esc=2) for a, c in ((x0+.004, x0+b), (x1-b, x1-.004))]
-    yv = [.012, h-.10]+([1.30, 1.86] if ventana else [1.42]); T.pieza('metal', 'M', .9)
-    for y in yv: T.caja(m, x0+b, x1-b, y, y+.09, z, r, .005, 'z- x- x+', col, esc=2)
-    T.pieza('metal', 'V')
-    for x in (x0+.05, x1-.05):
-        for i in range(8): T.perno(ACOST(m, (x, .10+(h-.2)*i/7, r)), .011, .008, col)
-    for y in yv[1:]:
-        for i in range(1, 5): T.perno(ACOST(m, (x0+b+(w-2*b)*i/5, y+.045, r)), .009, .007, col)
-    T.pieza('franjas', 'V'); T.caja(m, x0+b+.01, x1-b-.01, .115, .335, z, z+.005, .001, 'z-', uv=uv_fr(2, .9, eje=0))
-    if ventana:
-        a, c = ventana; T.pieza('metal', 'V')
-        for q in ((a-.03, a, 1.42, 1.84), (c, c+.03, 1.42, 1.84), (a-.03, c+.03, 1.40, 1.43), (a-.03, c+.03, 1.83, 1.86)): T.caja(m, *q, z, z+.02, .004, 'z-', OSC, esc=2)
-        T.pieza('letreroLuz' if luz else 'vidrio', 'V'); T.panel(m, a, c, 1.43, 1.83, z+.006, (*(luz or (.02, .025, .03)), 1), uv=LET['visor'] if luz else (0, 0, 1, 1), nx=3, ny=3)
-    mx = (x1-.20 if manija > 0 else x0+.20); T.pieza('acero', 'V'); P = [(mx, .98, z), (mx, .98, z+.055), (mx, 1.28, z+.055), (mx, 1.28, z)]; T.tubo(m.p(codo(P, .03, 4)), .011, 8, tinte('b9bdbd', 1.), 1.)
-    for y in (.98, 1.28): T.torno(ACOST(m, (mx, y, z)), [(.024, 0), (.024, .006), (0, .006)], 10)
-def marcop(m, w, h, fondo=.17, col=MARCO):
-    e = .085
-    for x0, x1 in ((-w/2-e, -w/2+.012), (w/2-.012, w/2+e)): T.pieza('metal', 'M', .9); T.caja(m, x0, x1, 0, h+e, -fondo, .020, .006, 'z- y-', col, esc=2)
-    T.pieza('metal', 'M', .9); T.caja(m, -w/2, w/2, h-.012, h+e, -fondo, .020, .006, 'z- x- x+', col, esc=2)
-    T.pieza('franjas', 'M', .8); T.panel(Marco(m.p((0, .006, 0)), m=m.R@np.array(SUELO, float)), -w/2, w/2, -.05, fondo, 0, uv=(0, .755, w/.55, .995))
-    T.pieza('metal', 'V')
-    for x in (-w/2-e/2, w/2+e/2):
-        for i in range(5): T.perno(ACOST(m, (x, .25+(h-.3)*i/4, .020)), .010, .007, col)
-def cerradura(m, x, abierta=False):
-    T.pieza('metal', 'V'); T.caja(m, x-.055, x+.055, 1.17, 1.35, 0, .036, .006, 'z-', OSC, esc=2)
-    T.pieza('acero', 'V')
-    for i in range(3):
-        for j in range(3): T.caja(m, x-.034+i*.024, x-.016+i*.024, 1.195+j*.024, 1.213+j*.024, .036, .041, .002, 'z-', tinte('6f7576', 1.))
-    T.pieza('emisivo', 'V'); T.caja(m, x-.034, x+.034, 1.295, 1.318, .036, .040, .002, 'z-', (.05, 2.2, .5, 1) if abierta else (3.2, .12, .06, 1))
-def puerta(m, n, cod, w=1.6, h=2.4, col=PUERTA, ventana=True, lado=1, luz=None, letrero=True):
-    marcop(m, w, h); hoja(m, -w/2+.012, w/2-.012, h-.01, -.115, col, (-.02-.21, -.02+.21) if ventana else None, lado, luz); cerradura(m, lado*(w/2+.20))
-    cartel(m, cod, -w/2+.14, -w/2+.44, 2.06, 2.21, -.112)
-    if letrero: placa(m, n, .20, 2.12, .80, .20, z=-.115)      # en la hoja y no sobre el marco: arriba lo tapan la bandeja y los tubos
-puerta(N_(-9), 'vestuario', 'p01'); puerta(N_(6), 'guardia', 'p02', luz=(1.5, .95, .42)); puerta(S_(-14), 'almacen', 'p03', ventana=False); puerta(S_(8), 'taller', 'p04'); puerta(S_(-6), 'salida', 'p05', col=tinte('4f6f5c'), letrero=False)
+puerta(N_(-9), 'vestuario', 'p01', id='vestuario'); puerta(N_(6), 'guardia', 'p02', luz=(1.5, .95, .42), id='guardia'); puerta(S_(-14), 'almacen', 'p03', ventana=False); puerta(S_(8), 'taller', 'p04'); puerta(S_(-6), 'salida', 'p05', col=tinte('4f6f5c'), letrero=False, id='esclusa')
 
 # Cierres de los extremos: portón doble de acero en un muro retranqueado
 for g in (-1, 1):
-    cx = g*16.5; m = Marco((cx, 0, -9.25), 0); tramo(m, -1.35, -1.20); tramo(m, 1.20, 1.35); tramo(m, -1.20, 1.20, 2.5, H); marcop(m, 2.4, 2.5)
-    for q in (-1, 1): hoja(m, *((-1.19, -.004) if q < 0 else (.004, 1.19)), 2.49, -.115, PUERTA, (-.75, -.45) if q < 0 else (.45, .75), -q)
+    cx = g*16.5; m = Marco((cx, 0, -9.25), 0); tramo(m, -1.35, -1.20); tramo(m, 1.20, 1.35); tramo(m, -1.20, 1.20, 2.5, H)
+    porton(m, id='oeste' if g < 0 else None)
     # Canto del muro del corredor transversal
     T.pieza('pared', 'M'); mm = Marco((g*15.15, 0, -9.05), g*PI/2); T.panel(mm, -.2, .2, 0, H, 0, uv=(.1, 0, .1+.4/6, 1))
 
@@ -227,28 +139,8 @@ def lampara(i, x, estado, z=-7.5, y=2.66, giro=0.):
 FOCOS = [(-13.3, 'on'), (-9.5, 'on'), (-5.5, 'parpadeo'), (.95, 'rota'), (4.65, 'on'), (8.95, 'muerta'), (13., 'on')]
 for i, (x, e) in enumerate(FOCOS): lampara(i, x, e, giro=.20 if e == 'rota' else 0., y=2.66 if e != 'rota' else 2.55)
 
-_o = {}
-def objeto(n, m, esc=1., mat='objetos', col=BLANCO, grupo=0):
-    if n not in _o: _o[n] = np.load(f'{FUENTE}/mallas/{n}.npz', allow_pickle=True)
-    d = _o[n]; mats = [str(x) for x in d['mats']]; T.pieza(mat, 'V', grupo=grupo)
-    at = {'military_crate_m_01': 'old_military_crate'}; U = d['U'].copy(); M = np.repeat(d['M'], 3)
-    vis = np.ones(len(d['T']), bool)
-    for i, k in enumerate(mats):
-        k = at.get(k, k); s = M == i
-        if k in OBJ: a = OBJ[k]; U[s] = np.stack([a[0]+np.clip(U[s, 0], 0, 1)*a[2], a[1]+np.clip(U[s, 1], 0, 1)*a[3]], 1)
-        else: vis &= ~(d['M'] == i)
-    V, N = d['V']*esc, d['N']; T.malla(m.p(V), m.d(N), U, d['T'][vis], col); return d, mats
-def farol(m, L=(13, 6.2, 1.9), grupo=0, col=(9, 4.3, 1.35, 1)):
-    """Farol enrejado; el vidrio es emisivo."""
-    d, mats = objeto('farol', m); T.pieza('emisivo', 'V', grupo=1); i = [k for k, x in enumerate(mats) if x.endswith('glass')][0]; f = d['T'][d['M'] == i]; T.malla(m.p(d['V']), m.d(d['N']), d['U'], f, col)
-    luces.append(dict(tipo='rect', c=m.p((0, 0, .10)).tolist(), u=m.d((.055, 0, 0)).tolist(), v=m.d((0, .11, 0)).tolist(), L=list(L), grupo=grupo, volumen=1))
 farol(S_(9.42, 2.02)); farol(N_(-10.5, 2.02)); farol(O_(-7.5, 2.18)); 
 
-def baliza(m):                                             # baliza roja de alarma
-    T.pieza('metal', 'V'); T.torno(ACOST(m, (0, 0, 0)), [(.062, 0), (.062, .03), (.050, .042), (.050, .05)], 14, OSC, 2); T.pieza('emisivo', 'V', grupo=3); T.torno(ACOST(m, (0, 0, .05)), [(.044, 0), (.044, .05), (.036, .075), (.018, .088), (0, .091)], 14, (6, .35, .18, 1), suave=60)
-    T.pieza('acero', 'V')
-    for k in range(4): a = k*PI/2+PI/4; T.tubo(curva([m.p((.052*math.cos(a), .052*math.sin(a), .045)), m.p((.056*math.cos(a), .056*math.sin(a), .10)), m.p((.030*math.cos(a), .030*math.sin(a), .148)), m.p((0, 0, .152))], 4), .0028, 5, tinte('5a5f60', 1.))
-    luces.append(dict(tipo='rect', c=m.p((0, 0, .10)).tolist(), u=m.d((.05, 0, 0)).tolist(), v=m.d((0, .05, 0)).tolist(), L=[26, 26, 26], grupo=3, volumen=1))
 baliza(N_(-4.15, 2.42)); baliza(S_(12.2, 2.42)); baliza(E_(-7.5, 2.62))
 
 # Caja luminosa SALIDA, transversal al pasillo
@@ -301,10 +193,6 @@ for x0, x1, h, z in ((-13.9, -12.3, .28, ZC1+.012), (3.2, 4.9, .34, ZC1+.015), (
     t = np.linspace(0, 1, 18); T.tubo(np.stack([x0+(x1-x0)*t, YC+.06-h*4*t*(1-t), z+.01*np.sin(t*9)], 1), .0075, 6, tinte('1b1d1e', 1.)); T.tubo(np.stack([x0+.1+(x1-x0-.3)*t, YC+.06-h*.6*4*t*(1-t), z+.02+.008*np.cos(t*7)], 1), .005, 6, tinte('2b3d52', 1.))
 
 # ---------- Objetos ----------
-colis = []                                                 # cajas de choque: x0, x1, y0, y1, z0, z1, opaca
-def choque(*c, opaca=True): colis.append([*map(float, c), opaca])
-def caja_mil(x, y, z, giro, n='caja'):
-    o = (-.5, 0, .003) if n == 'caja' else (.495, 0, -.18); m = Marco((x, y, z), giro); objeto(n, Marco(m.p((-o[0], 0, -o[2])), m=m.R))
 caja_mil(-.80, 0, -6.42, .02); caja_mil(-.76, .30, -6.43, PI+.05); caja_mil(-.82, .60, -6.41, -.03); caja_mil(-.13, 0, -6.52, PI/2+.04); caja_mil(-.12, .30, -6.50, -PI/2-.03); caja_mil(-.72, .90, -6.44, .10)
 choque(-1.25, .12, 0, 1.12, -6.86, -6.15)
 objeto('barril', Marco((13.10, 0, -6.52), .4)); objeto('barril', Marco((13.76, 0, -6.50), 2.1), col=(1., .55, .42, 1)); objeto('jaba', Marco((13.12, .932, -6.52), .35)); choque(12.78, 14.10, 0, 1.15, -6.86, -6.15)
@@ -329,75 +217,4 @@ cartel(Marco((0, .0015, 0), m=SUELO), 'flecha', -11.2, -10.0, 7.15, 7.64); carte
 placa(S_(10.35), 'valvula', 0, 2.24, .34, .121)
 
 # ---------- Salida ----------
-def cierra():
-    """Une las piezas por material y clase; arma tangentes y triángulos y reserva las islas del lightmap."""
-    G = {}; islas = []
-    for p in T.piezas:
-        if not p['v']: continue
-        V, N, U, C = (np.concatenate(p[k]) for k in ('v', 'n', 'uv', 'c')); F = []; fi = []
-        for i, f in enumerate(p['f']):
-            for j in range(1, len(f)-1): F.append((f[0], f[j], f[j+1])); fi.append(i)
-        F = np.array(F); a, b, c = V[F[:, 0]], V[F[:, 1]], V[F[:, 2]]; ok = np.linalg.norm(np.cross(b-a, c-a), axis=1) > 1e-10; F = F[ok]; a, b, c = a[ok], b[ok], c[ok]
-        nz = np.cross(b-a, c-a); gi = (nz*(N[F].sum(1))).sum(1) < 0; F[gi] = F[gi][:, [0, 2, 1]]; a, b, c = V[F[:, 0]], V[F[:, 1]], V[F[:, 2]]
-        if p['clase'] == 'V':
-            k = np.round(np.c_[V*2e4, N*200, U*8192, C*512]).astype(np.int64); _, pr, iv = np.unique(k, axis=0, return_index=True, return_inverse=True); V, N, U, C = V[pr], N[pr], U[pr], C[pr]; F = iv.ravel()[F]
-        # Tangentes a partir de los UV
-        ua, ub, uc = U[F[:, 0]], U[F[:, 1]], U[F[:, 2]]; d1, d2 = ub-ua, uc-ua; det = d1[:, 0]*d2[:, 1]-d2[:, 0]*d1[:, 1]; det = np.where(np.abs(det) < 1e-14, 1e-14, det); t = ((b-a)*d2[:, 1:]-(c-a)*d1[:, 1:])/det[:, None]; bt = ((c-a)*d1[:, :1]-(b-a)*d2[:, :1])/det[:, None]
-        area = np.linalg.norm(np.cross(b-a, c-a), axis=1)[:, None]; t = t/np.maximum(np.linalg.norm(t, axis=1, keepdims=True), 1e-9)*area; bt = bt/np.maximum(np.linalg.norm(bt, axis=1, keepdims=True), 1e-9)*area
-        TT, BB = np.zeros_like(V), np.zeros_like(V)
-        for k in range(3): np.add.at(TT, F[:, k], t); np.add.at(BB, F[:, k], bt)
-        TT -= N*(TT*N).sum(1, keepdims=True); l = np.linalg.norm(TT, axis=1, keepdims=True); alt = np.cross(N, np.where(np.abs(N[:, 1:2]) < .9, [[0, 1, 0]], [[1, 0, 0]])); TT = np.where(l > 1e-9, TT/np.maximum(l, 1e-9), alt/np.linalg.norm(alt, axis=1, keepdims=True)); w = np.where((np.cross(N, TT)*BB).sum(1) < 0, -1., 1.)
-        g = G.setdefault((p['mat'], p['clase'], p['grupo'] if p['mat'] == 'emisivo' else 0), dict(V=[], N=[], T=[], U=[], C=[], L=[], F=[], k=0)); L = np.zeros((len(V), 2))
-        if p['clase'] == 'M':
-            # Isla por cara: se agrupa por normal dominante del polígono y conectividad de posición
-            idx = {}
-            for i, f in enumerate(p['f']):
-                n = np.cross(V[f[1]]-V[f[0]], V[f[2]]-V[f[0]]); n /= max(np.linalg.norm(n), 1e-12); 
-                if n@N[f].sum(0) < 0: n = -n
-                q = N[f]; fijo = np.ptp(q, axis=0).max() < 1e-6
-                idx.setdefault('caras', []).append((i, f, q[0] if fijo else None, n))
-            caras = [x for x in idx['caras'] if x[2] is not None]; otros = [x for x in idx['caras'] if x[2] is None]; mias = [[x[1]] for x in caras]
-            llave = lambda q: tuple(np.round(q*1e4).astype(int)); pos = [set(llave(V[j]) for j in x[1]) for x in caras]
-            for i, f, _, n in otros:                    # cada chaflán va con la cara con la que comparte más vértices y normal
-                best = max(range(len(caras)), key=lambda k: (sum((llave(V[j]) in pos[k]) and np.allclose(N[j], caras[k][2], atol=1e-4) for j in f), caras[k][2]@n)); mias[best].append(f)
-            for (i, f0, nn, _), fs in zip(caras, mias):
-                v = np.concatenate(fs); e = np.argmax(np.abs(nn)); r = np.cross([0, 1, 0], nn) if abs(nn[1]) < .7 else np.array([1., 0, 0]); r = r-nn*(r@nn); r /= np.linalg.norm(r); s = np.cross(nn, r); q = np.stack([V[v]@r, V[v]@s], 1); islas.append(dict(g=(p['mat'], p['clase'], 0), v=v+g['k'], q=q-q.min(0), t=np.ptp(q, axis=0), prio=p['prio']))
-        for k, x in zip('VNTUCL', (V, N, np.c_[TT, w], U, C, L)): g[k].append(x)
-        g['F'].append(F+g['k']); g['k'] += len(V)
-    return {k: {q: (np.concatenate(v[q])) for q in 'VNTUCLF'} for k, v in G.items()}, islas
-
-def empaca(islas, W=2048, Hh=2048, borde=2):
-    """Coloca las islas rectangulares alineadas a la grilla de texeles; el centro del primer y del último texel cae en el borde exacto."""
-    def prueba(d):
-        R = []
-        for i, s in enumerate(islas):
-            w, h = [max(2, int(math.ceil(x*d*s['prio'])))+1 for x in s['t']]; gira = h > w; R.append((h, w, i, 1) if gira else (w, h, i, 0))
-        R.sort(key=lambda r: (-r[1], -r[0])); lib = [(0, 0, W, Hh)]; P = {}
-        # Estantes por altura con huecos guillotina
-        for w, h, i, g in R:
-            w2, h2 = w+2*borde, h+2*borde; m = None
-            for k, (x, y, a, b) in enumerate(lib):
-                if w2 <= a and h2 <= b and (m is None or (b-h2, a-w2) < m[0]): m = ((b-h2, a-w2), k, x, y, a, b)
-            if m is None: return None
-            _, k, x, y, a, b = m; lib.pop(k); P[i] = (x+borde, y+borde, w, h, g)
-            if a-w2 > 3: lib.append((x+w2, y, a-w2, h2))
-            if b-h2 > 3: lib.append((x, y+h2, a, b-h2))
-        return P
-    a, b, r = 20., 140., None
-    for _ in range(9):
-        m = (a+b)/2; p = prueba(m)
-        if p: a, r = m, p
-        else: b = m
-    return a, r
-
-if __name__ == '__main__':
-    G, islas = cierra(); dens, P = empaca(islas); print('densidad', round(dens, 1), 'texeles/m;', len(islas), 'islas')
-    rect = np.zeros((len(islas), 5), int); usados = 0
-    for i, s in enumerate(islas):
-        x, y, w, h, g = P[i]; q = s['q']/np.maximum(s['t'], 1e-9); q = q[:, ::-1] if g else q; G[s['g']]['L'][s['v']] = np.stack([(x+.5+q[:, 0]*(w-1))/2048, (y+.5+q[:, 1]*(h-1))/2048], 1); rect[i] = (x, y, w, h, g); usados += w*h
-    print('uso', round(usados/2048**2*100, 1), '%'); tot = 0; sal = {}
-    for (m, c, g), d in sorted(G.items()):
-        tot += len(d['F']); print(f"{m:11s} {c} {g} vert {len(d['V']):6d} tri {len(d['F']):6d}"); n = f'{m}|{c}|{g}'
-        for k, v in d.items(): sal[f'{n}|{k}'] = v.astype(np.int32 if k == 'F' else np.float32)
-    print('triángulos', tot, 'luces', len(luces)); np.savez(f'{FUENTE}/escena.npz', islas=rect, **sal)
-    json.dump(dict(luces=luces, choques=colis, vigas=VIGAS, reja=REJA, focos=[[x, e] for x, e in FOCOS]), open(f'{FUENTE}/luces.json', 'w'))
+guarda('sur', reja=REJA, vigas=VIGAS, focos=[[x, e] for x, e in FOCOS], salas=[dict(id='sur', caja=[XW, XE, 0, H, ZN, ZS], sondas=dict(p=[-16.5, 1.5, -7.5], d=[3, 0, 0], n=12), malla=dict(x0=-17, nx=35, dx=1, ys=[.4, 1.4, 2.2], zs=[-8.25, -7.5, -6.75]), niebla=[.026, .0036, .7, .062])])
