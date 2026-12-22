@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Garúa</title>
-<meta name="claude:search" content="Juego de espías en primera persona para teléfono en horizontal, con controles táctiles. Esta versión trae un pasillo de una base costera con aspecto casi fotorrealista, lluvia, piso mojado y un guardia al que se puede esquivar o enfrentar; una prueba que mide los cuadros por segundo del teléfono; y la misión completa en cajas grises. Shooter, sigilo, infiltración, 3D.">
+<meta name="claude:search" content="Juego de espías en primera persona para teléfono en horizontal, con controles táctiles. Una misión completa de 8 a 10 minutos en una base secreta de la costa, de noche y con lluvia: muelle, pasillos, sala de servidores y hangar, con sigilo o en combate, cámaras que se hackean, tres armas y tres dificultades. Shooter, sigilo, infiltración, 3D.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -22,7 +22,7 @@
   <div id="dano"></div>
   <div id="mira"><i></i><i></i><i></i><i></i></div>
   <div id="acierto"></div>
-  <div id="marcador"><b></b><span></span></div>
+  <div id="marcas"><div class="marca"><b></b><span></span></div><div class="marca"><b></b><span></span></div><div class="marca"><b></b><span></span></div><div class="marca"><b></b><span></span></div></div>
   <div id="amenaza"></div>
 
   <div id="zona-izq"></div>
@@ -30,15 +30,16 @@
   <div id="palanca" class="reposo"><i></i></div>
 
   <div id="arriba">
-    <div id="objetivo"><small>Objetivo</small><p></p></div>
+    <div id="objetivo"><small>Objetivos</small><ul></ul></div>
     <div id="alarma" hidden>Alarma <span></span></div>
   </div>
   <div id="deteccion"><i></i><span></span></div>
   <div id="radio"></div>
+  <div id="aviso"></div>
 
   <div id="estado">
     <div id="vida"><i></i></div>
-    <div id="balas"><b>12</b><span>48</span></div>
+    <div id="balas"><small></small><b>12</b><span>48</span></div>
   </div>
 
   <button id="b-usar" hidden><i></i><span></span></button>
@@ -46,6 +47,7 @@
   <button id="b-apuntar">Apuntar</button>
   <button id="b-agachar">Agachar</button>
   <button id="b-recargar">Recargar</button>
+  <button id="b-arma">Arma</button>
   <button id="b-pausa" aria-label="Pausa"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
 </div>
 
@@ -53,6 +55,7 @@
   <div id="m-contenido">
     <header><h1 id="m-titulo">Garúa</h1><p id="m-texto"></p></header>
     <div id="m-datos"></div>
+    <div id="m-dif" role="radiogroup" aria-label="Dificultad" hidden></div>
     <nav id="m-botones"></nav>
   </div>
   <div id="m-panel" hidden>

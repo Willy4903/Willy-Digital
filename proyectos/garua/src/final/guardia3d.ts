@@ -109,6 +109,9 @@ export class Guardia3D {
       frag: 'uniform vec3 uZP, uZD; uniform float uZK; in vec3 vP, vN; in float h; out vec4 o; void main() { vec3 V = normalize(uOjo - vP); vec3 w = normalize(V - uZD * dot(V, uZD)); float e = abs(dot(normalize(vN), w)); e = e * e * e; float n = .8 + .2 * sin(vP.x * 5. + uT * .7) * sin(vP.y * 7. - uT * .5) ; float a = e * n * uZK / (1. + h * h * .9) * smoothstep(7., 3., h) * smoothstep(.0, .25, h) * smoothstep(.15, 1.2, distance(uOjo, vP)); o = vec4(vec3(.95, .97, .92) * a + (ign(gl_FragCoord.xy) - .5) / 255., 0.); }', uni: this.uZ, ...suma })); this.haz.frustumCulled = false; this.haz.renderOrder = 8; this.grupo.add(this.haz);
     this.fogon = new THREE.Mesh(quad, M.propio({ vert: 'precision highp float; uniform mat4 viewMatrix, projectionMatrix; uniform vec3 uOjo, uFP; in vec3 position; out vec2 q; void main() { q = position.xy; vec3 f = normalize(uOjo - uFP), r = normalize(vec3(f.z, 0., -f.x)); gl_Position = projectionMatrix * viewMatrix * vec4(uFP + f * .05 + (r * q.x + cross(f, r) * q.y) * .34, 1.); }', frag: 'uniform float uFK, uGiro; in vec2 q; out vec4 o; void main() { float r = length(q), a = atan(q.y, q.x) + uGiro; if (r > 1.) discard; float k = pow(max(cos(a * 2.5), 0.), 6.) * .8 + pow(max(cos(a * 4. + 1.), 0.), 3.) * .4, f = exp(-r * 6.) * 2.4 + k * exp(-r * 3.6) * (1. - r); o = vec4(vec3(1., .74, .40) * f * uFK, clamp(f * uFK * .5, 0., 1.)); }', uni: this.uF, ...suma })); this.fogon.frustumCulled = false; this.fogon.renderOrder = 9; this.grupo.add(this.fogon); M.escena.add(this.grupo);
   }
+  /** Tiempo que pasó sin dibujarse: se recupera de golpe al volver a la vista. */
+  pendiente = 0;
+  ocultar() { this.grupo.visible = this.reflejo.visible = this.brilloR.visible = false; this.fuego = 0; }
   liberar() { for (const m of [this.cuerpo, this.visor, this.reflejo, this.brillo, this.brilloR, this.haz, this.fogon]) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); m.removeFromParent(); } this.grupo.removeFromParent(); }
 
   /** Vuelve a la pose inicial, sin fundidos ni restos de la vida anterior. */
@@ -127,6 +130,7 @@ export class Guardia3D {
 
   /** `libre` devuelve cuánto espacio hay desde el guardia hacia un rumbo, para que el cuerpo no atraviese paredes al caer. */
   actualizar(dt: number, e: EstadoGuardia, cam: THREE.PerspectiveCamera, libre: (rumbo: number) => number) {
+    if (dt > .25) { const n = Math.min(12, Math.ceil(dt / .12)); dt = Math.min(dt, 1.4) / n; for (let i = 1; i < n; i++) this.actualizar(dt, e, cam, libre); }
     const d = this.mod.d, v = e.vel; this.vGiro += ((dt > 0 ? Math.abs(dif(e.dir - this.giroPrev)) / dt : 0) - this.vGiro) * Math.min(1, dt * 10); this.giroPrev = e.dir; let dir = e.dir, ritmo = 1;
     if (e.golpes !== this.golpes) { this.golpes = e.golpes; const r = dif(e.golpeDir - e.dir); this.vEmp += Math.cos(r) * 5.5; this.vTor += Math.sin(r) * 6 + (Math.random() - .5) * 3; }
     if (e.tiros !== this.tiros) { this.tiros = e.tiros; this.tFuego = 0; this.vPat += 1.5; this.uF.uGiro.value = Math.random() * 6; } this.tFuego += dt;

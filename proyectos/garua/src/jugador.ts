@@ -3,6 +3,8 @@ import type { Mundo } from './mundo';
 export class Jugador {
   p = { x: 0, y: 0, z: 0 };
   yaw = 0; pitch = 0; vida = 100; agachado = false;
+  /** Cuánto lo esconde la oscuridad, de 0 a 1. */
+  sombra = 0;
   vel = 0; ojo = 1.62; pasos = 0; recorrido = 0;
   private vx = 0; private vz = 0; private vy = 0; private sinDano = 99;
 
@@ -30,6 +32,7 @@ export class Jugador {
     if (this.pasos > (this.agachado ? 1.0 : m.correr ? 2.0 : 1.55)) { this.pasos = 0; return true; }
     return false;
   }
+  colocar(x: number, y: number, z: number, yaw: number) { this.p.x = x; this.p.y = y; this.p.z = z; this.yaw = yaw; this.pitch = this.vx = this.vz = this.vy = this.vel = this.pasos = 0; this.agachado = false; this.ojo = 1.62; this.sinDano = 99; this.sombra = 0; }
   alternarAgachado(mundo: Mundo) {
     if (this.agachado && !mundo.techoLibre(this.p.x, this.p.y, this.p.z, 0.3, 1.75)) return;
     this.agachado = !this.agachado;

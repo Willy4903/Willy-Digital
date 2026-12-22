@@ -29,7 +29,7 @@ export class Sonido {
     if (p.positionX) { p.positionX.value = pos.x; p.positionY.value = pos.y ?? 1.2; p.positionZ.value = pos.z; } else p.setPosition(pos.x, pos.y ?? 1.2, pos.z);
     p.connect(this.sal); return p;
   }
-  private golpe(vol: number, dur: number, tipo: BiquadFilterType, f0: number, f1: number, pos?: { x: number; y?: number; z: number }) {
+  private ruidito(vol: number, dur: number, tipo: BiquadFilterType, f0: number, f1: number, pos?: { x: number; y?: number; z: number }) {
     const c = this.ctx; if (!c || c.state !== 'running') return;
     const s = c.createBufferSource(), f = c.createBiquadFilter(), g = c.createGain(), t = c.currentTime;
     s.buffer = this.ruido; f.type = tipo; f.frequency.setValueAtTime(f0, t); f.frequency.exponentialRampToValueAtTime(f1, t + dur);
@@ -43,16 +43,23 @@ export class Sonido {
     g.gain.setValueAtTime(vol, t); g.gain.exponentialRampToValueAtTime(0.001, t + dur);
     o.connect(g).connect(this.salida(pos)); o.start(t); o.stop(t + dur);
   }
-  disparo() { this.golpe(0.7, 0.13, 'lowpass', 3800, 500); this.tono(0.5, 0.09, 190, 55); }
-  disparoGuardia(p: { x: number; z: number }) { this.golpe(1.4, 0.24, 'lowpass', 6500, 350, p); }
-  impacto(p: { x: number; y: number; z: number }) { this.golpe(0.5, 0.07, 'bandpass', 2600, 900, p); }
+  golpe() { this.ruidito(.5, .12, 'lowpass', 500, 90); }
+  apagon() { this.tono(.4, 1.6, 220, 30, 'sawtooth'); }
+  compuerta(p: { x: number; z: number }) { this.ruidito(.8, 3, 'lowpass', 300, 200, p); }
+  recoger() { this.ruidito(.3, .08, 'bandpass', 2600, 1400); }
+  cambio() { this.ruidito(.25, .1, 'bandpass', 1600, 900); }
+  cartucho() { this.ruidito(.3, .05, 'bandpass', 2000, 1200); }
+  hackeo(_si: boolean) {}
+  disparo(_a = 'vencejo') { this.ruidito(0.7, 0.13, 'lowpass', 3800, 500); this.tono(0.5, 0.09, 190, 55); }
+  disparoGuardia(p: { x: number; z: number }) { this.ruidito(1.4, 0.24, 'lowpass', 6500, 350, p); }
+  impacto(p: { x: number; y: number; z: number }, _metal = false) { this.ruidito(0.5, 0.07, 'bandpass', 2600, 900, p); }
   casquillo(p: { x: number; y: number; z: number }) { this.tono(0.10, 0.12, 5200 + Math.random() * 900, 4300, 'triangle', p); setTimeout(() => this.tono(0.05, 0.07, 5600 + Math.random() * 900, 4700, 'triangle', p), 110); }
   carne() { this.tono(0.35, 0.08, 1300, 700, 'triangle'); }
-  herido() { this.golpe(0.6, 0.2, 'lowpass', 700, 120); }
-  paso(vol: number, metal: boolean, p?: { x: number; z: number }) { this.golpe(vol, 0.09, 'bandpass', metal ? 900 : 380, metal ? 420 : 130, p && { ...p, y: 0 }); }
-  puerta(p: { x: number; z: number }) { this.golpe(0.5, 0.45, 'bandpass', 500, 1100, p); }
+  herido() { this.ruidito(0.6, 0.2, 'lowpass', 700, 120); }
+  paso(vol: number, suelo: string, p?: { x: number; z: number }) { const m = suelo === 'metal' || suelo === 'madera'; this.ruidito(vol, 0.09, 'bandpass', m ? 900 : 380, m ? 420 : 130, p && { x: p.x, z: p.z, y: 0 }); }
+  puerta(p: { x: number; z: number }, _abre = true) { this.ruidito(0.5, 0.45, 'bandpass', 500, 1100, p); }
   vacio() { this.tono(0.2, 0.04, 1800, 900, 'square'); }
-  recarga() { this.golpe(0.4, 0.05, 'bandpass', 2300, 1500); setTimeout(() => this.golpe(0.5, 0.06, 'bandpass', 1700, 1000), 900); }
+  recarga(_a = 'vencejo') { this.ruidito(0.4, 0.05, 'bandpass', 2300, 1500); setTimeout(() => this.ruidito(0.5, 0.06, 'bandpass', 1700, 1000), 900); }
   aviso() { this.tono(0.25, 0.5, 330, 660, 'triangle'); }
   exito() { this.tono(0.2, 0.18, 660, 660); setTimeout(() => this.tono(0.2, 0.35, 990, 990), 140); }
   alarma(on: boolean) {

@@ -82,6 +82,11 @@ export class Nivel3D {
     }
     for (const s of B.salas) { const L = s.lamparas; s.T = new Float32Array(L.length); s.pares = L.map((l, i) => { const k = L.findIndex(o => o.a.distanceTo(l.a) < .3); return k < 0 ? i : k; }); this.salas.set(s.d.id, s); } this.bloques.set(id, B); for (const [k, f] of this.abertura) this.poner(k, f); this.alCargar(B); return B;
   }
+  /** Sube la geometría de una zona a la GPU, una malla por turno, para que la primera vez que se vea no haya tirón. */
+  async subirMallas(z: Zona) {
+    const e = new THREE.Scene(), c = new THREE.Camera(), rt = new THREE.WebGLRenderTarget(4, 4, { depthBuffer: false }), mat = new THREE.MeshBasicMaterial({ colorWrite: false, depthTest: false, depthWrite: false }), vistas = new Set<THREE.BufferGeometry>(); e.matrixWorldAutoUpdate = false;
+    for (const id of BLOQUES[z]) for (const m of this.bloques.get(id)?.mallas ?? []) { if (vistas.has(m.geometry)) continue; vistas.add(m.geometry); await this.rec.turno(); if (!this.zonas.has(z)) break; const q = new THREE.Mesh(m.geometry, mat); q.frustumCulled = false; e.add(q); this.render.setRenderTarget(rt); this.render.render(e, c); this.render.setRenderTarget(null); e.remove(q); } rt.dispose(); mat.dispose();
+  }
   /** Avisa al juego que un bloque ya está en memoria (choques, cámaras, testigos). */
   alCargar: (b: Bloque) => void = () => {}; alSoltar: (b: Bloque) => void = () => {};
   soltarZona(z: Zona) { if (!this.zonas.delete(z)) return; for (const id of BLOQUES[z]) { const b = this.bloques.get(id); if (b) this.soltarBloque(b); } this.enlazar(); this.render.renderLists.dispose(); }

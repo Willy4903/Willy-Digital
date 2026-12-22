@@ -26,9 +26,13 @@ export class Recursos {
   get gltf() { return this.g ??= new GLTFLoader().setMeshoptDecoder(MeshoptDecoder); }
   /** Espera el turno para un trabajo que ocupa el hilo principal. */
   turno() { return this.suave ? new Promise<void>(r => this.cola.push(r)) : Promise.resolve(); }
-  /** Se llama una vez por cuadro. */
-  cuadro() { this.cola.shift()?.(); }
+  /** Se llama una vez por cuadro: atiende lo que quepa en unos 3 ms, y siempre al menos un trabajo. */
+  cuadro() { const t = performance.now(); do { const f = this.cola.shift(); if (!f) return; f(); } while (performance.now() - t < 3); }
+  /** Pasa la textura a la GPU apenas llega y suelta la copia que queda en memoria: así el pico de la carga no se duplica. */
+  subir(t: THREE.Texture) { const m = (t.mipmaps ?? []) as { data?: ArrayBufferView | null }[]; let b = 0; for (const x of m) b += x.data?.byteLength ?? 0; this.render.initTexture(t); for (const x of m) x.data = null; return b; }
   async usa<T>(p: () => Promise<T>) { this.activos++; try { return await p(); } finally { if (!--this.activos) setTimeout(() => { if (!this.activos) this.reposa(); }, 1500); } }
+  /** Texturas en memoria por ruta: varios lotes pueden pedir la misma y se libera con el último. */
+  readonly texturas = new Map<string, { p: Promise<THREE.Texture>; usos: number; bytes: number }>();
   /** Sin nada que bajar, suelta los hilos del decodificador: cada uno retiene varios megabytes. */
   reposa() { this.k?.dispose(); this.k = undefined; }
 }
@@ -38,14 +42,17 @@ export class Lote {
   hechos = 0; total = 0; bytes = 0; vivo = true; private propios: { dispose(): void }[] = []; private vistas = new Map<string, Promise<THREE.Texture>>();
   constructor(readonly rec: Recursos, public avance: (f: number) => void = () => {}) {}
   private async cuenta<T>(p: () => Promise<T>): Promise<T> { this.total++; const r = await this.rec.usa(p); this.hechos++; this.avance(this.hechos / this.total); return r; }
-  textura(ruta: string, o: { aniso?: number; fijo?: boolean } = {}) {
-    const v = this.vistas.get(ruta); if (v) return v; const t = this.cuenta(() => this.rec.ktx.loadAsync(B + ruta).then(async t => {
-      t.wrapS = t.wrapT = o.fijo ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping; t.anisotropy = Math.min(o.aniso ?? 1, this.rec.render.capabilities.getMaxAnisotropy()); t.magFilter = THREE.LinearFilter;
-      t.minFilter = (t.mipmaps?.length ?? 1) > 1 ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter; t.needsUpdate = true; await this.rec.turno(); this.subir(t as THREE.Texture); return t as THREE.Texture;
-    })); this.vistas.set(ruta, t); return t;
+  textura(ruta: string, o: { aniso?: number; fijo?: boolean } = {}): Promise<THREE.Texture> {
+    const v = this.vistas.get(ruta); if (v) return v; const R = this.rec.texturas; let r = R.get(ruta);
+    if (!r) {
+      const q = r = { p: null as any as Promise<THREE.Texture>, usos: 0, bytes: 0 }; R.set(ruta, q); q.p = this.rec.usa(() => this.rec.ktx.loadAsync(B + ruta).then(async t => {
+        t.wrapS = t.wrapT = o.fijo ? THREE.ClampToEdgeWrapping : THREE.RepeatWrapping; t.anisotropy = Math.min(o.aniso ?? 1, this.rec.render.capabilities.getMaxAnisotropy()); t.magFilter = THREE.LinearFilter; t.minFilter = (t.mipmaps?.length ?? 1) > 1 ? THREE.LinearMipmapLinearFilter : THREE.LinearFilter; t.needsUpdate = true;
+        await this.rec.turno(); if (q.usos > 0) q.bytes = this.rec.subir(t as THREE.Texture); return t as THREE.Texture;
+      })); q.p.catch(() => { if (R.get(ruta) === q) R.delete(ruta); });
+    }
+    const q = r; q.usos++; this.propios.push({ dispose: () => { if (--q.usos > 0) return; if (R.get(ruta) === q) R.delete(ruta); q.p.then(t => t.dispose(), () => {}); } }); const p = this.cuenta(() => q.p).then(t => { this.bytes += q.bytes / Math.max(1, q.usos); return t; }); this.vistas.set(ruta, p); return p;
   }
-  /** Pasa la textura a la GPU apenas llega y suelta la copia que queda en memoria: así el pico de la carga no se duplica. */
-  private subir(t: THREE.Texture) { if (!this.vivo) { t.dispose(); return; } this.propios.push(t); const m = (t.mipmaps ?? []) as { data?: ArrayBufferView | null }[]; for (const x of m) this.bytes += x.data?.byteLength ?? 0; this.rec.render.initTexture(t); for (const x of m) x.data = null; }
+  private subir(t: THREE.Texture) { if (!this.vivo) { t.dispose(); return; } this.propios.push(t); this.bytes += this.rec.subir(t); }
   modelo(ruta: string) { return this.cuenta(() => this.rec.gltf.loadAsync(B + ruta).then(g => { g.scene.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { this.propios.push(m.geometry); for (const a of Object.values(m.geometry.attributes) as THREE.BufferAttribute[]) this.bytes += a.array.byteLength; if (m.geometry.index) this.bytes += m.geometry.index.array.byteLength; } }); g.scene.updateMatrixWorld(true); return g; })); }
   binario(ruta: string) { return this.cuenta(() => fetch(B + ruta).then(async r => { if (!r.ok) throw new Error(`${ruta}: ${r.status}`); return unzlibSync(new Uint8Array(await r.arrayBuffer())); })); }
   /** Datos de un bloque: salas, luces, choques, armónicos y reflejos prefiltrados. */

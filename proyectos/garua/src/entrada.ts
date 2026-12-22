@@ -39,7 +39,7 @@ export class Entrada {
     boton('#b-usar', () => { this.usar = true; }, () => { this.usar = false; });
     boton('#b-apuntar', () => { this.apuntar = !this.apuntar; });
     boton('#b-agachar', () => { this.pulsos.add('agachar'); });
-    boton('#b-recargar', () => { this.pulsos.add('recargar'); });
+    boton('#b-recargar', () => { this.pulsos.add('recargar'); }); boton('#b-arma', () => { this.pulsos.add('arma'); });
     addEventListener('pointermove', e => {
       if (e.pointerId === this.palancaId) { this.moverPalanca(e); return; }
       const m = this.miradas.get(e.pointerId);
@@ -59,6 +59,7 @@ export class Entrada {
       this.teclas.add(e.code);
       if (e.code === 'KeyC') this.pulsos.add('agachar');
       if (e.code === 'KeyR') this.pulsos.add('recargar');
+      if (e.code === 'KeyQ') this.pulsos.add('arma');
       if (e.code === 'KeyE') this.usar = true;
       if (e.code === 'Escape') this.pulsos.add('pausa');
     });

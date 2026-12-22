@@ -1,20 +1,23 @@
-/** Colisiones y rayos contra cajas alineadas a los ejes. El arte final usará estas mismas cajas como proxy. */
+/** Colisiones y rayos contra cajas alineadas a los ejes. Cada bloque del nivel trae las suyas y se las lleva al descargarse. */
 export interface Caja {
   x0: number; y0: number; z0: number; x1: number; y1: number; z1: number;
   activa: boolean;
   /** false: barandas y mallas que frenan el paso, pero dejan ver y disparar. */
   opaca: boolean;
+  grupo: string;
 }
 export interface Impacto { t: number; nx: number; ny: number; nz: number }
 
 export class Mundo {
   cajas: Caja[] = [];
 
-  agregar(x0: number, x1: number, y0: number, y1: number, z0: number, z1: number, opaca = true): Caja {
-    const c = { x0, x1, y0, y1, z0, z1, activa: true, opaca };
+  agregar(x0: number, x1: number, y0: number, y1: number, z0: number, z1: number, opaca = true, grupo = ''): Caja {
+    const c = { x0, x1, y0, y1, z0, z1, activa: true, opaca, grupo };
     this.cajas.push(c);
     return c;
   }
+
+  quitar(grupo: string) { this.cajas = this.cajas.filter(c => c.grupo !== grupo); }
 
   rayo(ox: number, oy: number, oz: number, dx: number, dy: number, dz: number, max: number): Impacto | null {
     let mejor = max, eje = -1, signo = 0;
