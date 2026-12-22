@@ -13,7 +13,8 @@ export class Motor {
     uT: u(0), uExpo: u(1.65), uOjo: u(new THREE.Vector3()), uGrupo: u(new THREE.Vector4(1, 1, 1, 0)), uCajaA: u(new THREE.Vector3(-17.85, 0, -8.85)), uCajaB: u(new THREE.Vector3(17.85, 3, -6.15)),
     uSonda: u(new THREE.Vector3()), tR1: u(null as THREE.Texture | null), tR2: u(null as THREE.Texture | null), uFoco: u([0, 1, 2, 3].map(() => new THREE.Vector4())), uFocoC: u([0, 1, 2, 3].map(() => new THREE.Vector3())),
     uNiebla: u(new THREE.Vector4(.026, .0036, .7, .075)), uReja: u(new THREE.Vector4()), uBaliza: u([0, 1, 2].map(() => new THREE.Vector3())),
-    uRes: u(new THREE.Vector4()), tPl0: u(null as THREE.Texture | null), tPl1: u(null as THREE.Texture | null), tPl2: u(null as THREE.Texture | null), uBulto: u([0, 1, 2, 3, 4, 5].map(() => new THREE.Vector4())), uNBulto: u(0),
+    uRes: u(new THREE.Vector4()), tPl0: u(null as THREE.Texture | null), tPl1: u(null as THREE.Texture | null), tPl2: u(null as THREE.Texture | null), uBulto: u(Array.from({ length: 10 }, () => new THREE.Vector4())), uNBulto: u(0),
+    uLin: u([0, 1].map(() => new THREE.Vector4())), uLinD: u([0, 1].map(() => new THREE.Vector4(0, 0, -1, .8))), uDes: u(new THREE.Vector4()),
   };
   op: Opciones = { reflejo: true, resplandor: true, msaa: 4, escala: 1.5 };
   readonly acabado: THREE.RawShaderMaterial;
@@ -72,6 +73,8 @@ export class Motor {
     this.rt = { p: rt(1, { depthBuffer: true, samples: this.op.msaa }), r: rt(2, { depthBuffer: true }), r1: rt(4), r2: rt(8), b0: rt(4), b1: rt(8), b2: rt(16), b3: rt(32) };
     this.U.tPl0.value = this.rt.r.texture; this.U.tPl1.value = this.rt.r1.texture; this.U.tPl2.value = this.rt.r2.texture; this.U.uRes.value.set(W, H, 1 / W, 1 / H);
   }
+  /** Memoria aproximada de los búferes de dibujo, incluidas las muestras de suavizado. */
+  get bytes() { if (!this.rt) return 0; let b = this.render.domElement.width * this.render.domElement.height * 8; for (const t of Object.values(this.rt)) b += t.width * t.height * (4 + (t.samples ? t.samples * 8 : t.depthBuffer ? 4 : 0)); return b; }
   liberarRT() { if (this.rt) for (const t of Object.values(this.rt)) t.dispose(); }
   private destino(rt: THREE.WebGLRenderTarget, f: number) { const a = Math.max(2, Math.round(rt.width * f)), b = Math.max(2, Math.round(rt.height * f)); rt.viewport.set(0, 0, a, b); rt.scissor.set(0, 0, a, b); this.render.setRenderTarget(rt); }
   private pase(m: THREE.RawShaderMaterial, src: THREE.WebGLRenderTarget, dst: THREE.WebGLRenderTarget | null, f: number) {

@@ -31,6 +31,15 @@ vec3 reflejo(vec3 P, vec3 R, float r) {
   vec2 q = dec(textureLod(tR2, vec3(f < .5 ? u0 : u1, f < .5 ? i : i + 1.), max(l - 1., 0.)).rgb).rg;
   return m * uGrupo.x + C_PARP * p * uGrupo.y + C_CIELO * q.x * uGrupo.z + C_ALARMA * q.y * uGrupo.w * giro(P);
 }
+uniform vec4 uLin[2], uLinD[2]; uniform vec4 uDes;                            // linternas: posición e intensidad, eje y coseno del borde; destello: posición e intensidad
+vec3 directa(vec3 l, vec3 E, vec3 N, vec3 V, vec3 dif, vec3 f0, float a) { float nl = max(dot(N, l), 0.), nh = max(dot(N, normalize(l + V)), 0.), k = nh * nh * (a * a - 1.) + 1.; return E * nl * (dif * .31830989 + f0 * min(a * a / (3.14159 * k * k), 30.) * .25); }
+/** Linternas de los guardias y destellos de disparo: las únicas luces dinámicas. */
+vec3 moviles(vec3 P, vec3 N, vec3 V, vec3 dif, vec3 f0, float rug) {
+  vec3 s = vec3(0.); float a = max(rug * rug, .035);
+  for (int i = 0; i < 2; i++) { if (uLin[i].w <= 0.) continue; vec3 l = uLin[i].xyz - P; float d2 = dot(l, l); l *= inversesqrt(d2); float c = dot(-l, uLinD[i].xyz); if (c < uLinD[i].w) continue; float k = smoothstep(uLinD[i].w, .97, c); k = k * k * .55 + smoothstep(.955, .997, c); s += directa(l, vec3(1., .96, .88) * uLin[i].w * k / max(d2, .09), N, V, dif, f0, a); }
+  if (uDes.w > 0.) { vec3 l = uDes.xyz - P; float d2 = dot(l, l); s += directa(l * inversesqrt(d2), vec3(1., .66, .34) * uDes.w / (d2 + .35), N, V, dif, f0, max(a, .1)); }
+  return s;
+}
 vec2 brdf(float r, float nv) { vec4 q = r * vec4(-1., -.0275, -.572, .022) + vec4(1., .0425, 1.04, -.04); float a = min(q.x * q.x, exp2(-9.28 * nv)) * q.x + q.y; return vec2(-1.04, 1.04) * a + q.zw; }
 /** Dispersión de la luz en el aire húmedo: integral exacta por foco a lo largo del rayo, más el haz de luna de la reja. */
 vec3 niebla(vec3 c, vec3 P) {
@@ -84,7 +93,7 @@ export const FRAG_FIJO = /* glsl */`
 ${COMUN}
 #ifdef PISO
 ${ONDAS}
-uniform mat4 viewMatrix; uniform sampler2D tPl0, tPl1, tPl2; uniform vec4 uRes; uniform vec4 uBulto[6]; uniform float uNBulto;
+uniform mat4 viewMatrix; uniform sampler2D tPl0, tPl1, tPl2; uniform vec4 uRes; uniform vec4 uBulto[10]; uniform float uNBulto;
 #endif
 in vec3 vP, vN; in vec4 vC; out vec4 o;
 #ifndef LISO
@@ -135,7 +144,7 @@ void main() {
   float dir = dot(lb.rgb * 3., k); vec3 g = dec(lc.rgb), E = dec(la.rgb) * uGrupo.x + C_PARP * g.x * uGrupo.y + C_CIELO * g.y * uGrupo.z + C_ALARMA * g.z * uGrupo.w * giro(vP); E *= dir;
 #ifdef PISO
   // Sombra de contacto de los personajes, tratados como esferas
-  for (int i = 0; i < 6; i++) { if (float(i) >= uNBulto) break; vec3 q = uBulto[i].xyz - vP; float d2 = dot(q, q), r = uBulto[i].w; E *= 1. - clamp(q.y / sqrt(d2) * r * r / d2, 0., 1.) * .8; }
+  for (int i = 0; i < 10; i++) { if (float(i) >= uNBulto) break; vec3 q = uBulto[i].xyz - vP; float d2 = dot(q, q), r = uBulto[i].w; E *= 1. - min(max(q.y, 0.) / sqrt(d2) * r * r / d2, 1.) * .88; }
 #endif
   float nv = clamp(dot(N, V), .02, 1.); vec3 f0 = mix(vec3(.04), alb, metal); vec2 ab = brdf(rug, nv);
   vec3 col = alb * (1. - metal) * E * .31830989 * mix(ocl, 1., .25);
@@ -148,6 +157,7 @@ void main() {
 #else
   vec3 R = reflect(-V, N); R = mix(R, N, rug * rug * .5); col += reflejo(vP, R, rug) * (f0 * ab.x + ab.y) * so;
 #endif
+  if (uLin[0].w + uLin[1].w + uDes.w > 0.) col += moviles(vP, N, V, alb * (1. - metal) * mix(ocl, 1., .25), f0, rug);
 #ifdef CALCO
   o = salida(col, vP); o.a = c.a;
 #else
@@ -213,7 +223,8 @@ void main() {
   if (c.a < .4) discard;
   #endif
 #endif
-  o = vec4(cod(alb * E * .34), clamp(vP.y / 3., 0., 1.));
+  vec3 c0 = alb * E * .34; if (uLin[0].w + uLin[1].w + uDes.w > 0.) c0 += moviles(vP, normalize(vN), vec3(0., 1., 0.), alb, vec3(0.), 1.);
+  o = vec4(cod(c0), clamp(vP.y / 3., 0., 1.));
 }`;
 
 export const VERT_PLENO = /* glsl */`

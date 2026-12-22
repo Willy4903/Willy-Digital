@@ -6,7 +6,9 @@ export class Arma {
   camara = new THREE.PerspectiveCamera(46, 1, 0.02, 4);
   readonly capacidad = 12;
   carga = 12; reserva = 48;
-  mira = 0; recargando = 0;
+  mira = 0; recargando = 0; durRecarga = 1.5;
+  /** Estado que leen los modelos para posar el arma. */
+  readonly pose = { mira: 0, recarga: -1, vacia: false, vx: 0, vy: 0, bajada: 0, fase: 0, paso: 0 };
   private enfriar = 0; private retro = 0; private fase = 0;
   private vx = 0; private vy = 0; private bajada = 0;
   private modelo = new THREE.Group(); private corredera!: THREE.Mesh; private cargador!: THREE.Mesh; private izq!: THREE.Group;
@@ -57,7 +59,7 @@ export class Arma {
   }
   recargar(): boolean {
     if (this.recargando > 0 || this.carga === this.capacidad || this.reserva === 0) return false;
-    this.recargando = 1.5; return true;
+    this.recargando = this.durRecarga; return true;
   }
   dispersion(vel: number, agachado: boolean) { return (0.006 + vel * 0.0022 + this.retro * 0.006) * (agachado ? 0.7 : 1) * (1 - this.mira * 0.82); }
 
@@ -74,15 +76,16 @@ export class Arma {
     this.vx += (Math.max(-0.05, Math.min(0.05, giroX)) - this.vx) * k(12); this.vy += (Math.max(-0.05, Math.min(0.05, giroY)) - this.vy) * k(12);
     this.fase += dt * (vel > 0.2 ? 5 + vel * 1.5 : 1.4);
     const m = this.mira, bal = (vel > 0.2 ? 0.0035 * vel / 3.6 : 0.0012) * (1 - m * 0.85);
-    const r = this.recargando > 0 ? Math.sin(Math.PI * (1 - this.recargando / 1.5)) : 0;
+    const D = this.durRecarga, r = this.recargando > 0 ? Math.sin(Math.PI * (1 - this.recargando / D)) : 0;
+    Object.assign(this.pose, { mira: m, recarga: this.recargando > 0 ? 1 - this.recargando / D : -1, vacia: this.carga === 0, vx: this.vx, vy: this.vy, bajada: this.bajada, fase: this.fase, paso: bal });
     this.modelo.position.set(
       0.105 * (1 - m) + Math.cos(this.fase) * bal - this.vx * 0.25,
       -0.115 + (0.115 - 0.0455) * m + Math.abs(Math.sin(this.fase)) * bal * 1.4 + this.vy * 0.2 - r * 0.05 - this.bajada * 0.12,
       -0.4 + 0.06 * m + this.retro * 0.035);
     this.modelo.rotation.set(this.retro * 0.11 * (1 - m * 0.6) - this.vy * 0.8 + r * 0.45 - this.bajada * 0.7, 0.05 * (1 - m) - this.vx * 1.2, r * 0.5 - this.vx * 0.8);
     this.corredera.position.z = -0.02 + Math.min(1, this.retro) * 0.022 + (this.carga === 0 && this.recargando <= 0 ? 0.03 : 0);
-    this.cargador.visible = !(this.recargando > 0.55 && this.recargando < 1.15);
-    this.izq.position.y = this.recargando > 0 ? -0.12 * Math.sin(Math.PI * Math.min(1, (1.5 - this.recargando) / 1.3)) : 0;
+    this.cargador.visible = !(this.recargando > D * 0.37 && this.recargando < D * 0.77);
+    this.izq.position.y = this.recargando > 0 ? -0.12 * Math.sin(Math.PI * Math.min(1, (D - this.recargando) / (D * 0.87))) : 0;
   }
 }
 

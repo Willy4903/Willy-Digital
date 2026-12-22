@@ -66,7 +66,9 @@ export class Pasillo {
   actualizar(dt: number, t: number) {
     const U = this.motor.U; U.uT.value = t; this.tP -= dt;
     if (this.tP <= 0) { const r = Math.random(); this.estadoP = r < .55 ? 1 : r < .8 ? .25 + Math.random() * .4 : .03; this.tP = this.estadoP === 1 ? .3 + Math.random() * 2.6 : .03 + Math.random() * .09; }
-    this.parpadeo += (this.estadoP - this.parpadeo) * Math.min(1, dt * 45); U.uGrupo.value.set(1, this.parpadeo, 1, this.alarma);
+    this.parpadeo += (this.estadoP - this.parpadeo) * Math.min(1, dt * 45); this.poner(this.parpadeo, this.alarma);
   }
+  /** Con alarma la luz principal baja a emergencia y mandan las balizas. */
+  poner(parp: number, al: number) { this.motor.U.uGrupo.value.set(1 - .58 * al, parp * (1 - .58 * al), 1, al * 7); }
   liberar() { this.motor.liberarRT(); this.motor.escena.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { (m.material as THREE.Material).dispose(); } }); this.cargador.liberar(); }
 }

@@ -73,7 +73,7 @@ def quat(R):
 def exporta(P, N, U, W, F, M):
     vis = M == 'opacity'; Fo = F[~vis]; T = ar.tangentes(P.astype(np.float32), N.astype(np.float32), np.c_[U[:, 0]*AW/AH, 1-U[:, 1]].astype(np.float32), F)
     with open(f'{SA}/lod_in.bin', 'wb') as f: f.write(np.uint32([len(P), Fo.size]).tobytes()+P.astype(np.float32).tobytes()+np.c_[N, U*[8, 4]].astype(np.float32).tobytes()+Fo.astype(np.uint32).tobytes())
-    subprocess.run(['node', f'{os.path.dirname(os.path.abspath(__file__))}/lod.mjs', f'{SA}/lod_in.bin', f'{SA}/lod_out.bin', '99999', '5200', '1700'], check=True); d = np.fromfile(f'{SA}/lod_out.bin', np.uint32); n = d[0]; L = d[1:1+n]; o = 1+n; I = []
+    subprocess.run(['node', f'{os.path.dirname(os.path.abspath(__file__))}/lod.mjs', f'{SA}/lod_in.bin', f'{SA}/lod_out.bin', '99999', '5200', '2000:.05'], check=True); d = np.fromfile(f'{SA}/lod_out.bin', np.uint32); n = d[0]; L = d[1:1+n]; o = 1+n; I = []
     for l in L: I.append(d[o:o+l]); o += l
     I.append(F[vis].ravel()); ix = np.argsort(-W, 1)[:, :4]; w = np.take_along_axis(W, ix, 1); w /= w.sum(1, keepdims=True); q = np.floor(w*255).astype(int); q[:, 0] += 255-q.sum(1); a, b = P.min(0), P.max(0); c, e = (a+b)/2, (b-a).max()/2; p = np.round((P-c)/e*32767).astype('i2'); i1 = lambda v: np.round(np.clip(v, -1, 1)*127).astype('i1'); partes = dict(pos=np.c_[p, np.zeros(len(p), 'i2')], normal=np.c_[i1(N), np.zeros(len(p), 'i1')], tangente=i1(T), uv=np.round(U*65535).astype('u2'), huesos=ix.astype('u1'), pesos=q.astype('u1'), indices=np.concatenate(I).astype('u2'))
     K = gp.clips(); cl, B, o = {}, [], 0

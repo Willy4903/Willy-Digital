@@ -43,9 +43,10 @@ void main() {
   float nv = clamp(dot(N, V), .03, 1.), nl = max(dot(N, uClaveD), 0.), som = sombra(G) * smoothstep(-.05, .15, dot(G, uClaveD)); float a2 = ao * ao;
   vec3 E = armonicos(N) * mix(a2, ao, .5) + uClaveC * nl * som * mix(1., ao, .35); E += vec3(9., 5.2, 2.2) * uFogon * max(dot(N, normalize(uFocoArma - vP)), 0.) * ao;
   vec3 f0 = mix(vec3(.04), alb, met); vec2 ab = brdf(rug, nv); float so = clamp(pow(nv + ao, exp2(-16. * rug - 1.)) - 1. + ao, 0., 1.);
-  vec3 R = reflect(-V, N); R = mix(R, N, rug * rug * .5); vec3 col = alb * (1. - met) * E * .31830989 + reflejo(vP, R, rug) * (f0 * ab.x + ab.y) * so * (1. - .5 * felpa);
+  vec3 R = reflect(-V, N); R = mix(R, N, rug * rug * .5); vec3 rf = reflejo(vP, R, rug), col = alb * (1. - met) * E * .31830989 + mix(rf, vec3(luma(rf)), .45) * (f0 * ab.x + ab.y) * so * (1. - .5 * felpa);
   // Brillo directo del foco principal, con su sombra
   vec3 H = normalize(uClaveD + V); float a = max(rug * rug, .03), nh = max(dot(N, H), 0.), k = nh * nh * (a * a - 1.) + 1.; col += uClaveC * som * nl * f0 * min(a * a / (3.14159 * k * k), 40.) * .25 * so;
+  if (uLin[0].w + uLin[1].w + uDes.w > 0.) col += moviles(vP, N, V, alb * (1. - met) * ao, f0 * ao, rug);
   col += felpa * pow(1. - nv, 3.5) * E * alb * 1.5; col += emi * vec3(.12, 1.0, .42) * 1.1 / uExpo;
   col *= uExpo; float m = max(col.r, max(col.g, col.b)); o = vec4(tono(col) + (ign(gl_FragCoord.xy) - .5) / 255., clamp((m - 1.6) * .07, 0., 1.) + emi * .12);
 }`;
@@ -88,8 +89,8 @@ export class Arma3D {
     P.cargador.position.copy(this.carg0); P.cargador.visible = !R || r < .30 || r > .36; const f = R ? (r < .33 ? cae * .30 : (1 - sube) * .17) : 0; P.cargador.position.y -= f; P.cargador.position.z -= f * eje;
     this.carga.visible = R > 0 && r > .33 && r < .93; const v = suave(.74, .92, r) * .30, d = (1 - sube) * .17 + v; this.carga.position.set(-v * .4, -d, -d * eje); this.carga.rotation.z = v * .6;
     const giro = R ? suave(.02, .22, r) * (1 - suave(.80, .98, r)) : 0, cos = Math.cos(e.fase), sen = Math.sin(e.fase), b = e.paso * (1 - m * .85);
-    const C = this.cadera; this.cuerpo.position.set(C.x * q + cos * b - e.vx * .22 + giro * .012, C.y * q - .0216 * m + Math.abs(sen) * b * 1.3 + e.vy * .18 - e.bajada * .13 + giro * .032 + golpea * .012, C.z * q - .335 * m + g * .030 * (1 - m * .35));
-    this.cuerpo.rotation.set(C.rx * q + g * .115 * (1 - m * .55) - e.vy * .75 - e.bajada * .62 + giro * .34 + golpea * .05, C.ry * q - e.vx * 1.1 + giro * .16, C.rz * q - e.vx * .8 + giro * -.38 + cos * b * 1.5, 'YXZ');
+    const C = this.cadera; this.cuerpo.position.set(C.x * q + cos * b - e.vx * .22 - giro * .045, C.y * q - .0216 * m + Math.abs(sen) * b * 1.3 + e.vy * .18 - e.bajada * .13 + giro * .098 + golpea * .014, C.z * q - giro * .03 - .335 * m + g * .030 * (1 - m * .35));
+    this.cuerpo.rotation.set(C.rx * q + g * .115 * (1 - m * .55) - e.vy * .75 - e.bajada * .62 + giro * .52 + golpea * .06, C.ry * q - e.vx * 1.1 + giro * .30, C.rz * q - e.vx * .8 + giro * -.52 + cos * b * 1.5, 'YXZ');
     const fu = Math.max(0, 1 - this.tFuego / .045); this.U.uFogon.value = fu; this.fogon.visible = fu > 0; this.grupo.matrix.copy(cam.matrixWorld); this.grupo.updateMatrixWorld(true); this.U.uFocoArma.value.set(0, 0, -.29).applyMatrix4(this.cuerpo.matrixWorld);
     this.proy.aspect = cam.aspect; this.proy.fov = C.fov - (C.fov - 41) * m; this.proy.updateProjectionMatrix();
     const o = new THREE.Vector3(0, -.05, -.2).applyMatrix4(this.cuerpo.matrixWorld); this.p.luzEn(o, this.sh, this.clave, .85); for (let i = 0; i < 9; i++) this.U.uSH.value[i].fromArray(this.sh, i * 3); this.U.uClaveD.value.copy(this.clave.dir); this.U.uClaveC.value.copy(this.clave.color);
