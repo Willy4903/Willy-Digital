@@ -202,6 +202,17 @@ jobs:
           rm -f dist/grupo-niche/actualizar_catalogo.py dist/salar-rojo/build-standalone.mjs
           sed -i "s/__V__/$(date +%s)/g" dist/peru-en-claro/index.html
           cp -a dist "$GITHUB_WORKSPACE/_site/demo-taller-ia"
+      - name: Compilar Garúa
+        # Un fallo del juego no debe impedir la publicación del portal.
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/build/garua"
+          npm ci
+          npm run build
+          test -s dist/index.html
+          cp -a dist "$GITHUB_WORKSPACE/_site/garua"
       - name: Construir observatorio con los últimos datos conservados
         shell: bash
         run: |
@@ -215,14 +226,14 @@ jobs:
         run: |
           set -euo pipefail
           # Cada página abierta revisa sync-status.json y se recarga cuando hay un corte nuevo (cada 2 horas).
-          # Salar Rojo es un juego: se excluye para no interrumpir una partida.
+          # Salar Rojo y Garúa son juegos: se excluyen para no interrumpir una partida.
           python - <<'PY'
           import re
           from pathlib import Path
           tag='<script src="/Willy-Digital/auto-actualizar.js" defer></script>'
           n=0
           for p in Path('_site').rglob('*.html'):
-              if 'salar-rojo' in p.parts: continue
+              if 'salar-rojo' in p.parts or 'garua' in p.parts: continue
               try: s=p.read_text(encoding='utf-8')
               except UnicodeDecodeError: continue
               if 'auto-actualizar.js' in s: continue
