@@ -1,0 +1,17 @@
+{
+  "name": "garua-arte",
+  "private": true,
+  "type": "module",
+  "description": "Herramientas para generar los recursos del juego. No se incluyen en la compilación.",
+  "dependencies": {
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/saira-stencil-one": "^5.3.1",
+    "@fontsource/share-tech-mono": "^5.3.1",
+    "@gltf-transform/core": "^4.5.1",
+    "@gltf-transform/extensions": "^4.5.1",
+    "@gltf-transform/functions": "^4.5.1",
+    "ktx2-encoder": "^0.6.0",
+    "meshoptimizer": "^1.3.0",
+    "sharp": "^0.35.6"
+  }
+}
