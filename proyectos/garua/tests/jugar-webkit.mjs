@@ -1,43 +1,45 @@
-// Pruebas en WebKit. Uso: node tests/jugar-webkit.mjs modo
-// Misión con cajas: combate, sigilo, guardia, vistas, bajo. Pasillo final: p-sigilo, p-combate, p-alarma, p-memoria, p-medir, p-vistas (doble resolución; «p-vistas 1/2» y «p-vistas 2/2» se reparten las vistas)
+// Pruebas en WebKit. Uso: node tests/jugar-webkit.mjs modo [opciones]
+//   mision 0|1|2 [combate|sigilo]   juega la misión entera con los controles táctiles y el reloj adelantado; exige terminar sin errores y nunca más de dos zonas en memoria
+//   vistas zona                     capturas a doble resolución de cada sala de esa zona
+//   menus | bajo                    portada, ajustes, pausa, alarma, caída y final | lo mismo con las barras de Safari a la vista
+//   guardar                         recarga la página a mitad de la misión y continúa
+//   memoria                         entra y sale dos veces: las mallas y texturas en la GPU deben volver al mismo número
+//   medir                           medición de rendimiento completa
 import { readFile } from 'node:fs/promises';
 import { abrir, dormir } from './webkit.mjs';
-import { VISTAS, irA } from './servidor.mjs';
-const MODOS = ['combate', 'sigilo', 'vistas', 'guardia', 'bajo', 'p-sigilo', 'p-combate', 'p-alarma', 'p-memoria', 'p-medir', 'p-vistas'], modo = process.argv[2] ?? 'combate', mitad = process.argv[3]?.split('/').map(Number), n = MODOS.indexOf(modo) + 1; if (!n) throw new Error('Modos: ' + MODOS.join(', '));
-const leer = f => readFile(new URL(f, import.meta.url), 'utf8'), W = await abrir({ n: n + 20 * ((mitad?.[0] ?? 1) - 1), alto: modo === 'bajo' ? 310 : 393, escala: modo === 'p-vistas' ? 2 : 1, hilos: modo === 'p-vistas' || modo === 'p-medir' ? 4 : 2 }), { js, foto, hasta } = W; // bajo: Safari con sus barras visibles
-const jugando = () => hasta('window.__garua.estado.modo==="juego"', 60); let codigo = 1;
+import { VISTAS, irA, partida } from './servidor.mjs';
+const [, , modo = 'mision', op1, op2] = process.argv, MODOS = ['mision', 'vistas', 'menus', 'bajo', 'guardar', 'memoria', 'medir'], ZONAS = ['muelle', 'base', 'servidores', 'hangar']; if (!MODOS.includes(modo)) throw new Error('Modos: ' + MODOS.join(', '));
+const leer = f => readFile(new URL(f, import.meta.url), 'utf8'), n = MODOS.indexOf(modo) * 6 + (modo === 'vistas' ? ZONAS.indexOf(op1) : +(op1 ?? 0)) + 1;
+const W = await abrir({ n, alto: modo === 'bajo' ? 310 : 393, escala: modo === 'vistas' ? 2 : 1, hilos: +(process.env.HILOS ?? 2) }), { js, foto, hasta } = W; let codigo = 1, mal = 0; const ver = (t, ok, d = '') => { console.log(ok ? 'bien ' : 'FALLA', t, d); if (!ok) mal++; };
+const jugando = () => hasta('window.__garua.estado.modo==="juego"&&document.querySelector("#carga").hidden', 170), jugar = p => js(`window.__garua.jugar(${JSON.stringify(p)})`), errores = () => js('return window.__errores');
+/** Imagen chica y sin efectos: para probar la lógica alcanza, y así el procesador dibuja rápido. */
+const liviano = () => js('const G=window.__garua,M=G.esc.n.motor;G.pruebas.congelarEscala=true;M.op.msaa=0;M.op.resplandor=M.op.reflejo=false;G.esc.tamano(852,393,.12,.12);G.esc.escala(.12)');
+/** Deja quieta la carga de la zona siguiente. */
+const sola = () => js('const J=window.__garua.juego;for(const z of ["base","servidores","hangar"])J.noEsta.add(z)');
 try {
-  if (modo === 'vistas') {
-    await foto('00-menu'); await js('document.querySelector("#m-ajustes").click()'); await dormir(200); await foto('00-ajustes'); await js('document.querySelector("#a-volver").click()');
-    await js('window.__garua.pruebas.congelarEscala=true;document.querySelector("#m-nueva").click()'); await jugando();
-    for (const v of VISTAS) { await js(irA(v)); await dormir(900); await foto(v[0]); console.log(v[0], JSON.stringify(await js('const e=window.__garua.estado;return {llamadas:e.llamadas,tri:e.triangulos}'))); }
-    codigo = 0;
-  } else if (modo === 'bajo') {
-    await foto('bajo-menu'); await js('document.querySelector("#m-ajustes").click()'); await dormir(200); await foto('bajo-ajustes');
-    await js('document.querySelector("#a-volver").click();document.querySelector("#m-nueva").click()'); await jugando(); await dormir(800); await foto('bajo-juego'); codigo = 0;
-  } else if (modo === 'guardia') {
-    // Comportamiento del guardia: combate con cobertura, pierde al jugador y busca (la alarma se prueba en jugar-chromium y en p-alarma)
-    await js(`window.__garua.pruebas.congelarEscala=true;document.querySelector('#m-nueva').click()`); await jugando();
-    await js(`const G=window.__garua;Object.assign(G.jugador.p,{x:10.4,z:-26.5});G.jugador.yaw=-Math.PI/2;const L=window.__l=[];let u='',h=100;
-      setInterval(()=>{const e=G.estado,j=G.jugador;if(e.guardia!==u||(e.alarma>0)!==window.__al){u=e.guardia;window.__al=e.alarma>0;L.push(e.tiempo.toFixed(1)+' '+u+' alarma='+window.__al)}
-      window.__h=(window.__h||0)+(j.vida<h?1:0);j.vida=h=100;},30)`);
-    for (let i = 0; i < 16; i++) { await dormir(1000); if ([2, 5, 8, 12].includes(i)) await foto('guardia-' + i); }
-    await js('Object.assign(window.__garua.jugador.p,{x:0,z:45})');
-    for (let i = 0; i < 20; i++) { await dormir(1000); if (i > 3 && (await js('return window.__garua.estado.guardia')) === 'busca') break; }
-    const l = await js('return window.__l'); console.log(l.join('\n'), '\nimpactos recibidos:', await js('return window.__h'));
-    codigo = ['combate', 'cubierto', 'busca'].every(e => l.some(x => x.includes(e))) && (await js('return window.__h')) > 0 ? 0 : 1;
+  await js(`window.__errores=[];addEventListener('error',e=>window.__errores.push(String(e.message)));addEventListener('unhandledrejection',e=>window.__errores.push('promesa: '+e.reason));for(const k of ['error','warn']){const v=console[k];console[k]=(...a)=>{window.__errores.push(k+': '+a.map(String).join(' ').slice(0,300));v(...a)}}`);
+  if (modo === 'mision') {
+    const dif = +(op1 ?? 1), estilo = op2 ?? 'combate'; await js(await leer('./manos.js')); await js(`window.__opciones={dif:${dif},modo:'${estilo}',pasos:${+(process.env.PASOS ?? 10)}};` + await leer('./mision.js')); if (!await jugando()) throw new Error('no empezó'); await liviano();
+    const lim = Date.now() + (+(process.env.LIMITE ?? 400)) * 1000; let r, z = 0; while (Date.now() < lim) { await dormir(600); r = await js('return {...window.__bot,vivas:[...window.__garua.esc?.n.zonas??[]].length}'); z = Math.max(z, r.vivas); if (r.fin) break; }
+    console.log(r.eventos.join('\n')); console.log(r.resumen ?? 'SIN TERMINAR ' + JSON.stringify(r.estado).slice(0, 500)); ver(`misión completa, dificultad ${dif}, ${estilo}`, r.fin, `${Math.round(r.t)} s de juego, ${r.muertes} caídas, memoria gráfica máxima ~${Math.round(r.maxMB)} MB`); ver('nunca más de dos zonas en memoria', z <= 2, String(z)); ver('recorre las cuatro zonas', ZONAS.every(q => r.zonas.includes(q)), r.zonas.join(' → ')); await foto(`final-${dif}-${estilo}`);
+  } else if (modo === 'vistas') {
+    await jugar(partida(op1, 2)); if (!await jugando()) throw new Error('no empezó'); await sola(); await js('window.__garua.pruebas.congelarEscala=true;window.__garua.ajustes.debug=false;document.querySelector("#depuracion").style.display="none";setInterval(()=>{const j=window.__garua.jugador;if(j)j.vida=100},30)');
+    for (const v of VISTAS.filter(v => v[1] === op1)) { await js(irA(v)); await js('document.querySelector("#hud").style.opacity=0'); await dormir(1600); await foto(v[0]); const e = await js('const e=window.__garua.estado;return [e.llamadas,e.triangulos,Math.round(e.memoria/1048576),e.sala]'); console.log(v[0].padEnd(20), `draw calls ${e[0]}`, `triángulos ${e[1]}`, `memoria ~${e[2]} MB`, e[3]); }
+    await js('document.querySelector("#hud").style.opacity=1'); await dormir(900); await foto(op1 + '-hud');
+  } else if (modo === 'menus' || modo === 'bajo') {
+    const f = t => foto(`${modo}-${t}`); await dormir(500); await f('portada'); await js('document.querySelector("#m-ajustes").click()'); await dormir(300); await f('ajustes'); await js('document.querySelector("#a-volver").click();document.querySelectorAll("#m-dif button")[2].click();document.querySelector("#m-nueva").click()'); await dormir(700); await f('carga'); if (!await jugando()) throw new Error('no empezó'); await sola(); await js('window.__garua.pruebas.congelarEscala=true'); await dormir(1500); await f('juego');
+    await js('window.__garua.menu("pausa")'); await dormir(500); await f('pausa'); await js('document.querySelector("#m-seguir").click()'); await js('const G=window.__garua,J=G.juego;G.jugador.colocar(1.6,0,20.2,.35);J.sonarAlarma();J.arma.toma("tordo",30);J.arma.toma("pelicano",6)'); await dormir(2600); await f('alarma');
+    await js('const G=window.__garua,J=G.juego;G.jugador.vida=1;J.ctx.disparoGuardia(J.guardias[0],true,20)'); await hasta('window.__garua.estado.modo==="muerte"&&!document.querySelector("#menu").hidden', 20); await dormir(400); await f('caida');
+    await js('const G=window.__garua;Object.assign(G.juego.mision,{tiempo:534,detecciones:1,disparos:38,aciertos:27,bajas:9,alarmas:1,muertes:1});G.menu("final")'); await dormir(600); await f('final');
+  } else if (modo === 'guardar') {
+    await jugar(partida('servidores', 1)); if (!await jugando()) throw new Error('no empezó'); await liviano(); await js('const J=window.__garua.juego;J.arma.toma("tordo",17);window.__garua.jugador.colocar(-3,0,-36,1.2);J.cumplir(J.mision.pendientes("servidores")[0])'); const antes = await js('return JSON.stringify(window.__garua.leerPartida())'); await js('location.reload()'); await dormir(1500); await hasta('!!window.__garua&&!!document.querySelector("#m-seguir")', 30); ver('ofrece continuar', await js('return !!document.querySelector("#m-seguir")')); await js('document.querySelector("#m-seguir").click()'); ver('vuelve a la partida', await jugando());
+    const a = JSON.parse(antes), b = await js('const G=window.__garua,J=G.juego,j=G.jugador;return {z:J.zona,h:[...J.mision.hechos],a:J.arma.actual,c:J.arma.carga.tordo,x:j.p.x,zz:j.p.z,d:J.mision.dif}'); ver('conserva zona, objetivos, arma, balas y lugar', b.z === a.zona && a.hechos.every(h => b.h.includes(h)) && b.a === 'tordo' && b.c === 17 && Math.hypot(b.x + 3, b.zz + 36) < .6 && b.d === 1, JSON.stringify(b));
+  } else if (modo === 'memoria') {
+    const cuenta = () => js('const m=window.__garua.render.info.memory;return [m.geometries,m.textures]'), v = []; for (let i = 0; i < 2; i++) { for (const z of ['muelle', 'hangar']) { await jugar(partida(z)); if (!await jugando()) throw new Error('no empezó'); await sola(); await dormir(1500); const q = await cuenta(); console.log(z, 'mallas y texturas', q.join(', '), Math.round(await js('return window.__garua.estado.memoria/1048576')) + ' MB'); } await js('window.__garua.salir();window.__garua.menu("menu")'); await dormir(2500); v.push(await cuenta()); console.log('al salir', v[i].join(', ')); }
+    ver('la segunda vuelta no deja nada de más', v[1][0] <= v[0][0] && v[1][1] <= v[0][1], v.join(' → '));
   } else {
-    // Un jugador automático usa la interfaz táctil; pide las fotos por window.__bot.foto
-    const p = modo.startsWith('p-'); await js(await leer('./manos.js')); await js(`window.__mitad=${JSON.stringify(mitad ? [mitad[0] - 1, mitad[1]] : [0, 1])};window.__modo='${modo.replace('p-', '')}';` + await leer(p ? './pasillo.js' : './bot.js'));
-    const lim = Date.now() + 360000; let r, accion = false;
-    while (Date.now() < lim) {
-      await dormir(p ? 250 : 700); r = await js('return window.__bot');
-      if (r.foto) { await foto('pasillo-' + r.foto); await js('window.__bot.foto=""'); }
-      if (!p && !accion && ['combate', 'cubierto', 'corre_alarma'].includes(r.estado?.guardia)) { accion = true; await foto('accion-' + modo); }
-      if (r.fin) break;
-    }
-    if (p) { for (const [ok, t, d] of r.hechos) console.log(ok ? 'bien ' : 'FALLA', t, '|', d); if (r.texto) console.log(r.texto); if (r.errores.length) console.log('errores', r.errores); if (!r.fin) console.log('SIN TERMINAR', JSON.stringify(r.estado)); codigo = r.fin && !r.errores.length && r.hechos.every(h => h[0]) ? 0 : 1; }
-    else { await foto('final-' + modo); console.log(JSON.stringify(r, null, 1)); codigo = r.fin && !r.errores.length ? 0 : 1; }
+    await js('window.__garua.medir(true).then(r=>{window.__r=r})'); ver('la medición termina', await hasta('window.__r', 300)); console.log(await js('return window.__r&&window.__r.texto')); await foto('medida');
   }
-} catch (e) { console.error(e); }
+  const e = modo === 'guardar' ? [] : await errores(); ver('sin errores ni avisos en consola', !e.length, [...new Set(e)].slice(0, 6).join(' | ')); codigo = mal ? 1 : 0;
+} catch (e) { console.error(e); try { console.log((await errores()).slice(0, 5)); await foto('fallo-' + modo); } catch { /* la página ya no responde */ } }
 await W.cerrar(); process.exit(codigo);

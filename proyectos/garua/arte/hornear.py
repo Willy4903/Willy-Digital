@@ -59,7 +59,7 @@ def main(nombre, nd=24, nr=192, reb=5):
             mats[m] = len(MT)
             if m in SIN_TEX: c = np.ones((1, 1, 4), np.float32)*(.6 if m == 'emisivo' else 1.); t = 0
             else:
-                c = cv2.resize(lee(f'{SAL}/{m}_color.png', None, True)[..., :3], (1024 if m in ATLAS else 512, 1536 if m in ('enseres', 'equipos') else 1024 if m == 'objetos' else 256 if m in ('pared', 'piso') else 512), interpolation=cv2.INTER_AREA); a = np.ones(c.shape[:2], np.float32); t = int(m in ('metal', 'corrugado'))
+                c = cv2.resize(lee(f'{SAL}/{dict(madera="tablas").get(m, m)}_color.png', None, True)[..., :3], (1024 if m in ATLAS else 512, 1536 if m in ('enseres', 'equipos') else 1024 if m == 'objetos' else 256 if m in ('pared', 'piso') else 512), interpolation=cv2.INTER_AREA); a = np.ones(c.shape[:2], np.float32); t = int(m in ('metal', 'corrugado'))
                 if t: a = cv2.resize(lee(f'{SAL}/{m}_orm.png')[..., 0], c.shape[1::-1], interpolation=cv2.INTER_AREA)
                 c = np.dstack([c, a])
             MT.append((c.shape[1], c.shape[0], off, t)); tex.append(c.ravel()); off += c.size

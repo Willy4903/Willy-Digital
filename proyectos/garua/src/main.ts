@@ -20,7 +20,7 @@ const lienzo = $<HTMLCanvasElement>('#lienzo');
 const render = new THREE.WebGLRenderer({ canvas: lienzo, antialias: false, depth: false, stencil: false, powerPreference: 'high-performance' });
 render.autoClear = false; render.info.autoReset = false;
 const camara = new THREE.PerspectiveCamera(52, 1, 0.06, 420); camara.rotation.order = 'YXZ';
-const sonido = new Sonido(), rend = new Rendimiento(render); let modo: Modo = 'menu', esc: Escena | null = null, juego: Juego | null = null, carga = { ms: 0, prep: 0, mb: 0 };
+const sonido = new Sonido(), rend = new Rendimiento(render); let modo: Modo = 'menu', esc: Escena | null = null, juego: Juego | null = null, carga = { ms: 0, prep: 0, mb: 0, fin: 0 };
 const entrada = new Entrada(() => modo === 'juego'), expo = () => 1.65 * ajustes.brillo / 100;
 
 function ajustarTamano() {
@@ -40,7 +40,7 @@ async function entrar(p: Partida | null): Promise<boolean> {
       const e = new Escena(render); let a = 0, b = 0; const ver = () => barra((a * .32 + b * .66)); ajustarTamano(); e.tamano(innerWidth, innerHeight, 1, 1); esc = e; e.n.motor.U.uExpo.value = expo();
       await Promise.all([e.preparar(f => { a = f; ver(); }), e.traer(zona, camara, f => { b = f; ver(); })]); e.efectos.alCaer = q => sonido.casquillo(q); juego = new Juego(e, entrada, sonido, camara); sonido.visible = (a, b, c, d, f, g) => e.mundo.visible(a, b, c, d, f, g);
     }
-    const prep = performance.now(); ajustarTamano(); juego!.empezar(p?.dif ?? ajustes.dif, p); ubicar(); await esc.n.motor.compilar(camara); esc.calentar(camara, juego!.jugador, juego!.arma); barra(1); carga = { ms: performance.now() - ini, prep: performance.now() - prep, mb: (performance.getEntriesByType('resource').slice(n) as PerformanceResourceTiming[]).reduce((s, r) => s + r.encodedBodySize, 0) / 1e6 }; return true;
+    const prep = performance.now(); ajustarTamano(); juego!.empezar(p?.dif ?? ajustes.dif, p); ubicar(); await esc.n.motor.compilar(camara); esc.calentar(camara, juego!.jugador, juego!.arma); barra(1); carga = { fin: performance.now(), ms: performance.now() - ini, prep: performance.now() - prep, mb: (performance.getEntriesByType('resource').slice(n) as PerformanceResourceTiming[]).reduce((s, r) => s + r.encodedBodySize, 0) / 1e6 }; return true;
   } catch (e) {
     console.warn('No se pudo cargar', zona, e); salir(); menu('menu'); texto('#m-datos', `No se pudo cargar (${e instanceof Error ? e.message : e}). Revisa la conexión y vuelve a intentarlo.`); return false;
   } finally { $('#portada').hidden = !!esc; if (!esc) $('#carga').hidden = true; }
@@ -96,7 +96,7 @@ function menu(m: 'menu' | 'pausa' | 'muerte' | 'final') {
   } else if (m === 'muerte') {
     texto('#m-titulo', 'Zarcillo cayó'); texto('#m-texto', 'Vuelves al último punto guardado.'); botones(['m-seguir', 'Reintentar', () => { const q = leerPartida(); if (q) q.muertes++; jugar(q); }], ['m-nueva', 'Reiniciar misión', () => jugar()], AJUSTES, SALIR);
   } else {
-    const g = M!; texto('#m-titulo', 'Misión cumplida'); texto('#m-texto', 'El expediente Bajamar va camino a Faro y NEREA no volverá a encenderse.');
+    const g = M!; texto('#m-titulo', 'Misión cumplida'); texto('#m-texto', 'El expediente Bajamar va camino a Faro y NEREA quedó muda. A las 02:40 el Aurora pasó de largo.');
     datos = `Rango: ${g.rango()}. Dificultad ${g.reglas.nombre}. Tiempo ${reloj(g.tiempo)}. Veces detectado: ${g.detecciones}. Alarmas: ${g.alarmas}. Guardias neutralizados: ${g.bajas}. Puntería: ${g.disparos ? Math.round(100 * g.aciertos / g.disparos) : 0} %. Caídas: ${g.muertes}. Fecha: ${new Date().toLocaleDateString('es-PE', { day: '2-digit', month: '2-digit', year: 'numeric' })}.`;
     botones(['m-nueva', 'Jugar de nuevo', () => jugar()], AJUSTES, SALIR);
   }
@@ -123,9 +123,10 @@ for (const k of ['sens', 'sensmira', 'asist', 'brillo', 'sensgiro', 'efectos', '
     esc.n.motor.U.uExpo.value = expo(); $('#menu').classList.add('viendo'); clearTimeout(tBrillo); tBrillo = window.setTimeout(() => $('#menu').classList.remove('viendo'), 1200);
   });
 }
-for (const k of ['invertir', 'debug'] as const) {
+sonido.silencio(ajustes.silencio); $('#a-silencio').parentElement!.hidden = !('audioSession' in navigator);
+for (const k of ['invertir', 'debug', 'silencio'] as const) {
   const i = $<HTMLInputElement>('#a-' + k); i.checked = ajustes[k];
-  i.addEventListener('change', () => { ajustes[k] = i.checked; guardarAjustes(); });
+  i.addEventListener('change', () => { ajustes[k] = i.checked; guardarAjustes(); if (k === 'silencio') sonido.silencio(i.checked); });
 }
 // Giroscopio: el permiso de Safari solo aparece dentro de un toque, por eso son botones
 const giros = [...document.querySelectorAll<HTMLButtonElement>('#a-giro button')], verGiro = (t = '') => { giros.forEach((b, i) => b.setAttribute('aria-checked', String(i === ajustes.giro))); texto('#a-giro-aviso', t); };
@@ -147,7 +148,7 @@ function marca(e: HTMLElement, o: { x: number; y: number; z: number } | null, sa
   x = Math.max(-.8, Math.min(.8, x)); y = Math.max(Math.abs(x) > .79 ? -.05 : -.45, Math.min(.62, y)); e.style.transform = `translate(${((x + 1) / 2 * innerWidth).toFixed(1)}px,${((1 - y) / 2 * innerHeight).toFixed(1)}px)`; e.classList.toggle('salida', salida); const t = Math.round(Math.hypot(o.x - j.p.x, o.z - j.p.z)) + ' m', s = e.lastElementChild!; if (s.textContent !== t) s.textContent = t; e.style.opacity = Math.hypot(x, y) < .12 ? '.35' : '1';
 }
 function hud(dt: number) {
-  const est = (s: string) => $(s).style, G = juego!, j = G.jugador, a = G.arma; G.tRadio -= dt; texto('#radio', G.radioTexto); est('#radio').opacity = G.tRadio > 0 ? '1' : '0'; texto('#aviso', G.aviso); est('#aviso').opacity = G.tAviso > 0 ? '1' : '0';
+  const est = (s: string) => $(s).style, G = juego!, j = G.jugador, a = G.arma; G.tRadio -= dt; texto('#radio', G.radioTexto); est('#radio').opacity = G.tRadio > 0 ? '1' : '0'; texto('#aviso', G.aviso); { const [a, b = ''] = G.rotulo.split('|'); texto('#rotulo b', a); texto('#rotulo span', b); est('#rotulo').opacity = G.tRotulo > 0 ? '1' : '0'; } est('#aviso').opacity = G.tAviso > 0 ? '1' : '0';
   est('#acierto').opacity = G.tAcierto > 0 ? '1' : '0'; est('#amenaza').opacity = String(G.tDano); est('#amenaza').transform = `rotate(${-G.dirDano}rad)`; est('#vida i').transform = `scaleX(${j.vida / 100})`; $('#vida').classList.toggle('baja', j.vida < 35);
   texto('#balas small', FICHAS[a.actual].nombre); texto('#balas b', a.recargando > 0 && !a.ficha.sueltos ? '··' : String(a.carga[a.actual])); texto('#balas span', String(a.reserva[a.actual])); $('#b-arma').hidden = a.tiene.size < 2;
   est('#mira').opacity = String((1 - a.mira) * (1 - a.lapa)); $('#mira').classList.toggle('enemigo', G.asistido); est('#mira').setProperty('--a', (4 + a.dispersion(j.vel, j.agachado) * 700).toFixed(1) + 'px'); $('#b-apuntar').classList.toggle('activo', entrada.apuntar); $('#b-agachar').classList.toggle('activo', j.agachado);
@@ -178,7 +179,7 @@ function cuadro(ahora: number) {
 /** `pasos` adelanta varios pasos de simulación por cuadro y `alPaso` corre antes de cada uno: así un jugador automático recorre la misión entera en poco tiempo. */
 const pruebas = { congelarEscala: false, pasos: 0, alPaso: null as (() => void) | null };
 if (debugPorUrl) (window as any).__garua = {
-  pruebas, largo, entrada, ajustes, camara, rend, render, medir, entrar, jugar, salir, menu, leerPartida, get esc() { return esc; }, get juego() { return juego; }, get jugador() { return juego?.jugador; }, get nav() { return esc?.nav; },
+  pruebas, largo, entrada, ajustes, camara, rend, render, medir, entrar, jugar, salir, menu, leerPartida, get esc() { return esc; }, get carga() { return carga; }, sonido, get juego() { return juego; }, get jugador() { return juego?.jugador; }, get nav() { return esc?.nav; },
   get estado() { const G = juego; return { modo, zona: G?.zona, zonas: esc ? [...esc.n.zonas].filter(z => esc!.tiene(z)) : [], sala: esc?.n.actual.d.id, hechos: G ? [...G.mision.hechos] : [], vida: G?.jugador.vida, alarma: G?.alarma, deteccion: G?.deteccion, visto: G?.visto, llamadas: rend.llamadas, triangulos: rend.triangulos, fps: rend.fps(), cpu: rend.cpu, tiempo: G?.mision.tiempo, disparos: G?.mision.disparos, bajas: G?.mision.bajas, alarmas: G?.mision.alarmas, guardias: G?.guardias.map(g => ({ id: g.id, e: g.estado, x: g.p.x, z: g.p.z })), memoria: esc?.memoria() }; },
 };
 

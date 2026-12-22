@@ -69,7 +69,7 @@ def pinta(at):
     def capa(k, col, me, ru): c[:] = c*(1-k[:, None])+np.asarray(col, np.float32)*k[:, None]; met[:] = met*(1-k)+me*k; rug[:] = rug*(1-k)+(ru if np.ndim(ru) == 0 else ru)*k
     if not at.startswith('manos'):
         var = (.86+.28*f3)[:, None]
-        pon(mat == 0, np.array([.088, .091, .099])*var, 1, .37+.13*(f3-.5)+.10*(f2-.5)); pon(mat == 1, np.array([.0175, .0180, .0190])*(.8+.4*f3)[:, None]+.006*np.clip(cur, 0, 1)[:, None], 0, .60+.16*(f3-.5)-.10*sp(.1, .8, cur)); pon(mat == 2, np.array([.46, .445, .425])*var, 1, .27+.16*(raya-.5)); pon(mat == 3, np.array([.060, .056, .048])*var, 0, .56+.18*(f3-.5)); pon(mat == 4, np.array([.080, .081, .086])*var, 1, .40+.12*(f2-.5)); pon(mat == 5, (.10, .55, .26), 0, .25); pon(mat == 6, (.62, .62, .58), 0, .5); pon(mat == 7, (.78, .50, .20), 1, .24); pon(mat == 8, np.array([.34, .022, .018])*var, 0, .36+.10*(f2-.5)); pon(mat == 9, (.004, .005, .006), 0, .10)
+        pon(mat == 0, np.array([.088, .091, .099])*var, 1, .37+.13*(f3-.5)+.10*(f2-.5)); pon(mat == 1, np.array([.0175, .0180, .0190])*(.8+.4*f3)[:, None]+.006*np.clip(cur, 0, 1)[:, None], 0, .60+.16*(f3-.5)-.10*sp(.1, .8, cur)); pon(mat == 2, np.array([.46, .445, .425])*var, 1, .27+.16*(raya-.5)); pon(mat == 3, np.array([.060, .056, .048])*var, 0, .56+.18*(f3-.5)); pon(mat == 4, np.array([.080, .081, .086])*var, 1, .40+.12*(f2-.5)); pon(mat == 5, (.10, .55, .26), 0, .25); pon(mat == 6, (.62, .62, .58), 0, .5); pon(mat == 7, (.78, .50, .20), 1, .24); pon(mat == 8, np.array([.150, .0105, .0085])*var, 0, .46+.14*(f2-.5)); pon(mat == 9, (.004, .005, .006), 0, .10)
         ac = (mat == 0)|(mat == 4); capa(filo(.62, 1.5)*ac*.85, (.43, .42, .40), 1, .30); capa(filo(.55, 1.3)*(mat == 3)*.9, (.50, .50, .49), 1, .36); capa(sp(.735, .80, raya)*ac*.35*(cur > -.2), (.20, .20, .20), 1, .30)
         rug[:] = np.clip(rug-.10*sp(.35, .8, huella)*ac+.13*sp(.45, .85, imp)*ac, .18, .95); capa(hondo*.55*(mat != 5)*(mat != 6)*sp(.3, .7, f3+.2), (.016, .0155, .0145), 0, .88)
         # Hollín en la boca y rótulos pintados sobre el grabado
@@ -81,6 +81,10 @@ def pinta(at):
         elif at == 'tordo1':
             c0 = p == 0; q = c0 & (x < -11); t[q] = np.minimum(en(S[5], z[q]-66, y[q]+5), en(S[7], z[q]-116, y[q]-9.5)); q = c0 & (x > 11); t[q] = en(S[6], -(z[q]-70), y[q]+5); capa((1-sp(-.02, .06, t))*.92, bl, 0, .62); capa(sp(-236, -258, z)*c0*(mat == 0)*.75*sp(.3, .6, f3+.25), (.012, .011, .010), 0, .8)
         elif at == 'peli':
+            # Vaina de plástico: estrías a lo largo y cierre en estrella en la punta
+            q = mat == 8; suelto = p == 3; zi = 8+21.5*np.clip(np.round((z-8)/21.5), 0, 3); u, v = np.where(suelto, x, x+28.5), np.where(suelto, y, z-zi); R_ = np.maximum(np.hypot(u, v), 1e-3); th = np.arctan2(v, u); et = np.where(suelto[:, None], np.stack([-v, u, u*0], 1), np.stack([-v, u*0, u], 1))/R_[:, None]
+            tapa_ = np.abs(np.where(suelto, G[:, 2], G[:, 1])) > .8; k = np.where(tapa_, .55*np.sign(np.sin(8*th))*np.exp(-(np.sin(4*th)*R_/1.1)**2)*(R_ > 1.4), .42*np.sin(30*th))*q; nt[:, :2] += np.stack([(et*T).sum(1), (et*B).sum(1)], 1)*k[:, None]
+            c[q & tapa_] *= (1-.65*np.exp(-(np.sin(4*th)*R_/.8)**2))[q & tapa_][:, None]; c[q & (R_ < 1.6) & tapa_] *= .35; capa(q*.35*sp(.35, .8, f1), (.020, .014, .012), 0, .7)
             c0 = p == 0; q = c0 & (x > 12); t[q] = en(S[8], -(z[q]-76), y[q]+6); q = c0 & (x < -12) & (z > 88); t[q] = en(S[9], z[q]-92, y[q]+13); capa((1-sp(-.02, .06, t))*.92, bl, 0, .62); capa(sp(-392, -412, z)*c0*sp(-8, 2, y)*.75*sp(.3, .6, f3+.25), (.012, .011, .010), 0, .8)
         elif at == 'lapa': q = z > 9; t[q] = en(S[10], x[q]+4, y[q]-55.3); capa((1-sp(-.02, .06, t))*.92, (.42, .43, .42), 0, .6)
         emi[mat == 5] = 1; sel = met

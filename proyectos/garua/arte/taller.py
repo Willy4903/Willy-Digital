@@ -68,8 +68,8 @@ class Taller:
                 a, b, c, d = i/nx, (i+1)/nx, j/ny, (j+1)/ny; X = lambda t: x0+(x1-x0)*t; Y = lambda t: y0+(y1-y0)*t; U = lambda t: uv[0]+(uv[2]-uv[0])*t; W = lambda t: uv[1]+(uv[3]-uv[1])*t
                 s.poli(m.p([(X(a), Y(c), z), (X(b), Y(c), z), (X(b), Y(d), z), (X(a), Y(d), z)]), m.d([(0, 0, 1)]*4), [(U(a), W(c)), (U(b), W(c)), (U(b), W(d)), (U(a), W(d))], col)
 
-    def torno(s, m, perfil, lados=12, col=(1, 1, 1, 1), esc=1., suave=40):
-        """Revolución de un perfil [(radio, y)] alrededor de Y. Los quiebres mayores a `suave` grados quedan vivos."""
+    def torno(s, m, perfil, lados=12, col=(1, 1, 1, 1), esc=1., suave=40, veta=None):
+        """Revolución de un perfil [(radio, y)] alrededor de Y. Los quiebres mayores a `suave` grados quedan vivos. `veta` = (u, v) gira la textura para que la veta corra a lo largo del eje, desde ese punto."""
         P = np.array(perfil, float); T = np.diff(P, axis=0); L = np.hypot(T[:, 0], T[:, 1]); Nn = np.stack([T[:, 1], -T[:, 0]], 1)/np.maximum(L, 1e-9)[:, None]; acu = np.r_[0, np.cumsum(L)]
         A = np.arange(lados+1)/lados*2*np.pi; C, S = np.cos(A), np.sin(A); rm = P[:, 0].max()
         for i in range(len(T)):
@@ -78,7 +78,7 @@ class Taller:
             if i < len(T)-1 and Nn[i+1]@Nn[i] > math.cos(math.radians(suave)): nb = Nn[i+1]*L[i+1]+Nn[i]*L[i]
             na, nb = na/np.linalg.norm(na), nb/np.linalg.norm(nb); V, N, U = [], [], []
             for (r, y), n, u in ((P[i], na, acu[i]), (P[i+1], nb, acu[i+1])):
-                V.append(np.stack([r*C, np.full_like(C, y), -r*S], 1)); N.append(np.stack([n[0]*C, np.full_like(C, n[1]), -n[0]*S], 1)); U.append(np.stack([A*rm/esc, np.full_like(A, u/esc)], 1))
+                V.append(np.stack([r*C, np.full_like(C, y), -r*S], 1)); N.append(np.stack([n[0]*C, np.full_like(C, n[1]), -n[0]*S], 1)); U.append(np.stack([A*rm/esc, np.full_like(A, u/esc)], 1) if veta is None else np.stack([np.full_like(A, veta[0]+u/esc), veta[1]+A*rm/esc], 1))
             k = lados+1; F = []
             for j in range(lados):
                 f = [j, j+1, k+j+1, k+j]

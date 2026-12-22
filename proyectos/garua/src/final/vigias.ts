@@ -28,6 +28,12 @@ export class Vigias {
     const P: number[] = [], C: number[] = [], I: number[] = []; for (const b of this.n.bloques.values()) for (const t of b.d.testigos) { const p = e.puertas.find(q => q.id === t.id); if (!p) continue; const x = [t.n[2], 0, -t.n[0]], k = P.length / 3, c = p.bloqueada ? [3.4, .13, .06] : [.05, 2.4, .5]; for (const [a, v] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) { P.push(t.c[0] + x[0] * a * .034, t.c[1] + v * .0115, t.c[2] + x[2] * a * .034); C.push(...c); } I.push(k, k + 1, k + 2, k, k + 2, k + 3); }
     this.geo.dispose(); const g = this.geo; g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(P), 3)); g.setAttribute('color', new THREE.BufferAttribute(new Float32Array(C), 3)); g.setIndex(I); this.led.visible = I.length > 0;
   }
+  /** Escopeta en el armero de la sala de guardia, con el mismo modelo que después se lleva en la mano. */
+  private escopeta: { m: THREE.Mesh[]; S: ReturnType<typeof uniSala>; U: Vista['U'] } | null = null; /** El juego lo apaga cuando el jugador la toma. */ hayEscopeta = true;
+  armero(piezas: THREE.Mesh[], tex: { c: THREE.Texture; n: THREE.Texture; o: THREE.Texture }) {
+    const S = uniSala(), U = { uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()) }, mat = materialMovil(this.n, tex, { ...S, ...U }), base = new THREE.Matrix4().makeRotationFromEuler(new THREE.Euler(Math.PI / 2 - .10, 0, 0, 'YXZ')).premultiply(new THREE.Matrix4().makeRotationY(-Math.PI / 2)).setPosition(14.60, .62, -11.9);
+    this.escopeta = { S, U, m: piezas.map(p => { const m = new THREE.Mesh(p.geometry, mat); m.frustumCulled = false; m.matrixAutoUpdate = m.matrixWorldAutoUpdate = false; p.updateMatrix(); m.matrixWorld.multiplyMatrices(base, new THREE.Matrix4().compose(p.position, p.quaternion, p.scale)); m.visible = false; this.n.motor.escena.add(m); return m; }) };
+  }
   private crea(cam: CamaraVig): Vista {
     const M = this.n.motor, S = uniSala(), U = { uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()) }, uL = { uLed: u(new THREE.Vector3()), uC: u(new THREE.Vector3(1, 0, 0)), uK: u(0) };
     const pon = (m: THREE.Mesh, orden: number) => { m.frustumCulled = false; m.matrixAutoUpdate = m.matrixWorldAutoUpdate = false; m.renderOrder = orden; M.escena.add(m); return m; }, m = pon(new THREE.Mesh(this.pieza.geometry, materialMovil(this.n, this.tex, { ...S, ...U })), 0);
@@ -38,6 +44,7 @@ export class Vigias {
   }
   private m4 = new THREE.Matrix4(); private e = new THREE.Euler(0, 0, 0, 'YXZ'); private q = new THREE.Quaternion(); private v = new THREE.Vector3(); private esc = new THREE.Vector3();
   actualizar(_dt: number, t: number, _cam: THREE.Camera, camaras: CamaraVig[]) {
+    const E = this.escopeta; if (E) { const s = this.n.salas.get('guardia'), v = this.hayEscopeta && !!s?.visible; for (const m of E.m) m.visible = v; if (v) { copiaSala(E.S, s!.U); this.n.luzEn(this.v.set(14.2, 1.2, -11.9), this.sh, this.cl, .8, s!); for (let i = 0; i < 9; i++) E.U.uSH.value[i].fromArray(this.sh, i * 3); E.U.uClaveD.value.copy(this.cl.dir); E.U.uClaveC.value.copy(this.cl.color); } }
     for (const [c, x] of this.vistas) if (!camaras.includes(c)) { for (const m of [x.m, x.luz, x.haz]) { m.removeFromParent(); (m.material as THREE.Material).dispose(); if (m !== x.m) m.geometry.dispose(); } this.vistas.delete(c); }
     for (const c of camaras) {
       const s = this.n.salaEn(c.p.x, c.p.z); let x = this.vistas.get(c); if (!x) { if (!s.visible) continue; this.vistas.set(c, x = this.crea(c)); } x.m.visible = x.luz.visible = x.haz.visible = s.visible; if (!s.visible) continue;
@@ -49,5 +56,5 @@ export class Vigias {
     }
   }
   private m4b = new THREE.Matrix4();
-  liberar() { this.vistas.forEach(x => { for (const m of [x.m, x.luz, x.haz]) { m.removeFromParent(); (m.material as THREE.Material).dispose(); m.geometry.dispose(); } }); this.vistas.clear(); this.led.removeFromParent(); this.geo.dispose(); (this.led.material as THREE.Material).dispose(); }
+  liberar() { if (this.escopeta) { (this.escopeta.m[0].material as THREE.Material).dispose(); for (const m of this.escopeta.m) m.removeFromParent(); } this.vistas.forEach(x => { for (const m of [x.m, x.luz, x.haz]) { m.removeFromParent(); (m.material as THREE.Material).dispose(); m.geometry.dispose(); } }); this.vistas.clear(); this.led.removeFromParent(); this.geo.dispose(); (this.led.material as THREE.Material).dispose(); }
 }

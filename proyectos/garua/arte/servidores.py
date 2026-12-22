@@ -1,6 +1,7 @@
 """Sala de servidores y núcleo NEREA. Uso: python3 servidores.py (deja escena_servidores.npz y luces_servidores.json)"""
 import sys; sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from kit import *
+from contextlib import nullcontext
 S = Sala('servidores', -17.85, 1.85, -45.85, -28.15, 4.5); VS = {'s': [(-9, 1.6, 2.4)], 'e': [(-40, 2.0, 2.4)]}; EJE = -9.0
 NEGRO, FRIO = tinte('2b3236', 2.), (72, 98, 112); led = lambda c: (*c, 1)
 VERDE_L, AZUL_L, AMBAR_L, CIAN = (.10, 2.6, .55), (.12, .75, 3.4), (3.0, 1.15, .06), (.30, 2.2, 3.4)
@@ -87,17 +88,26 @@ with movil('palanca'): T.pieza('esmalte', 'V'); T.torno(c.en((0, .84, .20)), [(.
 bloque_choque(c, -1.36, 1.36, 0, .80, -.42, .42); poner('silla', -10.0, -42.25, PI+.5, y=.16, caja=(.6, .88, .6), opaca=False); cartel(S.en('n', -14.6).en((0, 0, .031)), 'nereaE', -1.5, 1.5, 1.7, 2.40)
 
 # ---------- Aire acondicionado, tableros y detalles ----------
-def clima(m, w=1.9, h=2.05, f=.82):
+def cifras(m, x, y, a, t, z, col):
+    """Dígitos de siete segmentos hechos con paneles luminosos."""
+    S = {'0': 'abcdef', '1': 'bc', '2': 'abged', '3': 'abgcd', '4': 'fgbc', '5': 'afgcd', '6': 'afgedc', '7': 'abc', '8': 'abcdefg', '9': 'abcdfg'}; w, g = a*.52, a*.11
+    P = dict(a=(g, w-g, a-g, a), d=(g, w-g, 0, g), g=(g, w-g, a/2-g/2, a/2+g/2), f=(0, g, a/2+g/3, a-g*.6), b=(w-g, w, a/2+g/3, a-g*.6), e=(0, g, g*.6, a/2-g/3), c=(w-g, w, g*.6, a/2-g/3))
+    for i, k in enumerate(t): [T.panel(m, x+i*a*.72+P[q][0], x+i*a*.72+P[q][1], y+P[q][2], y+P[q][3], z, col) for q in S[k]]
+def clima(m, w=1.9, h=2.05, f=.82, id='', grados='18'):
     T.pieza('esmalte', 'M', .8); T.caja(m, -w/2, w/2, .05, h, 0, f, .012, 'z- y-', tinte('8b979a', 1.6), esc=1); T.pieza('esmalte', 'M', .5); T.caja(m, -w/2+.02, w/2-.02, 0, .05, .02, f-.03, 0, 'z- y- y+', NEGRO, esc=1); T.pieza('esmalte', 'V')
     for i in range(3): a, b = -w/2+.06+i*(w-.12)/3, -w/2+.06+(i+1)*(w-.12)/3; T.caja(m, a+.008, b-.008, .14, h-.52, f-.002, f+.010, .003, 'z-', tinte('8b979a', 1.6), esc=1); [T.caja(m, a+.03, b-.03, y, y+.018, f+.009, f+.014, .001, 'z-', tinte('454f53', 1.5), esc=1) for y in np.arange(.22, h-.62, .045)]
-    T.pieza('caucho', 'V'); T.caja(m, -.20, .20, h-.40, h-.14, f, f+.008, .002, 'z-', tinte('0b0e10', 1.)); T.pieza('emisivo', 'V', grupo=1); T.panel(m, -.16, .04, h-.36, h-.20, f+.009, led((.10, .75, .95))); T.pieza('emisivo', 'V', grupo=5); [T.panel(m, .08+i*.03, .092+i*.03, h-.29, h-.278, f+.009, led([VERDE_L, AMBAR_L, AZUL_L][i])) for i in range(3)]; bloque_choque(m, -w/2, w/2, 0, h, 0, f)
-clima(S.en('e', -33.4)); clima(S.en('e', -36.4)); clima(S.en('n', -15.6)); clima(S.en('n', -2.2)); clima(S.en('s', -14.6))
+    T.pieza('caucho', 'V'); T.caja(m, -.20, .20, h-.40, h-.14, f, f+.008, .002, 'z-', tinte('0b0e10', 1.)); T.panel(m, -.168, .048, h-.372, h-.188, f+.0085, tinte('04181d', 1.))
+    with (movil(id) if id else nullcontext()): T.pieza('emisivo', 'V', grupo=1); cifras(m, -.150, h-.345, .125, grados, f+.0095, led((.25, 1.7, 2.1))); [T.panel(m, .008+i*.012, .016+i*.012, h-.345, h-.345+.030*(i+1), f+.0095, led((.15, 1.0, 1.3))) for i in range(3)]
+    T.pieza('emisivo', 'V', grupo=5); [T.panel(m, .08+i*.03, .092+i*.03, h-.29, h-.278, f+.009, led([VERDE_L, AMBAR_L, AZUL_L][i])) for i in range(3)]; bloque_choque(m, -w/2, w/2, 0, h, 0, f)
+clima(S.en('e', -33.4)); clima(S.en('e', -36.4), id='frioB', grados='16'); clima(S.en('n', -15.6), id='frioA', grados='16'); clima(S.en('n', -2.2)); clima(S.en('s', -14.6))
 for z in (-33.4, -36.4): T.pieza('esmalte', 'M', .6); T.caja(S.en('e', z), -.62, .62, 2.05, 3.9, .12, .68, .008, 'y-', tinte('9aa3a3', 1.4), esc=1)
 tuberia([(-17.62, 4.0, -45.8), (-17.62, 4.0, -28.2)], .11, AZUL, bridas=(4.2, 11.0)); tuberia([(-17.30, 3.86, -45.8), (-17.30, 3.86, -28.2)], .07, VERDE, lados=12, bridas=(6.0, 13.0)); [soporte((-17.8, z), (-17.1, z), 3.78, 4.5) for z in np.arange(-44, -28.5, 2.9)]
 for x, z, e in ((-15.15, -33.5, 'on'), (-15.15, -39.0, 'on'), (-11.75, -33.0, 'on'), (-11.75, -39.0, 'no'), (EJE, -30.0, 'on'), (EJE, -35.5, 'on'), (EJE, -40.2, 'no'), (-6.25, -33.0, 'no'), (-6.25, -39.0, 'on'), (-2.85, -33.5, 'on'), (-2.85, -39.2, 'parpadeo'), (-15.4, -43.6, 'on'), (-2.6, -43.6, 'on'), (.6, -40.0, 'on')): lampara(Marco((x, 3.62, z), PI/2 if x != EJE else 0), e, 4.5, luz=FRIO)
 objeto('gabinete', Marco((-6.95, .02, -28.42), PI)); objeto('gabinete', Marco((-6.40, .02, -28.42), PI)); choque(-7.25, -6.1, 0, 1.15, -28.7, -28.15); objeto('tablero', S.en('s', -5.4, 1.55, .078)); bajante(S.en('s', -5.4), 1.82, 4.4); objeto('extintor', S.en('s', -11.0, .62, .115)); placa(S.en('s', -11.0), 'extintor', 0, 1.62, .21, .294, z=.03); placa(S.en('s', -7.6), 'alta', 0, 1.62, .24, .32, z=.03); placa(S.en('s', -10.4), 'ruido', 0, 1.62, .26, .26, z=.03)
 panel_alarma(S.en('s', -12.2, 0, .03)); panel_alarma(S.en('e', -42.4, 0, .03)); baliza(S.en('n', -13.0, 3.4)); baliza(S.en('s', -3.0, 3.4)); camara(S.en('n', -5.6, 2.75, .03), 'servidores1', -.35); camara(S.en('s', .9, 2.7, .03), 'servidores2', .5)
-poner('carrito', -13.9, -29.1, .1, caja=(1.3, .96, .8), opaca=False); objeto('portatil', Marco((-13.95, .865, -29.1), PI+.2)); poner('carton', -16.9, -29.0, .3, caja=(.44, .34, .5)); poner('carton', -17.2, -29.6, -.2, caja=(.44, .34, .5)); poner('carton', -16.95, -29.1, .1, y=.33); objeto('escalerilla', Marco((1.30, 0, -29.3), -PI/2)); choque(1.05, 1.6, 0, 2.1, -29.7, -28.9)
+poner('carrito', -13.9, -29.1, .1, caja=(1.3, .96, .8), opaca=False); objeto('portatil', Marco((-14.15, .865, -29.1), PI+.2))
+with movil('cs'): objeto('municion', Marco((-13.55, .865, -29.02), .3)); objeto('municion', Marco((-13.52, .865, -29.2), -.2))
+poner('carton', -16.9, -29.0, .3, caja=(.44, .34, .5)); poner('carton', -17.2, -29.6, -.2, caja=(.44, .34, .5)); poner('carton', -16.95, -29.1, .1, y=.33); objeto('escalerilla', Marco((1.30, 0, -29.3), -PI/2)); choque(1.05, 1.6, 0, 2.1, -29.7, -28.9)
 # Baldosa levantada: se ve el entrepiso con cables
 T.pieza('esmalte', 'V'); T.caja(Marco((-6.9, 0, -30.2), .4), -.29, .29, 0, .035, -.29, .29, .004, 'y-', tinte('8a9295', 1.5), esc=1); T.pieza('acero', 'V'); q = Marco((-6.9, .035, -30.2), .4); [T.torno(q.en((x, 0, 0)), [(.055, 0), (.055, .006), (.03, .02), (.012, .03), (.012, .08), (0, .08)], 14, tinte('2a2d2e', 1.4)) for x in (-.13, .13)]; T.tubo(q.p([(-.13, .075, 0), (0, .078, 0), (.13, .075, 0)]), .010, 7, tinte('2a2d2e', 1.4))
 

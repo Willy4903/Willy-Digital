@@ -1,6 +1,6 @@
 const CLAVE = 'garua.ajustes', PARTIDA = 'garua.partida';
 /** `escala` es la resolución que dejó la última medición (0: sin medir). `giro`: 0 apagado, 1 solo al apuntar, 2 siempre; al 100 % la mira gira lo mismo que el teléfono. */
-export const ajustes = { dif: 1, sens: 100, sensmira: 70, asist: 60, brillo: 100, giro: 0, sensgiro: 200, efectos: 100, musica: 70, invertir: false, debug: false, escala: 0 };
+export const ajustes = { dif: 1, sens: 100, sensmira: 70, asist: 60, brillo: 100, giro: 0, sensgiro: 200, efectos: 100, musica: 70, invertir: false, silencio: false, debug: false, escala: 0 };
 import type { Zona } from './final/plano';
 import type { IdArma } from './arsenal';
 /** Punto de control: se guarda al entrar a una zona y al cumplir cada objetivo. */

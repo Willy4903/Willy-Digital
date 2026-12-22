@@ -59,7 +59,7 @@ ENSERES = reparte([(1024, [('metal_office_desk', 1024), ('worn_metal_rack', 1024
   (512, [(n, 256) for n in 'plastic_monobloc_chair_01 metal_stool_02 wall_clock metal_trash_can desk_lamp_arm_01 binder_notebook fire_alarm industrial_microscope bench_vice_01 hanging_industrial_lamp metal_toolbox ammo_box vintage_radio_transceiver_accessories'.split()])])
 ENSERES[0].update(cardboard_box_01=(1024, 1024, 512), television_02=(1536, 1024, 512), classic_laptop=(1024, 1536, 512), vintage_radio_transceiver=(1536, 1536, 512))
 EQUIPOS = reparte([(1024, [('overhead_crane', 1024), ('overhead_crane_trim', 1024)]), (1024, [('ocean_buoy', 1024), ('concrete_road_barrier', 1024)]), (512, [('portable_generator', 512), ('flood_lights', 512), ('wooden_crate_01', 512), ('wooden_military_crate', 512)]),
-  (512, [('utility_box_02', 512), ('portable_welding_cart', 512)]+[(n, 256) for n in 'old_tyre hand_truck metal_jerrycan_green propane_tank industrial_pastic_container security_light ladder_sectioned_01'.split()])])
+  (512, [('utility_box_02', 512), ('portable_welding_cart', 512)]+[(n, 256) for n in 'old_tyre hand_truck metal_jerrycan_green propane_tank industrial_pastic_container security_light ladder_sectioned_01 fire_alarm'.split()])])
 OTRA = {'vintage_radio_transceiver_accessories': 'vintage_radio_transceiver', 'overhead_crane_trim': 'overhead_crane'}; ALIAS = {'ocean_buoy': ['buoy']}
 def arregla(a, c):
     T = lambda t, tinta, w=600, h=160, tam=120, f='c': texto(w, h, [(t, h/2, tam, f)], tinta)
@@ -71,6 +71,7 @@ def arregla(a, c):
     elif a == 'ammo_box': tapa(c, (34, 276, 56, 218)); pega(c, T('TALASA  9 mm', '#a59a3c', 900, 150, 120), 48, 296, 30, 180, 1, .8)
     elif a == 'propane_tank': tapa(c, (150, 274, 72, 56), (236, 286, 22, 42))
     elif a == 'utility_box_02': tapa(c, (226, 376, 40, 42), (212, 506, 22, 44)); pega(c, rotulo('alta'), 228, 378, 34, 40, 1)
+    elif a == 'industrial_pastic_container': c[:] = np.clip((c.astype(np.float32)*.52+c.astype(np.float32).mean(2, keepdims=True)*.48)*np.float32([.80, .92, .78]), 0, 255).astype(np.uint8)      # azul de uso, no de fábrica
     elif a == 'wooden_military_crate': tapa(c, (282, 388, 22, 140), (0, 378, 14, 150))
 def atlas(n, sitio, AL):
     AN = 2048; C = np.zeros((AL, AN, 3), np.uint8); Nn = np.full((AL, AN, 3), (255, 128, 128), np.uint8); O = np.zeros((AL, AN, 3), np.uint8)

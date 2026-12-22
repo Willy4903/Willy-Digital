@@ -38,7 +38,7 @@ export class Escena {
   }
   /** Lo que se usa en todas las zonas: arma, manos, guardias y efectos. */
   async preparar(avance: (f: number) => void) {
-    const l = this.personajes; l.avance = avance; const [a, m, v] = await Promise.all([Arma3D.cargar(this.n, l), ModeloGuardia.cargar(this.n, l), Vigias.cargar(this.n, l)]); this.arma3d = a; this.modelo = m; this.vigias = v; this.efectos = new Efectos(this.n, this.mundo);
+    const l = this.personajes; l.avance = avance; const [a, m, v] = await Promise.all([Arma3D.cargar(this.n, l), ModeloGuardia.cargar(this.n, l), Vigias.cargar(this.n, l)]); this.arma3d = a; a.alArmero = (p, t) => this.vigias.armero(p, t); this.modelo = m; this.vigias = v; this.efectos = new Efectos(this.n, this.mundo);
   }
   /** Las otras armas y la Lapa llegan con la partida en marcha. */
   async traerArmas() { const l = this.personajes, a = this.arma3d; l.avance = () => {}; if (a.conLapa && a.tiene('pelicano')) return; await a.traerLapa(l); await a.traer('tordo', l); await a.traer('pelicano', l); }

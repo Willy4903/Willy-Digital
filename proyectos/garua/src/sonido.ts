@@ -20,7 +20,7 @@ export class Sonido {
   activar() {
     if (!this.ctx) {
       const C = window.AudioContext ?? (window as any).webkitAudioContext; if (!C) return; const c = this.ctx = new C({ latencyHint: 'interactive' }) as AudioContext, comp = c.createDynamicsCompressor(); comp.threshold.value = -14; comp.ratio.value = 5; comp.attack.value = .003; comp.release.value = .18;
-      const g = (v: number, d: AudioNode) => { const n = c.createGain(); n.gain.value = v; n.connect(d); return n; }; this.sal = g(.9, comp); comp.connect(c.destination); this.fx = g(this.vol.efectos, this.sal); this.amb = g(.55 * this.vol.efectos, this.sal); this.mus = g(.5 * this.vol.musica, this.sal); this.envio = g(1, this.sal); this.envio.disconnect();
+      const g = (v: number, d: AudioNode) => { const n = c.createGain(); n.gain.value = v; n.connect(d); return n; }; this.sal = g(.9, comp); comp.connect(c.destination); this.fx = g(this.vol.efectos, this.sal); this.amb = g(.42 * this.vol.efectos, this.sal); this.mus = g(.5 * this.vol.musica, this.sal); this.envio = g(1, this.sal); this.envio.disconnect();
       for (let i = 0; i < 2; i++) { const v = c.createConvolver(), q = g(0, this.fx); this.envio.connect(v); v.connect(q); this.ecos.push({ c: v, g: q }); } this.cargar();
     }
     if (this.ctx.state !== 'running') this.ctx.resume().then(() => { if (this.pausado) return; }).catch(() => {}); this.pausado = false;
@@ -31,7 +31,9 @@ export class Sonido {
     // La tira empieza con un pulso a los 50 ms: su posición real dice cuánto retraso agregó el códec
     await Promise.all(['pasos', 'armas', 'avisos', 'radio'].map(async n => { const b = await this.traer(n); if (!b) return; const d = b.getChannelData(0); let i = 0; const m = Math.min(d.length, b.sampleRate * .16); let p = 0; for (let k = 0; k < m; k++) p = Math.max(p, Math.abs(d[k])); while (i < m && Math.abs(d[i]) < p * .5) i++; this.tiras.set(n, { b, d: i / b.sampleRate }); })); if (this.menuPide) this.menu(true);
   }
-  volumen(efectos: number, musica: number) { this.vol = { efectos, musica }; if (!this.ctx) return; const t = this.ctx.currentTime; this.fx.gain.setTargetAtTime(efectos, t, .05); this.amb.gain.setTargetAtTime(.55 * efectos, t, .05); this.mus.gain.setTargetAtTime(.5 * musica, t, .05); }
+  volumen(efectos: number, musica: number) { this.vol = { efectos, musica }; if (!this.ctx) return; const t = this.ctx.currentTime; this.fx.gain.setTargetAtTime(efectos, t, .05); this.amb.gain.setTargetAtTime(.42 * efectos, t, .05); this.mus.gain.setTargetAtTime(.5 * musica, t, .05); }
+  /** Safari calla el audio de una página cuando el iPhone está en silencio, salvo que se declare como reproducción. */
+  silencio(suena: boolean) { const s = (navigator as any).audioSession; if (s) try { s.type = suena ? 'playback' : 'ambient'; } catch { /* versión sin este ajuste */ } }
   pausar() { this.pausado = true; this.ctx?.suspend().catch(() => {}); }
   oyente(x: number, y: number, z: number, yaw: number) {
     const l = this.ctx?.listener; this.o.x = x; this.o.y = y; this.o.z = z; if (!l) return; const fx = -Math.sin(yaw), fz = -Math.cos(yaw);
@@ -51,7 +53,7 @@ export class Sonido {
 
   // ---------- Bucles, lugar y música ----------
   private async bucle(n: string, vol: number, a: GainNode, f = 1.2) {
-    const c = this.ctx; if (!c) return; let b = this.bucles.get(n); if (!b) { if (vol <= 0) return; const q = { g: c.createGain(), s: null as any as AudioBufferSourceNode }; q.g.gain.value = 0; q.g.connect(a); this.bucles.set(n, b = q); const x = await this.traer(n); if (!x || this.bucles.get(n) !== q) { if (!x) this.bucles.delete(n); return; } const L = this.ind?.bucles[n] ?? this.ind?.musica[n] ?? x.duration - .4; q.s = c.createBufferSource(); q.s.buffer = x; q.s.loop = true; q.s.loopStart = .12; q.s.loopEnd = .12 + L; q.s.connect(q.g); const cero = this.t0 ??= c.currentTime + .05; q.s.start(c.currentTime, .12 + (this.ind?.musica[n] ? (c.currentTime - cero + L * 8) % L : Math.random() * L)); }
+    const c = this.ctx; if (!c) return; let b = this.bucles.get(n); if (!b) { if (vol <= 0) return; const q = { g: c.createGain(), s: null as any as AudioBufferSourceNode }; q.g.gain.value = 0; q.g.connect(a); this.bucles.set(n, b = q); const x = await this.traer(n); if (!x || this.bucles.get(n) !== q) { if (!x) this.bucles.delete(n); return; } const L = this.ind?.bucles?.[n] ?? this.ind?.musica?.[n] ?? x.duration - .4; q.s = c.createBufferSource(); q.s.buffer = x; q.s.loop = true; q.s.loopStart = .12; q.s.loopEnd = .12 + L; q.s.connect(q.g); const cero = this.t0 ??= c.currentTime + .05; q.s.start(c.currentTime, .12 + (this.ind?.musica?.[n] ? (c.currentTime - cero + L * 8) % L : Math.random() * L)); }
     b.g.gain.cancelScheduledValues(c.currentTime); b.g.gain.setTargetAtTime(vol, c.currentTime, f / 3);
   }
   private t0?: number;
@@ -81,7 +83,7 @@ export class Sonido {
   vacio() { this.clip('armas', 'vacio', .5); } recarga(a: IdArma) { if (a !== 'pelicano') this.clip('armas', 'recarga_' + a, .5, { eco: .5 }); } cartucho() { this.clip('armas', 'cartucho', .5, { eco: .5 }); }
   cambio() { this.clip('avisos', 'cambio', .4, { eco: .4 }); } recoger() { this.clip('avisos', 'recoger', .5, { eco: .4 }); } tela() { this.clip('avisos', 'tela', .3, { seco: true }); }
   aviso() { this.clip('avisos', 'aviso', .7, { seco: true }); } sospecha() { this.clip('avisos', 'sospecha', .35, { seco: true }); } exito() { this.clip('avisos', 'exito', .5, { seco: true }); } listo() { this.clip('avisos', 'listo', .5, { seco: true }); } toca() { this.clip('avisos', 'toca', .35, { seco: true }); }
-  camara(p: P2) { this.clip('avisos', 'camara', .8, { p }); } apagon() { this.clip('avisos', 'apagon', 1.1, { eco: 1.2 }); this.atenuar('servidores', .10); } compuerta(p: P2) { this.clip('avisos', 'compuerta', 2.4, { p: { ...p, y: 5 }, dist: 9, eco: 1.3 }); } lancha() { this.clip('avisos', 'lancha', .9); }
+  camara(p: P2) { this.clip('avisos', 'camara', .8, { p }); } apagon() { this.clip('avisos', 'apagon', 1.1, { eco: 1.2 }); this.atenuar('servidores', .10); } compuerta(p: P2) { this.clip('avisos', 'compuerta', 1.7, { p: { ...p, y: 5 }, dist: 9, eco: 1.3 }); } lancha() { this.clip('avisos', 'lancha', .9); }
   /** Goteras y crujidos sueltos alrededor del jugador. */
   detalle() { const l = this.lugar; if (l === 'muelle' || !l) return; const a = Math.random() * 6.28, r = 3 + Math.random() * 7, p = { x: this.o.x + Math.cos(a) * r, z: this.o.z + Math.sin(a) * r, y: l === 'hangar' ? 5 : 1 }; if (l === 'servidores') return; this.clip('avisos', l === 'hangar' && Math.random() < .5 ? 'cruje' : 'gotera', .4, { p, eco: 1.6 }); }
   voz(quien: 'guardia' | 'faro', p?: P2) { this.clip('radio', quien, quien === 'faro' ? .24 : .7, p ? { p: { ...p, y: 1.6 } } : { seco: true }); }

@@ -32,7 +32,7 @@ static R peliP(V p, int parte) {
   if (em < r.d) r = {em, 1}; else r.d = min(r.d, em);
   { float cj = caja(p, {0, -23, 295}, {16.8f, 41, 9}, 7); if (p.z > 297) { float k = p.y-roundf(p.y/5.5f)*5.5f; cj = umax(cj, -(L2(k, p.z-304.6f)-1.5f), .4f); } une(r, cj, 1); }
   // Portacartuchos lateral con cuatro cartuchos
-  if (p.x < 6) { float ba = caja(p, {-18.4f, -8, 40}, {3.f, 15, 47}, 1); une(r, ba, 1); for (int i = 0; i < 4; i++) { float z = 8+i*21.5f; float en = umax(fabsf(L2(p.x+28.5f, p.z-z)-10.6f)-1.5f, fabsf(p.y+10)-6.5f, .7f); une(r, en, 1); float cu = cily(p, -28.5f, z, -22, 26, 9.9f, 1.2f), la = cily(p, -28.5f, z, -31.5f, -18, 10.3f, .8f); une(r, cu, 8); une(r, umin(la, cily(p, -28.5f, z, -32, -30.6f, 11.2f, .4f), .3f), 7); } }
+  if (p.x < 6) { float ba = caja(p, {-18.4f, -8, 40}, {3.f, 15, 47}, 1); une(r, ba, 1); for (int i = 0; i < 4; i++) { float z = 8+i*21.5f; float en = umax(fabsf(L2(p.x+28.5f, p.z-z)-10.6f)-1.5f, fabsf(p.y+15)-6.5f, .7f); une(r, en, 1); float cu = cily(p, -28.5f, z, -31, 16, 9.9f, 1.2f), la = cily(p, -28.5f, z, -40.5f, -27, 10.3f, .8f); une(r, cu, 8); une(r, umin(la, cily(p, -28.5f, z, -41, -39.6f, 11.2f, .4f), .3f), 7); } }
   for (auto s : {V{0, -16, 70}, V{0, -16, 28}}) { float b = L2(p.y-s.y, p.z-s.z); r.d = max(r.d, -max(b-3.2f, 14-ax)); une(r, umax(b-2.8f, ax-17.f, .5f), 2); }
   { float b = L2(p.y+33, p.z-46.5f); une(r, umax(b-4.2f, ax-9.5f, .8f), 4); } return r;
 }

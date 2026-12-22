@@ -15,7 +15,7 @@ puerta(P.en('n', -6), 'salidaB', None, id='entrada', lado=-1, letrero=False); ca
 choque(-22.3, -6.8, 0, 5.2, -.15, .15); choque(-5.2, 22.3, 0, 5.2, -.15, .15); choque(-6.8, -5.2, 2.4, 5.2, -.15, .15)
 T.pieza('concreto', 'M', .8); T.caja(F, -7.7, -4.3, 2.82, 2.98, 0, 1.65, .02, 'z-', tinte('86857b', 1.6), esc=3); [barra((x, 4.2, .05), (x, 2.98, 1.45), .018, OSC, 6) for x in (-7.5, -4.5)]; T.pieza('metal', 'M', .6); T.caja(F, -7.72, -4.28, 2.90, 3.06, 1.64, 1.68, .006, '', FR, esc=2)
 for x in (-7.35, -4.65): farol(P.en('n', x, 2.25), L=(110, 66, 26), col=(15, 8.4, 3.2, 1))
-cartel(F, 'bajamar2', -9.9, -2.1, 3.22, 4.56, .012); placa(P.en('n', -4.35), 'riesgo', 0, 1.6, .30, .30); placa(P.en('n', -4.35), 'nofumar', 0, 1.22, .26, .26); cartel(F, 'logo', -13.6, -11.6, 2.0, 4.0, .012)
+cartel(F, 'bajamar2', -9.9, -2.1, 3.22, 4.56, .012); placa(P.en('n', -4.35), 'riesgo', 0, 1.6, .30, .30); placa(P.en('n', -4.35), 'nofumar', 0, 1.22, .26, .26); cartel(F, 'logoB', -13.45, -11.75, 2.05, 3.85, .012)
 for i, (x, w, h) in enumerate(VEN):                          # ventanas: las del vestíbulo dejan salir su luz
     m = P.en('n', x, 1.95 if i < 2 else 2.1); T.pieza('metal', 'M', .7); [T.caja(m, *q, -.02, .09, .008, 'z-', MARCO, esc=2) for q in ((-w/2-.05, w/2+.05, -h/2-.07, -h/2), (-w/2-.05, w/2+.05, h/2, h/2+.06), (-w/2-.05, -w/2, -h/2, h/2), (w/2, w/2+.05, -h/2, h/2))]
     c = ((2.3, 1.75, .95), (90, 68, 36)) if i < 2 or i == 3 else None
@@ -53,11 +53,11 @@ for x in (-20.6, -16.8, -12.6, -9.0, 9.2, 11.6, 15.2, 18.4): objeto('llanta', Ma
 
 # ---------- Muelle de madera ----------
 suelo('tablas', -3.8, 3.8, 24.0, 50.0, (3.58, 3.58), 3.8); MAD = tinte('6b5641', 1.5)
-for g in (-1, 1): T.pieza('tablas', 'M', .7); T.caja(MUNDO, g*3.9-.12, g*3.9+.12, -.30, .16, 24.0, 50.05, .02, 'z-', MAD, esc=3.58); choque(g*3.9-.12, g*3.9+.12, 0, 1.1, 24.0, 50.1, opaca=False)
-T.pieza('tablas', 'M', .7); T.caja(MUNDO, -4.02, 4.02, -.30, .16, 49.95, 50.2, .02, '', MAD, esc=3.58); choque(-4.0, 4.0, 0, 1.1, 49.95, 50.2, opaca=False); T.pieza('tablas', 'M', .4)
+for g in (-1, 1): T.pieza('madera', 'M', .7); T.caja(MUNDO, g*3.9-.12, g*3.9+.12, -.30, .16, 24.0, 50.05, .02, 'z-', MAD, esc=3.58); choque(g*3.9-.12, g*3.9+.12, 0, 1.1, 24.0, 50.1, opaca=False)
+T.pieza('madera', 'M', .7); T.caja(MUNDO, -4.02, 4.02, -.30, .16, 49.95, 50.2, .02, '', MAD, esc=3.58); choque(-4.0, 4.0, 0, 1.1, 49.95, 50.2, opaca=False); T.pieza('madera', 'M', .4)
 for z in np.arange(26.0, 50.1, 3.0):
-    T.pieza('tablas', 'M', .4); T.caja(MUNDO, -3.95, 3.95, -.55, -.28, z-.13, z+.13, .015, 'y+', tinte('4c4034', 1.4), esc=3.58)
-    for g in (-1, 1): T.pieza('techo', 'V'); T.torno(Marco((g*3.72, -2.2, z)), [(.17, 0), (.17, .9), (.16, 1.9)], 12, tinte('3c3a30', 1.3), 1.4, suave=30); alto = 1.12; T.torno(Marco((g*3.92, .12, z)), [(.085, 0), (.08, alto-.05), (.06, alto), (0, alto+.01)], 10, MAD, 1.2, suave=35)
+    T.pieza('madera', 'M', .4); T.caja(MUNDO, -3.95, 3.95, -.55, -.28, z-.13, z+.13, .015, 'y+', tinte('4c4034', 1.4), esc=3.58)
+    for g in (-1, 1): T.pieza('madera', 'V'); T.torno(Marco((g*3.72, -2.2, z)), [(.17, 0), (.17, .9), (.16, 1.9)], 12, tinte('4c4034', 1.3), 9., suave=30, veta=(z*.21, (round(z*3) % 16)/16+.004)); alto = 1.12; T.torno(Marco((g*3.92, .12, z)), [(.085, 0), (.08, alto-.05), (.06, alto), (0, alto+.01)], 10, MAD, 9., suave=35, veta=(z*.37+g*.2, (round(z*5+g) % 16)/16+.003))
 for g in (-1, 1):
     for h in (.62, 1.06): soga([(g*3.92, h+.03, 26.0+3*i*.5) if i % 2 == 0 else (g*3.92, h-.09, 26.0+3*i*.5) for i in range(17)], .017, '7d6e52', 4)
 T.pieza('acero', 'V'); [T.tubo([(x, -1.8, 50.28), (x, .0, 50.28), (x, .75, 50.26), (x, .85, 50.0)], .024, 7, tinte('a8892c', 1.2)) for x in (-1.75, -1.3)]; [T.tubo([(-1.75, y, 50.28), (-1.52, y, 50.28), (-1.3, y, 50.28)], .017, 6, tinte('a8892c', 1.2)) for y in np.arange(-1.6, .1, .3)]
@@ -74,7 +74,7 @@ poste(-3.55, 30.8, PI/2, 4.6, 1.0, L=(1350, 760, 262)); poste(3.55, 43.4, -PI/2,
 
 # ---------- Patio: contenedores, grúa, caseta y boyas ----------
 contenedor(Marco((-14.4, 0, 5.4), .0), CO[0]); contenedor(Marco((-14.2, 0, 5.45), PI), CO[1], y=2.6); contenedor(Marco((-15.0, 0, 8.6), .02), CO[3]); contenedor(Marco((-11.6, 0, 17.2), PI/2+.03), CO[2]); contenedor(Marco((12.7, 0, 5.4), PI/2), CO[4]); contenedor(Marco((15.5, 0, 5.3), PI/2-.01), CO[0]); contenedor(Marco((15.4, 0, 5.4), -PI/2), CO[3], y=2.6); contenedor(Marco((11.2, 0, 16.0), -.03), CO[1]); contenedor(Marco((19.4, 0, 14.6), PI/2), CO[2])
-def baliza_lista(x, z, g): cuna_ = Marco((x, 0, z), g); T.pieza('techo', 'V'); [T.caja(cuna_, -.62, .62, .0, .12, s*.40-.07, s*.40+.07, .008, 'y-', MADERA, esc=1.1) for s in (-1, 1)]; [T.caja(cuna_, s*.42-.06, s*.42+.06, .12, .60, -.36, .36, .008, 'y-', MADERA, esc=1.1) for s in (-1, 1)]; objeto('boya', Marco((x, .84, z), g)); choque(x-.5, x+.5, 0, 1.7, z-.5, z+.5)
+def baliza_lista(x, z, g): cuna_ = Marco((x, 0, z), g); T.pieza('madera', 'V'); [T.caja(cuna_, -.62, .62, .0, .12, s*.40-.07, s*.40+.07, .008, 'y-', MAD, esc=3.58) for s in (-1, 1)]; [T.caja(cuna_, s*.42-.06, s*.42+.06, .12, .60, -.36, .36, .008, 'y-', MAD, esc=3.58) for s in (-1, 1)]; objeto('boya', Marco((x, .84, z), g)); choque(x-.5, x+.5, 0, 1.7, z-.5, z+.5)
 baliza_lista(-17.6, 20.4, .3); baliza_lista(-15.8, 21.4, 1.4); baliza_lista(-19.6, 18.9, 2.2)
 for x, z, g in ((-2.6, 19.2, .08), (1.6, 12.6, -.12), (-2.2, 6.6, .2), (-6.6, 21.2, PI/2)): poner('barrera', x, z, g, caja=(1.55, .82, .62))
 for x, z, c in ((-8.9, 9.6, BLANCO), (-9.5, 9.2, (1., .55, .42, 1)), (-9.4, 10.0, (.62, .85, .75, 1)), (8.6, 4.2, BLANCO), (9.2, 3.8, (.62, .85, .75, 1)), (4.2, 17.6, (1., .55, .42, 1))): poner('barril', x, z, x*2.3, col=c, caja=(.62, .93, .62))
@@ -84,7 +84,7 @@ m = Marco((7.4, 0, 20.6), 0); K = tinte('8d978f', 1.7)
 for q in ((-1.1, 1.1, 0, 1.0, .95, 1.0), (-1.1, 1.1, 0, 1.0, -1.0, -.95), (1.05, 1.1, 0, 1.0, -.95, .95), (-1.1, -1.05, 0, 1.0, .05, .95), (-1.1, 1.1, 2.05, 2.25, -1.0, 1.0)): T.pieza('metal', 'M', .8); T.caja(m, *q, .008, '', K, esc=2)
 T.pieza('metal', 'M', .7); T.caja(m, -1.3, 1.3, 2.25, 2.33, -1.2, 1.2, .02, '', FR, esc=2)
 for x, z in ((-1.07, -.97), (1.07, -.97), (-1.07, .97), (1.07, .97), (-1.07, .05)): T.pieza('metal', 'V'); T.caja(m, x-.035, x+.035, 0, 2.1, z-.035, z+.035, .005, '', K, esc=2)
-lampara(Marco((7.4, 2.0, 20.6)), 'on', 2.06, L=.45, luz=(74, 62, 38)); T.pieza('techo', 'V'); T.caja(m, -.2, 1.04, .82, .87, -.94, -.45, .006, '', MADERA, esc=1); objeto('radio', Marco((7.9, .87, 19.9), PI-.2)); poner('banqueta', 7.5, 20.9, .4); bloque_choque(m, -1.1, 1.1, 0, 2.3, -1.0, 1.0)
+lampara(Marco((7.4, 2.0, 20.6)), 'on', 2.06, L=.45, luz=(74, 62, 38)); T.pieza('madera', 'V'); T.caja(m, -.2, 1.04, .82, .87, -.94, -.45, .006, '', MAD, esc=3.58); poner('jaba', 7.62, 20.95, .4); poner('bidon', 8.1, 19.95, .3, y=.872, esc=.8); bloque_choque(m, -1.1, 1.1, 0, 2.3, -1.0, 1.0)
 # Grúa de puerto: pórtico, torre y pluma
 g0 = np.array([17.6, 0, 18.4]); AM = tinte('b08a2a', 1.7)
 for dx in (-1.8, 1.8):
@@ -96,8 +96,8 @@ for i in range(13):                                          # pluma en celosía
     t0, t1 = i/13, (i+1)/13; w = lambda t: .45-.27*t; C = lambda t: [A+d*t+lat*s*w(t)+up*u*w(t) for s, u in ((-1, -1), (1, -1), (1, 1), (-1, 1))]; p, q = C(t0), C(t1)
     for k in range(4): barra(p[k], q[k], .045, AM, 4); barra(p[k], q[(k+1) % 4], .022, AM, 4)
 barra(c.p((-.35, 4.6, 1.0)), Bp, .02, OSC, 5); barra(c.p((-.35, 2.0, .9)), c.p((-.35, 4.7, 1.0)), .09, AM, 6); barra(Bp, Bp-[0, 9.0, 0], .014, OSC, 5); T.pieza('metal', 'V'); T.torno(Marco(Bp-[0, 9.5, 0]), [(0, 0), (.16, .08), (.16, .4), (.05, .52), (0, .52)], 12, AM, 2); T.pieza('acero', 'V'); T.tubo(curva([Bp-[0, 9.45, 0], Bp-[0, 9.75, 0], Bp+[.10, -9.92, 0], Bp+[.2, -9.75, 0], Bp+[.17, -9.62, 0]], 5), .028, 7, tinte('5a5f60', 1.)); T.pieza('emisivo', 'V', grupo=1); T.torno(Marco(Bp+[0, .2, 0]), [(0, 0), (.09, .03), (.09, .16), (0, .2)], 8, (18, 1.1, .4, 1), suave=60)
-camara(P.en('n', 11.4, 3.4, .16), 'muelle2', -.45); objeto('luzseg', P.en('n', -14.5, 3.6, .16)); objeto('luzseg', P.en('n', 4.4, 3.6, .16)); poner('tacho', -10.6, .5, .3, caja=(.6, .92, .55)); poner('balon', 3.2, .4, 0); poner('balon', 3.6, .42, 1.)
+camara(P.en('n', 11.4, 3.4, .16), 'muelle2', -.45); objeto('luzseg', P.en('n', -14.5, 3.6, .16)); objeto('luzseg', P.en('n', 4.4, 3.6, .16)); poner('cajazul', -10.55, .55, .12, caja=(.5, .42, .66)); poner('cajazul', -10.52, .57, .02, y=.41); poner('balon', 3.2, .4, 0); poner('balon', 3.6, .42, 1.)
 
 guarda('muelle', charcos=[(-5.6, 2.2, 1.6, 1.), (-1.0, 9.2, 2.4, 1.), (3.6, 15.4, 2.2, 1.), (-6.4, 16.6, 2.0, 1.), (9.4, 9.6, 2.2, .95), (-19.2, 11.4, 1.8, .95), (1.2, 21.6, 1.8, 1.), (14.4, 11.6, 2.0, .95), (-9.6, 3.0, 1.4, .9), (.8, 34.0, 1.6, .8), (-1.4, 43.0, 1.5, .8)], humedad=.52, chorros=[('muelle', 'n', -17.6, 2.2, '003'), ('muelle', 'n', 2.9, 1.6, '001'), ('muelle', 'n', 14.6, 2.0, '006')],
   cielo='abierto', cielo_k=.062, luna=dict(dir=[.75, -.625, -.217], r=.045, L=[1.15, 0, 0]), extra=dict(mar=True, lluvia=[-60, 60, .15, 90]),
-  salas=[dict(id='muelle', exterior=1, caja=[-300, 300, 0, 300, -300, 300], area=[-22.5, 22.5, .15, 60], sondas=dict(p=[-2.0, 1.7, 7.0], d=[1.0, 0, 15.0], n=3), malla=dict(x=[-20.5, -17.2, -12.9, -8.6, -5.8, -2.6, .4, 3.2, 6.0, 9.4, 13.9, 17.4, 20.8], y=[.4, 1.4, 2.6, 5.0], z=[.8, 3.0, 5.4, 7.0, 10.2, 13.0, 15.0, 17.8, 20.6, 22.8, 27, 32, 37, 42, 47]), niebla=[.0085, .0021, 1., .062], aire=[.013, .020, .031])])
+  salas=[dict(id='muelle', exterior=1, caja=[-300, 300, 0, 300, -300, 300], area=[-22.5, 22.5, .15, 60], sondas=dict(p=[-2.0, 1.7, 7.0], d=[1.0, 0, 15.0], n=3), malla=dict(x=[-20.5, -17.2, -12.9, -8.6, -5.8, -2.6, .4, 3.2, 6.0, 9.4, 13.9, 17.4, 20.8], y=[.4, 1.4, 2.6, 5.0], z=[.8, 3.0, 5.4, 7.0, 10.2, 13.0, 15.0, 17.8, 20.6, 22.8, 27, 32, 37, 42, 47]), niebla=[.0125, .0022, 1., .062], aire=[.0110, .0140, .0180])])

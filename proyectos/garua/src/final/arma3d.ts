@@ -31,7 +31,7 @@ float sombra(vec3 n) { float s = 0., g = ign(gl_FragCoord.xy) * 6.2832; vec3 q =
 void main() {
   vec3 V = normalize(uOjo - vP), N = normalize(vN), T = normalize(vT.xyz - N * dot(vT.xyz, N)), B = cross(N, T) * sign(vT.w), alb; float rug, met = 0., ao, felpa = 0., emi = 0.; vec2 nx;
 #ifdef MANGA
-  vec4 d = texture(tTela, vU) - .5, d2 = texture(tTela, vU * .13) - .5; alb = vec3(.056, .063, .074) * (1. + d.b * 2.6 + d2.b * .8); rug = .80 + d.a; ao = vAO; nx = d.rg * 1.1; felpa = 1.;
+  vec4 d = texture(tTela, vU) - .5, d2 = texture(tTela, vU * .13) - .5; alb = vec3(.031, .035, .041) * (1. + d.b * 2.6 + d2.b * .8); rug = .80 + d.a; ao = vAO; nx = d.rg * 1.1; felpa = 1.;
 #else
   vec4 c = texture(tC, vU); vec3 q = texture(tO, vU).rgb; nx = texture(tN, vU).ga * 2. - 1.; alb = c.rgb; ao = q.r; rug = q.g; emi = 1. - c.a;
   #ifdef GUANTE
@@ -96,8 +96,10 @@ export class Arma3D {
     m.fogon.position.set(0, 0, S.boca); m.fogon.scale.setScalar(S.fuego); m.fogon.frustumCulled = false; m.fogon.renderOrder = 9; m.fogon.visible = false; m.cuerpo.add(m.fogon);
     // Punto rojo de la mira: se ve solo con el ojo alineado, como en un visor réflex
     if (id === 'tordo') { m.punto = new THREE.Mesh(new THREE.PlaneGeometry(1, 1), this.p.motor.propio({ vert: 'precision highp float; uniform mat4 modelViewMatrix, uProy; in vec3 position; in vec2 uv; out vec2 q; out vec3 v; void main() { q = uv * 2. - 1.; vec4 p = modelViewMatrix * vec4(position, 1.); v = p.xyz; gl_Position = uProy * p; gl_Position.z = gl_Position.z * .05 - gl_Position.w * .9502; }', frag: 'in vec2 q; in vec3 v; out vec4 o; void main() { vec2 e = v.xy / -v.z; float r = length(e) * 900., a = exp(-r * r * .10) * 2.4 + exp(-r * .30) * .10; o = vec4(vec3(1., .09, .05) * a + vec3(.004, .008, .010), .03); }', uni: { uProy: this.U.uProy }, transparent: true, depthWrite: false, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor })); m.punto.position.set(0, .0512, .001); m.punto.scale.set(.0272, .0252, 1); m.punto.frustumCulled = false; m.punto.renderOrder = 8.9; m.cuerpo.add(m.punto); }
-    this.modelos.set(id, m);
+    this.modelos.set(id, m); if (id === 'pelicano') this.alArmero(['cuerpo', 'bomba', 'gatillo'].map(k => m.piezas[k]), metal);
   }
+  /** Avisa cuando la escopeta ya está en memoria, para mostrarla también en el armero. */
+  alArmero: (piezas: THREE.Mesh[], tex: { c: THREE.Texture; n: THREE.Texture; o: THREE.Texture }) => void = () => {};
   /** Dispositivo de intrusión con su pantalla viva. */
   async traerLapa(c: Lote) {
     if (this.lapa) return; const [g, metal, manos] = await Promise.all([c.modelo('arma/lapa.glb'), this.atlas(c, 'lapa'), this.atlas(c, 'manosl')]), G = new THREE.Group(), mA = this.material({}, metal, 'a'), mG = this.material({ GUANTE: '' }, manos, 'm'), mM = this.material({ MANGA: '' }, {}); (g as any).scene.updateMatrixWorld(true);

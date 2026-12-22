@@ -119,7 +119,7 @@ void main() {
   vec4 c = texture(tC, vU); vec3 orm = texture(tO, vU).rgb; vec2 nx = (texture(tN, vU).ga * 2. - 1.) * uTex.x; rug = orm.g;
   float cerca = (1. - smoothstep(1.2, 4.5, dist)) * uTex.z; vec4 dt = texture(tD, vU * uTex.y) - .5; nx += dt.rg * cerca * 1.5; c.rgb *= 1. + dt.b * cerca * 1.1; rug += dt.a * cerca * .35;
   #ifdef METAL
-  alb = c.rgb * mix(vec3(1.), vC.rgb, orm.r);
+  alb = mix(c.rgb * vec3(.62, .56, .55), c.rgb * vC.rgb, orm.r);
   #elif defined(CALCO)
   if (c.a < .02) discard; alb = c.rgb * vC.rgb; rug = .5;
   #else
@@ -225,7 +225,7 @@ void main() {
 #ifndef LISO
   vec4 c = texture(tC, vU);
   #ifdef METAL
-  alb = c.rgb * mix(vec3(1.), vC.rgb, texture(tO, vU).r);
+  alb = mix(c.rgb * vec3(.62, .56, .55), c.rgb * vC.rgb, texture(tO, vU).r);
   #else
   alb *= c.rgb;
   #endif

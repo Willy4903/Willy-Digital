@@ -3,7 +3,7 @@ export type Zona = 'muelle' | 'base' | 'servidores' | 'hangar';
 export const BLOQUES: Record<Zona, string[]> = { muelle: ['muelle'], base: ['sur', 'norte', 'oficinas', 'control'], servidores: ['servidores'], hangar: ['hangar'] };
 const BASE = ['pared', 'piso', 'techo', 'metal', 'acero', 'franjas', 'objetos', 'letreros'];
 const MAS = ['letrerosB', 'enseres', 'equipos', 'esmalte'];
-export const TEXTURAS: Record<string, string[]> = { sur: BASE, norte: [...BASE, ...MAS], oficinas: [...BASE, ...MAS, 'baldosa', 'azulejo'], control: [...BASE, ...MAS, 'azulejo'], servidores: ['techo', 'metal', 'acero', 'franjas', 'objetos', 'letreros', 'losa', ...MAS], muelle: ['techo', 'metal', 'acero', 'franjas', 'objetos', 'letreros', 'patio', 'tablas', 'corrugado', 'concreto', ...MAS], hangar: ['techo', 'metal', 'acero', 'franjas', 'objetos', 'letreros', 'patio', 'corrugado', 'concreto', ...MAS] };
+export const TEXTURAS: Record<string, string[]> = { sur: BASE, norte: [...BASE, ...MAS], oficinas: [...BASE, ...MAS, 'baldosa', 'azulejo'], control: [...BASE, ...MAS, 'azulejo'], servidores: ['techo', 'metal', 'acero', 'franjas', 'objetos', 'letreros', 'losa', ...MAS], muelle: ['metal', 'acero', 'franjas', 'objetos', 'patio', 'tablas', 'corrugado', 'concreto', 'letrerosB', 'equipos', 'esmalte'], hangar: ['techo', 'metal', 'acero', 'franjas', 'objetos', 'letreros', 'patio', 'corrugado', 'concreto', ...MAS] };
 /** Materiales que solo traen color: los demás tienen también relieve y rugosidad. */
 export const SOLO_COLOR = new Set(['letreros', 'letrerosB']);
 

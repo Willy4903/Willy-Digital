@@ -2,7 +2,7 @@
 
 Juego de espías en primera persona para Safari en iPhone 14 Pro, en horizontal. Three.js, Vite y TypeScript.
 
-Estado: fase 2. El pasillo sur tiene acabado final y se juega con guardia, arma, alarma y medición de rendimiento. La misión completa sigue en cajas grises (fase 1).
+Zarcillo entra de noche a la Estación Bajamar, donde el consorcio Talasa desvía barcos con balizas falsas. Una misión en cuatro zonas (muelle, estación, sala de servidores y hangar), tres dificultades, sigilo o combate.
 
 ```bash
 npm install
@@ -10,7 +10,18 @@ npm run dev
 npm run build
 ```
 
-`?debug=1` (o `#debug`) muestra fps, memoria y llamadas de dibujo; también se activa en Ajustes. En computadora: WASD, Mayús para correr, ratón, clic derecho para apuntar, C agacharse, R recargar, E usar.
+`?debug=1` (o `#debug`) muestra fps, memoria y llamadas de dibujo; también se activa en Ajustes. En computadora: WASD, Mayús para correr, ratón, clic derecho para apuntar, C agacharse, R recargar, Q cambiar de arma, E usar.
+
+## Dificultades
+
+| | Llovizna | Garúa | Temporal |
+|---|---|---|---|
+| Objetivos en la estación | expediente | expediente, cámaras, baliza | expediente, cámaras, baliza, radio |
+| Objetivos en servidores | NEREA | refrigeración (dos unidades) y NEREA | refrigeración (dos unidades) y NEREA |
+| Objetivos en el hangar | compuerta y lancha | compuerta y lancha | rastreador, compuerta y lancha |
+| Guardias | rondas básicas | más rondas, alarma más larga | rondas completas, mejor puntería |
+
+Las reglas están en `src/mision.ts` (objetivos y dificultad) y las rondas en `src/final/plano.ts`.
 
 ## Medir en el teléfono
 
@@ -18,21 +29,34 @@ Menú, "Medir rendimiento". Dura cerca de un minuto y termina en una tabla con e
 
 ## Código
 
-- `src/main.ts`: bucle, menús, misión, interfaz y guardado. Solo hay un escenario cargado; `salir()` libera el anterior antes de pedir memoria para el siguiente.
-- `src/escenario.ts`: lo que el juego le pide a un nivel. Lo cumplen `src/cajas.ts` (fase 1) y `src/final/escena.ts` (pasillo final).
-- `src/guardia.ts`: decisiones del guardia (visión, oído, patrulla, búsqueda, cobertura, alarma, compañeros caídos). No sabe cómo se dibuja.
-- `src/nivel.ts`, `src/mundo.ts`, `src/nav.ts`: mapa de cajas, colisiones y rayos, rutas A*.
-- `src/entrada.ts`, `src/giro.ts`, `src/arma.ts`, `src/rendimiento.ts`: controles táctiles, giroscopio opcional, lógica del arma, resolución dinámica y panel de depuración.
-- `src/final/motor.ts` y `glsl.ts`: reflejo del piso, escena con suavizado 4×, resplandor y acabado de cine; todos los sombreadores.
-- `src/final/pasillo.ts`: superficies, lluvia y luz para lo que se mueve. `guardia3d.ts` y `arma3d.ts`: personaje y arma. `efectos.ts`: marcas de bala, chispas, polvo, casquillos y trazadoras. `medicion.ts`: prueba de rendimiento.
+- `src/main.ts`: bucle, menús, interfaz y guardado. `src/juego.ts`: reglas de la partida, objetivos, alarma y paso de una zona a otra.
+- `src/guardia.ts`: decisiones del guardia (visión, oído, patrulla, búsqueda, cobertura, alarma, compañeros caídos). No sabe cómo se dibuja. `src/camara.ts`: cámaras de vigilancia.
+- `src/arsenal.ts`: las tres armas (munición, cadencia, dispersión) y la Lapa. `src/entrada.ts`, `src/giro.ts`: controles táctiles y giroscopio opcional.
+- `src/mundo.ts`, `src/nav.ts`: colisiones, rayos y rutas A* sobre una malla que se rehace al cargar cada zona.
+- `src/sonido.ts`: audio espacial, eco por lugar, oclusión por muros y música por capas.
+- `src/final/plano.ts`: el mapa: zonas, puertas, rondas, refuerzos y munición.
+- `src/final/nivel3d.ts` y `recursos.ts`: carga y descarga de zonas, salas visibles a través de las puertas abiertas, sondas de luz. `escena.ts` une nivel, puertas y personajes.
+- `src/final/motor.ts` y `glsl.ts`: reflejo del piso, suavizado 4×, resplandor, acabado de cine y todos los sombreadores. `exterior.ts`: cielo, mar y lluvia. `ambiente.ts`: lluvia bajo la reja.
+- `src/final/arma3d.ts`, `guardia3d.ts`, `vigias.ts`, `efectos.ts`: armas y manos, personaje, cámaras y cerraduras, marcas de bala, chispas y casquillos.
+
+## Zonas y memoria
+
+Al empezar se baja lo común y el muelle. La zona siguiente llega en segundo plano mientras se juega, con un tope de 3 ms por cuadro para subirla a la GPU. La puerta entre dos zonas se traba al cruzarla y la anterior sale de la memoria: nunca hay más de dos a la vez. Las texturas que comparten dos zonas no se vuelven a pedir.
 
 ## Luz
 
-La luz del pasillo está precalculada con un trazador de rayos propio (Embree) y se guarda en cuatro grupos separados: lámparas, tubo que parpadea, cielo por la reja y alarma. El juego los mezcla en cada cuadro, así que la alarma o un parpadeo cambian la luz rebotada real sin costo de luces dinámicas. Hay además una malla de sondas para el guardia y el arma, y 12 sondas de reflejo. Las luces dinámicas son solo tres: dos linternas y el fogonazo.
+La luz está precalculada con un trazador de rayos propio (Embree) y se guarda en cuatro grupos: lámparas, luz secundaria que parpadea, cielo y alarma. El juego los mezcla en cada cuadro, así que la alarma, un parpadeo o cortar la corriente de los servidores cambian la luz rebotada real sin el costo de luces dinámicas. Cada sala tiene además una malla de sondas para lo que se mueve y una línea de sondas de reflejo. Las luces dinámicas son solo tres: dos linternas y el fogonazo.
 
 ## Recursos
 
-`public/` se genera con los guiones de `arte/`; las fuentes originales (Poly Haven, ambientCG y Rocketbox) no se guardan en el repositorio. Orden: `pasillo.py` (geometría), `tex_*.py` (texturas), `hornear.py` (luz), `exportar.py`, `guardia_bl.py` y `guardia.py`, `arma.py` y `escultor/`, y al final `comprimir.mjs` con `texturas.json` (KTX2 y meshopt). Las letras de los carteles salen de `arte/node_modules` (`npm install` dentro de `arte/`). Licencias en `CREDITS.md`.
+`public/` se genera con los guiones de `arte/`; las fuentes originales (Poly Haven, ambientCG y Rocketbox) no se guardan en el repositorio.
+
+- Nivel: `kit.py` es el juego de piezas común. Cada bloque tiene su guion (`pasillo.py` para el pasillo sur, `norte.py`, `oficinas.py`, `control.py`, `servidores.py`, `hangar.py`, `muelle.py`) y sigue el mismo camino: `<bloque>.py`, `hornear.py <bloque> 24 192 5`, `exportar.py <bloque>` y `node comprimir.mjs bloque <bloque>`.
+- Texturas: `tex_*.py` y `node comprimir.mjs ktx texturas.json <filtro>` (KTX2). Las pantallas de vigilancia usan capturas reales del juego (`arte/camaras/`).
+- Personaje: `guardia_bl.py` y `guardia.py`. Armas, manos y Lapa: `escultor/`, `armas.sh` y `arma.py`.
+- Sonido y música: `sonido.py efectos|ambientes|musica`. Todo es síntesis; no hay grabaciones.
+
+Las letras de los carteles salen de `arte/node_modules` (`npm install` dentro de `arte/`). Licencias en `CREDITS.md`.
 
 ## Publicar
 
@@ -41,9 +65,8 @@ La luz del pasillo está precalculada con un trazador de rayos propio (Embree) y
 
 ## Pruebas (después de `npm run build`)
 
-- `node tests/jugar-webkit.mjs MODO`: WebKitGTK por WebDriver a 852 × 393. Requiere el paquete `webkit2gtk-driver`. Misión con cajas: `combate`, `sigilo`, `guardia`, `vistas`, `bajo` (alto de Safari con sus barras). Pasillo final: `p-sigilo`, `p-combate`, `p-alarma`, `p-memoria`, `p-medir`, `p-vistas` (once capturas a doble resolución; `p-vistas 1/2` y `p-vistas 2/2` se reparten las vistas para correr a la vez). Las imágenes quedan en `capturas/webkit/`.
-- `node tests/jugar-chromium.mjs cajas`: toques simultáneos, alarma, guardado, muerte y giro.
-- `node tests/jugar-chromium.mjs pasillo`: licencias, medición (cancelar, terminar, copiar), brillo en vivo, giro del teléfono, pérdida del contexto gráfico y recarga.
-- `node tests/jugar-chromium.mjs giro`: giroscopio con lecturas simuladas (teléfono derecho, inclinado y recostado).
+- `node tests/jugar-webkit.mjs mision 0|1|2 [combate|sigilo]`: WebKitGTK por WebDriver a 852 × 393. Un jugador automático termina la misión con la interfaz táctil y el reloj adelantado; exige cero errores en consola y nunca más de dos zonas en memoria. Requiere el paquete `webkit2gtk-driver`.
+- `node tests/jugar-webkit.mjs vistas muelle|base|servidores|hangar`: capturas a doble resolución de cada sala. Otros modos: `menus`, `bajo` (alto de Safari con sus barras), `guardar`, `memoria`, `medir`. Las imágenes quedan en `capturas/webkit/`.
+- `node tests/jugar-chromium.mjs controles|menus|giro|descarga`: toques simultáneos, mantener para usar, alarma, escalera, caída y giro; ajustes, licencias, medición y pérdida del contexto gráfico; giroscopio con lecturas simuladas; peso de la descarga inicial y de cada zona.
 
-`combate` y `sigilo` completan la misión con la interfaz táctil. Los fps de estas pruebas no dicen nada del iPhone: dibujan sin tarjeta gráfica. WebKitGTK usa el mismo motor que Safari, pero no es Safari de iOS.
+Los fps de estas pruebas no dicen nada del iPhone: dibujan sin tarjeta gráfica. WebKitGTK usa el mismo motor que Safari, pero no es Safari de iOS.

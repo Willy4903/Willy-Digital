@@ -6,7 +6,7 @@ export const dormir = t => new Promise(r => setTimeout(r, t));
 export const carpeta = new URL('../capturas/webkit/', import.meta.url).pathname; mkdirSync(carpeta, { recursive: true });
 /** `n` separa pantallas y puertos para correr varias pruebas a la vez; `escala` 2 da capturas de 1704 × 786. */
 export async function abrir({ n = 1, ancho = 852, alto = 393, escala = 1, hilos = 2, ruta = '?debug=1' } = {}) {
-  const { url, cerrar: cerrarServidor } = await servir(), pant = `:${90 + n}`, puerto = 4500 + n;
+  const { url, pedidos, cerrar: cerrarServidor } = await servir(), pant = `:${90 + n}`, puerto = 4500 + n;
   const env = { ...process.env, DISPLAY: pant, GDK_SCALE: String(escala), LIBGL_ALWAYS_SOFTWARE: '1', WEBKIT_DISABLE_SANDBOX_THIS_IS_DANGEROUS: '1', no_proxy: '127.0.0.1', LP_NUM_THREADS: String(hilos) };
   const xv = spawn('Xvfb', [pant, '-screen', '0', `${1000 * escala}x${700 * escala}x24`], { stdio: 'ignore' }); await dormir(700);
   const wd = spawn('dbus-run-session', ['--', 'WebKitWebDriver', `--port=${puerto}`], { env, stdio: 'ignore', detached: true }); await dormir(900);
@@ -20,6 +20,6 @@ export async function abrir({ n = 1, ancho = 852, alto = 393, escala = 1, hilos 
     console.log(await js('return navigator.userAgent'), await js('return [innerWidth,innerHeight].join("x")+" a "+devicePixelRatio'));
     /** Espera a que una expresión sea verdadera; devuelve si lo fue. */
     const hasta = async (c, seg = 60) => { const l = Date.now() + seg * 1000; while (Date.now() < l) { if (await js('return !!(' + c + ')')) return true; await dormir(200); } return false; };
-    return { js, foto, hasta, cerrar, url };
+    return { js, foto, hasta, cerrar, url, pedidos };
   } catch (e) { await cerrar(); throw e; }
 }
