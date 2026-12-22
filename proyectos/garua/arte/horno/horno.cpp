@@ -114,9 +114,9 @@ int main(int ac, char** av) {
   f = fopen(av[2], "wb"); int32_t q = N; fwrite(&q, 4, 1, f);
   for (size_t i = 0; i < N; i++) { float o[G+6]; for (int c = 0; c < G; c++) o[c] = E[i*G+c]; for (int c = 0; c < 3; c++) o[G+c] = D[i].b[c]+I[i].b[c]; o[G+3] = ao[i]; o[G+4] = inv[i]; o[G+5] = (D[i].e[0]+D[i].e[1]+D[i].e[2])/3; fwrite(o, 4, G+6, f); }
   // Sondas de armónicos esféricos (L2) para personajes y arma
-  { vector<float> o(sh.size()*9*G, 0.f); const int n = 6400;
+  { vector<float> o(sh.size()*9*G, 0.f); const int n = 25600;
     #pragma omp parallel for schedule(dynamic, 1)
-    for (size_t i = 0; i < sh.size(); i++) { Rng g(i+99); for (int k = 0; k < n; k++) { float z = 1-2*((k%80)+g.f())/80, a = 2*PI*((k/80)+g.f())/80, s = sqrtf(max(0.f, 1-z*z)); V d = {s*cosf(a), z, s*sinf(a)}; RTCRayHit h; rayo(h, sh[i].p, d, 0, 1e4f); float c[G] = {}; if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) { float q3[3]; cielo(d, q3); c[4] = q3[2]*3; } else { prim(h); saliente(h, d, c, false); }   // solo luz indirecta: el juego suma las lámparas
+    for (size_t i = 0; i < sh.size(); i++) { Rng g(i+99); for (int k = 0; k < n; k++) { float z = 1-2*((k%160)+g.f())/160, a = 2*PI*((k/160)+g.f())/160, s = sqrtf(max(0.f, 1-z*z)); V d = {s*cosf(a), z, s*sinf(a)}; RTCRayHit h; rayo(h, sh[i].p, d, 0, 1e4f); float c[G] = {}; if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) { float q3[3]; cielo(d, q3); c[4] = q3[2]*3; } else { prim(h); saliente(h, d, c, false); }   // solo luz indirecta: el juego suma las lámparas
       float Y[9] = {.282095f, .488603f*d.y, .488603f*d.z, .488603f*d.x, 1.092548f*d.x*d.y, 1.092548f*d.y*d.z, .315392f*(3*d.z*d.z-1), 1.092548f*d.x*d.z, .546274f*(d.x*d.x-d.y*d.y)}; for (int q2 = 0; q2 < 9; q2++) for (int c2 = 0; c2 < G; c2++) o[(i*9+q2)*G+c2] += c[c2]*Y[q2]*4*PI/n; } }
     q = sh.size(); fwrite(&q, 4, 1, f); fwrite(o.data(), 4, o.size(), f); }
   // Sondas de reflejo en proyección equirrectangular de 512 × 256, sin filtrar

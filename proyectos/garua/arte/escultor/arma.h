@@ -2,7 +2,7 @@
 // Materiales: 0 acero pavonado, 1 polímero, 2 acero desnudo, 3 silenciador, 4 mandos, 5 tritio, 6 pintura blanca, 7 latón
 #pragma once
 #include "sdf.h"
-static vector<Sello> S; enum { T_NOMBRE, T_SERIE, T_CALIBRE, T_SILEN, T_AVE };
+static vector<Sello> S; enum { T_NOMBRE, T_SERIE, T_CALIBRE, T_SILEN, T_AVE, T_TORDO, T_NUM, T_SELECTOR };
 struct R { float d; int m; }; static inline R une(R a, R b) { return a.d < b.d ? a : b; } static inline void une(R& a, float d, int m) { if (d < a.d) a = {d, m}; }
 static float grabado(float d, float sup, float t2, float prof) { return max(d, -max(t2, sup-prof < 0 ? -(sup+prof) : sup)); }   // resta un sello de poca profundidad
 

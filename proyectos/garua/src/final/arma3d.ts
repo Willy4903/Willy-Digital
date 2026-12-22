@@ -57,6 +57,8 @@ export class Arma3D {
   readonly grupo = new THREE.Group(); readonly cuerpo = new THREE.Group(); readonly piezas: Record<string, THREE.Mesh> = {}; private izq = new THREE.Group(); private carga = new THREE.Group(); private carga0 = new THREE.Vector3();
   readonly proy = new THREE.PerspectiveCamera(46, 1, .02, 4); private U = { uProy: u(this.proy.projectionMatrix), uSomM: u(new THREE.Matrix4()), uSH: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveD: u(new THREE.Vector3(0, 1, 0)), uClaveC: u(new THREE.Vector3()), tSom: u(null as THREE.Texture | null), uFogon: u(0), uFocoArma: u(new THREE.Vector3()) };
   private rtS = new THREE.WebGLRenderTarget(512, 512, { depthBuffer: true }); private camS = new THREE.OrthographicCamera(-.33, .33, .33, -.33, .01, 1.4); private matS = new THREE.MeshBasicMaterial({ colorWrite: false, side: THREE.DoubleSide }); private esS = new THREE.Scene();
+  /** Pose de cadera (posición y giro) y ángulo de visión del arma. */
+  readonly cadera = { x: .095, y: -.072, z: -.41, rx: .022, ry: .085, rz: -.04, fov: 42 };
   private clave: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private sh = new Float32Array(27); private golpe = 0; private vGolpe = 0; private corre = 0; private tFuego = 9; private corr0 = new THREE.Vector3(); private carg0 = new THREE.Vector3(); private gat0 = new THREE.Vector3(); fogon: THREE.Mesh;
 
   static async cargar(p: Pasillo, c: Cargador) {
@@ -86,10 +88,10 @@ export class Arma3D {
     P.cargador.position.copy(this.carg0); P.cargador.visible = !R || r < .30 || r > .36; const f = R ? (r < .33 ? cae * .30 : (1 - sube) * .17) : 0; P.cargador.position.y -= f; P.cargador.position.z -= f * eje;
     this.carga.visible = R > 0 && r > .33 && r < .93; const v = suave(.74, .92, r) * .30, d = (1 - sube) * .17 + v; this.carga.position.set(-v * .4, -d, -d * eje); this.carga.rotation.z = v * .6;
     const giro = R ? suave(.02, .22, r) * (1 - suave(.80, .98, r)) : 0, cos = Math.cos(e.fase), sen = Math.sin(e.fase), b = e.paso * (1 - m * .85);
-    this.cuerpo.position.set(.072 * q + cos * b - e.vx * .22 + giro * .012, -.128 * q - .0216 * m + Math.abs(sen) * b * 1.3 + e.vy * .18 - e.bajada * .13 + giro * .032 + golpea * .012, -.41 * q - .335 * m + g * .030 * (1 - m * .35));
-    this.cuerpo.rotation.set(g * .115 * (1 - m * .55) - e.vy * .75 - e.bajada * .62 + giro * .34 + golpea * .05, .035 * q - e.vx * 1.1 + giro * .16, -.02 * q - e.vx * .8 + giro * -.38 + cos * b * 1.5, 'YXZ');
+    const C = this.cadera; this.cuerpo.position.set(C.x * q + cos * b - e.vx * .22 + giro * .012, C.y * q - .0216 * m + Math.abs(sen) * b * 1.3 + e.vy * .18 - e.bajada * .13 + giro * .032 + golpea * .012, C.z * q - .335 * m + g * .030 * (1 - m * .35));
+    this.cuerpo.rotation.set(C.rx * q + g * .115 * (1 - m * .55) - e.vy * .75 - e.bajada * .62 + giro * .34 + golpea * .05, C.ry * q - e.vx * 1.1 + giro * .16, C.rz * q - e.vx * .8 + giro * -.38 + cos * b * 1.5, 'YXZ');
     const fu = Math.max(0, 1 - this.tFuego / .045); this.U.uFogon.value = fu; this.fogon.visible = fu > 0; this.grupo.matrix.copy(cam.matrixWorld); this.grupo.updateMatrixWorld(true); this.U.uFocoArma.value.set(0, 0, -.29).applyMatrix4(this.cuerpo.matrixWorld);
-    this.proy.aspect = cam.aspect; this.proy.fov = 46 - 5 * m; this.proy.updateProjectionMatrix();
+    this.proy.aspect = cam.aspect; this.proy.fov = C.fov - (C.fov - 41) * m; this.proy.updateProjectionMatrix();
     const o = new THREE.Vector3(0, -.05, -.2).applyMatrix4(this.cuerpo.matrixWorld); this.p.luzEn(o, this.sh, this.clave, .85); for (let i = 0; i < 9; i++) this.U.uSH.value[i].fromArray(this.sh, i * 3); this.U.uClaveD.value.copy(this.clave.dir); this.U.uClaveC.value.copy(this.clave.color);
   }
   /** Sombra que el arma y las manos se hacen a sí mismas, vista desde el foco principal. */

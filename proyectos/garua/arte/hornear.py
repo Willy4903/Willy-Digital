@@ -76,7 +76,7 @@ def main(nd=24, nr=192, reb=5):
     with open('/opt/arte/horno_in.bin', 'wb') as f:
         def e(a, n): np.int32(n).tofile(f); np.ascontiguousarray(a).tofile(f)
         e(T, len(T)); e(R, len(R)); e(lz, len(lz)); e(np.array(MT, np.int32), len(MT)); tx = np.concatenate(tex).astype(np.float32); e(tx, len(tx)); np.array([W, H], np.int32).tofile(f); e(mapa, len(mapa)); e(sh, len(sh)); e(rf, len(rf))
-    if nd: subprocess.run(['/opt/arte/horno', '/opt/arte/horno_in.bin', '/opt/arte/horno_out.bin', str(nd), str(nr), str(reb)], check=True)
+    subprocess.run(['/opt/arte/horno', '/opt/arte/horno_in.bin', '/opt/arte/horno_out.bin', str(nd), str(nr), str(reb)], check=True)
     with open('/opt/arte/horno_out.bin', 'rb') as f:
         n = np.fromfile(f, np.int32, 1)[0]; O = np.fromfile(f, np.float32, n*12).reshape(n, 12); n = np.fromfile(f, np.int32, 1)[0]; S = np.fromfile(f, np.float32, n*54).reshape(n, 9, 6); n = np.fromfile(f, np.int32, 1)[0]; P = np.fromfile(f, np.float32, n*512*256*6).reshape(n, 256, 512, 6)
     I = np.zeros((H*W, 12), np.float32); nt = len(rt); I[rt['px']] = O[:nt]; I = I.reshape(H, W, 12); val = np.zeros(H*W, bool); val[rt['px']] = O[:nt, 10] < .22; val = val.reshape(H, W); isla = mapa_isla

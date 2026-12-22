@@ -2,7 +2,7 @@
 import sys, os, struct, subprocess; sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from comun import *; from glb import *
 A = f'{FUENTE}/arma'; N = 2048; UV = {'arma': ['corredera', 'armazon', 'gatillo', 'cargador'], 'manos': ['mano_der', 'mano_izq', 'mano_carga']}
-def lp(n): d = open(f'{A}/{n}_lp.bin', 'rb').read(); nv, nt = np.frombuffer(d, np.uint32, 2); return np.frombuffer(d, np.float32, nv*3, 8).reshape(-1, 3), np.frombuffer(d, np.float32, nv*3, 8+nv*12).reshape(-1, 3), np.frombuffer(d, np.uint32, nt*3, 8+nv*24).reshape(-1, 3)
+def lp(n, k='lp'): d = open(f'{A}/{n}_{k}.bin', 'rb').read(); nv, nt = np.frombuffer(d, np.uint32, 2); return np.frombuffer(d, np.float32, nv*3, 8).reshape(-1, 3), np.frombuffer(d, np.float32, nv*3, 8+nv*12).reshape(-1, 3), np.frombuffer(d, np.uint32, nt*3, 8+nv*24).reshape(-1, 3)
 def tangentes(V, Nn, U, F):
     a, b, c = V[F[:, 0]], V[F[:, 1]], V[F[:, 2]]; u, v = U[F[:, 1]]-U[F[:, 0]], U[F[:, 2]]-U[F[:, 0]]; d = u[:, 0]*v[:, 1]-v[:, 0]*u[:, 1]; s = np.where(np.abs(d) < 1e-12, 0, 1/np.where(np.abs(d) < 1e-12, 1, d))[:, None]
     t, w = ((b-a)*v[:, 1:]-(c-a)*u[:, 1:])*s, ((c-a)*u[:, :1]-(b-a)*v[:, :1])*s; ar = np.linalg.norm(np.cross(b-a, c-a), axis=1, keepdims=True); t = t/np.maximum(np.linalg.norm(t, axis=1, keepdims=True), 1e-9)*ar; w = w/np.maximum(np.linalg.norm(w, axis=1, keepdims=True), 1e-9)*ar
@@ -33,9 +33,9 @@ def sellos():
     for _ in range(n): w, h, mm = struct.unpack('<iif', f.read(12)); S.append((np.frombuffer(f.read(w*h*4), np.float32).reshape(h, w), mm))
     return S
 def en(s, u, v): d, mm = s; x, y = u/mm+d.shape[1]*.5-.5, d.shape[0]*.5-.5-v/mm; return remapea(d, x, y, borderMode=cv2.BORDER_CONSTANT, borderValue=9) if len(x) else x
-def sopa(nn): return np.concatenate([lp(n)[0][lp(n)[2]].reshape(-1, 9) for n in nn])
+def sopa(nn): return np.concatenate([(lambda q: q[0][q[2]].reshape(-1, 9))(lp(n, 'hp')) for n in nn])        # malla fina: con la simplificada hay puntos que quedan dentro
 def oclusion(nombres, P, Nn, rayos=40, dist=55, extra=None):
-    T = sopa(nombres); T = T if extra is None else np.concatenate([T, extra]); w = lambda r, a: open(r, 'wb').write(np.int32(len(a)).tobytes()+np.ascontiguousarray(a, np.float32).tobytes()); w(f'{A}/t.bin', T); w(f'{A}/p.bin', np.c_[P, Nn]); subprocess.run([f'{FUENTE}/oclusion', f'{A}/t.bin', f'{A}/p.bin', f'{A}/o.bin', str(rayos), str(dist)], check=True); return np.fromfile(f'{A}/o.bin', np.float32)
+    T = sopa(nombres); T = T if extra is None else np.concatenate([T, extra]); w = lambda r, a: open(r, 'wb').write(np.int32(len(a)).tobytes()+np.ascontiguousarray(a, np.float32).tobytes()); z = os.getpid(); w(f'{A}/t{z}.bin', T); w(f'{A}/p{z}.bin', np.c_[P+Nn*.35, Nn]); subprocess.run([f'{FUENTE}/oclusion', f'{A}/t{z}.bin', f'{A}/p{z}.bin', f'{A}/o{z}.bin', str(rayos), str(dist)], check=True); o = np.fromfile(f'{A}/o{z}.bin', np.float32); [os.remove(f'{A}/{k}{z}.bin') for k in 'tpo']; return o
 
 def hornea(at):
     Z = np.load(f'{A}/uv_{at}.npz'); buf, prof = np.zeros((N, N, 10), np.float32), np.full((N, N), -9., np.float32); pid = np.full((N, N), -1, np.int8); D = {}
@@ -43,8 +43,8 @@ def hornea(at):
         V, Nn, U, F = (Z[f'{n}|{k}'] for k in 'VNUF'); T = tangentes(V, Nn, U, F); a = prof.copy(); raster(V, Nn, T, U, F, buf, prof); pid[prof > a] = i
     o = np.zeros((N, N, 10), np.float32)
     for i, n in enumerate(UV[at]):
-        m = pid == i; b = buf[m]; open(f'{A}/q_{n}.bin', 'wb').write(np.int32(len(b)).tobytes()+np.c_[b[:, :3], norma(b[:, 3:6])].astype(np.float32).tobytes()); subprocess.run([f'{FUENTE}/escultor', 'hornea', n, f'{A}/q_{n}.bin', f'{A}/r.bin', '1.0' if at == 'arma' else '1.6'], check=True); r = np.fromfile(f'{A}/r.bin', np.float32).reshape(-1, 9)
-        TODO = ['corredera', 'armazon', 'gatillo', 'cargador', 'mano_der', 'mano_izq'] if n != 'mano_carga' else ['cargador', 'mano_carga']; o[m] = np.c_[r, oclusion(TODO, r[:, :3], r[:, 3:6])]
+        m = pid == i; b = buf[m]; open(f'{A}/q_{n}.bin', 'wb').write(np.int32(len(b)).tobytes()+np.c_[b[:, :3], norma(b[:, 3:6])].astype(np.float32).tobytes()); subprocess.run([f'{FUENTE}/escultor', 'hornea', n, f'{A}/q_{n}.bin', f'{A}/r_{n}.bin', '1.0' if at == 'arma' else '2.0' if at == 'tordo' else '1.6'], check=True); r = np.fromfile(f'{A}/r_{n}.bin', np.float32).reshape(-1, 9)
+        TODO = ['corredera', 'armazon', 'gatillo', 'cargador', 'mano_der', 'mano_izq'] if n not in ('mano_carga', 'tordo') else ['tordo'] if n == 'tordo' else ['cargador', 'mano_carga']; o[m] = np.c_[r, oclusion(TODO, r[:, :3], r[:, 3:6])]
     np.savez(f'{A}/horneado_{at}.npz', buf=buf, pid=pid, o=o); print(at, 'cobertura', round(float((pid >= 0).mean()), 3))
 
 def pinta(at):
@@ -56,18 +56,18 @@ def pinta(at):
     def capa(k, col, me, ru): c[:] = c*(1-k[:, None])+np.asarray(col, np.float32)*k[:, None]; met[:] = met*(1-k)+me*k; rug[:] = rug*(1-k)+(ru if np.ndim(ru) == 0 else ru)*k
     if at == 'arma':
         var = (.86+.28*f3)[:, None]
-        pon(mat == 0, np.array([.058, .061, .068])*var, 1, .37+.13*(f3-.5)+.10*(f2-.5)); pon(mat == 1, np.array([.0175, .0180, .0190])*(.8+.4*f3)[:, None]+.006*np.clip(cur, 0, 1)[:, None], 0, .60+.16*(f3-.5)-.10*sp(.1, .8, cur)); pon(mat == 2, np.array([.46, .445, .425])*var, 1, .27+.16*(raya-.5)); pon(mat == 3, np.array([.050, .047, .041])*var, 0, .56+.18*(f3-.5)); pon(mat == 4, np.array([.050, .051, .055])*var, 1, .40+.12*(f2-.5)); pon(mat == 5, (.10, .55, .26), 0, .25); pon(mat == 6, (.62, .62, .58), 0, .5); pon(mat == 7, (.78, .50, .20), 1, .24)
+        pon(mat == 0, np.array([.088, .091, .099])*var, 1, .37+.13*(f3-.5)+.10*(f2-.5)); pon(mat == 1, np.array([.0175, .0180, .0190])*(.8+.4*f3)[:, None]+.006*np.clip(cur, 0, 1)[:, None], 0, .60+.16*(f3-.5)-.10*sp(.1, .8, cur)); pon(mat == 2, np.array([.46, .445, .425])*var, 1, .27+.16*(raya-.5)); pon(mat == 3, np.array([.060, .056, .048])*var, 0, .56+.18*(f3-.5)); pon(mat == 4, np.array([.080, .081, .086])*var, 1, .40+.12*(f2-.5)); pon(mat == 5, (.10, .55, .26), 0, .25); pon(mat == 6, (.62, .62, .58), 0, .5); pon(mat == 7, (.78, .50, .20), 1, .24)
         ac = (mat == 0)|(mat == 4); capa(filo(.62, 1.5)*ac*.85, (.43, .42, .40), 1, .30); capa(filo(.55, 1.3)*(mat == 3)*.9, (.50, .50, .49), 1, .36); capa(sp(.735, .80, raya)*ac*.35*(cur > -.2), (.20, .20, .20), 1, .30)
-        rug[:] = np.clip(rug-.10*sp(.35, .8, huella)*ac+.13*sp(.45, .85, imp)*ac, .18, .95); capa(hondo*.55*(mat != 5)*(mat != 6)*sp(.3, .7, f3+.2), (.030, .026, .021), 0, .85)
+        rug[:] = np.clip(rug-.10*sp(.35, .8, huella)*ac+.13*sp(.45, .85, imp)*ac, .18, .95); capa(hondo*.55*(mat != 5)*(mat != 6)*sp(.3, .7, f3+.2), (.016, .0155, .0145), 0, .88)
         # Hollín en la boca y calor en el cañón
         capa(sp(-248, -262, P[:, 2])*(p == 1)*.7*sp(.3, .6, f3+.25), (.012, .011, .010), 0, .8); S = sellos(); x, y, z = P.T; cor = p == 0
         t = np.full(n, 9., np.float32); q = cor & (x < -11); t[q] = en(S[0], z[q]+14, y[q]-1.2); q = cor & (x > 11); t[q] = en(S[1], -(z[q]+52), y[q]-1.2); q = cor & (z > 80); t[q] = en(S[4], x[q], y[q]+6.2); capa((1-sp(-.02, .06, t))*.92, (.30, .31, .31), 0, .62)
         q = (p == 1) & (mat == 2) & (y > 10); t[:] = 9; t[q] = en(S[2], z[q]+8, -(x[q]-1.5)); capa((1-sp(-.02, .05, t))*.8, (.05, .05, .05), 0, .7); emi[mat == 5] = 1; sel = met
         g = tri(ruido(512, 512, 7, 31, .8), P, G, 7)-.5; nt[:, :2] += (np.stack([g, tri(ruido(512, 512, 7, 32, .8), P, G, 7)-.5], 1)*.20)*(mat == 1)[:, None]
     else:
-        var = (.75+.5*f3)[:, None]; pon(mat == 0, np.array([.034, .036, .040])*var, 0, .86); pon(mat == 1, np.array([.046, .043, .039])*var, 0, .80+.1*(f2-.5)); pon(mat == 2, np.array([.020, .021, .022])*var, 0, .46+.14*(f3-.5)); pon(mat == 3, np.array([.026, .027, .030])*var, 0, .74)
-        capa(sp(.05, .45, cur*(.5+f1))*.55*(mat != 2), (.088, .084, .078), 0, .82); capa(filo(.30, 1.0)*(mat == 2)*.6, (.06, .06, .06), 0, .6); capa(hondo*.6, (.010, .010, .011), 0, .9); capa(sp(.62, .80, f3)*.4*(mat == 1), (.075, .068, .058), 0, .7)
-        rug[:] = np.clip(rug-.22*sp(.56, .72, tri(ruido(512, 512, 90, 9, 1.4), P, G, 70)), .3, .95); sel = np.choose(np.clip(mat, 0, 3), [0., .5, 1., 0.]).astype(np.float32)          # qué trama usa el sombreador
+        var = (.88+.24*f3)[:, None]; pon(mat == 0, np.array([.0215, .0225, .0245])*var, 0, .88); pon(mat == 1, np.array([.0300, .0295, .0285])*var, 0, .84+.06*(f2-.5)); pon(mat == 2, np.array([.0130, .0135, .0140])*var, 0, .44+.12*(f3-.5)); pon(mat == 3, np.array([.0165, .0170, .0185])*var, 0, .72)
+        capa(sp(.10, .55, cur*(.6+.8*f1))*.40*(mat != 2), (.058, .057, .054), 0, .84); capa(filo(.35, 1.0)*(mat == 2)*.5, (.045, .045, .045), 0, .55); capa(hondo*.55, (.006, .006, .006), 0, .92)
+        sel = np.choose(np.clip(mat, 0, 3), [0., .5, 1., 0.]).astype(np.float32)          # qué trama usa el sombreador
     def im(v, k): a = np.zeros((N, N, k), np.float32); a[m] = v if k > 1 else v[:, None]; return a
     from scipy import ndimage as nd; i = nd.distance_transform_edt(~m, return_distances=False, return_indices=True); L = lambda a: a[i[0], i[1]]
     ng = (nt/np.linalg.norm(nt, axis=1, keepdims=True))*.5+.5; esc = lambda n_, a: cv2.imwrite(f'{A}/{at}_{n_}.png', (np.clip(a[..., [2, 1, 0]+([3] if a.shape[2] == 4 else [])], 0, 1)*255+.5).astype(np.uint8))

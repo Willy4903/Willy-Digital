@@ -6,7 +6,7 @@
 #include "tordo.h"
 struct Pieza { const char* n; R (*f)(V); V a, b; };
 static const Pieza P[] = { {"corredera", corredera, {-17, -15, -104}, {17, 27, 90}}, {"armazon", armazon2, {-20, -124, -266}, {20, 20, 128}}, {"gatillo", gatillo, {-7, -57, -4}, {7, -24, 18}}, {"cargador", cargador, {-18, -131, 34}, {18, -6, 126}},
-  {"mano_der", mano_der, {-46, -130, -18}, {66, 6, 215}}, {"mano_izq", mano_izq, {-100, -150, -14}, {58, -8, 210}}, {"mano_carga", mano_carga, {-100, -260, 28}, {50, -44, 205}}, {"tordo", tordo, {-34, -190, -300}, {34, 78, 330}} };
+  {"mano_der", mano_der, {-46, -130, -18}, {66, 6, 215}}, {"mano_izq", mano_izq, {-100, -150, -14}, {58, -8, 210}}, {"mano_carga", mano_carga, {-100, -260, 28}, {50, -44, 205}}, {"tordo", tordo, {-40, -190, -276}, {24, 72, 312}} };
 static const Pieza& busca(const char* n) { for (auto& p : P) if (!strcmp(p.n, n)) return p; fprintf(stderr, "pieza desconocida %s\n", n); exit(1); }
 static V grad(R (*f)(V), V p, float e) { static const V k[4] = {{1, -1, -1}, {-1, -1, 1}, {-1, 1, -1}, {1, 1, 1}}; V g = {0, 0, 0}; for (auto& q : k) g = g+q*f(p+q*e).d; return uni(g); }
 int main(int ac, char** av) {
