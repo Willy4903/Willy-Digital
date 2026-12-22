@@ -3,10 +3,11 @@
 /** Uniformes globales, decodificación de luz, tono, niebla y reflejos por sonda. */
 export const COMUN = /* glsl */`
 precision highp float; precision highp sampler2DArray; precision highp sampler2DShadow;
-uniform float uT, uExpo; uniform vec3 uOjo; uniform vec4 uGrupo;             // uGrupo: principal, tubo que parpadea, cielo, alarma
-uniform vec3 uCajaA, uCajaB; uniform vec3 uSonda; uniform sampler2DArray tR1, tR2;
-uniform vec4 uFoco[4]; uniform vec3 uFocoC[4]; uniform vec4 uNiebla; uniform vec4 uReja; uniform vec3 uBaliza[3];
-const vec3 C_PARP = vec3(.838, 1., .892), C_CIELO = vec3(.46, .70, 1.), C_ALARMA = vec3(1., .055, .03);
+uniform float uT, uExpo; uniform vec3 uOjo;
+// Propios de cada sala: grupos de luz (principal, secundario, cielo, alarma), color del secundario, caja y línea de sondas (primera, paso, cantidad y capa)
+uniform vec4 uGrupo; uniform vec3 uTinte, uCajaA, uCajaB, uSonda, uSondaD, uAire; uniform vec2 uSondaN; uniform sampler2DArray tR1, tR2;
+uniform vec4 uFoco[4]; uniform vec3 uFocoC[4]; uniform vec4 uNiebla; uniform vec4 uReja; uniform vec3 uBaliza[2];
+const vec3 C_CIELO = vec3(.46, .70, 1.), C_ALARMA = vec3(1., .055, .03);
 vec3 dec(vec3 c) { c *= c; return c / (1.004 - c); }
 vec3 cod(vec3 x) { return sqrt(x / (x + 1.)); }
 float luma(vec3 c) { return dot(c, vec3(.2126, .7152, .0722)); }
@@ -23,13 +24,13 @@ vec3 tono(vec3 c) {
 float giro(vec3 P) { vec2 a = P.xz - uBaliza[0].xz, b = P.xz - uBaliza[1].xz; vec2 q = dot(a, a) < dot(b, b) ? a : b; float g = atan(q.y, q.x) - uT * 5.2; float c = cos(g) * .5 + .5; return .25 + 2.6 * c * c * c * c; }
 vec3 cajaProy(vec3 P, vec3 R) { vec3 a = (uCajaB - P) / R, b = (uCajaA - P) / R, m = max(a, b); return P + R * max(min(min(m.x, m.y), m.z), 0.); }
 vec2 equi(vec3 d) { d = normalize(d); return vec2(atan(d.z, d.x) * .15915494, acos(clamp(d.y, -1., 1.)) * .31830989); }
-/** Reflejo prefiltrado con corrección de paralaje a la caja del pasillo. */
+/** Reflejo prefiltrado con corrección de paralaje a la caja de la sala. */
 vec3 reflejo(vec3 P, vec3 R, float r) {
-  vec3 H = cajaProy(clamp(P, uCajaA + .02, uCajaB - .02), R); float s = clamp((P.x - uSonda.x) / uSonda.y, 0., uSonda.z - 1.), i = floor(min(s, uSonda.z - 2.)), f = s - i, l = r * 6.;
-  vec2 u0 = equi(H - vec3(uSonda.x + i * uSonda.y, 1.5, -7.5)), u1 = equi(H - vec3(uSonda.x + (i + 1.) * uSonda.y, 1.5, -7.5));
-  vec4 a = textureLod(tR1, vec3(u0, i), l), b = textureLod(tR1, vec3(u1, i + 1.), l); vec3 m = mix(dec(a.rgb), dec(b.rgb), f); float p = mix(a.a, b.a, f); p *= p; p /= 1.004 - p;
-  vec2 q = dec(textureLod(tR2, vec3(f < .5 ? u0 : u1, f < .5 ? i : i + 1.), max(l - 1., 0.)).rgb).rg;
-  return m * uGrupo.x + C_PARP * p * uGrupo.y + C_CIELO * q.x * uGrupo.z + C_ALARMA * q.y * uGrupo.w * giro(P);
+  vec3 H = cajaProy(clamp(P, uCajaA + .02, uCajaB - .02), R); float s = uSondaN.x > 1. ? clamp(dot(P - uSonda, uSondaD) / dot(uSondaD, uSondaD), 0., uSondaN.x - 1.) : 0., i = min(floor(s), max(uSondaN.x - 2., 0.)), j = min(i + 1., uSondaN.x - 1.), f = s - i, l = r * 6.;
+  vec2 u0 = equi(H - uSonda - uSondaD * i), u1 = equi(H - uSonda - uSondaD * j);
+  vec4 a = textureLod(tR1, vec3(u0, i + uSondaN.y), l), b = textureLod(tR1, vec3(u1, j + uSondaN.y), l); vec3 m = mix(dec(a.rgb), dec(b.rgb), f); float p = mix(a.a, b.a, f); p *= p; p /= 1.004 - p;
+  vec2 q = dec(textureLod(tR2, vec3(f < .5 ? u0 : u1, (f < .5 ? i : j) + uSondaN.y), max(l - 1., 0.)).rgb).rg;
+  return m * uGrupo.x + uTinte * p * uGrupo.y + C_CIELO * q.x * uGrupo.z + C_ALARMA * q.y * uGrupo.w * giro(P);
 }
 uniform vec4 uLin[2], uLinD[2]; uniform vec4 uDes;                            // linternas: posición e intensidad, eje y coseno del borde; destello: posición e intensidad
 vec3 directa(vec3 l, vec3 E, vec3 N, vec3 V, vec3 dif, vec3 f0, float a) { float nl = max(dot(N, l), 0.), nh = max(dot(N, normalize(l + V)), 0.), k = nh * nh * (a * a - 1.) + 1.; return E * nl * (dif * .31830989 + f0 * min(a * a / (3.14159 * k * k), 30.) * .25); }
@@ -43,7 +44,7 @@ vec3 moviles(vec3 P, vec3 N, vec3 V, vec3 dif, vec3 f0, float rug) {
 vec2 brdf(float r, float nv) { vec4 q = r * vec4(-1., -.0275, -.572, .022) + vec4(1., .0425, 1.04, -.04); float a = min(q.x * q.x, exp2(-9.28 * nv)) * q.x + q.y; return vec2(-1.04, 1.04) * a + q.zw; }
 /** Dispersión de la luz en el aire húmedo: integral exacta por foco a lo largo del rayo, más el haz de luna de la reja. */
 vec3 niebla(vec3 c, vec3 P) {
-  vec3 d = P - uOjo; float L = length(d); d /= L; float e = exp(-L * uNiebla.x); vec3 s = vec3(.030, .036, .034) * (1. - e) * uNiebla.z;
+  vec3 d = P - uOjo; float L = length(d); d /= L; float e = exp(-L * uNiebla.x); vec3 s = uAire * (1. - e) * uNiebla.z;
   for (int i = 0; i < 4; i++) { vec3 q = uFoco[i].xyz - uOjo; float b = dot(q, d), h = sqrt(max(dot(q, q) - b * b, uFoco[i].w)); s += uFocoC[i] * (atan((L - b) / h) + atan(b / h)) / h * uNiebla.y; }
   // Haz inclinado: se endereza con un cizallamiento y se corta como caja
   vec3 o = vec3(uOjo.x - (3. - uOjo.y) * .5, uOjo.y, uOjo.z + (3. - uOjo.y) * .1), v = vec3(d.x + d.y * .5, d.y, d.z - d.y * .1); v += step(abs(v), vec3(1e-4)) * 1e-4;
@@ -131,7 +132,11 @@ void main() {
   #ifdef PISO
   float alt = orm.b, w = la.a, hum = smoothstep(.05, .42, w + (.5 - alt) * .4), ch = smoothstep(.0, .20, w * 1.45 - .36 - alt * .55);
   alb *= mix(1., .50, hum); rug = mix(mix(rug, max(rug * .48, .17), hum), .05, ch); nx *= 1. - ch * .96;
+  #ifdef EXTERIOR
+  vec2 lluvia = vec2(1., 0.);
+  #else
   vec2 lluvia = vec2(smoothstep(.45, .0, max(max(uReja.x - vP.x, vP.x - uReja.y), max(uReja.z - vP.z, vP.z - uReja.w))), 0.);
+  #endif
   if (lluvia.x > .01 && dist < 14.) { vec2 on = ondas(vP.xz, .17, uT * 1.9) + ondas(vP.xz + 3.3, .11, uT * 2.6) * .7; nx += on * .30 * ch * lluvia.x * uGrupo.z / (1. + dist * .12); }
   #else
   alb *= 1. - cho * .55; rug = mix(rug, .22, cho * .75);
@@ -141,7 +146,7 @@ void main() {
 #endif
   // Luz difusa horneada; los tres pesos direccionales la vuelven sensible al relieve
   vec3 k = max(vec3(nt.x * .81649658 + nt.z * .57735, dot(nt, vec3(-.40824829, .70710678, .57735)), dot(nt, vec3(-.40824829, -.70710678, .57735))), 0.); k *= k; k /= k.x + k.y + k.z;
-  float dir = dot(lb.rgb * 3., k); vec3 g = dec(lc.rgb), E = dec(la.rgb) * uGrupo.x + C_PARP * g.x * uGrupo.y + C_CIELO * g.y * uGrupo.z + C_ALARMA * g.z * uGrupo.w * giro(vP); E *= dir;
+  float dir = dot(lb.rgb * 3., k); vec3 g = dec(lc.rgb), E = dec(la.rgb) * uGrupo.x + uTinte * g.x * uGrupo.y + C_CIELO * g.y * uGrupo.z + C_ALARMA * g.z * uGrupo.w * giro(vP); E *= dir;
 #ifdef PISO
   // Sombra de contacto de los personajes, tratados como esferas
   for (int i = 0; i < 10; i++) { if (float(i) >= uNBulto) break; vec3 q = uBulto[i].xyz - vP; float d2 = dot(q, q), r = uBulto[i].w; E *= 1. - min(max(q.y, 0.) / sqrt(d2) * r * r / d2, 1.) * .88; }
@@ -175,12 +180,14 @@ in vec3 vP, vN; in vec4 vC; in vec2 vU; out vec4 o;
 #ifdef LETRERO
 uniform sampler2D tC;
 #endif
+/** Testigos de los equipos: cada uno parpadea a su ritmo y todos se apagan si la sala se queda sin corriente. */
+float testigo() { float n = fract(sin(dot(floor(vP * 40.), vec3(12.9898, 78.233, 37.719))) * 43758.5453); return smoothstep(.02, .2, uGrupo.x) * (n < .45 ? 1. : .06 + 1.1 * step(.42, fract(n * 9. + uT * (.35 + n * 2.6)))); }
 vec3 emision() {
   vec3 c = vC.rgb;
 #ifdef LETRERO
-  c *= texture(tC, vU).rgb;
+  c *= texture(tC, vU).rgb * smoothstep(.02, .2, uGrupo.x);
 #else
-  float g = floor(vC.a + .5); c *= g < .5 ? 1. : g < 1.5 ? uGrupo.x : g < 2.5 ? uGrupo.y : .02 + uGrupo.w * giro(uOjo) * .8;
+  float g = floor(vC.a + .5); c *= g < .5 ? 1. : g < 1.5 ? uGrupo.x : g < 2.5 ? uGrupo.y : g < 3.5 ? .02 + uGrupo.w * giro(uOjo) * .8 : g < 4.5 ? uGrupo.z : testigo();
   c *= .55 + .45 * abs(dot(normalize(vN), normalize(uOjo - vP)));
 #endif
   return c;
@@ -206,12 +213,15 @@ in vec2 vL; uniform sampler2D tLA, tLC;
 in vec4 vLA, vLB, vLC;
 #endif
 void main() {
+#ifdef CORTE
+  if (vP.y < -.02) discard;                 // lo que está bajo el piso no se refleja en él
+#endif
 #ifdef MAPA
   vec3 a = texture(tLA, vL).rgb, g = texture(tLC, vL).rgb;
 #else
   vec3 a = vLA.rgb, g = vLB.rgb;
 #endif
-  g = dec(g); vec3 E = dec(a) * uGrupo.x + C_PARP * g.x * uGrupo.y + C_CIELO * g.y * uGrupo.z + C_ALARMA * g.z * uGrupo.w * giro(vP), alb = vC.rgb;
+  g = dec(g); vec3 E = dec(a) * uGrupo.x + uTinte * g.x * uGrupo.y + C_CIELO * g.y * uGrupo.z + C_ALARMA * g.z * uGrupo.w * giro(vP), alb = vC.rgb;
 #ifndef LISO
   vec4 c = texture(tC, vU);
   #ifdef METAL

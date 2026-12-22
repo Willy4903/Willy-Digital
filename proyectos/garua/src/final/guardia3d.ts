@@ -1,7 +1,7 @@
 import * as THREE from 'three';
-import type { Cargador } from './recursos';
-import type { Pasillo, Clave } from './pasillo';
-import type { Motor } from './motor';
+import type { Lote } from './recursos';
+import type { Nivel3D, Clave, Sala } from './nivel3d';
+import { copiaSala, uniSala, type Motor } from './motor';
 
 const u = <T>(value: T) => ({ value }), NH = 22;
 const LOMO1 = 2, LOMO2 = 3, CUELLO = 4, CABEZA = 5, MANO = 13, PANT_I = 15, PIE_I = 16, PANT_D = 19, PIE_D = 20, PUNTA_I = 17, PUNTA_D = 21;
@@ -64,10 +64,10 @@ void main() {
 /** Datos compartidos por todos los guardias: malla, texturas y clips. */
 export class ModeloGuardia {
   readonly d: Datos; readonly clips: Int16Array; private at: Record<string, THREE.BufferAttribute> = {}; private idx: THREE.BufferAttribute; readonly rangos: [number, number][] = [];
-  static async cargar(p: Pasillo, c: Cargador) {
+  static async cargar(p: Nivel3D, c: Lote) {
     const L = ['guardia_color', 'guardia_normal', 'guardia_orm'], [b, tela, ...t] = await Promise.all([c.binario('guardia/guardia.bin'), c.textura('arma/tela.ktx2', { aniso: 4 }), ...L.map(n => c.textura(`guardia/${n}.ktx2`, { aniso: 4 }))]); return new ModeloGuardia(p, b as Uint8Array, [...t, tela] as THREE.Texture[]);
   }
-  constructor(readonly p: Pasillo, b: Uint8Array, readonly tex: THREE.Texture[]) {
+  constructor(readonly p: Nivel3D, b: Uint8Array, readonly tex: THREE.Texture[]) {
     const n = new DataView(b.buffer, b.byteOffset).getUint32(0, true); this.d = JSON.parse(new TextDecoder().decode(b.subarray(4, 4 + n))); const P = (k: string) => { const [o, l] = this.d.partes[k]; return b.slice(4 + n + o, 4 + n + o + l).buffer; }, A = (k: string, a: THREE.TypedArray, i: number, norm: boolean) => { this.at[k] = new THREE.BufferAttribute(a, i, norm); };
     A('position', new Int16Array(P('pos')), 4, true); A('normal', new Int8Array(P('normal')), 4, true); A('tangent', new Int8Array(P('tangente')), 4, true); A('uv', new Uint16Array(P('uv')), 2, true); A('huesos', new Uint8Array(P('huesos')), 4, false); A('pesos', new Uint8Array(P('pesos')), 4, true); this.idx = new THREE.BufferAttribute(new Uint16Array(P('indices')), 1); this.clips = new Int16Array(P('clips'));
     let o = 0; for (const k of this.d.niveles) { this.rangos.push([o, k]); o += k; }
@@ -85,6 +85,8 @@ const dif = (a: number) => Math.atan2(Math.sin(a), Math.cos(a)), lim = (x: numbe
 
 export class Guardia3D {
   readonly grupo = new THREE.Group(); readonly boca = new THREE.Vector3(); readonly bocaD = new THREE.Vector3(); readonly lampara = new THREE.Vector3(); readonly lamparaD = new THREE.Vector3(); readonly centro = new THREE.Vector3(); visible = true; linterna = 1; nivel = -1;
+  /** Sala donde está y copia de sus uniformes: el modelo toma reflejos y luces de ahí. */
+  sala: Sala | null = null; private S = uniSala(); private ta = new Float32Array(27); private tb = new Float32Array(27); private tc: Clave = { dir: new THREE.Vector3(), color: new THREE.Vector3(), pos: new THREE.Vector3() }; private nuevo = true;
   private M: Motor; private H = new Float32Array(NH * 12); private q = new Float32Array(NH * 4); private q2 = new Float32Array(NH * 4); private W = new Float32Array(NH * 4); private X = new Float32Array(NH * 3); private pv = new Float32Array(3); private pv2 = new Float32Array(3); private capas: Capa[] = [];
   private U = { uH: u(this.H), uCaja: u(new THREE.Vector4()), uSA: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uSB: u(Array.from({ length: 9 }, () => new THREE.Vector3())), uClaveP: u(new THREE.Vector4()), uClaveC: u(new THREE.Vector3()), uBase: u(0) };
   private cuerpo: THREE.Mesh; private visor: THREE.Mesh; private reflejo: THREE.Mesh; private brillo: THREE.Mesh; private brilloR: THREE.Mesh; private haz: THREE.Mesh; private fogon: THREE.Mesh; private uB = { uLP: u(new THREE.Vector3()), uLK: u(new THREE.Vector2()) }; private uZ = { uZP: u(new THREE.Vector3()), uZD: u(new THREE.Vector3()), uZK: u(0) }; private uF = { uFP: u(new THREE.Vector3()), uFK: u(0), uGiro: u(0) };
@@ -93,7 +95,7 @@ export class Guardia3D {
 
   constructor(readonly mod: ModeloGuardia) {
     const M = this.M = mod.p.motor, d = mod.d, [tC, tN, tO, tTela] = mod.tex; this.U.uCaja.value.set(d.centro[0], d.centro[1], d.centro[2], d.escala);
-    const malla = (n: number, o: Parameters<Motor['propio']>[0], esc: THREE.Object3D, orden: number) => { const m = new THREE.Mesh(mod.geometria(n), M.propio(o)); m.frustumCulled = false; m.renderOrder = orden; esc.add(m); return m; }, uni = { ...this.U, tC: u(tC), tN: u(tN), tO: u(tO), tTela: u(tTela) };
+    const malla = (n: number, o: Parameters<Motor['propio']>[0], esc: THREE.Object3D, orden: number) => { const m = new THREE.Mesh(mod.geometria(n), M.propio(o)); m.frustumCulled = false; m.renderOrder = orden; esc.add(m); return m; }, uni = { ...this.S, ...this.U, tC: u(tC), tN: u(tN), tO: u(tO), tTela: u(tTela) };
     this.cuerpo = malla(0, { vert: VERT, frag: FRAG, uni, side: THREE.DoubleSide }, this.grupo, -1); this.reflejo = malla(2, { vert: VERT, frag: FRAG_ESPEJO, uni, side: THREE.BackSide }, M.espejo, 0);
     this.visor = malla(3, { vert: VERT, frag: FRAG_VISOR, uni, transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.ZeroFactor, blendDstAlpha: THREE.OneFactor }, this.grupo, 5);
     const suma: Partial<THREE.ShaderMaterialParameters> = { transparent: true, depthWrite: false, side: THREE.DoubleSide, blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor, blendSrcAlpha: THREE.OneFactor, blendDstAlpha: THREE.OneFactor }, quad = new THREE.PlaneGeometry(2, 2);
@@ -110,7 +112,7 @@ export class Guardia3D {
   liberar() { for (const m of [this.cuerpo, this.visor, this.reflejo, this.brillo, this.brilloR, this.haz, this.fogon]) { m.geometry.dispose(); (m.material as THREE.Material).dispose(); m.removeFromParent(); } this.grupo.removeFromParent(); }
 
   /** Vuelve a la pose inicial, sin fundidos ni restos de la vida anterior. */
-  reiniciar(e: EstadoGuardia) { this.capas = []; this.caido = ''; this.tiros = e.tiros; this.golpes = e.golpes; this.emp = this.vEmp = this.tor = this.vTor = this.pat = this.vPat = this.pun = 0; this.cab = [0, 0]; this.linterna = 1; this.giroPrev = e.dir; this.tFuego = 9; }
+  reiniciar(e: EstadoGuardia) { this.capas = []; this.caido = ''; this.tiros = e.tiros; this.golpes = e.golpes; this.emp = this.vEmp = this.tor = this.vTor = this.pat = this.vPat = this.pun = 0; this.cab = [0, 0]; this.linterna = 1; this.giroPrev = e.dir; this.tFuego = 9; this.nuevo = true; }
 
   private pon(nombre: string, fundido: number, o: { ciclo?: boolean; t?: number } = {}) {
     const a = this.capas[this.capas.length - 1]; if (a?.nombre === nombre) return; const c = this.mod.d.clips[nombre]; let t = o.t ?? 0;
@@ -147,15 +149,17 @@ export class Guardia3D {
     const s = 1 - Math.exp(-9 * dt); this.pun += (pun - this.pun) * s; this.cab[0] += (my - this.cab[0]) * s; this.cab[1] += (mp - this.pun - this.cab[1]) * s; this.arma(dir, e);
     // Nivel de detalle, luz y visibilidad
     const X = this.X, cx = X[0], cy = X[1], cz = X[2], o = cam.position; this.centro.set(cx, cy, cz); const dist = Math.hypot(cx - o.x, cy - o.y, cz - o.z) * cam.fov / 52; this.nivel = dist < (this.nivel === 0 ? 7.5 : 6.5) ? 0 : dist < (this.nivel < 2 ? 19 : 17) ? 1 : 2; this.cuerpo.geometry.setDrawRange(...this.mod.rangos[this.nivel]);
-    const P = this.mod.p, pt = new THREE.Vector3(cx, Math.min(Math.max(cy + .42, e.p.y + .4), 2.2), cz), pb = new THREE.Vector3(cx, e.p.y + .45, cz); P.luzEn(pt, this.sa, this.clave); P.luzEn(pb, this.sb, this.clave2, 0); const U = this.U; for (let i = 0; i < 9; i++) { U.uSA.value[i].fromArray(this.sa, i * 3); U.uSB.value[i].fromArray(this.sb, i * 3); }
-    this.quitaClave(pb); U.uClaveP.value.set(this.clave.pos.x, this.clave.pos.y, this.clave.pos.z, Math.max(this.clave.pos.distanceToSquared(pt), .05)); U.uClaveC.value.copy(this.clave.color); U.uBase.value = e.p.y;
+    const P = this.mod.p, pt = this.pt.set(cx, Math.min(Math.max(cy + .42, e.p.y + .4), e.p.y + 2.2), cz), pb = this.pb.set(cx, e.p.y + .45, cz), sala = this.sala = P.luzEn(pt, this.ta, this.tc); P.luzEn(pb, this.tb, this.clave2, 0, sala); this.quitaClave(pb); copiaSala(this.S, sala.U);
+    // La luz del lugar llega de a poco: al cruzar una puerta el guardia no cambia de tono de golpe
+    const q = this.nuevo || dt <= 0 ? 1 : 1 - Math.exp(-11 * dt), U = this.U, A = this.sa, B = this.sb; this.nuevo = false; for (let i = 0; i < 27; i++) { A[i] += (this.ta[i] - A[i]) * q; B[i] += (this.tb[i] - B[i]) * q; } this.clave.color.lerp(this.tc.color, q); this.clave.pos.lerp(this.tc.pos, q); for (let i = 0; i < 9; i++) { U.uSA.value[i].fromArray(A, i * 3); U.uSB.value[i].fromArray(B, i * 3); }
+    U.uClaveP.value.set(this.clave.pos.x, this.clave.pos.y, this.clave.pos.z, Math.max(this.clave.pos.distanceToSquared(pt), .05)); U.uClaveC.value.copy(this.clave.color); U.uBase.value = e.p.y;
     this.efectos(cam);
   }
-  private giroCaida = 0; private tCaida = 0;
+  private giroCaida = 0; private tCaida = 0; private pt = new THREE.Vector3(); private pb = new THREE.Vector3();
   /** El juego bajo de armónicos incluye el foco principal: se resta para no contarlo dos veces. */
   private quitaClave(p: THREE.Vector3) {
-    const c = this.clave, d = new THREE.Vector3().copy(c.pos).sub(p), q = Math.max(d.lengthSq(), .05); d.normalize(); const e = Math.max(new THREE.Vector3().copy(c.pos).distanceToSquared(new THREE.Vector3(p.x, p.y + .97, p.z)), .05) / q, B = this.sb, y = [.282095 * 3.1415927 * .282095, 2.0943951 * .488603 * .488603 * d.y, 2.0943951 * .488603 * .488603 * d.z, 2.0943951 * .488603 * .488603 * d.x, .7853982 * 1.092548 * 1.092548 * d.x * d.y * .8, .7853982 * 1.092548 * 1.092548 * d.y * d.z * .8, .7853982 * .315392 * .315392 * (3 * d.z * d.z - 1) * .8, .7853982 * 1.092548 * 1.092548 * d.x * d.z * .8, .7853982 * .546274 * .546274 * (d.x * d.x - d.y * d.y) * .8];
-    for (let i = 0; i < 9; i++) { B[i * 3] -= y[i] * c.color.x * e; B[i * 3 + 1] -= y[i] * c.color.y * e; B[i * 3 + 2] -= y[i] * c.color.z * e; this.U.uSB.value[i].fromArray(B, i * 3); }
+    const c = this.tc, d = new THREE.Vector3().copy(c.pos).sub(p), q = Math.max(d.lengthSq(), .05); d.normalize(); const e = Math.max(new THREE.Vector3().copy(c.pos).distanceToSquared(new THREE.Vector3(p.x, p.y + .97, p.z)), .05) / q, B = this.tb, y = [.282095 * 3.1415927 * .282095, 2.0943951 * .488603 * .488603 * d.y, 2.0943951 * .488603 * .488603 * d.z, 2.0943951 * .488603 * .488603 * d.x, .7853982 * 1.092548 * 1.092548 * d.x * d.y * .8, .7853982 * 1.092548 * 1.092548 * d.y * d.z * .8, .7853982 * .315392 * .315392 * (3 * d.z * d.z - 1) * .8, .7853982 * 1.092548 * 1.092548 * d.x * d.z * .8, .7853982 * .546274 * .546274 * (d.x * d.x - d.y * d.y) * .8];
+    for (let i = 0; i < 9; i++) { B[i * 3] -= y[i] * c.color.x * e; B[i * 3 + 1] -= y[i] * c.color.y * e; B[i * 3 + 2] -= y[i] * c.color.z * e; }
   }
 
   /** Cinemática directa y matrices de piel en coordenadas del mundo. */
@@ -194,10 +198,11 @@ export class Guardia3D {
     const f = Math.max(0, 1 - this.tFuego / .05); this.uF.uFP.value.copy(this.boca); this.uF.uFK.value = f; this.fogon.visible = this.visible && f > 0; this.cuerpo.visible = this.reflejo.visible = this.visible; this.visor.visible = this.visible && this.nivel < 2; this.brillo.visible = on && c > -.15; this.brilloR.visible = this.brillo.visible; this.haz.visible = on; this.fuego = f;
   }
   fuego = 0;
-  /** Aporta su linterna, su destello y sus sombras de contacto a los uniformes globales. */
-  aporta(i: number) {
+  /** Pone su linterna en una sala, si le queda lugar para una más. */
+  alumbra(s: Sala) { const L = s.U.uLin.value, i = L[0].w <= 0 ? 0 : L[1].w <= 0 ? 1 : -1; if (i < 0) return; L[i].set(this.lampara.x, this.lampara.y, this.lampara.z, 26 * this.linterna); s.U.uLinD.value[i].set(this.lamparaD.x, this.lamparaD.y, this.lamparaD.z, .86); }
+  /** Sombras de contacto sobre el piso. */
+  aporta() {
     const U = this.M.U, X = this.X;
-    if (i < 2) { U.uLin.value[i].set(this.lampara.x, this.lampara.y, this.lampara.z, 26 * this.linterna); U.uLinD.value[i].set(this.lamparaD.x, this.lamparaD.y, this.lamparaD.z, .86); } if (this.fuego > 0) U.uDes.value.set(this.boca.x, this.boca.y, this.boca.z, 6 * this.fuego);
     // Pies, pantorrillas y cadera como esferas que tapan la luz del piso
     const pon = (x: number, y: number, z: number, r: number) => { const n = U.uNBulto.value; if (n >= 10) return; U.uBulto.value[n].set(x, y, z, r); U.uNBulto.value = n + 1; };
     for (const [p, q, c] of [[PIE_I, PUNTA_I, PANT_I], [PIE_D, PUNTA_D, PANT_D]] as const) { const f = p * 3, t = q * 3, k = c * 3; pon((X[f] + X[t]) / 2, (X[f + 1] + X[t + 1]) / 2 + .03, (X[f + 2] + X[t + 2]) / 2, .155); pon((X[f] + X[k]) / 2, (X[f + 1] + X[k + 1]) / 2, (X[f + 2] + X[k + 2]) / 2, .17); } pon(X[0], X[1], X[2], .36);

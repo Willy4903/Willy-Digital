@@ -67,6 +67,18 @@ def losa():
     b = np.minimum(np.minimum(x % q, q-1-x % q), np.minimum(y % q, q-1-y % q)); jt = pasa(b, 2.6, 1.4); ca = pasa(b, 9.5, 8.)*(1-jt); C = mezcla(C, hexa('1d2022')*UNO(N, N), ca*.92); C = C*(1-jt[..., None]*.96); ray = pasa(ruido(N, N, 300, 53, 1.6, ex=.3, ey=3.), .84, .95)*.6; suc = pasa(m, .5, .85); C = C*(1-suc[..., None]*np.array([.24, .23, .22], np.float32)); C = mezcla(C, hexa('b9c0c2')*UNO(N, N), ray*.25)
     saca('losa', C, normal_de(borra(-jt*.9-ca*.05, .8)+f*.012, 3.), [1-jt*.7, np.clip(.30+suc*.22+ray*.12+(f-.5)*.08+ca*.1, .14, 1), np.clip(.5+(m-.5)*.6-jt*.3, 0, 1)])
 
+def concreto():
+    """2048² = 3 m: concreto encofrado con tablas (concrete_layers_02), con chorreaduras y sales marinas suaves. Más claro que el del techo y sin hongos."""
+    N = 2048; c, n, r, h = lote('concrete_layers_02', N, .9); l = luma(c)[..., None]; c = l*.8+c*.2; m = ruido(N, N, 700, 71, 1.9); ch = pasa(ruido(N, N, 260, 72, 1.7, ex=.16, ey=3.4), .58, .86); sal = pasa(ruido(N, N, 240, 73, 1.7)*.6+ruido(N, N, 16, 74, 1.2)*.4, .60, .78)
+    c = c/c.mean()*.36*(.88+.24*m[..., None]); c *= 1-ch[..., None]*np.array([.24, .23, .20], np.float32); c = mezcla(c, np.array([.52, .52, .49], np.float32)*UNO(N, N), sal*.30)
+    saca('concreto', c, n, [np.clip(.65+h*.45, 0, 1), np.clip(r*.9-ch*.12+sal*.08, .3, 1), np.zeros((N, N), np.float32)], 2)
+
+def esmalte():
+    """1024² = 1 m: pintura al horno y plástico de equipos. Casi limpia: grano fino, polvo, huellas y roces leves. El color lo pone el vértice."""
+    N = 1024; f = ruido(N, N, 2.2, 61, .3); g = ruido(N, N, 5, 62, .8); m = ruido(N, N, 380, 63, 1.9); q = ruido(N, N, 60, 64, 1.6); C = np.full((N, N, 3), .5, np.float32)*(.90+.12*m[..., None]+.05*g[..., None]); ray = np.maximum(pasa(ruido(N, N, 260, 65, 1.5, ex=.14, ey=2.6), .88, .96), pasa(ruido(N, N, 200, 66, 1.5, ex=2.2, ey=.12), .91, .97))*.7; polvo = pasa(m*.6+q*.4, .56, .82)
+    C = mezcla(C, np.array([.56, .54, .50], np.float32)*UNO(N, N), polvo*.16); C *= 1-ray[..., None]*.22; hue = pasa(q, .62, .80)*pasa(ruido(N, N, 150, 67, 1.7), .5, .7)
+    saca('esmalte', C, normal_de(f*.05+g*.035-ray*.10, 2.2), [np.ones((N, N), np.float32), np.clip(.40+polvo*.20+(g-.5)*.10+ray*.10-hue*.10, .16, 1), np.zeros((N, N), np.float32)])
+
 def cielo():
     """Cielo nocturno nublado (HDRI). 2048 × 640: de 90° a −22° de elevación, comprimido con sqrt(x/(x+1)). También deja env.npy para el horno. La luna queda al oeste-noroeste."""
     h = cv2.imread(f'{FUENTE}/ph/hdri/kloppenheim_07_puresky.hdr', -1)[..., ::-1].astype(np.float32); W = h.shape[1]; h = np.roll(h, round((.455-.601)*W), 1)            # u = atan2(z, x)/2π: 0,5 mira al oeste
@@ -74,4 +86,4 @@ def cielo():
     np.save(f'{SAL}/env.npy', cv2.resize(h, (256, 128), interpolation=cv2.INTER_AREA)); r = cv2.resize(h[:round(f*.625)], (2048, 640), interpolation=cv2.INTER_AREA); guarda('cielo_color', np.sqrt(r/(r+1)), False); print('cielo medio', r[:512].mean((0, 1)))
 
 if __name__ == '__main__':
-    for a in sys.argv[1:] or ['baldosa', 'azulejo', 'corrugado', 'tablas', 'patio', 'losa', 'cielo']: globals()[a]()
+    for a in sys.argv[1:] or ['baldosa', 'azulejo', 'corrugado', 'tablas', 'patio', 'losa', 'esmalte', 'concreto', 'cielo']: globals()[a]()

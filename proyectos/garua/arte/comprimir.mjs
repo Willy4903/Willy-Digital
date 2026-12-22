@@ -1,8 +1,14 @@
-// Compresión final. node comprimir.mjs glb entrada.glb salida.glb | node comprimir.mjs ktx texturas.json [filtro]
+// Compresión final. node comprimir.mjs glb entrada.glb salida.glb | node comprimir.mjs ktx texturas.json [filtro] | node comprimir.mjs bloque nombre… (malla, luces y sondas de un bloque → public/nivel)
 // Las rutas de texturas.json parten de /opt/arte (entrada) y de ../public (salida); una ruta absoluta se usa tal cual.
 import fs from 'node:fs';
 const [, , modo, a, b] = process.argv;
-if (modo === 'glb') {
+if (modo === 'bloque') {
+  const { spawnSync } = await import('node:child_process'), P = new URL('../public/nivel/', import.meta.url).pathname, yo = process.argv[1], corre = (...x) => { const r = spawnSync(process.execPath, [yo, ...x], { stdio: ['ignore', 'inherit', 'inherit'] }); if (r.status) process.exit(r.status); }; fs.mkdirSync(P, { recursive: true });
+  for (const n of process.argv.slice(3)) {
+    const S = `/opt/arte/salida/${n}/`, t = S + 'luces.json'; fs.writeFileSync(t, JSON.stringify(['A', 'B', 'C'].map(k => ({ e: `${S}luz${k}.png`, s: `${P}${n}_luz${k}.ktx2`, uastc: 1, mips: false, nivel: process.env.BORRADOR ? 0 : 2 }))));
+    corre('glb', S + 'malla.glb', `${P}${n}.glb`); corre('ktx', t); fs.copyFileSync(S + 'luz.bin', `${P}${n}.bin`);
+  }
+} else if (modo === 'glb') {
   const { NodeIO } = await import('@gltf-transform/core'), { ALL_EXTENSIONS, EXTMeshoptCompression } = await import('@gltf-transform/extensions'), { reorder } = await import('@gltf-transform/functions'), { MeshoptEncoder, MeshoptDecoder } = await import('meshoptimizer');
   await MeshoptEncoder.ready; await MeshoptDecoder.ready;
   const io = new NodeIO().registerExtensions(ALL_EXTENSIONS).registerDependencies({ 'meshopt.encoder': MeshoptEncoder, 'meshopt.decoder': MeshoptDecoder }), doc = await io.read(a);

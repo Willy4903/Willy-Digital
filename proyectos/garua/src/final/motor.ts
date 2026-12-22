@@ -1,10 +1,21 @@
 import * as THREE from 'three';
 import { FRAG_BARATO, FRAG_FIJO, FRAG_LUZ, VERT_FIJO, VERT_LUZ, VERT_PLENO, COMUN } from './glsl';
-import type { DatosLuz } from './recursos';
 
 const u = <T>(value: T) => ({ value });
 type Uniformes = Record<string, { value: any }>;
 export interface Opciones { reflejo: boolean; resplandor: boolean; msaa: number; escala: number }
+
+export interface Foco { p: THREE.Vector3; c: THREE.Vector3; g: number; w: number; sala: ReturnType<typeof uniSala>; r: number }
+/** Uniformes propios de una sala. Los objetos que se mueven tienen un juego propio que copia el de la sala donde están. */
+export const uniSala = () => ({
+  uGrupo: u(new THREE.Vector4(1, 1, 1, 0)), uTinte: u(new THREE.Vector3(.838, 1, .892)), uCajaA: u(new THREE.Vector3(-1, 0, -1)), uCajaB: u(new THREE.Vector3(1, 3, 1)), uSonda: u(new THREE.Vector3()), uSondaD: u(new THREE.Vector3(1, 0, 0)), uSondaN: u(new THREE.Vector2(1, 0)),
+  tR1: u(null as THREE.Texture | null), tR2: u(null as THREE.Texture | null), uBaliza: u([0, 1].map(() => new THREE.Vector3(1e3, 0, 1e3))), uLin: u([0, 1].map(() => new THREE.Vector4())), uLinD: u([0, 1].map(() => new THREE.Vector4(0, 0, -1, .8))), uDes: u(new THREE.Vector4()),
+});
+export type UniSala = ReturnType<typeof uniSala>;
+export function copiaSala(a: UniSala, b: UniSala) {
+  a.uGrupo.value.copy(b.uGrupo.value); a.uTinte.value.copy(b.uTinte.value); a.uCajaA.value.copy(b.uCajaA.value); a.uCajaB.value.copy(b.uCajaB.value); a.uSonda.value.copy(b.uSonda.value); a.uSondaD.value.copy(b.uSondaD.value); a.uSondaN.value.copy(b.uSondaN.value); a.tR1.value = b.tR1.value; a.tR2.value = b.tR2.value; a.uDes.value.copy(b.uDes.value);
+  for (let i = 0; i < 2; i++) { a.uBaliza.value[i].copy(b.uBaliza.value[i]); a.uLin.value[i].copy(b.uLin.value[i]); a.uLinD.value[i].copy(b.uLinD.value[i]); }
+}
 
 /** En los bordes suavizados la GPU puede calcular el color fuera del triángulo y leer otra parte de la textura (puntos de colores); `centroid` la obliga a quedarse dentro. */
 let centroide = true;
@@ -15,31 +26,28 @@ const admiteCentroide = (gl: WebGL2RenderingContext) => {
   s(gl.VERTEX_SHADER, 'in vec2 a; centroid out vec2 v; void main() { v = a; gl_Position = vec4(a, 0., 1.); }'); s(gl.FRAGMENT_SHADER, 'centroid in vec2 v; out vec4 o; void main() { o = vec4(v, 0., 1.); }');
   gl.linkProgram(p); const ok = !!gl.getProgramParameter(p, gl.LINK_STATUS); gl.deleteProgram(p); return ok;
 };
+const SUELOS = new Set(['piso', 'baldosa', 'tablas', 'patio', 'losa']), CROMO = new Set(['acero', 'franjas', 'objetos', 'enseres', 'equipos']);
+/** Fuerza del relieve, repetición del microrrelieve y fuerza de este, por material. */
+const DETALLE: Record<string, number[]> = { pared: [1, 17, .5], piso: [1, 15, .45], techo: [1, 9, .5], metal: [1, 7, .22], acero: [1, 4, .2], franjas: [1, 4, .15], baldosa: [1, 10, .30], azulejo: [1, 4, .12], corrugado: [1, 17, .2], tablas: [1, 11, .35], patio: [1, 14, .5], losa: [1, 4, .1], esmalte: [1, 6, .06], concreto: [1, 13, .35], letreros: [0, 1, 0], letrerosB: [0, 1, 0] };
 /** Canal de dibujo: reflejo del piso, escena con MSAA, resplandor y acabado de cine. */
 export class Motor {
   readonly escena = new THREE.Scene(); readonly espejo = new THREE.Scene();
+  /** Uniformes globales, más los de sala que usan los objetos sueltos (efectos): siguen a la sala de la cámara. */
+  readonly sala = uniSala();
   readonly U = {
-    uT: u(0), uExpo: u(1.65), uOjo: u(new THREE.Vector3()), uGrupo: u(new THREE.Vector4(1, 1, 1, 0)), uCajaA: u(new THREE.Vector3(-17.85, 0, -8.85)), uCajaB: u(new THREE.Vector3(17.85, 3, -6.15)),
-    uSonda: u(new THREE.Vector3()), tR1: u(null as THREE.Texture | null), tR2: u(null as THREE.Texture | null), uFoco: u([0, 1, 2, 3].map(() => new THREE.Vector4())), uFocoC: u([0, 1, 2, 3].map(() => new THREE.Vector3())),
-    uNiebla: u(new THREE.Vector4(.026, .0036, .7, .062)), uReja: u(new THREE.Vector4()), uBaliza: u([0, 1, 2].map(() => new THREE.Vector3())),
+    uVP: u(new THREE.Matrix4()), uT: u(0), uExpo: u(1.65), uOjo: u(new THREE.Vector3()), uFoco: u([0, 1, 2, 3].map(() => new THREE.Vector4(0, 99, 0, 1))), uFocoC: u([0, 1, 2, 3].map(() => new THREE.Vector3())),
+    uNiebla: u(new THREE.Vector4(.026, .0036, .7, .062)), uAire: u(new THREE.Vector3(.030, .036, .034)), uReja: u(new THREE.Vector4(1e4, 1e4, 1e4, 1e4)),
     uRes: u(new THREE.Vector4()), tPl0: u(null as THREE.Texture | null), tPl1: u(null as THREE.Texture | null), tPl2: u(null as THREE.Texture | null), uBulto: u(Array.from({ length: 10 }, () => new THREE.Vector4())), uNBulto: u(0),
-    uLin: u([0, 1].map(() => new THREE.Vector4())), uLinD: u([0, 1].map(() => new THREE.Vector4(0, 0, -1, .8))), uDes: u(new THREE.Vector4()),
   };
   op: Opciones = { reflejo: true, resplandor: true, msaa: 4, escala: 1.5 };
   readonly acabado: THREE.RawShaderMaterial;
   private rt!: Record<'p' | 'r' | 'r1' | 'r2' | 'b0' | 'b1' | 'b2' | 'b3', THREE.WebGLRenderTarget>; private W = 0; private H = 0; private w = 0;
   private camR = new THREE.PerspectiveCamera(); private vuelta = new THREE.Matrix4().makeScale(1, -1, 1); private camP = new THREE.OrthographicCamera(); private pleno: THREE.Mesh; private esPleno = new THREE.Scene(); private mats: Record<string, THREE.RawShaderMaterial> = {};
-  private focos: { p: THREE.Vector3; c: THREE.Vector3; g: number }[] = [];
+  /** Luces que se ven en el aire húmedo. El nivel actualiza la lista y su peso (0 si la tapa un muro). */
+  focos: Foco[] = [];
 
-  constructor(readonly render: THREE.WebGLRenderer, readonly luz: DatosLuz) {
+  constructor(readonly render: THREE.WebGLRenderer) {
     centroide = admiteCentroide(render.getContext() as WebGL2RenderingContext);
-    const U = this.U, R = luz.reflejo; U.tR1.value = R.t1; U.tR2.value = R.t2; U.uSonda.value.set(R.x[0], R.x[1] - R.x[0], R.x.length); U.uReja.value.fromArray(luz.reja);
-    let nb = 0; for (const l of luz.luces) {
-      const p = l.tipo === 'tubo' ? new THREE.Vector3().fromArray(l.a!).add(new THREE.Vector3().fromArray(l.b!)).multiplyScalar(.5) : new THREE.Vector3().fromArray(l.c!);
-      const area = l.tipo === 'tubo' ? 2 * l.r! * new THREE.Vector3().fromArray(l.a!).distanceTo(new THREE.Vector3().fromArray(l.b!)) : 4 * new THREE.Vector3().fromArray(l.u!).length() * new THREE.Vector3().fromArray(l.v!).length();
-      const c = new THREE.Vector3().fromArray(l.L).multiplyScalar(area), v = this.focos.find(f => f.p.distanceTo(p) < .4); if (l.grupo === 3) { c.set(26 * area, 1.6 * area, .9 * area); if (nb < 3) U.uBaliza.value[nb++].copy(p); }
-      if (v) v.c.add(c); else this.focos.push({ p, c, g: l.grupo });
-    }
     this.camR.matrixAutoUpdate = this.camR.matrixWorldAutoUpdate = false; const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array([-1, -1, 0, 3, -1, 0, -1, 3, 0]), 3)); this.pleno = new THREE.Mesh(g); this.pleno.frustumCulled = false; this.esPleno.add(this.pleno);
     // Triángulo vacío que se dibuja al final: marca el momento justo, antes de que three reúna las muestras, para descartar la profundidad
     const cierre = new THREE.Mesh(new THREE.BufferGeometry().setAttribute('position', new THREE.BufferAttribute(new Float32Array(9), 3)), new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: 'precision highp float; in vec3 position; void main() { gl_Position = vec4(position, 1.); }', fragmentShader: 'precision highp float; out vec4 o; void main() { o = vec4(0.); }', transparent: true, depthTest: false, depthWrite: false, colorWrite: false }));
@@ -65,18 +73,18 @@ export class Motor {
       }`, { tB: u(null), uF: u(new THREE.Vector4(0, .10, .9, 0)), uB: u(new THREE.Vector2(1, 1)), uTinte: u(new THREE.Vector3(1, 1, 1)), uLado: u(new THREE.Vector2(1, 1)) });
   }
 
-  /** Material de una superficie fija. `mapa` indica luz por lightmap; si no, luz por vértice. */
-  material(tipo: string, mapa: boolean, tex: Record<string, THREE.Texture>, espejo = false): THREE.RawShaderMaterial {
-    const luzPropia = tipo === 'emisivo' || tipo === 'letreroLuz', liso = tipo === 'liso', D: Record<string, string> = {}; const uni: Uniformes = { ...this.U };
-    if (mapa) { D.MAPA = ''; uni.tLA = u(tex.luzA); uni.tLB = u(tex.luzB); uni.tLC = u(tex.luzC); } if (liso) D.LISO = ''; if (tipo === 'piso') D.PISO = ''; if (tipo === 'metal') D.METAL = ''; if (tipo === 'letreros') D.CALCO = ''; if (['acero', 'franjas', 'objetos'].includes(tipo)) D.CROMO = ''; if (tipo === 'letreroLuz') D.LETRERO = ''; if (espejo) D.BARATO = '';
-    if (!liso && tipo !== 'emisivo') { const n = tipo.startsWith('letrero') ? 'letreros' : tipo; uni.tC = u(tex[n + '_color']); uni.tN = u(tex[n + '_normal'] ?? tex.pared_normal); uni.tO = u(tex[n + '_orm'] ?? tex.pared_orm); uni.tD = u(tex.detalle); uni.uTex = u(new THREE.Vector3(...({ pared: [1, 17, .5], piso: [1, 15, .45], techo: [1, 9, .5], metal: [1, 7, .22], acero: [1, 4, .2], franjas: [1, 4, .15], objetos: [1, 1, 0], letreros: [0, 1, 0] } as Record<string, number[]>)[n] as [number, number, number])); }
+  /** Material de una superficie fija. `mapa` indica luz por lightmap; si no, luz por vértice. `tex` trae las texturas del material y los lightmaps del bloque. */
+  material(tipo: string, mapa: boolean, tex: Record<string, THREE.Texture>, sala: UniSala, espejo = false, exterior = false, corte = false): THREE.RawShaderMaterial {
+    const luzPropia = tipo === 'emisivo' || tipo.startsWith('letreroLuz'), liso = tipo === 'liso', D: Record<string, string> = {}; const uni: Uniformes = { ...this.U, ...sala }, rot = tipo.startsWith('letrero') ? tipo.endsWith('B') ? 'letrerosB' : 'letreros' : tipo;
+    if (mapa) { D.MAPA = ''; uni.tLA = u(tex.luzA); uni.tLB = u(tex.luzB); uni.tLC = u(tex.luzC); } if (liso) D.LISO = ''; if (SUELOS.has(tipo)) D.PISO = ''; if (tipo === 'metal' || tipo === 'corrugado') D.METAL = ''; if (tipo === rot && rot.startsWith('letreros')) D.CALCO = ''; if (CROMO.has(tipo)) D.CROMO = ''; if (tipo.startsWith('letreroLuz')) D.LETRERO = ''; if (exterior) D.EXTERIOR = ''; if (espejo && corte) D.CORTE = ''; if (espejo) D.BARATO = '';
+    if (!liso && tipo !== 'emisivo') { const n = rot; uni.tC = u(tex[n + '_color']); uni.tN = u(tex[n + '_normal'] ?? tex.metal_normal); uni.tO = u(tex[n + '_orm'] ?? tex.metal_orm); uni.tD = u(tex.detalle); uni.uTex = u(new THREE.Vector3(...(DETALLE[n] ?? [1, 1, 0]) as [number, number, number])); }
     const m = new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, defines: D, uniforms: uni, vertexShader: dentro(luzPropia ? VERT_LUZ : VERT_FIJO, 'out'), fragmentShader: dentro(luzPropia ? FRAG_LUZ : espejo ? FRAG_BARATO : FRAG_FIJO, 'in'), side: espejo ? THREE.BackSide : THREE.FrontSide });
-    if (tipo === 'letreros' && !espejo) Object.assign(m, { transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, blending: THREE.CustomBlending, blendSrc: THREE.SrcAlphaFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.ZeroFactor, blendDstAlpha: THREE.OneFactor });
+    if (D.CALCO === '' && !espejo) Object.assign(m, { transparent: true, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, blending: THREE.CustomBlending, blendSrc: THREE.SrcAlphaFactor, blendDst: THREE.OneMinusSrcAlphaFactor, blendSrcAlpha: THREE.ZeroFactor, blendDstAlpha: THREE.OneFactor });
     return m;
   }
   /** Material libre que usa los uniformes globales (lluvia, personajes, arma). */
   propio(o: { vert: string; frag: string; uni?: Uniformes; def?: Record<string, string> } & Partial<THREE.ShaderMaterialParameters>) {
-    const { vert, frag, uni, def, ...r } = o; return new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: dentro(vert, 'out'), fragmentShader: COMUN + dentro(frag, 'in'), uniforms: { ...this.U, ...uni }, defines: def ?? {}, ...r });
+    const { vert, frag, uni, def, ...r } = o; return new THREE.RawShaderMaterial({ glslVersion: THREE.GLSL3, vertexShader: dentro(vert, 'out'), fragmentShader: COMUN + dentro(frag, 'in'), uniforms: { ...this.U, ...this.sala, ...uni }, defines: def ?? {}, ...r });
   }
 
   /** `maxEscala` da el tamaño del lienzo; `techo`, la mayor escala a la que se dibujará: los búferes no reservan más que eso. */
@@ -111,15 +119,18 @@ export class Motor {
   private orden = [0, 0, 0, 0, 0].map(() => ({ w: 0, i: -1 }));
   /** Elige los cuatro focos que más iluminan el aire cercano. Se resta el quinto para que ninguno aparezca de golpe. */
   private aire(cam: THREE.Camera) {
-    const U = this.U, G = U.uGrupo.value, o = U.uOjo.value, e = cam.matrixWorld.elements, L = this.orden; for (const x of L) { x.w = 0; x.i = -1; }
-    for (let i = 0; i < this.focos.length; i++) {
-      const f = this.focos[i], dx = f.p.x - o.x, dy = f.p.y - o.y, dz = f.p.z - o.z, d = Math.hypot(dx, dy, dz), at = -(dx * e[8] + dy * e[9] + dz * e[10]); const k = f.g === 0 ? G.x : f.g === 1 ? G.y : G.w;
-      const w = f.c.y > f.c.x ? f.c.y : f.c.x, v = w * k * Math.max(0, 1 - d / 26) ** 2 * Math.min(1, Math.max(0, (at + 3) / 3)); if (v <= L[4].w) continue; L[4].w = v; L[4].i = i; for (let j = 4; j > 0 && L[j].w > L[j - 1].w; j--) { const a = L[j]; L[j] = L[j - 1]; L[j - 1] = a; }
+    const U = this.U, o = U.uOjo.value, e = cam.matrixWorld.elements, L = this.orden, F = this.focos; for (const x of L) { x.w = 0; x.i = -1; }
+    for (let i = 0; i < F.length; i++) {
+      const f = F[i]; if (f.w <= 0) continue; const dx = f.p.x - o.x, dy = f.p.y - o.y, dz = f.p.z - o.z, d = Math.hypot(dx, dy, dz), at = -(dx * e[8] + dy * e[9] + dz * e[10]), G = f.sala.uGrupo.value, k = f.g === 0 ? G.x : f.g === 1 ? G.y : f.g === 2 ? G.z : G.w;
+      const v = Math.max(f.c.x, f.c.y, f.c.z) * k * f.w * Math.max(0, 1 - d / f.r) ** 2 * Math.min(1, Math.max(0, (at + 3) / 3)); if (v <= L[4].w) continue; L[4].w = v; L[4].i = i; for (let j = 4; j > 0 && L[j].w > L[j - 1].w; j--) { const a = L[j]; L[j] = L[j - 1]; L[j - 1] = a; }
     }
-    for (let j = 0; j < 4; j++) { const x = L[j]; if (x.i < 0) { U.uFocoC.value[j].set(0, 0, 0); U.uFoco.value[j].set(0, 99, 0, 1); continue; } const f = this.focos[x.i], w = Math.max(f.c.x, f.c.y); U.uFoco.value[j].set(f.p.x, f.p.y - .05, f.p.z, f.g === 0 && f.c.y > 1 ? .10 : .02); const c = Math.min(1, Math.max(0, (f.p.distanceTo(o) - .9) / 2.3)); U.uFocoC.value[j].copy(f.c).multiplyScalar((x.w - L[4].w) / w * (.35 + .65 * c * c * (3 - 2 * c))); }   // bajo la lámpara el velo se aligera para no aplanar la imagen
+    for (let j = 0; j < 4; j++) {
+      const x = L[j]; if (x.i < 0) { U.uFocoC.value[j].set(0, 0, 0); U.uFoco.value[j].set(0, 99, 0, 1); continue; } const f = F[x.i], w = Math.max(f.c.x, f.c.y, f.c.z); U.uFoco.value[j].set(f.p.x, f.p.y - .05, f.p.z, f.g === 0 && f.c.y > 1 ? .10 : .02);
+      const c = Math.min(1, Math.max(0, (f.p.distanceTo(o) - .9) / 2.3)); U.uFocoC.value[j].copy(f.c).multiplyScalar((x.w - L[4].w) / w * (.35 + .65 * c * c * (3 - 2 * c)));   // bajo la lámpara el velo se aligera para no aplanar la imagen
+    }
   }
   dibujar(cam: THREE.PerspectiveCamera) {
-    const R = this.render, U = this.U, op = this.op, rt = this.rt, f = Math.min(1, op.escala * this.w / this.W); cam.updateMatrixWorld(); U.uOjo.value.setFromMatrixPosition(cam.matrixWorld); this.aire(cam); R.autoClear = false;
+    const R = this.render, U = this.U, op = this.op, rt = this.rt, f = Math.min(1, op.escala * this.w / this.W); cam.updateMatrixWorld(); U.uOjo.value.setFromMatrixPosition(cam.matrixWorld); U.uVP.value.multiplyMatrices(cam.projectionMatrix, cam.matrixWorldInverse); this.aire(cam); R.autoClear = false;
     // El piso solo se ve si el borde inferior de la imagen mira hacia abajo
     const verPiso = op.reflejo && cam.rotation.x - cam.fov * Math.PI / 360 < -.01;
     if (verPiso) {

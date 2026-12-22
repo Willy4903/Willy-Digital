@@ -22,10 +22,12 @@ def corrida(x0, z0, x1, z1, y=0.):
     d = np.array([x1-x0, z1-z0], float); l = np.hypot(*d); return Marco((x0, y, z0), math.atan2(-d[1], d[0])), l
 
 # ---------- Muros ----------
-k_seg = [0]
+k_seg = [0]; capa = [None]
 def tramo(m, a, b, y0=0., y1=H, z=0., mat='pared', col=BLANCO, esc=(6, 3), prio=1.):
     """Paño de muro entre a y b (local). Cada tramo toma otro sector de la textura, a veces en espejo."""
     if b-a < .02 or y1-y0 < .02: return
+    if capa[0] and y0 < capa[0][0]-.01:                    # muro en dos materiales: el de abajo llega hasta la altura de la capa
+        h, o = g = capa[0]; capa[0] = None; tramo(m, a, b, y0, min(y1, h), z, **{**dict(col=BLANCO, prio=prio), **o}); tramo(m, a, b, h, y1, z, mat, col, esc, prio); capa[0] = g; return
     k_seg[0] += 1; u0 = (k_seg[0]*.37) % 1; g = -1 if k_seg[0] % 3 == 0 else 1
     T.pieza(mat, 'M', prio); T.panel(m, a, b, y0, y1, z, col, uv=(u0, y0/esc[1], u0+g*(b-a)/esc[0], y1/esc[1]))
 def uv_pared(e, g, p, lim):
@@ -140,8 +142,9 @@ class Sala:
     def en(s, l, v, y=0., d=0.):
         """Marco sobre el muro l en la coordenada v del mundo, a la altura y y separado d hacia adentro."""
         m = getattr(s, l); return Marco(m.p((s.pos(l, v), y, d)), m=m.R)
-    def muros(s, vanos={}, cortes={}, lados='nsoe', choca=True, esp=.30, **o):
-        """Muros con vanos {lado: [(centro, ancho, alto)]} en coordenadas del mundo, y sus cajas de choque."""
+    def muros(s, vanos={}, cortes={}, lados='nsoe', choca=True, esp=.30, bajo=None, **o):
+        """Muros con vanos {lado: [(centro, ancho, alto)]} en coordenadas del mundo, y sus cajas de choque. bajo = (altura, opciones) reviste la parte inferior."""
+        capa[0] = bajo
         for l in lados:
             V = [(s.pos(l, c), w, h) for c, w, h in vanos.get(l, [])]; a, b = s.lim(l); corta(getattr(s, l), a, b, V, [s.pos(l, c) for c in cortes.get(l, [])], s.alto, **o)
             if not choca: continue
@@ -150,6 +153,7 @@ class Sala:
                 if q-p > .01 and y1-y0 > .01: A = np.array([m.p((p, y0, -esp)), m.p((q, y1, 0))]); lo, hi = A.min(0), A.max(0); choque(lo[0], hi[0], lo[1], hi[1], lo[2], hi[2])
             for c, w, h in sorted(V): caja(u, c-w/2, 0, s.alto); caja(c-w/2, c+w/2, h, s.alto); u = c+w/2
             caja(u, b+esp, 0, s.alto)
+        capa[0] = None
     def zocalos(s, vanos={}, lados='nsoe', riel=False, salvo={}):
         for l in lados:
             a, b = s.lim(l); q = [(s.pos(l, c)-w/2-.09, s.pos(l, c)+w/2+.09) for c, w, h in vanos.get(l, [])]+[tuple(sorted((s.pos(l, x), s.pos(l, y)))) for x, y in salvo.get(l, [])]
@@ -183,7 +187,7 @@ def suelo(mat, x0, x1, z0, z1, esc=(5.4, 2.7), paso=4., col=BLANCO, giro=False, 
             T.poli(P, [(0, 1, 0)]*4, [((-p[2]/esc[0], p[0]/esc[1]) if giro else (p[0]/esc[0], -p[2]/esc[1])) for p in P], col)
 
 # ---------- Luminarias, tuberías y cables ----------
-def lampara(m, estado='on', alto=H, foco=None, L=.62, luz=(62, 74, 66)):
+def lampara(m, estado='on', alto=H, L=.62, luz=(62, 74, 66)):
     """Regleta industrial de dos tubos con reflector, colgada de dos varillas. m: centro, con X a lo largo de los tubos."""
     blanco = tinte('c9cbc4', 1.7); T.pieza('metal', 'V'); T.caja(m, -L, L, 0, .05, -.032, .032, .006, '', blanco, esc=2)
     for g in (-1, 1):                                       # alas del reflector, dos caras
@@ -215,7 +219,7 @@ def soporte(p, q, y, alto=H):
     """Perfil ranurado colgado de dos varillas, entre p y q (x, z)."""
     m, l = corrida(*p, *q, y); T.pieza('acero', 'V'); T.caja(m, 0, l, -.041, 0, -.0205, .0205, .003, '', tinte('8a8f90', 1.))
     for u in (.03, l-.03): a = m.p((u, -.05, 0)); T.tubo([a, (a[0], alto, a[2])], .005, 6); T.torno(Marco(m.p((u, -.041, 0)), m=[[1, 0, 0], [0, -1, 0], [0, 0, -1]]), [(.012, 0), (.012, .009), (0, .009)], 6, suave=10)
-def charola(p, q, y, ancho=.30, cables=8, sem=7, apoyos=2.4, alto=H, evita=()):
+def charola(p, q, y, ancho=.30, cables=8, sem=7, apoyos=2.4, alto=H, evita=(), fino=False):
     """Bandeja portacables ranurada de p a q (x, z), con sus cables y soportes. evita: distancias donde hay vigas."""
     m, L = corrida(*p, *q, y); n = max(1, round(L/2.7)); a2 = ancho/2; g = np.random.default_rng(sem)
     for i in range(n):
@@ -225,8 +229,8 @@ def charola(p, q, y, ancho=.30, cables=8, sem=7, apoyos=2.4, alto=H, evita=()):
     for u in np.arange(apoyos*.5, L, apoyos):
         if any(abs(u-v) < .2 for v in evita): u += .35
         c = m.p((u, 0, 0)); d = m.d((0, 0, 1)); soporte((c-d*(a2+.05))[[0, 2]], (c+d*(a2+.05))[[0, 2]], y-.002, alto)
-    CC = ['1d1f20', '26292b', '1d1f20', '2b3d52', '1d1f20', '5a3a22', '232627', '1d1f20']; T.pieza('caucho', 'V'); k = max(8, int(L*2.1))
-    for j in range(cables): r = [.011, .008, .014, .007, .010, .007, .012, .006][j % 8]; X = np.linspace(0, L, k); w = np.cumsum(g.normal(0, .006, k)); w -= np.linspace(w[0], w[-1], k); s = .02*np.abs(np.sin(X*1.7+j)); T.tubo(m.p(np.stack([X, np.full(k, .004+r)+s*(j % 3 == 0), -a2+.03+j*(ancho-.06)/max(cables-1, 1)+np.clip(w, -.03, .03)], 1)), r, 6, tinte(CC[j % 8], 1.))
+    CC = ['1d1f20', '26292b', '1d1f20', '2b3d52', '1d1f20', '5a3a22', '232627', '1d1f20']; T.pieza('caucho', 'V'); k = max(8, int(L*(1.1 if fino else 2.1)))
+    for j in range(cables): r = [.011, .008, .014, .007, .010, .007, .012, .006][j % 8]; X = np.linspace(0, L, k); w = np.cumsum(g.normal(0, .006, k)); w -= np.linspace(w[0], w[-1], k); s = .02*np.abs(np.sin(X*1.7+j)); T.tubo(m.p(np.stack([X, np.full(k, .004+r)+s*(j % 3 == 0), -a2+.03+j*(ancho-.06)/max(cables-1, 1)+np.clip(w, -.03, .03)], 1)), r, 5 if fino else 6, tinte(CC[j % 8], 1.))
 def cuelga(p, q, h, r=.0075, col='1b1d1e', n=18):         # cable flojo entre dos puntos
     t = np.linspace(0, 1, n)[:, None]; P = np.asarray(p)*(1-t)+np.asarray(q)*t; P[:, 1] -= (h*4*t*(1-t))[:, 0]; T.pieza('caucho', 'V'); T.tubo(P, r, 6, tinte(col, 1.))
 def bajante(m, y0, y1, r=.011, col=GALV, mat='acero'):     # tubo eléctrico pegado al muro
@@ -249,6 +253,15 @@ def farol(m, L=(13, 6.2, 1.9), grupo=0, col=(9, 4.3, 1.35, 1)):
     """Farol enrejado; el vidrio es emisivo."""
     d, mats = objeto('farol', m); T.pieza('emisivo', 'V', grupo=1); i = [k for k, x in enumerate(mats) if x.endswith('glass')][0]; f = d['T'][d['M'] == i]; T.malla(m.p(d['V']), m.d(d['N']), d['U'], f, col)
     luces.append(dict(tipo='rect', c=m.p((0, 0, .10)).tolist(), u=m.d((.055, 0, 0)).tolist(), v=m.d((0, .11, 0)).tolist(), L=list(L), grupo=grupo, volumen=1))
+def colgada(x, z, alto=H, L=(46, 40, 29), esc=1., grupo=0):
+    """Campana industrial colgada del techo, con el foco a la vista."""
+    m = Marco((x, alto-.01, z)); d, _ = objeto('colgante', m, esc); y = float(d['V'][:, 1].min())*esc; T.pieza('emisivo', 'V', grupo=grupo+1); T.torno(m.en((0, y+.03*esc, 0)), [(0, -.012*esc), (.075*esc, .006*esc), (.125*esc, .05*esc)], 18, (9, 7.4, 5, 1), suave=60)
+    luces.append(dict(tipo='rect', c=m.p((0, y-.02, 0)).tolist(), u=[.11*esc, 0, 0], v=[0, 0, .11*esc], n=[0, -1, 0], L=[q*4.2 for q in L], grupo=grupo))
+def campana(x, z, y, L=(46, 40, 29), esc=1., prendida=True, techo=None, col=tinte('3f4d47', 1.7)):
+    """Campana de nave alta: reflector de chapa con su cable. y: altura de la boca."""
+    m = Marco((x, y, z)); T.pieza('metal', 'V'); P = [(.045, .46), (.070, .44), (.085, .30), (.11, .26), (.24, .10), (.275, 0)]; T.torno(m, [(r*esc, v*esc) for r, v in P[::-1]], 20, col, 2, suave=50); T.torno(m, [(r*esc-.004, v*esc) for r, v in P], 20, tinte('c9cbc4', 1.7), 2, suave=50); T.torno(m, [(.05*esc, .44*esc), (.05*esc, .56*esc), (0, .56*esc)], 12, col, 2)
+    if techo: T.pieza('acero', 'V'); T.tubo([(x, y+.55*esc, z), (x, (y+techo)/2, z), (x, techo, z)], .012, 6)
+    if prendida: T.pieza('emisivo', 'V', grupo=1); T.torno(m, [(0, .02*esc), (.10*esc, .035*esc), (.17*esc, .09*esc), (.19*esc, .13*esc)], 18, (11, 9, 6.2, 1), suave=60); luces.append(dict(tipo='rect', c=[x, y-.02, z], u=[.16*esc, 0, 0], v=[0, 0, .16*esc], n=[0, -1, 0], L=[q*4.2 for q in L], grupo=0))
 def baliza(m):                                             # baliza roja de alarma
     T.pieza('metal', 'V'); T.torno(ACOST(m, (0, 0, 0)), [(.062, 0), (.062, .03), (.050, .042), (.050, .05)], 14, OSC, 2); T.pieza('emisivo', 'V', grupo=3); T.torno(ACOST(m, (0, 0, .05)), [(.044, 0), (.044, .05), (.036, .075), (.018, .088), (0, .091)], 14, (6, .35, .18, 1), suave=60)
     T.pieza('acero', 'V')
@@ -284,6 +297,179 @@ def poner(n, x, z, giro=0., y=0., esc=1., col=BLANCO, caja=None, opaca=True):
 def baldado(P, col, mat='metal', esc=2., uv=None):        # polígono plano de dos caras
     P = np.asarray(P, float); n = np.cross(P[1]-P[0], P[2]-P[0]); n /= np.linalg.norm(n); e = np.argmax(np.abs(n)); q = [i for i in range(3) if i != e]; U = uv or [(p[q[0]]/esc, p[q[1]]/esc) for p in P]
     T.pieza(mat, 'V'); T.poli(P+n*.0006, [n]*len(P), U, col); T.poli((P-n*.0006)[::-1], [-n]*len(P), U[::-1], col)
+
+# ---------- Muebles ----------
+CARTON, MADERA, PLAST = tinte('b08a5c', 2.3), tinte('7d5c3a', 1.5), tinte('2b2e2f', 1.6)
+def bloque_choque(m, x0, x1, y0, y1, z0, z1, opaca=True):
+    A = np.array([m.p((a, b, c)) for a in (x0, x1) for b in (y0, y1) for c in (z0, z1)]); lo, hi = A.min(0), A.max(0); choque(lo[0], hi[0], lo[1], hi[1], lo[2], hi[2], opaca=opaca)
+def casilleros(m, n, num=1, w=.40, h=1.82, f=.48, col=None, abiertos=(), sem=1):
+    """Fila de casilleros sobre el muro o de espaldas a otra fila. m: centro de la base, con Z hacia el frente. `abiertos` lista las puertas entornadas."""
+    col = col or tinte('4f6a72', 1.7); L = n*w; a = -L/2; g = np.random.default_rng(sem); T.pieza('metal', 'M'); T.caja(m, a, a+L, .08, h, 0, f-.022, .004, 'z- y-', col, esc=2); T.pieza('techo', 'M', .6); T.caja(m, a+.01, a+L-.01, 0, .08, 0, f-.05, .003, 'z- y- y+', tinte('3a3d3c', 1.), esc=3)
+    for i in range(n):
+        x = a+i*w; q = m
+        if i in abiertos:                                   # interior oscuro y puerta girada sobre su bisagra
+            T.pieza('metal', 'V'); T.panel(m, x+.012, x+w-.012, .10, h-.02, f-.0215, tinte('14181a', 1.), uv=(0, 0, .2, .9)); an = -(.5+g.random()*1.1); q = m.en((x+.004, 0, f-.02), an); x = 0
+        T.pieza('metal', 'M', .8); y0, y1 = (0, .02) if i in abiertos else (f-.021, f); T.caja(q, x+.005, x+w-.005, .095, h-.012, y0, y1, .004, '' if i in abiertos else 'z-', col, esc=2); T.pieza('caucho', 'V'); c = x+w/2
+        for y in (h-.20, h-.17, h-.14, .20, .23, .26): T.caja(q, c-.085, c+.085, y, y+.011, y1-.001, y1+.0012, 0, 'z- x- x+ y- y+', tinte('0b0d0e', 1.))
+        T.pieza('acero', 'V'); T.caja(q, x+w-.075, x+w-.050, .86, .98, y1, y1+.016, .004, 'z-', tinte('b5b9b8', 1.)); T.torno(ACOST(q, (x+w-.062, .80, y1)), [(.012, 0), (.012, .010), (0, .010)], 10, tinte('8f9493', 1.))
+        k = (num+i-1) % 32+1; cartel(q, f'n{k}', c-.032, c+.032, h-.105, h-.041, y1+.0012, clase='V')
+    bloque_choque(m, a, a+L, 0, h, 0, f)
+def banco(m, L=1.6, h=.45, f=.34):
+    """Banco de listones sobre patas de acero."""
+    for i in range(3): T.pieza('techo', 'M', .9); z = -f/2+(f+.012)*i/3; T.caja(m, -L/2, L/2, h-.035, h, z, z+f/3-.012, .006, '', MADERA, esc=1.1)
+    for x in (-L/2+.18, L/2-.18):
+        T.pieza('acero', 'V'); T.tubo(m.p(codo([(x, 0, -f/2+.03), (x, h-.05, -f/2+.03), (x, h-.05, f/2-.03), (x, 0, f/2-.03)], .05, 5)), .015, 8, tinte('6a7071', 1.)); [T.torno(m.en((x, 0, z)), [(.03, 0), (.03, .006), (.016, .008)], 10, tinte('6a7071', 1.)) for z in (-f/2+.03, f/2-.03)]
+    bloque_choque(m, -L/2, L/2, 0, h, -f/2, f/2, opaca=False)
+def anaquel(m, n=1, w=.95, h=2.05, f=.46, niveles=5, sem=3, carga='cajas', atras=True):
+    """Estantería de ángulo ranurado con cajas de archivo o archivadores. m: centro de la base, frente hacia +Z."""
+    g = np.random.default_rng(sem); L = n*w; a = -L/2; gris = tinte('7f8a8c', 1.1)
+    for i in range(n+1):
+        for z in (.012, f-.012): T.pieza('metal', 'V'); x = a+i*w; T.caja(m, x-.019, x+.019, 0, h, z-.002, z+.002, 0, '', gris, esc=2); T.caja(m, x-.002, x+.002, 0, h, min(z, z+(.038 if z < .2 else -.038)), max(z, z+(.038 if z < .2 else -.038)), 0, '', gris, esc=2)
+    for j in range(niveles):
+        y = .10+(h-.16)*j/(niveles-1); T.pieza('metal', 'M', .7); T.caja(m, a+.004, a+L-.004, y-.03, y, .004, f-.004, .003, '', gris, esc=2)
+        if j == niveles-1 and carga != 'todo': continue
+        for i in range(n):
+            x = a+i*w+.035; fin = a+(i+1)*w-.035
+            while x < fin-.12:
+                if g.random() < .10: x += .18+g.random()*.14; continue
+                if carga == 'lomos' or (carga == 'todo' and g.random() < .4) or (carga == 'cajas' and g.random() < .30):
+                    b = min(.30, fin-x); hb = .29; s = b/.30; u = LETB['lomos']; T.pieza('metal', 'V'); T.caja(m, x, x+b, y+.001, y+hb, .07, f-.10, .002, 'y- z+', tinte('2f3335', 1.3), esc=2); T.pieza('letrerosB', 'V'); T.panel(m, x, x+b, y+.001, y+hb, f-.0995, (.8, .8, .8, 1), uv=(u[0], u[1], u[0]+(u[2]-u[0])*s, u[3])); x += b+.006
+                else:
+                    b, hb, d = .30+g.random()*.06, .24+g.random()*.05, .30+g.random()*.05
+                    if x+b > fin: break
+                    t = .72+g.random()*.4; col = (CARTON[0]*t, CARTON[1]*t, CARTON[2]*t, 1); q = m.en((x+b/2, y+.001, f-.05-d/2-g.random()*.03), (g.random()-.5)*.12); T.pieza('techo', 'V'); T.caja(q, -b/2, b/2, 0, hb, -d/2, d/2, .004, 'y-', col, esc=.9); T.caja(q, -b/2-.005, b/2+.005, hb-.055, hb+.004, -d/2-.005, d/2+.005, .003, 'y-', (col[0]*1.12, col[1]*1.12, col[2]*1.12, 1), esc=.9)
+                    T.pieza('caucho', 'V'); T.caja(q, -.045, .045, hb*.55, hb*.55+.028, d/2, d/2+.0012, 0, 'z- x- x+ y- y+', tinte('0c0a08', 1.)); cartel(q, f'et{g.integers(1, 5)}', -b*.36, b*.36, .035, .035+b*.72*.3, d/2+.0015, clase='V'); x += b+.015
+    if atras: T.pieza('acero', 'V'); [T.tubo([m.p((a+i*w+.02, .2, .006)), m.p((a+(i+.5)*w, h/2, .006)), m.p((a+(i+1)*w-.02, h-.2, .006))], .004, 5, tinte('8a8f90', 1.)) for i in range(n)]
+    bloque_choque(m, a, a+L, 0, h, 0, f)
+def mesa(m, L=1.8, f=.75, h=.88, tapa=None, repisa=True, cajon=False):
+    """Banco de trabajo: tablero, bastidor de tubo cuadrado y repisa baja. m: centro de la base."""
+    gris = tinte('4d5a5e', 1.6); T.pieza('techo' if tapa is None else 'metal', 'M', 1.1); T.caja(m, -L/2, L/2, h-.045, h, -f/2, f/2, .006, '', tapa or MADERA, esc=1.3)
+    for x in (-L/2+.05, L/2-.05):
+        for z in (-f/2+.05, f/2-.05): T.pieza('metal', 'V'); T.caja(m, x-.025, x+.025, 0, h-.045, z-.025, z+.025, .004, 'y+', gris, esc=2)
+    T.pieza('metal', 'V'); [T.caja(m, -L/2+.075, L/2-.075, h-.115, h-.045, z-.02, z+.02, .003, 'x- x+', gris, esc=2) for z in (-f/2+.05, f/2-.05)]
+    if repisa: T.pieza('metal', 'M', .7); T.caja(m, -L/2+.03, L/2-.03, .20, .225, -f/2+.03, f/2-.03, .003, '', gris, esc=2)
+    if cajon: T.pieza('metal', 'M'); T.caja(m, -.28, .28, h-.20, h-.05, -f/2+.08, f/2-.02, .004, 'y+', gris, esc=2); T.pieza('acero', 'V'); T.tubo(m.p(codo([(-.07, h-.12, f/2-.02), (-.07, h-.12, f/2+.02), (.07, h-.12, f/2+.02), (.07, h-.12, f/2-.02)], .015, 4)), .006, 7)
+    bloque_choque(m, -L/2, L/2, 0, h, -f/2, f/2)
+def pantalla(m, n, w=.46, h=.345, luz=1., marco=.028, fondo=.05, pie=True, grupo=0):
+    """Monitor. m: centro de la imagen, Z hacia quien la mira. La imagen es luz propia y también alumbra la sala."""
+    T.pieza('esmalte', 'V'); T.caja(m, -w/2-marco, w/2+marco, -h/2-marco, h/2+marco, -fondo, .012, .008, '', PLAST, esc=1); T.caja(m, -w*.32, w*.32, -h*.32, h*.32, -fondo-.05, -fondo, .01, 'z+', PLAST, esc=1)
+    if pie: T.caja(m, -.03, .03, -h/2-.12, -h/2, -fondo-.03, -fondo+.005, .004, '', PLAST, esc=1); T.caja(m, -.13, .13, -h/2-.135, -h/2-.12, -fondo-.10, -fondo+.10, .005, '', PLAST, esc=1)
+    q, u = rotulo(n); T.pieza('letreroLuzB', 'V'); T.panel(m, -w/2, w/2, -h/2, h/2, .0125, (luz, luz, luz, 1), uv=u, nx=2, ny=2)
+def teclado(m, w=.42, f=.15):
+    T.pieza('esmalte', 'V'); T.caja(m, -w/2, w/2, 0, .018, -f/2, f/2, .005, 'y-', PLAST, esc=1); T.pieza('caucho', 'V')
+    for j in range(4):
+        for i in range(12): T.caja(m, -w/2+.018+i*.0325, -w/2+.046+i*.0325, .018, .024, -f/2+.014+j*.032, -f/2+.040+j*.032, .003, 'y-', tinte('3c4042', 1.))
+def paneluz(m, w, h, col, luz, grupo=0, marco=True):
+    """Rectángulo que da luz: ventana, pantalla de lámpara. m: centro, Z hacia la sala."""
+    T.pieza('emisivo', 'V', grupo=grupo+1); T.panel(m, -w/2, w/2, -h/2, h/2, 0, (*col, 1), nx=2, ny=2); luces.append(dict(tipo='rect', c=m.p((0, 0, .02)).tolist(), u=m.d((w/2, 0, 0)).tolist(), v=m.d((0, h/2, 0)).tolist(), L=list(luz), grupo=grupo))
+def ventana(m, w=1.2, h=.6, luz=14., reja=True, col=(.10, .165, .26)):
+    """Ventana alta de vidrio esmerilado: de noche apenas azulea y deja entrar la luz del cielo. m: centro del vano."""
+    T.pieza('metal', 'M', .8); a, b = w/2, h/2
+    for q in ((-a, a, -b, -b+.04), (-a, a, b-.04, b), (-a, -a+.04, -b+.04, b-.04), (a-.04, a, -b+.04, b-.04)): T.caja(m, *q, -.02, .05, .006, 'z-', MARCO, esc=2)
+    T.pieza('emisivo', 'V', grupo=4); T.panel(m, -a+.04, a-.04, -b+.04, b-.04, .004, (*col, 1), nx=4, ny=2); T.pieza('acero', 'V')
+    if reja: n = max(3, round(w/.14)); [T.tubo([m.p((x, -b+.03, .028)), m.p((x, 0, .028)), m.p((x, b-.03, .028))], .009, 6, tinte('4a4f50', 1.)) for x in np.linspace(-a+.18, a-.18, n-1)]; T.caja(m, -a+.03, a-.03, -.012, .012, .020, .034, .002, '', tinte('4a4f50', 1.))
+    luces.append(dict(tipo='portal', c=m.p((0, 0, .03)).tolist(), u=m.d((a-.05, 0, 0)).tolist(), v=m.d((0, b-.05, 0)).tolist(), n=m.d((0, 0, 1)).tolist(), L=[luz, 0, 0], grupo=2))
+def corcho(m, w, h, papeles):
+    """Tablero de corcho con papeles: [(rótulo, x0, y0, ancho)], medidos desde el centro."""
+    T.pieza('techo', 'V'); T.caja(m, -w/2, w/2, -h/2, h/2, 0, .022, .005, 'z-', tinte('8a6540', 1.3), esc=1.4)
+    for n, x, y, a in papeles: u = rotulo(n)[1]; r = abs((u[3]-u[1])/(u[2]-u[0])); cartel(m, n, x, x+a, y, y+a*r, .0232, clase='V'); T.pieza('acero', 'V'); T.torno(ACOST(m, (x+a/2, y+a*r-.012, .0235)), [(.006, 0), (.006, .004), (0, .006)], 8, tinte('b03a2c', 1.5))
+
+# ---------- Acero estructural, contenedores y muelle ----------
+def viga(p, q, alto=.30, ancho=.18, col=OSC, clase='V', alma=.012, ala=.016, arriba=(0, 1, 0), prio=.7):
+    """Perfil en I entre dos puntos. `arriba` orienta el alma."""
+    p, q = np.array(p, float), np.array(q, float); d = q-p; L = np.linalg.norm(d); x = d/L; y = np.array(arriba, float); y -= x*(y@x); y /= np.linalg.norm(y); m = Marco(p, m=np.stack([x, y, np.cross(x, y)], 1))
+    for r in ((0, L, -alto/2, -alto/2+ala, -ancho/2, ancho/2), (0, L, alto/2-ala, alto/2, -ancho/2, ancho/2), (0, L, -alto/2+ala, alto/2-ala, -alma/2, alma/2)): T.pieza('metal', clase, prio); T.caja(m, *r, .003, 'x- x+', col, esc=2)
+    return m, L
+def barra(p, q, r=.03, col=OSC, lados=4, mat='metal'): T.pieza(mat, 'V'); p, q = np.array(p, float), np.array(q, float); T.tubo([p, (p+q)/2, q], r, lados, col, 2)
+def cercha(p, q, alto=1.1, n=12, col=OSC):
+    """Celosía horizontal: cordones, montantes y diagonales. p y q son los extremos del cordón superior."""
+    p, q = np.array(p, float), np.array(q, float); b = np.array([0, -alto, 0]); viga(p, q, .14, .14, col); viga(p+b, q+b, .12, .12, col); P = [p+(q-p)*i/n for i in range(n+1)]
+    for i in range(n+1): barra(P[i], P[i]+b, .028, col)
+    for i in range(n): barra(P[i] if i % 2 == 0 else P[i+1], (P[i+1] if i % 2 == 0 else P[i])+b, .026, col)
+def baranda_tubo(p, q, y, h=1.05, col=tinte('b8962e', 1.7), paso=1.4, zoc=True):
+    """Barandal de tubo con pasamanos, travesaño y rodapié, de p a q (x, z). Frena el paso sin tapar la vista."""
+    m, L = corrida(*p, *q, y); n = max(1, round(L/paso)); T.pieza('metal', 'V')
+    for i in range(n+1): x = L*i/n; T.tubo([m.p((x, 0, 0)), m.p((x, h/2, 0)), m.p((x, h-.02, 0))], .019, 7, col, 2)
+    for v in (h, h*.52): T.tubo(m.p([(L*i/max(2, n*2), v, 0) for i in range(max(2, n*2)+1)]), .021 if v == h else .016, 8, col, 2)
+    if zoc: T.caja(m, 0, L, .01, .11, -.004, .004, 0, '', col, esc=2)
+    A = np.array([m.p((0, 0, -.04)), m.p((L, h, .04)), m.p((0, h, .04)), m.p((L, 0, -.04))]); lo, hi = A.min(0), A.max(0); choque(lo[0], hi[0], lo[1], hi[1], lo[2], hi[2], opaca=False)
+def escalera(m, n, sube=.30, huella=.42, ancho=1.2, col=OSC, lados='id'):
+    """Escalera recta de rejilla. m: arranque al pie, avanza hacia -Z local y sube."""
+    for i in range(n): y = (i+1)*sube; z = -i*huella; T.pieza('franjas', 'M', .8); T.panel(m.en((0, y, 0), m=SUELO), -ancho/2, ancho/2, -z, -z+huella+.02, 0, tinte('9aa3a4', 1.), uv=(0, .255, ancho/.8, .495)); T.pieza('metal', 'V'); T.caja(m, -ancho/2, ancho/2, y-.045, y-.002, z-.012, z+.004, .003, '', col, esc=2); T.caja(m, -ancho/2, ancho/2, y-.03, y-.004, z-huella-.02, z-huella, 0, 'z+', col, esc=2)
+    for g in (-1, 1):
+        a, b = m.p((g*(ancho/2+.02), sube*.5-.1, .1)), m.p((g*(ancho/2+.02), n*sube-.12, -(n-1)*huella-.35)); viga(a, b, .22, .06, col)
+        if ('i' if g < 0 else 'd') in lados:
+            c = tinte('b8962e', 1.7); T.pieza('metal', 'V'); h = lambda i, v: m.p((g*(ancho/2+.02), (i+1)*sube+v, -i*huella-.1))
+            for i in range(0, n, 3): T.tubo([h(i, -.1), h(i, .5), h(i, 1.0)], .018, 7, c, 2)
+            for v in (1.0, .55): T.tubo([h(i, v) for i in np.linspace(0, n-1, 7)], .020, 8, c, 2)
+    A = [m.p((x, y, z)) for x in (-ancho/2, ancho/2) for y, z in ((0, 0), (0, -huella))]
+    for i in range(n): P = np.array([m.p((x, 0, z)) for x in (-ancho/2, ancho/2) for z in (-i*huella+.001, -(i+1)*huella-.02)]); lo, hi = P.min(0), P.max(0); choque(lo[0], hi[0], m.o[1]+(i+1)*sube-.12, m.o[1]+(i+1)*sube, lo[2], hi[2])
+    for g in (-1, 1): P = np.array([m.p((g*(ancho/2+x), 0, z)) for x in (.0, .05) for z in (0, -n*huella)]); lo, hi = P.min(0), P.max(0); choque(lo[0], hi[0], m.o[1], m.o[1]+n*sube+1.0, lo[2], hi[2], opaca=False)
+def contenedor(m, col, L=6.06, W=2.44, h=2.59, rot=('contenedor', 'talasa2'), puertas=1, abierta=False, y=0.):
+    """Contenedor marítimo de 20 pies. m: centro de la base, X a lo largo; las puertas quedan en +X."""
+    a, b, c = L/2, W/2, .14; m = m.en((0, y, 0)); osc = (col[0]*.72, col[1]*.72, col[2]*.72, 1)
+    for g in (-1, 1):
+        q = m.en((0, 0, g*(b-.045)), 0 if g > 0 else PI); T.pieza('corrugado', 'M'); T.panel(q, -a+c, a-c, c, h-c, 0, col, uv=(0, .004, (L-2*c)/5.82, .496))
+        for r in ((-a, a, 0, c), (-a, a, h-c, h)): T.pieza('metal', 'M', .7); T.caja(q, *r, -.06, .045, .008, 'z-', osc, esc=2)
+        for s in (-1, 1): T.pieza('metal', 'M', .7); T.caja(q, min(s*a, s*(a-c)), max(s*a, s*(a-c)), c, h-c, -.06, .045, .008, 'z- y- y+', osc, esc=2)
+        if rot[0]: cartel(q, rot[0], a-1.55, a-.35, h-.85, h-.85+.55, .006)
+        if rot[1]: cartel(q, rot[1], -a+.6, -a+2.75, 1.0, 1.0+.59, .006)
+    q = m.en((-a+.05, 0, 0), -PI/2); T.pieza('corrugado', 'M'); T.panel(q, -b+c, b-c, c, h-c, 0, col, uv=(.1, .004, .1+(W-2*c)/5.82, .496)); q = m.en((a-.05, 0, 0), PI/2)
+    for o in ((m.en((-a+.05, 0, 0), -PI/2)), q):
+        for r in ((-b, b, 0, c), (-b, b, h-c, h)): T.pieza('metal', 'M', .7); T.caja(o, *r, -.04, .05, .008, 'z- x- x+', osc, esc=2)
+        for s in (-1, 1): T.pieza('metal', 'V'); T.caja(o, min(s*b, s*(b-.10)), max(s*b, s*(b-.10)), c, h-c, -.04, .05, .006, 'z- y- y+', osc, esc=2)
+    for s in (-1, 1):                                        # hojas con sus barras de cierre
+        x0, x1 = (-b+.11, -.006) if s < 0 else (.006, b-.11); o = q
+        if abierta and s > 0: o = q.en((b-.11, 0, .02), -2.2); x0, x1 = -(b-.117), 0
+        T.pieza('metal', 'M', .9); T.caja(o, x0, x1, c+.01, h-c-.01, -.03, .02, .006, '' if abierta and s > 0 else 'z-', col, esc=2); T.pieza('acero', 'V'); w = x1-x0
+        for f in (.28, .74):
+            u = x0+w*f; T.tubo([o.p((u, c+.04, .048)), o.p((u, h/2, .048)), o.p((u, h-c-.04, .048))], .016, 7, tinte('a9afae', 1.1)); [T.caja(o, u-.035, u+.035, v-.03, v+.03, .018, .062, .004, 'z-', tinte('8f9695', 1.1)) for v in (c+.10, h*.36, h*.66, h-c-.10)]; T.caja(o, u-.012, u+.20*(1 if s < 0 else -1) if s < 0 else u+.012, 1.06, 1.10, .055, .075, .004, '', tinte('8f9695', 1.1)) if s < 0 else T.caja(o, u-.20, u+.012, 1.06, 1.10, .055, .075, .004, '', tinte('8f9695', 1.1))
+    if abierta: T.pieza('techo', 'M', .5); T.panel(m.en((0, c+.01, 0), m=SUELO), -a+.1, a-.05, -b+.1, b-.1, 0, MADERA, uv=(0, 0, 4, 1.6)); [(T.pieza('corrugado', 'M', .5), T.panel(m.en((0, 0, g*(b-.06)), PI if g > 0 else 0), -a+c, a-.06, c, h-c, 0, col, uv=(0, .004, 1, .496))) for g in (-1, 1)]; T.pieza('corrugado', 'M', .5); T.panel(m.en((-a+.07, 0, 0), PI/2), -b+c, b-c, c, h-c, 0, col, uv=(0, .004, .38, .496)); T.pieza('techo', 'M', .5); T.panel(m.en((0, h-c, 0), m=CIELO), -a+.1, a-.05, -b+.1, b-.1, 0, osc, uv=(0, 0, 2, .8))
+    T.pieza('corrugado', 'M', .5); T.panel(m.en((0, h-.02, 0), m=SUELO), -a+.05, a-.05, -b+.05, b-.05, 0, col, uv=(0, .004, 1, .47)); T.pieza('acero', 'V')
+    for x in (-a, a):
+        for z in (-b, b):
+            for v in (0, h-.12): T.caja(m, x-(.17 if x > 0 else -.004), x+(.004 if x > 0 else .17), v-.003, v+.123, z-(.155 if z > 0 else -.004), z+(.004 if z > 0 else .155), .006, '', tinte('6d7473', 1.1))
+    if abierta:
+        for r in ((-a, a, 0, h, b-.10, b), (-a, a, 0, h, -b, -b+.10), (-a, -a+.1, 0, h, -b, b), (-a, a, h-.1, h, -b, b)): bloque_choque(m, *r)
+        P = np.array([q.en((b-.11, 0, .02), -2.2).p((x, 0, z)) for x in (0, -(b-.117)) for z in (0, .03)]); choque(P[:, 0].min(), P[:, 0].max(), m.o[1], m.o[1]+h, P[:, 2].min(), P[:, 2].max())
+    else: bloque_choque(m, -a, a, 0, h, -b, b)
+def bolardo(x, z, y=0.):
+    T.pieza('metal', 'V'); T.torno(Marco((x, y, z)), [(.24, 0), (.24, .03), (.15, .05), (.13, .30), (.15, .34), (.21, .37), (.21, .43), (.16, .47), (0, .48)], 18, tinte('2f3436', 1.7), 2, suave=35); [T.perno(Marco((x+.20*math.cos(k*PI/3), y+.03, z+.20*math.sin(k*PI/3))), .017, .014, OSC) for k in range(6)]; choque(x-.2, x+.2, y, y+.48, z-.2, z+.2, opaca=False)
+def soga(P, r=.018, col='8a7a58', n=6): T.pieza('caucho', 'V'); T.tubo(curva(P, n), r, 6, tinte(col, 1.))
+def lancha(m, col=tinte('dfe3e1', 1.7), franja=tinte('a83a24', 1.8), cabina=True, id=None):
+    """Lancha de práctico de 8,6 m. m: centro a la altura del agua, la proa apunta a -Z. El casco se genera por cuadernas."""
+    n, k = 26, 13; L = 8.6
+    def cuaderna(t):                                         # t: 0 popa, 1 proa. Devuelve el perfil de la quilla a la borda
+        b = 1.38*(1-max(0, (t-.45)/.55)**2.3)*(.90+.10*min(1, t/.25)); f = -.62+.55*max(0, (t-.62)/.38)**2; y1 = .86+.42*max(0, (t-.3)/.7)**2; co = -.12+.30*max(0, (t-.5)/.5)**1.6; bc = b*(.86-.30*max(0, (t-.5)/.5)); P = []
+        for s in np.linspace(0, 1, k):
+            if s < .5: q = s/.5; P.append((bc*q, f+(co-f)*q**1.25))
+            else: q = (s-.5)/.5; P.append((bc+(b-bc)*q**.7, co+(y1-co)*q))
+        return np.array(P)
+    X = [cuaderna(i/n) for i in range(n+1)]; Z = [L/2-L*(i/n) for i in range(n+1)]
+    for g in (-1, 1):
+        V = np.array([[(g*x, y, Z[i]-(max(0, i/n-.8)/.2)*.35*max(0, y)/1.28) for x, y in X[i]] for i in range(n+1)]); du, dv = np.gradient(V, axis=0), np.gradient(V, axis=1); N = np.cross(dv, du); N /= np.maximum(np.linalg.norm(N, axis=2, keepdims=True), 1e-9); N *= np.where((N*np.stack([V[..., 0], V[..., 1]-1.1, V[..., 2]*0], 2)).sum(2, keepdims=True) < 0, -1, 1); U = np.stack([V[..., 2], V[..., 1]], 2)
+        for i0, i1, c in ((0, 7, tinte('5a2219', 1.7)), (7, 8, franja), (8, k-1, col)):
+            T.pieza('esmalte', 'V'); T.malla(m.p(V[:, i0:i1+1].reshape(-1, 3)), m.d(N[:, i0:i1+1].reshape(-1, 3)), U[:, i0:i1+1].reshape(-1, 2), [f if g < 0 else f[::-1] for i in range(n) for j in range(i1-i0) for f in [[i*(i1-i0+1)+j, (i+1)*(i1-i0+1)+j, (i+1)*(i1-i0+1)+j+1, i*(i1-i0+1)+j+1]]], c)
+        T.pieza('caucho', 'V'); T.tubo(m.p([V[i, -1]+[g*.03, -.04, 0] for i in range(n+1)]), .065, 8, tinte('16191a', 1.2))
+    p = X[0]; T.pieza('esmalte', 'V'); T.poli(m.p([(x, y, L/2) for x, y in p]+[(-x, y, L/2) for x, y in p[::-1][:-1]]), m.d([(0, 0, 1)]*(2*k-1)), [(x, y) for x, y in p]+[(-x, y) for x, y in p[::-1][:-1]], col)
+    for i in range(n):                                       # cubierta con antideslizante
+        a, b = X[i][-1], X[i+1][-1]; ya, yb = (.38 if Z[i] > -.8 else a[1]-.05), (.38 if Z[i+1] > -.8 else b[1]-.05); T.pieza('techo', 'V'); W = lambda q, s: s*max(q[0]-.16, .02); [T.poli(m.p([(W(a, s0), ya, Z[i]), (W(a, s1), ya, Z[i]), (W(b, s1), yb, Z[i+1]-.02), (W(b, s0), yb, Z[i+1]-.02)]), m.d([(0, 1, 0)]*4), [(W(a, s0), Z[i]), (W(a, s1), Z[i]), (W(b, s1), Z[i+1]), (W(b, s0), Z[i+1])], tinte('6f7b7c', 1.7)) for s0, s1 in ((-1, 0), (0, 1))]; [T.poli(m.p([(W(a, s), ya, Z[i]), (s*(a[0]-.02), ya, Z[i]), (s*(b[0]-.02), yb, Z[i+1]-.02), (W(b, s), yb, Z[i+1]-.02)]), m.d([(0, 1, 0)]*4), [(0, Z[i]), (.1, Z[i]), (.1, Z[i+1]), (0, Z[i+1])], tinte('6f7b7c', 1.7)) for s in (-1, 1)]
+        if Z[i] > -.8: T.pieza('esmalte', 'V'); [T.poli(m.p([(g*(a[0]-.03), .38, Z[i]), (g*(b[0]-.03), .38, Z[i+1]), (g*(b[0]-.03), b[1], Z[i+1]), (g*(a[0]-.03), a[1], Z[i])][::g]), m.d([(-g, 0, 0)]*4), [(Z[i], .3), (Z[i+1], .3), (Z[i+1], 1), (Z[i], 1)][::g], col) for g in (-1, 1)]
+    T.pieza('esmalte', 'V'); T.caja(m, -1.2, 1.2, .38, .86, L/2-.10, L/2-.02, .01, 'y-', col, esc=1)
+    if cabina:
+        c = col; T.caja(m, -.92, .92, .38, 1.05, -.95, 1.15, .03, 'y-', c, esc=1); T.caja(m, -1.0, 1.0, 2.05, 2.15, -1.05, 1.35, .03, '', c, esc=1)
+        for x, z in ((-.89, -.92), (.89, -.92), (-.89, 1.12), (.89, 1.12), (-.89, .1), (.89, .1), (0, -.92)): T.caja(m, x-.03, x+.03, 1.05, 2.06, z-.03, z+.03, .006, '', c, esc=1)
+        T.pieza('vidrio', 'V')
+        for g in (-1, 1): T.panel(m.en((g*.90, 1.55, .1), g*PI/2), -1.0, 1.0, -.5, .5, 0, (.012, .018, .022, 1), nx=4, ny=2)
+        T.panel(m.en((0, 1.55, -.94), PI), -.87, .87, -.5, .5, 0, (.012, .018, .022, 1), nx=4, ny=2); T.pieza('esmalte', 'V'); T.caja(m, -.8, .8, .9, 1.16, -.85, -.45, .02, '', tinte('2b3236', 1.8), esc=1); T.pieza('acero', 'V'); q = m.en((-.35, 1.22, -.38), m=[[1, 0, 0], [0, .8, .6], [0, -.6, .8]]); A = np.linspace(0, 2*PI, 19); T.tubo(q.p(np.stack([.19*np.cos(A), .19*np.sin(A), 0*A], 1)), .012, 6, tinte('1b1e1f', 1.2)); [T.tubo([q.p((0, 0, 0)), q.p((.09*math.cos(w), .09*math.sin(w), 0)), q.p((.19*math.cos(w), .19*math.sin(w), 0))], .008, 5) for w in (.5, 2.6, 4.7)]
+        T.tubo([m.p((0, 2.15, .6)), m.p((0, 2.8, .65)), m.p((0, 3.3, .7))], .035, 9, tinte('c9cfcd', 1.2)); T.pieza('esmalte', 'V'); T.caja(m, -.5, .5, 2.86, 2.95, .58, .74, .02, '', col, esc=1); T.torno(m.en((.62, 2.15, -.7)), [(.10, 0), (.10, .05), (.07, .12), (0, .14)], 14, tinte('2b3236', 1.8), 1); T.pieza('emisivo', 'V', grupo=1); T.torno(m.en((0, 3.3, .7)), [(.035, 0), (.035, .06), (0, .08)], 10, (4, 4, 3.6, 1)); T.torno(m.en((-.95, 2.15, -.5)), [(.03, 0), (.03, .05), (0, .06)], 8, (4, .15, .08, 1)); T.torno(m.en((.95, 2.15, -.5)), [(.03, 0), (.03, .05), (0, .06)], 8, (.1, 3.2, .7, 1))
+        for g in (-1, 1): q = m.en((g*1.395, .50, 1.9), g*PI/2); cartel(q, 'talasa2', -.95, .95, -.10, .422, .02, clase='V')
+    for x in (-.42, .42):                                    # motores fuera de borda
+        q = m.en((x, 0, L/2+.12)); T.pieza('esmalte', 'V'); T.caja(q, -.17, .17, .72, 1.28, -.10, .48, .06, '', tinte('22282b', 1.9), esc=1); T.caja(q, -.09, .09, -.45, .74, .04, .26, .03, '', tinte('22282b', 1.9), esc=1); T.caja(q, -.12, .12, .55, .76, -.22, .10, .02, '', tinte('6d7473', 1.6), esc=1)
+    T.pieza('acero', 'V'); INX = tinte('c4c9c8', 1.2)
+    for g in (-1, 1): R = [np.array([g*(X[i][-1][0]-.10), X[i][-1][1]+.42, Z[i]-.1]) for i in range(16, n-1, 2)]; T.tubo(m.p(curva(R, 4)), .016, 7, INX); [T.tubo([m.p(r-[0, .42, 0]), m.p(r-[0, .2, 0]), m.p(r)], .013, 6, INX) for r in R[::1]]
+    for g in (-1, 1):
+        for z in (-1.6, 1.4): q = m.en((g*1.47, .55, z)); T.pieza('caucho', 'V'); T.torno(q.en((0, -.55, 0)), [(0, 0), (.08, .04), (.12, .12), (.12, .48), (.08, .56), (0, .60)], 12, tinte('c9d0d0', 1.5), suave=60); T.tubo([q.p((0, .04, 0)), q.p((-g*.02, .22, 0)), q.p((-g*.07, .40, 0))], .008, 5, tinte('8a7a58', 1.))
 
 # ---------- Salida ----------
 def cierra():
@@ -348,7 +534,9 @@ def empaca(islas, W=2048, Hh=2048, borde=2):
     return a, r
 
 def guarda(nombre, **datos):
-    """Empaqueta el lightmap y escribe la escena. `datos` pasa tal cual al juego: rejas, focos, sondas, salas…"""
+    """Empaqueta el lightmap y escribe la escena. `datos` pasa al juego: salas, portales, rejas, charcos…"""
+    for q in datos.get('salas', []):             # las mallas de sondas se guardan siempre como listas de coordenadas
+        m = q['malla']; q['malla'] = {e: m[e] if e in m else [round(m[e+'0']+m.get('d'+e, 1)*i, 3) for i in range(m['n'+e])] for e in 'xyz'}
     G, islas = cierra(); dens, P = empaca(islas); print(nombre, 'densidad', round(dens, 1), 'texeles/m;', len(islas), 'islas'); rect = np.zeros((len(islas), 5), int); usados = 0
     for i, s in enumerate(islas):
         x, y, w, h, g = P[i]; q = s['q']/np.maximum(s['t'], 1e-9); q = q[:, ::-1] if g else q; G[s['g']]['L'][s['v']] = np.stack([(x+.5+q[:, 0]*(w-1))/2048, (y+.5+q[:, 1]*(h-1))/2048], 1); rect[i] = (x, y, w, h, g); usados += w*h

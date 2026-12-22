@@ -1,5 +1,7 @@
 // Horneador de luz de Garúa: radiosidad por pasadas sobre receptores (texeles y vértices) con Embree.
 // Grupos: 0-2 = luz fija en RGB, 3 = tubo que parpadea, 4 = cielo y luna, 5 = balizas de alarma.
+// Las salas cerradas reciben el cielo por portales; en las abiertas (op[0] = 1), los rayos que escapan leen el mapa de cielo.
+// Compilar: g++ -O3 -march=native -ffast-math -fopenmp -std=c++17 horno/horno.cpp -o /opt/arte/horno -lembree4   (igual para filtro.cpp, sin -lembree4)
 // Uso: horno entrada.bin salida.bin muestrasDirectas muestrasRebote rebotes (con 0 muestras directas reutiliza la salida y solo recalcula las sondas)
 #include <embree4/rtcore.h>
 #include <omp.h>
@@ -32,7 +34,10 @@ static void albedo(const Tri& t, float u, float v, float* a) {
   const Mat& m = M[t.mat]; float w = 1-u-v, s = t.uv[0]*w+t.uv[2]*u+t.uv[4]*v, q = t.uv[1]*w+t.uv[3]*u+t.uv[5]*v; s -= floorf(s); q -= floorf(q);
   int x = min(int(s*m.w), m.w-1), y = min(int((1-q)*m.h), m.h-1); const float* c = &tex[m.off+(size_t(y)*m.w+x)*4]; for (int i = 0; i < 3; i++) a[i] = min(c[i]*(m.tinte ? 1+(t.col[i]-1)*c[3] : t.col[i]), .92f);
 }
-static void cielo(V d, float* c) { float h = max(d.y, 0.f); for (int i = 0; i < 3; i++) c[i] = (.35f+.65f*h)*(i == 0 ? .30f : i == 1 ? .50f : .85f); }
+static vector<float> env; static vector<int32_t> op;         // cielo equirrectangular de 256 × 128 (luminancia) y opciones
+static void cielo(V d, float* c) {
+  if (!env.empty()) { float u = (atan2f(d.z, d.x)/(2*PI)+1)*256-.5f, v = acosf(min(max(d.y, -1.f), 1.f))/PI*128-.5f; int x = int(floorf(u)), y = min(max(int(floorf(v)), 0), 126); float a = u-x, b = min(max(v-y, 0.f), 1.f); auto e = [&](int i, int j) { return env[size_t(j)*256+((i%256)+256)%256]; }; float l = ((e(x, y)*(1-a)+e(x+1, y)*a)*(1-b)+(e(x, y+1)*(1-a)+e(x+1, y+1)*a)*b)*1.85f; c[0] = l*.62f; c[1] = l*1.04f; c[2] = l*1.77f; return; }
+  float h = max(d.y, 0.f); for (int i = 0; i < 3; i++) c[i] = (.35f+.65f*h)*(i == 0 ? .30f : i == 1 ? .50f : .85f); }
 static vector<float> E;                                      // irradiancia previa por receptor
 static inline void previa(const Tri& t, float u, float v, const float*& e, float* tmp) {
   if (t.vid[0] < 0) { float w = 1-u-v; int x = min(max(int((t.lm[0]*w+t.lm[2]*u+t.lm[4]*v)*W), 0), W-1), y = min(max(int((t.lm[1]*w+t.lm[3]*u+t.lm[5]*v)*H), 0), H-1); int k = mapa[size_t(y)*W+x]; static const float cero[G] = {}; e = k < 0 ? cero : &E[size_t(k)*G]; return; }
@@ -43,7 +48,7 @@ static bool saliente(const RTCRayHit& h, V d, float* o, bool emite) {
   const Tri& t = T[h.hit.primID]; V n = {h.hit.Ng_x, h.hit.Ng_y, h.hit.Ng_z}; for (int i = 0; i < G; i++) o[i] = 0; if (dot(n, d) > 0) return false;
   float a[3], tmp[G]; albedo(t, h.hit.u, h.hit.v, a); const float* e; previa(t, h.hit.u, h.hit.v, e, tmp);
   for (int i = 0; i < 3; i++) o[i] = a[i]*e[i]/PI; o[3] = (a[0]*.28f+a[1]*.44f+a[2]*.28f)*e[3]/PI; o[4] = (a[0]*.18f+a[1]*.32f+a[2]*.50f)*e[4]/PI; o[5] = a[0]*e[5]/PI;
-  if (emite) { if (t.grupo <= 1) for (int i = 0; i < 3; i++) o[i] += t.emi[i]; else o[t.grupo+1] += t.emi[t.grupo == 3 ? 0 : 1]; }
+  if (emite) { if (t.grupo <= 1) for (int i = 0; i < 3; i++) o[i] += t.emi[i]; else o[t.grupo == 2 ? 3 : t.grupo == 3 ? 5 : 4] += t.emi[t.grupo == 3 ? 0 : 1]; }
   return true;
 }
 struct Base { V t, b, n; }; static inline V mundo(const Base& m, V a) { return m.t*a.x+m.b*a.y+m.n*a.z; }
@@ -72,7 +77,7 @@ static void directa(Acu& a, const Base& m, V p, Rng& g, float k, float estr) {
 }
 static inline V coseno(Rng& g, int i, int n) { int r = max(1, int(sqrtf(float(n)))); float u = i < r*r ? ((i%r)+g.f())/r : g.f(), v = i < r*r ? ((i/r)+g.f())/r : g.f(), q = sqrtf(u), a = 2*PI*v; return {q*cosf(a), q*sinf(a), sqrtf(max(0.f, 1-u))}; }
 int main(int ac, char** av) {
-  FILE* f = fopen(av[1], "rb"); int nd = atoi(av[3]), nr = atoi(av[4]), reb = atoi(av[5]); lee(f, T); lee(f, R); lee(f, L); lee(f, M); lee(f, tex); { int32_t q[2]; if (fread(q, 4, 2, f) != 2) return 1; W = q[0]; H = q[1]; } lee(f, mapa); lee(f, sh); lee(f, rf); fclose(f);
+  FILE* f = fopen(av[1], "rb"); int nd = atoi(av[3]), nr = atoi(av[4]), reb = atoi(av[5]); lee(f, T); lee(f, R); lee(f, L); lee(f, M); lee(f, tex); { int32_t q[2]; if (fread(q, 4, 2, f) != 2) return 1; W = q[0]; H = q[1]; } lee(f, mapa); lee(f, sh); lee(f, rf); lee(f, env); lee(f, op); fclose(f); const bool abierto = !op.empty() && op[0]; const float escCielo = op.size() > 1 ? op[1]/1000.f : 1.f;
   auto t0 = chrono::steady_clock::now(); auto seg = [&] { return chrono::duration<double>(chrono::steady_clock::now()-t0).count(); };
   RTCDevice dev = rtcNewDevice(nullptr); esc = rtcNewScene(dev); rtcSetSceneFlags(esc, RTC_SCENE_FLAG_ROBUST); rtcSetSceneBuildQuality(esc, RTC_BUILD_QUALITY_HIGH);
   // Dos geometrías con el mismo índice de triángulo: los emisores no proyectan sombra (máscara 2)
@@ -105,7 +110,7 @@ int main(int ac, char** av) {
     #pragma omp parallel for schedule(dynamic, 512)
     for (size_t i = 0; i < N; i++) {
       const Rec& r = R[i]; Base m = base(r); Rng g(i*17+b*1000003+3); Acu a{}; int n = r.px < 0 && fin ? n0r*3 : n0r;
-      for (int k = 0; k < n; k++) { V d = mundo(m, coseno(g, k, n)); V p = r.p+r.du*(g.f()*2-1)+r.dv*(g.f()*2-1)+r.n*.0015f; RTCRayHit h; rayo(h, p, d, 0, 1e4f); if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) continue; prim(h); float o[G]; if (!saliente(h, d, o, false)) continue; float z = max(dot(d, m.n), 1e-3f); suma(a, m, d, o, PI/z/n); }
+      for (int k = 0; k < n; k++) { V d = mundo(m, coseno(g, k, n)); V p = r.p+r.du*(g.f()*2-1)+r.dv*(g.f()*2-1)+r.n*.0015f; RTCRayHit h; rayo(h, p, d, 0, 1e4f); float o[G] = {}; if (h.hit.geomID == RTC_INVALID_GEOMETRY_ID) { if (!abierto) continue; float q3[3]; cielo(d, q3); o[4] = q3[1]*2*escCielo; } else { prim(h); if (!saliente(h, d, o, false)) continue; } float z = max(dot(d, m.n), 1e-3f); suma(a, m, d, o, PI/z/n); }
       I[i] = a;
     }
     for (size_t i = 0; i < N; i++) for (int c = 0; c < G; c++) E[i*G+c] = D[i].e[c]+I[i].e[c];
