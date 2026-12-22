@@ -2,7 +2,7 @@
 (function ({ dif = 1, modo = 'combate', pasos = 0, desde = null }) {
   const G = window.__garua, { $, ang, mover, mirar, mantener, toque } = window.__manos, R = window.__bot = { dif, modo, errores: [], eventos: [], fin: false, muertes: 0, zonas: [], minVida: 100, t: 0, maxMB: 0 };
   addEventListener('error', e => R.errores.push(String(e.message))); const ce = console.error; console.error = (...a) => { R.errores.push(a.map(String).join(' ').slice(0, 300)); ce(...a); };
-  G.pruebas.congelarEscala = true; let ruta = null, tR = 0, n = 0, clave = '', refugio = null, quieto = 0, px = 0, pz = 0, atasco = 0, subida = 0, tFuego = 0, espera = 0;
+  G.pruebas.congelarEscala = true; let ruta = null, tR = 0, n = 0, clave = '', refugio = null, quieto = 0, px = 0, pz = 0, atasco = 0, subida = 0, tFuego = 0, espera = 0, terco = null; const deja = new Map();
   const ALTILLO = [[3.75, -40.9], [3.75, -46.7], [3.9, -55], [3.85, -57.6], [4.2, -59.9]], dist = (x, z) => Math.hypot(x - G.jugador.p.x, z - G.jugador.p.z), veo = (x, y, z) => { const j = G.jugador; return G.esc.mundo.visible(j.p.x, j.p.y + j.ojo, j.p.z, x, y, z); };
   const nota = t => { R.eventos.push(`${(G.juego.mision.tiempo).toFixed(0)} s: ${t}`); };
   document.querySelectorAll('#m-dif button')[dif].click(); if (!desde) $('#m-nueva').click();
@@ -17,12 +17,14 @@
     const J = G.juego, j = G.jugador, e = G.estado; if (!J) return; n++; R.t = J.mision.tiempo; R.estado = e; R.pos = [j.p.x, j.p.y, j.p.z].map(v => +v.toFixed(1)); R.minVida = Math.min(R.minVida, j.vida); if (n % 60 === 0) R.maxMB = Math.max(R.maxMB, e.memoria / 1048576); R.accion = J.accion?.nombre;
     if (R.zonas[R.zonas.length - 1] !== J.zona) { R.zonas.push(J.zona); nota('zona ' + J.zona + ', vida ' + j.vida.toFixed(0)); ruta = null; subida = 0; } const h = [...J.mision.hechos].join(' '); if (h !== clave) { clave = h; nota('hechos: ' + h); ruta = null; } if (R.pausa) { mover(0, 0); return; }
     // Combate: apunta al pecho del guardia visible más cercano
-    let g = null, dg = 30; for (const q of J.guardias) { if (!q.vivo || q.zona !== J.zona) continue; const d = dist(q.p.x, q.p.z); if (d < dg && veo(q.p.x, q.p.y + q.ojoY - .15, q.p.z) && (modo === 'combate' || q.alerta)) { g = q; dg = d; } }
+    let g = null, dg = 30; for (const q of J.guardias) { if (!q.vivo || q.zona !== J.zona || (deja.get(q) ?? 0) > n) continue; const d = dist(q.p.x, q.p.z); if (d < dg && veo(q.p.x, q.p.y + q.ojoY - .15, q.p.z) && (modo === 'combate' || q.alerta)) { g = q; dg = d; } }
     const a = J.arma; if (a.tiene.has('tordo') && a.actual !== 'tordo' && a.carga.tordo + a.reserva.tordo > 0 && n % 20 === 0) toque('#b-arma', 6); else if (a.actual === 'tordo' && a.carga.tordo + a.reserva.tordo === 0 && n % 20 === 0) toque('#b-arma', 6);
     if (j.vida < 45 && J.guardias.some(q => q.vivo && q.alerta) && !refugio) { let m = 1e9; for (let i = 0; i < 24; i++) for (const r of [2, 4, 6, 9]) { const x = j.p.x + Math.cos(i * Math.PI / 12) * r, z = j.p.z + Math.sin(i * Math.PI / 12) * r; if (!G.nav.esLibre(x, z)) continue; if (J.guardias.some(q => q.vivo && q.alerta && G.esc.mundo.visible(q.p.x, 1.6, q.p.z, x, 1.2, z))) continue; const l = r; if (l < m) { m = l; refugio = { x, z, t: 260 }; } } if (refugio) { ruta = null; nota('se cubre'); } }
     if (refugio && (j.vida > 85 || --refugio.t <= 0)) { refugio = null; ruta = null; }
     if (g && (!refugio || dg < 7)) {
-      const p = g.puntos().pecho, dx = p.x - j.p.x, dz = p.z - j.p.z, da = ang(Math.atan2(-dx, -dz) - j.yaw), dp = Math.atan2(p.y - j.p.y - j.ojo, Math.hypot(dx, dz)) - j.pitch; mirar(da, dp); mover(Math.sin(n / 14) * .9, 0); mantener('#b-usar', 4, false);
+      // Si no logra tocar a alguien bien cubierto, lo deja un rato y sigue con lo suyo
+      if (terco?.g !== g || g.vida < terco.v) terco = { g, v: g.vida, n }; else if (n - terco.n > 260) { deja.set(g, n + 400); terco = null; return; }
+      const P = g.puntos(), p = veo(P.pecho.x, P.pecho.y, P.pecho.z) ? P.pecho : P.cabeza, dx = p.x - j.p.x, dz = p.z - j.p.z, da = ang(Math.atan2(-dx, -dz) - j.yaw), dp = Math.atan2(p.y - j.p.y - j.ojo, Math.hypot(dx, dz)) - j.pitch; mirar(da, dp); mover(Math.sin(n / 14) * .9, 0); mantener('#b-usar', 4, false);
       const ok = Math.abs(da) < .06 && Math.abs(dp) < .08; tFuego = ok ? tFuego + 1 : 0; mantener('#b-fuego', 3, ok && (a.ficha.auto || tFuego % 5 < 2)); ruta = null; return;
     }
     // En combate, las cámaras también son blanco

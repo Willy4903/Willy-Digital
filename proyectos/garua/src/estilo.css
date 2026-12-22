@@ -41,7 +41,7 @@ button{font:inherit;color:inherit;border:0;background:none;touch-action:none}
 #deteccion.visto i{background:var(--rojo)}
 #radio{left:50%;bottom:calc(var(--sb) + 18px);width:min(42%,400px);transform:translateX(-50%);text-align:center;font-size:15px;opacity:0;transition:opacity .3s;pointer-events:none;background:var(--humo);padding:7px 12px;border-radius:4px}
 #aviso{left:50%;top:34%;transform:translateX(-50%);font-size:15px;font-weight:600;opacity:0;transition:opacity .25s;pointer-events:none;text-shadow:0 1px 4px #000;color:#ffe2b8}
-#rotulo{left:calc(var(--sl) + 28px);bottom:calc(var(--sb) + 176px);opacity:0;transition:opacity .7s;pointer-events:none;text-shadow:0 1px 6px #000}#rotulo b{display:block;font-size:30px;font-weight:700;letter-spacing:-.01em;line-height:1.1}#rotulo span{font-size:16px;color:#ffe2b8;font-variant-numeric:tabular-nums}
+#rotulo{left:calc(var(--sl) + 196px);bottom:calc(var(--sb) + 78px);opacity:0;transition:opacity .7s;pointer-events:none;text-shadow:0 1px 6px #000}#rotulo b{display:block;font-size:30px;font-weight:700;letter-spacing:-.01em;line-height:1.1}#rotulo span{font-size:16px;color:#ffe2b8;font-variant-numeric:tabular-nums}
 #estado{right:calc(var(--sr) + 72px);top:calc(var(--st) + 14px);pointer-events:none;display:flex;align-items:center;gap:14px;text-shadow:0 1px 3px #000}
 #vida{width:104px;height:7px;background:#000a;border-radius:4px;overflow:hidden}
 #vida i{display:block;height:100%;background:var(--tinta);transform-origin:0 0}
@@ -70,6 +70,10 @@ h2{margin:0 0 8px;font-size:24px}
 #m-texto{margin:10px 0 0;font-size:16px;line-height:1.42}
 #m-datos{font-size:15px;line-height:1.55;color:#c5cfcc}
 #m-datos:empty{display:none}
+#m-lista{margin:0;padding:0;list-style:none;font-size:15px;line-height:1.3;font-variant-numeric:tabular-nums}#m-lista li{display:flex;gap:12px;padding:6px 0;border-top:1px solid #ffffff1f}#m-lista li:first-child{border:0}
+#menu.pausa #m-lista b{flex:none;width:20px;height:20px;border:2px solid #ffffff59;border-radius:50%;font-size:12px;line-height:16px;text-align:center}#menu.pausa #m-lista .hecho b{border-color:#8fe0b4;color:#8fe0b4}#menu.pausa #m-lista .hecho span{color:#9fb0ab}
+#menu.final #m-lista b{flex:1;font-weight:500;color:#c5cfcc}#menu.final #m-lista span{font-weight:650}
+#menu.pausa #m-contenido,#menu.final #m-contenido{display:grid;grid-template:auto 1fr auto/minmax(0,1fr) minmax(0,1fr);column-gap:40px;max-width:820px}#menu.pausa #m-lista,#menu.final #m-lista{grid-area:1/2/3/3;align-self:center}#menu.pausa nav,#menu.final nav{grid-area:3/1/4/3}#menu.pausa,#menu.final{background:linear-gradient(90deg,#0b0f12f0 0 58%,#0b0f1299 100%)}
 #m-dif{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#menu #m-dif button{min-height:46px;padding:0 8px;font-size:16px}#menu #m-dif button[aria-checked=true]{background:#ffb45c33;box-shadow:inset 0 0 0 2px var(--sodio)}
 #menu nav{margin-top:auto;display:flex;gap:10px;flex-wrap:wrap}
 #menu button{min-height:50px;padding:0 20px;border-radius:6px;background:#ffffff1f;font-weight:600;font-size:16px}
@@ -98,13 +102,12 @@ h2{margin:0 0 8px;font-size:24px}
 #medida.lista{background:#0b0f12f2}#medida.lista button{background:#ffffff1f}#medida.lista #medida-copiar{background:var(--sodio);color:#1a1207}
 #medida table{border-collapse:collapse;font-size:14px;line-height:1.35;font-variant-numeric:tabular-nums}
 #medida th{text-align:left;font-weight:500;color:#c5cfcc;padding:5px 18px 5px 0;white-space:nowrap;vertical-align:top}#medida td{padding:5px 0}#medida tr+tr>*{border-top:1px solid #ffffff1a}
-#depuracion.menu{left:auto;right:calc(var(--sr) + 14px);top:auto;bottom:calc(var(--sb) + 14px)}
 /* Safari con barras visibles o visor de claude.ai: poca altura útil */
 @media (max-height:340px){
   #b-fuego{width:80px;height:80px;bottom:calc(var(--sb) + 66px)}
   #b-apuntar{bottom:calc(var(--sb) + 96px)}#b-agachar{bottom:calc(var(--sb) + 8px)}
   #hud #b-recargar{right:calc(var(--sr) + 204px);bottom:calc(var(--sb) + 40px)}
-  #radio{width:min(36%,340px);font-size:14px}h1{font-size:34px}#m-contenido{gap:8px}#m-texto{margin-top:4px;font-size:15px}
+  #radio{width:min(36%,340px);font-size:14px}#m-lista{font-size:14px}#m-lista li{padding:3px 0}#menu nav button{min-height:44px;padding:0 14px;font-size:15px}h1{font-size:34px}#m-contenido{gap:8px}#m-texto{margin-top:4px;font-size:15px}
 }
 #girar{position:fixed;inset:0;background:#0b0f12;display:none;place-content:center;justify-items:center;gap:14px;font-size:19px;z-index:9}
 #girar svg{width:96px;fill:none;stroke:var(--sodio);stroke-width:2.5;stroke-linecap:round}

@@ -8,6 +8,8 @@ const B = import.meta.env.BASE_URL + 'audio/';
 const ECO: Record<string, [cola: number, brillo: number, nivel: number, rebote: number]> = { muelle: [1.1, 2600, .10, .17], sala: [.55, 4200, .22, .011], pasillo: [1.15, 3800, .34, .019], servidores: [.75, 3000, .22, .015], hangar: [2.9, 2700, .42, .062] };
 /** Mezcla de ambientes por lugar. */
 const FONDO: Record<string, Record<string, number>> = { muelle: { lluvia: .85, mar: .75, viento: .5 }, sala: { techo: .42, pasillo: .35 }, pasillo: { techo: .5, pasillo: .7 }, servidores: { servidores: .95, techo: .12 }, hangar: { hangar: .9, techo: .55 } };
+/** Archivos con muchos clips cortos; el resto son bucles. */
+const TIRAS = ['pasos', 'armas', 'avisos', 'radio'];
 const lugarDe = (sala: string) => sala === 'muelle' || sala === 'servidores' || sala === 'hangar' ? sala : ['sur', 'norte', 'oeste'].includes(sala) ? 'pasillo' : 'sala';
 
 /** Audio espacial. Los efectos vienen en tiras (varios clips por archivo) y se cortan al reproducir; ambientes y música son bucles exactos.
@@ -25,11 +27,15 @@ export class Sonido {
     }
     if (this.ctx.state !== 'running') this.ctx.resume().then(() => { if (this.pausado) return; }).catch(() => {}); this.pausado = false;
   }
-  private async traer(n: string) { let p = this.buf.get(n); if (!p) this.buf.set(n, p = fetch(B + n + '.mp3').then(r => { if (!r.ok) throw new Error(n + ' ' + r.status); return r.arrayBuffer(); }).then(b => new Promise<AudioBuffer>((ok, no) => this.ctx!.decodeAudioData(b, ok, no))).catch(() => { this.buf.delete(n); return null; })); return p; }
+  private async traer(n: string) { let p = this.buf.get(n); if (!p) this.buf.set(n, p = fetch(B + n + '.mp3').then(r => { if (!r.ok) throw new Error(n + ' ' + r.status); return r.arrayBuffer(); }).then(b => this.decodifica(b, TIRAS.includes(n))).catch(() => { this.buf.delete(n); return null; })); return p; }
+  /** Ambientes y música se decodifican a 24 kHz: la mitad de memoria, y casi todo su contenido está por debajo de 12 kHz. */
+  private async decodifica(b: ArrayBuffer, fino: boolean) {
+    const con = (c: BaseAudioContext, x: ArrayBuffer) => new Promise<AudioBuffer>((ok, no) => { c.decodeAudioData(x, ok, no); }); if (!fino) try { const O = window.OfflineAudioContext ?? (window as any).webkitOfflineAudioContext; return await con(new O(2, 1, 24000), b.slice(0)); } catch { /* sin esa frecuencia: se usa la del equipo */ } return con(this.ctx!, b);
+  }
   private async cargar() {
     try { this.ind = await (await fetch(B + 'indice.json')).json(); } catch { setTimeout(() => this.cargar(), 5000); return; }
     // La tira empieza con un pulso a los 50 ms: su posición real dice cuánto retraso agregó el códec
-    await Promise.all(['pasos', 'armas', 'avisos', 'radio'].map(async n => { const b = await this.traer(n); if (!b) return; const d = b.getChannelData(0); let i = 0; const m = Math.min(d.length, b.sampleRate * .16); let p = 0; for (let k = 0; k < m; k++) p = Math.max(p, Math.abs(d[k])); while (i < m && Math.abs(d[i]) < p * .5) i++; this.tiras.set(n, { b, d: i / b.sampleRate }); })); if (this.menuPide) this.menu(true);
+    await Promise.all(TIRAS.map(async n => { const b = await this.traer(n); if (!b) return; const d = b.getChannelData(0); let i = 0; const m = Math.min(d.length, b.sampleRate * .16); let p = 0; for (let k = 0; k < m; k++) p = Math.max(p, Math.abs(d[k])); while (i < m && Math.abs(d[i]) < p * .5) i++; this.tiras.set(n, { b, d: i / b.sampleRate }); })); if (this.menuPide) this.menu(true);
   }
   volumen(efectos: number, musica: number) { this.vol = { efectos, musica }; if (!this.ctx) return; const t = this.ctx.currentTime; this.fx.gain.setTargetAtTime(efectos, t, .05); this.amb.gain.setTargetAtTime(.42 * efectos, t, .05); this.mus.gain.setTargetAtTime(.5 * musica, t, .05); }
   /** Safari calla el audio de una página cuando el iPhone está en silencio, salvo que se declare como reproducción. */
@@ -57,7 +63,7 @@ export class Sonido {
     b.g.gain.cancelScheduledValues(c.currentTime); b.g.gain.setTargetAtTime(vol, c.currentTime, f / 3);
   }
   private t0?: number;
-  private corta(n: string, f = .6) { const b = this.bucles.get(n), c = this.ctx; if (!b || !c) return; this.bucles.delete(n); b.g.gain.cancelScheduledValues(c.currentTime); b.g.gain.setTargetAtTime(0, c.currentTime, f / 3); setTimeout(() => { try { b.s?.stop(); } catch { /* ya paró */ } b.g.disconnect(); }, f * 1000 + 300); }
+  private corta(n: string, f = .6) { const b = this.bucles.get(n), c = this.ctx; if (!b || !c) return; this.bucles.delete(n); b.g.gain.cancelScheduledValues(c.currentTime); b.g.gain.setTargetAtTime(0, c.currentTime, f / 3); setTimeout(() => { try { b.s?.stop(); } catch { /* ya paró */ } b.g.disconnect(); if (!this.bucles.has(n) && !['alarma', 'hackeo'].includes(n)) this.buf.delete(n); }, f * 1000 + 300); }
   /** Cambia el eco y los ambientes al entrar a otra sala. */
   enLugar(sala: string) {
     const c = this.ctx, l = lugarDe(sala); if (!c || !this.ind || l === this.lugar) return; this.lugar = l; const [cola, brillo, nivel, reb] = ECO[l], fs = c.sampleRate, N = Math.ceil(fs * cola), b = c.createBuffer(2, N, fs);

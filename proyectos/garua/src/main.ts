@@ -79,28 +79,33 @@ function botones(...l: Boton[]) {
 }
 $('#m-dif').replaceChildren(...DIFICULTADES.map((d, i) => { const b = document.createElement('button'); b.setAttribute('role', 'radio'); b.textContent = d.nombre; b.addEventListener('click', () => { sonido.activar(); ajustes.dif = i; guardarAjustes(); verDif(); }); return b; }));
 const verDif = () => { document.querySelectorAll('#m-dif button').forEach((b, i) => b.setAttribute('aria-checked', String(i === ajustes.dif))); if (modo === 'menu') texto('#m-datos', DIFICULTADES[ajustes.dif].lema); };
+const RANGOS: Record<string, string> = { Fantasma: 'Nadie supo que estuviste ahí.', Sombra: 'Te vieron pasar, pero no llegaron a la alarma.', Agente: 'Hubo ruido, y aun así saliste.', Marejada: 'La estación tardará en olvidarte.' };
+/** Objetivos en la pausa y resultados al final: dos columnas, dato corto y texto. */
+function ponerLista(l: [string, string][]) {
+  $('#m-lista').hidden = !l.length; $('#m-lista').replaceChildren(...l.map(([a, b]) => { const f = document.createElement('li'), x = document.createElement('b'), y = document.createElement('span'); x.textContent = a; y.textContent = b; f.append(x, y); f.classList.toggle('hecho', a === '✓'); return f; }));
+}
 const AJUSTES: Boton = ['m-ajustes', 'Ajustes', () => { $('#m-panel').hidden = false; $('#m-contenido').hidden = true; }], SALIR: Boton = ['m-salir', 'Menú principal', () => { salir(); menu('menu'); }];
 let perdida = false; const vertical = matchMedia('(orientation:portrait) and (max-width:700px)');
 function menu(m: 'menu' | 'pausa' | 'muerte' | 'final') {
   modo = m; entrada.limpiar(); document.exitPointerLock?.(); $('#hud').hidden = true; $('#menu').hidden = false; $('#m-panel').hidden = true; $('#m-contenido').hidden = false; $('#portada').hidden = !!esc && m !== 'menu' && !perdida; $('#m-dif').hidden = m !== 'menu' || perdida; $('#menu').className = m;
   if (perdida) {
-    texto('#m-titulo', 'Se perdió la imagen'); texto('#m-texto', 'Safari liberó la memoria gráfica del juego. Vuelve a cargarlo para seguir: tu avance está guardado.'); texto('#m-datos', ''); botones(['m-recargar', 'Volver a cargar', () => location.reload()]); return;
+    texto('#m-titulo', 'Se perdió la imagen'); texto('#m-texto', 'Safari liberó la memoria gráfica del juego. Vuelve a cargarlo para seguir: tu avance está guardado.'); texto('#m-datos', ''); ponerLista([]); botones(['m-recargar', 'Volver a cargar', () => location.reload()]); return;
   }
-  const p = leerPartida(), M = juego?.mision; let datos = '';
+  const p = leerPartida(), M = juego?.mision; let datos = '', lista: [string, string][] = [];
   if (m === 'menu') {
     texto('#m-titulo', 'Garúa'); texto('#m-texto', 'El consorcio Talasa desvía barcos con una red de balizas falsas. Esta noche, bajo la garúa, Zarcillo entra a la Estación Bajamar para probarlo.');
     botones(...(p ? [['m-seguir', 'Continuar', () => jugar(p)] as Boton] : []), ['m-nueva', p ? 'Misión nueva' : 'Empezar misión', () => jugar()], AJUSTES, ['m-medir', 'Medir rendimiento', () => { medir(); }]); datos = DIFICULTADES[ajustes.dif].lema;
   } else if (m === 'pausa') {
-    const l = M!.lista().filter(o => !PASOS.includes(o.id)); texto('#m-titulo', 'Pausa'); texto('#m-texto', `Dificultad ${M!.reglas.nombre}. ${l.map(o => `${M!.hechos.has(o.id) ? '✓' : '·'} ${o.texto}`).join('. ')}.`);
+    texto('#m-titulo', 'Pausa'); texto('#m-texto', `Dificultad ${M!.reglas.nombre}, ${reloj(M!.tiempo)} de misión.`); lista = M!.lista().filter(o => !PASOS.includes(o.id)).map(o => [M!.hechos.has(o.id) ? '✓' : '', o.texto]);
     datos = 'Empuja la palanca a fondo hacia adelante para correr. Agachado y en la penumbra tardan más en verte. Apunta a una cámara y mantén el botón para hackearla.'; botones(['m-seguir', 'Seguir', reanudar], ['m-nueva', 'Reiniciar misión', () => jugar()], AJUSTES, SALIR);
   } else if (m === 'muerte') {
     texto('#m-titulo', 'Zarcillo cayó'); texto('#m-texto', 'Vuelves al último punto guardado.'); botones(['m-seguir', 'Reintentar', () => { const q = leerPartida(); if (q) q.muertes++; jugar(q); }], ['m-nueva', 'Reiniciar misión', () => jugar()], AJUSTES, SALIR);
   } else {
     const g = M!; texto('#m-titulo', 'Misión cumplida'); texto('#m-texto', 'El expediente Bajamar va camino a Faro y NEREA quedó muda. A las 02:40 el Aurora pasó de largo.');
-    datos = `Rango: ${g.rango()}. Dificultad ${g.reglas.nombre}. Tiempo ${reloj(g.tiempo)}. Veces detectado: ${g.detecciones}. Alarmas: ${g.alarmas}. Guardias neutralizados: ${g.bajas}. Puntería: ${g.disparos ? Math.round(100 * g.aciertos / g.disparos) : 0} %. Caídas: ${g.muertes}. Fecha: ${new Date().toLocaleDateString('es-PE', { day: '2-digit', month: '2-digit', year: 'numeric' })}.`;
+    datos = `Rango ${g.rango()}. ${RANGOS[g.rango()]}`; lista = [['Dificultad', g.reglas.nombre], ['Tiempo', reloj(g.tiempo)], ['Veces detectado', String(g.detecciones)], ['Alarmas', String(g.alarmas)], ['Guardias neutralizados', String(g.bajas)], ['Puntería', (g.disparos ? Math.round(100 * g.aciertos / g.disparos) : 0) + ' %'], ['Caídas', String(g.muertes)], ['Fecha', new Date().toLocaleDateString('es-PE', { day: '2-digit', month: '2-digit', year: 'numeric' })]];
     botones(['m-nueva', 'Jugar de nuevo', () => jugar()], AJUSTES, SALIR);
   }
-  texto('#m-datos', datos); verDif(); sonido.menu(m === 'menu' || m === 'final'); if (m === 'pausa' || m === 'muerte') sonido.musica(0, 0);
+  texto('#m-datos', datos); ponerLista(lista); verDif(); sonido.menu(m === 'menu' || m === 'final'); if (m === 'pausa' || m === 'muerte') sonido.musica(0, 0);
 }
 const clic = (s: string, f: () => void) => $(s).addEventListener('click', () => { sonido.activar(); f(); });
 clic('#a-volver', () => { $('#m-panel').hidden = true; $('#m-contenido').hidden = false; });
@@ -165,13 +170,13 @@ const heridas = () => { const G = juego!; return Math.max(G.tDano * .8, G.jugado
 let previo = performance.now();
 function cuadro(ahora: number) {
   requestAnimationFrame(cuadro); const ini = performance.now(), dt = Math.min(.1, (ahora - previo) / 1000 || .016); previo = ahora; if (entrada.pulso('pausa')) pausar();
-  const ver = (debugPorUrl || ajustes.debug) && !!juego && modo !== 'medir' && modo !== 'carga'; $('#depuracion').hidden = !ver || !$('#m-panel').hidden; if (!esc || !juego || modo === 'carga' || modo === 'medir' || modo === 'menu') return; const G = juego, j = G.jugador;
+  const ver = (debugPorUrl || ajustes.debug) && !!juego && modo !== 'medir' && modo !== 'carga'; $('#depuracion').hidden = !ver || !$('#menu').hidden; if (!esc || !juego || modo === 'carga' || modo === 'medir' || modo === 'menu') return; const G = juego, j = G.jugador;
   if (modo === 'juego' && pruebas.pasos) { for (let i = 0; i < pruebas.pasos && !G.fin; i++) { pruebas.alPaso?.(); if ((modo as Modo) !== 'juego') break; G.simular(.033, entrada.mirada(entrada.apuntar)); G.puertas(.033); ubicar(); } if (G.fin) terminar(G.fin); }
   else if (modo === 'juego') { const mira = entrada.mirada(entrada.apuntar), n = Math.ceil(dt / .034); for (let i = 0; i < n && !G.fin; i++) G.simular(dt / n, i ? { x: 0, y: 0 } : mira); if (G.fin) terminar(G.fin); }
   if (modo === 'zarpando') { if (G.zarpar(dt, camara)) menu('final'); } else if (modo !== 'final') ubicar(); if (modo !== 'pausa' && modo !== 'final') G.puertas(dt);
   const fov = 52 - G.arma.mira * G.arma.ficha.zoom; if (Math.abs(camara.fov - fov) > .05) { camara.fov = fov; camara.updateProjectionMatrix(); } sonido.oyente(j.p.x, j.p.y + 1.6, j.p.z, j.yaw); sonido.enLugar(esc.n.actual.d.id); camara.updateMatrixWorld(); if (modo !== 'pausa') G.tDano = Math.max(0, G.tDano - dt); if (modo === 'juego') hud(dt);
   render.info.reset(); esc.dibujar({ dt, t: ahora / 1000, cam: camara, jugador: j, arma: G.arma, conArma: modo === 'juego' || modo === 'pausa', mover: modo !== 'pausa', dano: heridas() }); rend.llamadas = render.info.render.calls; rend.triangulos = render.info.render.triangles; rend.cpu += (performance.now() - ini - rend.cpu) * .05;
-  if (rend.cuadro(ahora) && !pruebas.congelarEscala) esc.escala(rend.escala); $('#depuracion').classList.toggle('menu', !$('#menu').hidden);
+  if (rend.cuadro(ahora) && !pruebas.congelarEscala) esc.escala(rend.escala);
   if (ver) rend.mostrar(ahora, `zona ${G.zona}${esc.n.cargando ? ' (cargando otra)' : ''}  sala ${esc.n.actual.d.id}  x ${j.p.x.toFixed(1)}  y ${j.p.y.toFixed(1)}  z ${j.p.z.toFixed(1)}\nguardias ${G.guardias.filter(g => g.vivo).length}  penumbra ${j.sombra.toFixed(2)}`, esc.memoria());
 }
 

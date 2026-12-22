@@ -261,7 +261,8 @@ def campana(x, z, y, L=(46, 40, 29), esc=1., prendida=True, techo=None, col=tint
     """Campana de nave alta: reflector de chapa con su cable. y: altura de la boca."""
     m = Marco((x, y, z)); T.pieza('metal', 'V'); P = [(.045, .46), (.070, .44), (.085, .30), (.11, .26), (.24, .10), (.275, 0)]; T.torno(m, [(r*esc, v*esc) for r, v in P[::-1]], 20, col, 2, suave=50); T.torno(m, [(r*esc-.004, v*esc) for r, v in P], 20, tinte('c9cbc4', 1.7), 2, suave=50); T.torno(m, [(.05*esc, .44*esc), (.05*esc, .56*esc), (0, .56*esc)], 12, col, 2)
     if techo: T.pieza('acero', 'V'); T.tubo([(x, y+.55*esc, z), (x, (y+techo)/2, z), (x, techo, z)], .012, 6)
-    if prendida: T.pieza('emisivo', 'V', grupo=1); T.torno(m, [(0, .02*esc), (.10*esc, .035*esc), (.17*esc, .09*esc), (.19*esc, .13*esc)], 18, (11, 9, 6.2, 1), suave=60); luces.append(dict(tipo='rect', c=[x, y-.02, z], u=[.16*esc, 0, 0], v=[0, 0, .16*esc], n=[0, -1, 0], L=[q*4.2 for q in L], grupo=0))
+    if prendida:                                              # la bombilla va hundida: la campana recorta el haz y deja un charco de luz en el piso
+        T.pieza('emisivo', 'V', grupo=1); T.torno(m, [(0, .205*esc), (.055*esc, .215*esc), (.085*esc, .25*esc), (.07*esc, .30*esc)], 16, (26, 20, 12.5, 1), suave=60); luces.append(dict(tipo='rect', c=[x, y+.19*esc, z], u=[.085*esc, 0, 0], v=[0, 0, .085*esc], n=[0, -1, 0], L=[q*27 for q in L], grupo=0))
 def baliza(m):                                             # baliza roja de alarma
     T.pieza('metal', 'V'); T.torno(ACOST(m, (0, 0, 0)), [(.062, 0), (.062, .03), (.050, .042), (.050, .05)], 14, OSC, 2); T.pieza('emisivo', 'V', grupo=3); T.torno(ACOST(m, (0, 0, .05)), [(.044, 0), (.044, .05), (.036, .075), (.018, .088), (0, .091)], 14, (6, .35, .18, 1), suave=60)
     T.pieza('acero', 'V')
