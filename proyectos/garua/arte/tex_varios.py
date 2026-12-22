@@ -29,10 +29,10 @@ def metal():                                   # pintura sobre acero; canal R de
     halo = np.clip(borra(1-pint, 14)*1.3, 0, .55)*pint
     suc = ruido(N, N, 600, 67, 1.9)
     col = mezcla(oxido, np.ones_like(oxido)*vl[..., None]*(.80+.4*suc[..., None])*.5, pint)      # la pintura queda en gris 0,5 y se tiñe
-    col = mezcla(col, hexa('5c3c24')*np.ones_like(col)*.9, halo*.7)
+    col = col*(1-halo[..., None]*np.array([.42, .72, .92], np.float32))                                # el óxido mancha la pintura de alrededor
     n = n_suma(n, normal_de(borra(pint*.6, .8), 2.4))
     rug = np.clip(mezcla(np.full((N, N), .86, np.float32), .42+(r-r.mean())*.4+(rb-rb.mean())*.6+(suc-.5)*.14, pint), .2, 1)
-    guarda('metal_color', col, True); guarda_n('metal_normal', n); guarda('metal_orm', np.dstack([pint*(1-halo), rug, np.zeros_like(rug)]))
+    guarda('metal_color', col, True); guarda_n('metal_normal', n); guarda('metal_orm', np.dstack([pint, rug, np.zeros_like(rug)]))
 
 def acero():                                   # galvanizado: charolas, abrazaderas, tubos finos
     N = 1024; A = 'acg/Metal041A/Metal041A_2K-JPG_'

@@ -12,7 +12,7 @@ export class Motor {
   readonly U = {
     uT: u(0), uExpo: u(1.65), uOjo: u(new THREE.Vector3()), uGrupo: u(new THREE.Vector4(1, 1, 1, 0)), uCajaA: u(new THREE.Vector3(-17.85, 0, -8.85)), uCajaB: u(new THREE.Vector3(17.85, 3, -6.15)),
     uSonda: u(new THREE.Vector3()), tR1: u(null as THREE.Texture | null), tR2: u(null as THREE.Texture | null), uFoco: u([0, 1, 2, 3].map(() => new THREE.Vector4())), uFocoC: u([0, 1, 2, 3].map(() => new THREE.Vector3())),
-    uNiebla: u(new THREE.Vector4(.026, .0036, .7, .075)), uReja: u(new THREE.Vector4()), uBaliza: u([0, 1, 2].map(() => new THREE.Vector3())),
+    uNiebla: u(new THREE.Vector4(.026, .0036, .7, .062)), uReja: u(new THREE.Vector4()), uBaliza: u([0, 1, 2].map(() => new THREE.Vector3())),
     uRes: u(new THREE.Vector4()), tPl0: u(null as THREE.Texture | null), tPl1: u(null as THREE.Texture | null), tPl2: u(null as THREE.Texture | null), uBulto: u(Array.from({ length: 10 }, () => new THREE.Vector4())), uNBulto: u(0),
     uLin: u([0, 1].map(() => new THREE.Vector4())), uLinD: u([0, 1].map(() => new THREE.Vector4(0, 0, -1, .8))), uDes: u(new THREE.Vector4()),
   };

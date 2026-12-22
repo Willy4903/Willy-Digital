@@ -26,8 +26,16 @@ export class Pasillo {
       if (tipo === 'piso' || tipo === 'franjas') continue; const e = new THREE.Mesh(p.geometry, M.material(tipo, clase === 'M', tex, true)); e.matrixAutoUpdate = false; e.matrix.copy(p.matrixWorld); e.matrixWorld.copy(p.matrixWorld); e.frustumCulled = false; e.renderOrder = m.renderOrder; M.espejo.add(e);
     }
     for (const l of luz.luces) { const c = l.grupo === 3 ? V([l.L[0], l.L[0] * .06, l.L[0] * .03]) : V(l.L); if (l.tipo === 'tubo') this.lamparas.push({ a: V(l.a!).add(V(l.b!)).multiplyScalar(.5), u: V(l.b!).sub(V(l.a!)), r: l.r!, c, g: l.grupo }); else { const area = 4 * V(l.u!).length() * V(l.v!).length(); this.lamparas.push({ a: V(l.c!), u: new THREE.Vector3(), r: area * (l.volumen ? .7 : .5), c, g: l.grupo }); } }
-    this.lluvia();
+    this.lluvia(); this.patio();
   }
+
+  /** Lo que se alcanza a ver por la rendija de la cortina metálica: piso y muro del patio, iluminados por el farol de afuera. */
+  private patio() {
+    const M = this.motor, g = new THREE.BufferGeometry(), V: number[] = [], I: number[] = [], c = (a: number[], b: number[], d: number[], e: number[]) => { const n = V.length / 3; V.push(...a, ...b, ...d, ...e); I.push(n, n + 1, n + 2, n, n + 2, n + 3); };
+    c([-8, 0, -10.6], [5, 0, -10.6], [5, .7, -10.6], [-8, .7, -10.6]); for (const [a, b] of [[-8, -2.84], [-.16, 5]]) c([a, .0005, -9.8], [b, .0005, -9.8], [b, .0005, -10.6], [a, .0005, -10.6]); g.setAttribute('position', new THREE.BufferAttribute(new Float32Array(V), 3)); g.setIndex(I);
+    const m = new THREE.Mesh(g, M.propio({ side: THREE.DoubleSide, vert: 'precision highp float; uniform mat4 viewMatrix, projectionMatrix; in vec3 position; out vec3 vP; void main() { vP = position; gl_Position = projectionMatrix * viewMatrix * vec4(position, 1.); }', frag: 'in vec3 vP; out vec4 o; void main() { float d = max(abs(vP.x + 1.5) - 1.2, 0.); vec3 c = vec3(.20, .125, .055) * exp(-d * .8) * (1. - vP.y * .9) * uGrupo.x + vec3(.010, .016, .024); o = salida(c, vP); }' })); m.frustumCulled = false; m.renderOrder = 4; M.escena.add(m); this.propios.push(g);
+  }
+  private propios: THREE.BufferGeometry[] = [];
 
   private lluvia() {
     const M = this.motor, quad = new THREE.PlaneGeometry(1, 1), inst = (n: number) => { const g = new THREE.InstancedBufferGeometry(); g.index = quad.index; g.setAttribute('position', quad.attributes.position); const a = new Float32Array(n * 4); for (let i = 0; i < a.length; i++) a[i] = Math.random(); g.setAttribute('s', new THREE.InstancedBufferAttribute(a, 4)); g.instanceCount = n; return g; };
@@ -70,5 +78,5 @@ export class Pasillo {
   }
   /** Con alarma la luz principal baja a emergencia y mandan las balizas. */
   poner(parp: number, al: number) { this.motor.U.uGrupo.value.set(1 - .58 * al, parp * (1 - .58 * al), 1, al * 7); }
-  liberar() { this.motor.liberarRT(); this.motor.escena.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { (m.material as THREE.Material).dispose(); } }); this.cargador.liberar(); }
+  liberar() { for (const g of this.propios) g.dispose(); this.motor.liberarRT(); this.motor.escena.traverse(o => { const m = o as THREE.Mesh; if (m.isMesh) { (m.material as THREE.Material).dispose(); } }); this.cargador.liberar(); }
 }

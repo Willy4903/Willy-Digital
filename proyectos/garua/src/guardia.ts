@@ -91,6 +91,12 @@ export class Guardia {
     if (this.estado !== 'investiga') { this.estado = 'investiga'; this.espera = 0.7; c.decir(fuerte ? 'Guardia: ¿Eso fue un disparo?' : 'Guardia: ¿Hay alguien ahí?'); }
     this.t = 0;
   }
+  /** Encuentra a un compañero en el piso: si lo tiene a la vista, va a revisarlo y registra la zona. */
+  hallar(x: number, z: number, c: Contexto) {
+    const dx = x - this.p.x, dz = z - this.p.z, d = Math.hypot(dx, dz);
+    if (!this.vivo || this.alerta || d > 11 || Math.abs(angulo(Math.atan2(-dx, -dz) - this.dir)) > 0.9 || !c.mundo.visible(this.p.x, 1.6, this.p.z, x, 0.35, z)) return false;
+    this.deteccion = Math.max(this.deteccion, 0.6); this.ultimo = { x, z }; this.camino = []; this.estado = 'investiga'; this.espera = 0.9; this.t = 0; c.decir('Guardia: ¡Compañero caído! Hay alguien aquí.'); return true;
+  }
   /** La alarma da a todos la posición aproximada. */
   avisar(c: Contexto) {
     if (!this.vivo || this.alerta) return;

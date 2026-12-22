@@ -13,6 +13,7 @@
 </head>
 <body>
 <canvas id="lienzo"></canvas>
+<div id="portada"></div>
 
 <div id="hud" hidden>
   <div id="dano"></div>
@@ -49,20 +50,25 @@
   <div id="m-contenido">
     <header><h1 id="m-titulo">Garúa</h1><p id="m-texto"></p></header>
     <div id="m-datos"></div>
-    <nav>
-      <button id="m-seguir" hidden></button>
-      <button id="m-nueva"></button>
-      <button id="m-ajustes">Ajustes</button>
-    </nav>
+    <nav id="m-botones"></nav>
   </div>
   <div id="m-panel" hidden>
     <header><h2>Ajustes</h2><button id="a-volver">Volver</button></header>
     <div><label for="a-sens">Sensibilidad <output></output></label><input id="a-sens" type="range" min="30" max="250" step="5"></div>
     <div><label for="a-sensmira">Sensibilidad al apuntar <output></output></label><input id="a-sensmira" type="range" min="30" max="250" step="5"></div>
     <div><label for="a-asist">Asistencia de puntería <output></output></label><input id="a-asist" type="range" min="0" max="100" step="10"></div>
+    <div><label for="a-brillo">Brillo <output></output></label><input id="a-brillo" type="range" min="60" max="200" step="5"></div>
     <label class="fila"><input id="a-invertir" type="checkbox"> Invertir eje vertical</label>
     <label class="fila"><input id="a-debug" type="checkbox"> Mostrar rendimiento</label>
   </div>
+</div>
+
+<div id="carga" hidden><p></p><div class="barra"><i></i></div></div>
+
+<div id="medida" hidden>
+  <div id="medida-cab"><p></p><button id="medida-copiar">Copiar resultado</button><button id="medida-salir">Salir</button></div>
+  <div class="barra"><i></i></div>
+  <table><tbody id="medida-tabla"></tbody></table>
 </div>
 
 <div id="girar"><svg viewBox="0 0 48 48"><rect x="16" y="6" width="16" height="30" rx="3"/><path d="M8 34c3 6 9 9 16 9 5 0 9-2 12-5M36 32v6h-6"/></svg><p>Gira el teléfono a horizontal</p></div>

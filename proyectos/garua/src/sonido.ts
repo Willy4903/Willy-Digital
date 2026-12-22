@@ -46,6 +46,7 @@ export class Sonido {
   disparo() { this.golpe(0.7, 0.13, 'lowpass', 3800, 500); this.tono(0.5, 0.09, 190, 55); }
   disparoGuardia(p: { x: number; z: number }) { this.golpe(1.4, 0.24, 'lowpass', 6500, 350, p); }
   impacto(p: { x: number; y: number; z: number }) { this.golpe(0.5, 0.07, 'bandpass', 2600, 900, p); }
+  casquillo(p: { x: number; y: number; z: number }) { this.tono(0.10, 0.12, 5200 + Math.random() * 900, 4300, 'triangle', p); setTimeout(() => this.tono(0.05, 0.07, 5600 + Math.random() * 900, 4700, 'triangle', p), 110); }
   carne() { this.tono(0.35, 0.08, 1300, 700, 'triangle'); }
   herido() { this.golpe(0.6, 0.2, 'lowpass', 700, 120); }
   paso(vol: number, metal: boolean, p?: { x: number; z: number }) { this.golpe(vol, 0.09, 'bandpass', metal ? 900 : 380, metal ? 420 : 130, p && { ...p, y: 0 }); }

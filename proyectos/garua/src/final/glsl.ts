@@ -48,7 +48,7 @@ vec3 niebla(vec3 c, vec3 P) {
   // Haz inclinado: se endereza con un cizallamiento y se corta como caja
   vec3 o = vec3(uOjo.x - (3. - uOjo.y) * .5, uOjo.y, uOjo.z + (3. - uOjo.y) * .1), v = vec3(d.x + d.y * .5, d.y, d.z - d.y * .1); v += step(abs(v), vec3(1e-4)) * 1e-4;
   vec3 a = (vec3(uReja.x, 0., uReja.z) - o) / v, b = (vec3(uReja.y, 4.3, uReja.w) - o) / v, m = min(a, b), M = max(a, b); float t0 = max(max(m.x, m.y), max(m.z, 0.)), t1 = min(min(M.x, M.y), min(M.z, L));
-  if (t1 > t0) { float h = 0., j = ign(gl_FragCoord.xy); for (int i = 0; i < 6; i++) { vec3 p = o + v * mix(t0, t1, (float(i) + j) / 6.); vec2 q = smoothstep(vec2(0.), vec2(.75, .5), min(p.xz - uReja.xz, uReja.yw - p.xz)); h += q.x * q.y * (.35 + .22 * p.y); } s += vec3(.62, .82, 1.) * uGrupo.z * h * (t1 - t0) / 6. * uNiebla.w; }
+  if (t1 > t0) { float h = 0., j = ign(gl_FragCoord.xy); for (int i = 0; i < 6; i++) { float t = mix(t0, t1, (float(i) + j) / 6.); vec3 p = o + v * t; vec2 q = smoothstep(vec2(0.), vec2(.75, .5), min(p.xz - uReja.xz, uReja.yw - p.xz)); h += q.x * q.y * (.17 + .275 * p.y) * smoothstep(0., 3., t); } s += vec3(.62, .82, 1.) * uGrupo.z * h * (t1 - t0) / 6. * uNiebla.w; }
   return c * e + s;
 }
 /** Salida común: niebla, exposición, tono, tramado contra bandas y brillo sobrante en alfa para el resplandor. */
