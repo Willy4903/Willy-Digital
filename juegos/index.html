@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Willy Digital | Juegos</title>
+<style>
+:root{color-scheme:dark;--line:#ffffff22;--gold:#e8a537;--dim:#b9cbdd}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#173e66,#091a2e 60%) fixed #091a2e;color:#edf4fa;font:16px/1.5 system-ui,sans-serif}
+main{max-width:1180px;margin:auto;padding:40px 20px}
+a{color:inherit}
+header{border-bottom:1px solid var(--line);padding-bottom:20px}
+h1{font-size:clamp(40px,7vw,72px);margin:0;line-height:1.05}
+h1 strong,.eyebrow{color:var(--gold)}
+.eyebrow{letter-spacing:.17em;font-size:13px;margin:0 0 6px}
+p{color:var(--dim);margin:.5em 0}
+.barra{display:flex;flex-wrap:wrap;gap:8px;margin:22px 0;align-items:center}
+.barra button,.barra input{font:inherit;color:inherit;background:#ffffff0d;border:1px solid var(--line);border-radius:999px;padding:7px 16px}
+.barra button{cursor:pointer}
+.barra button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:#1b1204;font-weight:700}
+.barra input{margin-left:auto;min-width:220px}
+.rejilla{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+article{display:flex;flex-direction:column;background:#ffffff0a;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .15s,border-color .15s}
+article:hover{transform:translateY(-3px);border-color:var(--gold)}
+article img{width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;background:#05070d;display:block}
+.cuerpo{display:flex;flex-direction:column;gap:8px;padding:14px 16px 16px;flex:1}
+h2{font-size:21px;margin:0}
+.cuerpo p{margin:0;flex:1}
+.datos{display:flex;flex-wrap:wrap;gap:6px;font-size:12px}
+.datos span{border:1px solid var(--line);border-radius:999px;padding:1px 9px;color:var(--dim)}
+.datos .ultimo{color:var(--gold);border-color:var(--gold)}
+.jugar{align-self:flex-start;text-decoration:none;background:var(--gold);color:#1b1204;font-weight:700;border-radius:8px;padding:8px 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:16px;font-size:14px;color:var(--dim)}
+@media (max-width:560px){.barra input{margin-left:0;width:100%}.rejilla{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<p class="eyebrow">WILLY DIGITAL</p>
+<h1>Mis <strong>juegos</strong></h1>
+<p id="resumen"></p>
+</header>
+<div class="barra">
+<div id="filtros" role="group" aria-label="Filtrar por género" style="display:contents"></div>
+<input id="buscar" type="search" placeholder="Buscar juego" aria-label="Buscar juego">
+</div>
+<div id="lista" class="rejilla"></div>
+<p id="vacio" hidden>Ningún juego coincide con la búsqueda.</p>
+<footer><a href="../">Volver al portafolio</a></footer>
+</main>
+<script src="catalogo.js"></script>
+<script>
+(function () {
+  'use strict';
+  var juegos = window.JUEGOS || [], genero = 'Todos';
+  var lista = document.getElementById('lista'), buscar = document.getElementById('buscar');
+  var ultimo = null;
+  try { ultimo = localStorage.getItem('wd-ultimo-juego'); } catch (e) {}
+
+  function el(tag, props, hijos) {
+    var n = document.createElement(tag);
+    Object.assign(n, props || {});
+    (hijos || []).forEach(function (h) { n.append(h); });
+    return n;
+  }
+  function llano(s) { return s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(); }
+
+  function tarjeta(j) {
+    var datos = [j.genero, j.equipos.join(' y '), 'Jugadores: ' + j.jugadores]
+      .map(function (t) { return el('span', { textContent: t }); });
+    if (j.id === ultimo) datos.unshift(el('span', { className: 'ultimo', textContent: 'Último jugado' }));
+    var recordar = function () { try { localStorage.setItem('wd-ultimo-juego', j.id); } catch (e) {} };
+    var imagen = el('a', { href: j.url, tabIndex: -1, onclick: recordar },
+      [el('img', { src: j.imagen, alt: 'Vista previa de ' + j.nombre, width: 800, height: 500, loading: 'lazy' })]);
+    return el('article', {}, [imagen, el('div', { className: 'cuerpo' }, [
+      el('h2', { textContent: j.nombre }),
+      el('div', { className: 'datos' }, datos),
+      el('p', { textContent: j.texto }),
+      el('a', { className: 'jugar', href: j.url, textContent: 'Jugar', onclick: recordar }),
+    ])]);
+  }
+
+  function pintar() {
+    var q = llano(buscar.value.trim());
+    var visibles = juegos.filter(function (j) {
+      return (genero === 'Todos' || j.genero === genero) && llano(j.nombre + ' ' + j.texto).indexOf(q) >= 0;
+    });
+    lista.replaceChildren.apply(lista, visibles.map(tarjeta));
+    document.getElementById('vacio').hidden = visibles.length > 0;
+  }
+
+  ['Todos'].concat(Array.from(new Set(juegos.map(function (j) { return j.genero; })))).forEach(function (g) {
+    var b = el('button', { type: 'button', textContent: g });
+    b.setAttribute('aria-pressed', String(g === genero));
+    b.onclick = function () {
+      genero = g;
+      document.querySelectorAll('#filtros button').forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+      pintar();
+    };
+    document.getElementById('filtros').append(b);
+  });
+  document.getElementById('resumen').textContent = juegos.length + ' juegos para abrir desde el navegador, sin instalar nada.';
+  buscar.oninput = pintar;
+  addEventListener('pageshow', function () {
+    try { ultimo = localStorage.getItem('wd-ultimo-juego'); } catch (e) {}
+    pintar();
+  });
+})();
+</script>
+</body>
+</html>

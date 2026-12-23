@@ -16,7 +16,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: ['index.html', 'auto-actualizar.js', 'img/**', 'proyectos/bastion-blindado/**', '.github/workflows/sincronizar.yml']
+    paths: ['index.html', 'auto-actualizar.js', 'img/**', 'juegos/**', 'proyectos/bastion-blindado/**', '.github/workflows/sincronizar.yml']
 permissions:
   contents: write
   pages: write
@@ -144,6 +144,11 @@ jobs:
           cp -a proyectos/. "$RUNNER_TEMP/build/"
           cp index.html auto-actualizar.js _site/
           cp -a img _site/img
+          cp -a juegos _site/juegos
+          if [ -f proyectos/demo-taller-ia/juego_memory.html ]; then
+            mkdir -p _site/juegos/memoria
+            cp proyectos/demo-taller-ia/juego_memory.html _site/juegos/memoria/index.html
+          fi
           cp -a proyectos/caene-propuesta _site/caene-propuesta
           touch _site/.nojekyll
           python - <<'PY'
@@ -245,7 +250,7 @@ jobs:
           tag='<script src="/Willy-Digital/auto-actualizar.js" defer></script>'
           n=0
           for p in Path('_site').rglob('*.html'):
-              if {'salar-rojo', 'garua', 'bastion-blindado'} & set(p.parts): continue
+              if {'salar-rojo', 'garua', 'bastion-blindado', 'juegos'} & set(p.parts): continue
               try: s=p.read_text(encoding='utf-8')
               except UnicodeDecodeError: continue
               if 'auto-actualizar.js' in s: continue
@@ -257,7 +262,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          for page in index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html taller-estadistica-garrita/dengue/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html caene-propuesta/index.html; do
+          for page in index.html juegos/index.html taller-estadistica-garrita/index.html taller-estadistica-garrita/futbol/index.html taller-estadistica-garrita/liga1/index.html taller-estadistica-garrita/etica-ia/index.html taller-estadistica-garrita/dengue/index.html demo-taller-ia/ingles-input/index.html demo-taller-ia/grupo-niche/index.html demo-taller-ia/peru-en-claro/index.html demo-taller-ia/salar-rojo/index.html observatorio-elnino-peru/index.html caene-propuesta/index.html; do
             test -s "_site/$page"
           done
           test -s _site/auto-actualizar.js
