@@ -1,6 +1,6 @@
 # Bastión Blindado
 
-Arcade de tanques en 2D con pixel art, original: nombre, mapas, sprites, sonidos y música son de este proyecto. Defiende la baliza en 35 fases, solo o entre dos.
+Arcade de tanques en 2D, original: nombre, mapas, dibujos, sonidos y música son de este proyecto. Defiende la baliza en 35 fases, solo o entre dos.
 
 ## Uso
 
@@ -46,7 +46,7 @@ En táctil, el cooperativo divide la pantalla en dos juegos de controles; se rec
 |---|---|
 | `src/levels` | Las 35 fases como texto (13 filas de casillas) y su carga |
 | `src/sim` | Reglas, colisiones, IA con A* y modos. No depende de la parte gráfica, por eso se prueba sin navegador |
-| `src/render` | Sprites dibujados por código y tablero 2D en canvas, sin librerías |
+| `src/render` | Dibujo vectorial propio (`art.ts`) y tablero 2D en canvas a resolución real (`view.ts`), sin librerías |
 | `src/ui`, `src/input`, `src/audio`, `src/save` | Menús y editor, controles, sonido sintetizado y progreso local |
 
 Para cambiar o añadir una fase se edita `src/levels/campaign.ts`; la leyenda está en el encabezado. Para un multijugador en línea, el punto de entrada es `Game.update(dt, commands)`: recibe los comandos de cada jugador y no lee el teclado.

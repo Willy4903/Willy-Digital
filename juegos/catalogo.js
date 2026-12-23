@@ -4,7 +4,7 @@ window.JUEGOS = [
   {
     id: 'bastion', nombre: 'Bastión Blindado', genero: 'Arcade', url: '../bastion-blindado/',
     imagen: 'img/bastion.webp', equipos: ['PC', 'Celular'], jugadores: '1 o 2',
-    texto: 'Tanques en pixel art: defiende la baliza en 35 fases, con editor de mapas.',
+    texto: 'Tanques: defiende la baliza en 35 fases, con editor de mapas.',
   },
   {
     id: 'garua', nombre: 'Garúa', genero: 'Acción', url: '../garua/',
