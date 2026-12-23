@@ -17,16 +17,6 @@ window.JUEGOS = [
     texto: 'Disparos en tercera persona con coberturas, tres zonas y un jefe final.',
   },
   {
-    id: 'polla-crema', nombre: 'La Polla Crema', genero: 'Fútbol', url: '../taller-estadistica-garrita/liga1/#game',
-    imagen: 'img/polla.webp', equipos: ['PC', 'Celular'], jugadores: 'Retos entre amigos',
-    texto: 'Pronósticos, trivia, niveles e insignias alrededor de la Liga 1.',
-  },
-  {
-    id: 'simulador-liga1', nombre: 'Simulador Liga 1', genero: 'Fútbol', url: '../demo-taller-ia/',
-    imagen: '../img/simulador-liga1.webp', equipos: ['PC', 'Celular'], jugadores: '1',
-    texto: 'Cambia resultados y mira cómo se mueve la tabla.',
-  },
-  {
     id: 'memoria', nombre: 'Juego de Memoria', genero: 'Memoria', url: 'memoria/',
     imagen: 'img/memoria.webp', equipos: ['PC', 'Celular'], jugadores: '1',
     texto: 'Encuentra las parejas de cartas.',
