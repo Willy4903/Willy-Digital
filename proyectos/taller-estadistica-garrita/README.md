@@ -36,6 +36,14 @@ OpenRouter (catálogo y actividad), Hugging Face, blogs de laboratorios y prensa
 2. En Settings > Pages, elegir Source: GitHub Actions.
 3. Ejecutar manualmente "Actualización diaria y despliegue" la primera vez. Luego lo mantiene el reloj (ver Programación).
 
+### Asistente (chatbot)
+
+Botón flotante de la portada. Responde en el navegador con los contenidos y datos del sitio, sin modelo de lenguaje, servidor ni clave de API.
+
+- `site/js/chat-motor.js`: consultas a los datos vigentes (noticias, precios, rankings, usuarios, recomendaciones) y búsqueda BM25 sobre `site/content/`. Si la coincidencia es baja, lo admite. Los sinónimos están en `SYN` y las palabras clave adicionales en `EXTRA`.
+- `site/js/chat.js` y `site/css/chat.css`: interfaz.
+- `node scripts/check_chat.cjs`: preguntas de referencia. Al agregar contenido, conviene sumar aquí las preguntas que debería responder.
+
 ### Desarrollo local
 
 ```
@@ -69,3 +77,5 @@ Escudos: `site/liga1/escudos/` (un `.png` por club). La mascota Garrita se muest
 ## IA Responsable (`site/etica-ia/`)
 
 Guía interactiva sobre ética, normatividad y gobernanza de la IA generativa en el Perú y América Latina. La sección "Lo último" se alimenta de `site/etica-ia/data/news.json`, que genera `scripts/fetch_etica_news.py` desde Gestión, El Comercio, Andina, El Peruano, Gob.pe, Infobae Perú, CEPAL y UNESCO (feeds RSS y búsquedas de Google Noticias por sitio). El flujo `etica-ia-news.yml` lo ejecuta cada dos horas (minuto 7 de las horas impares de Lima) y publica el sitio. Si una fuente falla, se conservan sus noticias anteriores y el error queda en `sources` dentro del JSON.
+
+Asistente de la guía: `site/etica-ia/asistente.js` y `asistente.css` (ícono en `img/asistente.svg`, también favicon). No usa un modelo generativo, clave ni servidor: busca en las constantes de `index.html`, en `data/news.json` y en `site/content/glossary.json`, y cita sección y fuente. Al editar el contenido de la página, las respuestas se actualizan; solo las preguntas frecuentes (bloque PREGUNTAS) se mantienen a mano. Prueba: `node scripts/check_asistente.cjs` (requiere Playwright).

@@ -72,6 +72,14 @@ Las ediciones y los titulares pertenecen a cada diario. La web muestra solo titu
 
 `data/editorial.js` contiene los insights, el glosario, las misiones y el directorio de fuentes. Cada cifra lleva fuente enlazada y fecha de corte (`corte`). **Revisa y actualiza ese archivo** cuando cambie la coyuntura: es la parte editorial, no se genera sola.
 
+## Asistente
+
+Botón «Pregunta», en todas las páginas. `assets/chat-base.js` convierte noticias, indicadores, análisis, glosario, talleres y cartelera en documentos y busca los pertinentes; `assets/chat.js` es la interfaz. Con `endpoint` definido en `data/chat-config.js`, el servicio `chatbot-peru/` redacta la respuesta con IA y cita las fuentes. Sin `endpoint`, o si el servicio falla, muestra los resultados de la búsqueda.
+
+Después de editar `data/editorial.js` o `data/talleres.js` ejecuta `node coyuntura-peru/scripts/generar_base_chat.cjs`, que regenera `data/chat-editorial.json` (la CI lo comprueba). Las noticias, el tipo de cambio y la cartelera no requieren nada: se leen del corte publicado.
+
+Pruebas: `node --test coyuntura-peru/tests/chat.test.cjs` y `node coyuntura-peru/tests/chat.e2e.cjs`. Instalación del servicio: `chatbot-peru/README.md`.
+
 ## Vista previa local
 
 ```bash

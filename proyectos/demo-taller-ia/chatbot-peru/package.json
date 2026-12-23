@@ -1,0 +1,20 @@
+{
+  "name": "chatbot-peru",
+  "private": true,
+  "type": "module",
+  "description": "Servicio del asistente de PERÚ INFORMADO (Cloudflare Worker)",
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "scripts": {
+    "dev": "wrangler dev",
+    "test": "node --test test/*.test.js",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.177.0"
+  }
+}
