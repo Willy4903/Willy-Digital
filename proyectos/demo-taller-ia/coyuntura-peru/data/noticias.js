@@ -1,16 +1,16 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-12-23T03:17:35Z",
+ "generado": "2026-12-23T03:17:58Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 9,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "OjoPúblico": {
    "ok": true,
@@ -18,10 +18,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:ojo-publico.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 1,
    "ultima_nota": "2026-12-18T17:40:47Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Convoca": {
    "ok": true,
@@ -29,10 +29,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 3,
    "ultima_nota": "2026-12-21T02:40:09Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -40,82 +40,82 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-22T23:49:11Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 5,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-22T15:35:30Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T01:00:00Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T00:48:07Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:00:01Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:15:00Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:10:19Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "La República": {
    "ok": true,
@@ -123,28 +123,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-22T15:51:04Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T02:38:57Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:11:53Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Expreso": {
    "ok": true,
@@ -152,117 +152,118 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-22T21:23:09Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T01:01:00Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T01:51:56Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T02:58:00Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T02:46:00Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T02:46:22Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "ONU Noticias": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "comprobado": "2026-12-23T03:17:35Z",
-   "ultimo_ok": "2026-12-23T00:47:32Z",
-   "ultima_nota": "2026-12-22T12:00:00Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+   "comprobado": "2026-12-23T03:17:58Z",
+   "n": 15,
+   "ultima_nota": "2026-12-22T12:00:00Z",
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-22T21:19:41Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T00:55:17Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-23T02:00:00Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-22T18:38:00Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-21T15:22:23Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-23T03:17:35Z",
+   "comprobado": "2026-12-23T03:17:58Z",
    "n": 15,
    "ultima_nota": "2026-12-22T14:54:30Z",
-   "ultimo_ok": "2026-12-23T03:17:35Z"
+   "ultimo_ok": "2026-12-23T03:17:58Z"
   }
  },
  "items": [
@@ -285,6 +286,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/economia/elmer-cuba-lo-que-va-a-ocurrir-en-los-proximos-dias-es-una-prueba-a-los-peruanos-noticia/",
    "sintesis": "El ministro de Economía y Finanzas advirtió que los próximos días concentrarán el mayor impacto del FEN, que ya viene modificando los patrones de consumo en Lima y regiones como Piura. Pese a ello, mantiene sus expectativas de recuperación económica para 2027.",
    "puntos": [
     "El ministro de Economía y Finanzas advirtió que los próximos días concentrarán el mayor impacto del FEN, que ya viene modificando los patrones de consumo en Lima y regiones como Piura.",
@@ -313,8 +315,7 @@ window.NOTICIAS = {
      "c": "El evento climático restará 1,2 puntos porcentuales (p.p.) al crecimiento económico de este año y…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/economia/elmer-cuba-lo-que-va-a-ocurrir-en-los-proximos-dias-es-una-prueba-a-los-peruanos-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "c26e187256",
@@ -551,12 +552,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/petroperu-acuerda-nuevas-designaciones-en-puestos-de-confianza-estos-son-los-27-nombres-noticia/",
    "sintesis": "Con acuerdo del Directorio de Petroperú, se aprobó designar a nuevos funcionarios así como aprobar el Programa de Desvinculación Voluntaria por Mutuo Disenso.",
    "puntos": [
     "Con acuerdo del Directorio de Petroperú, se aprobó designar a nuevos funcionarios así como aprobar el Programa de Desvinculación Voluntaria por Mutuo Disenso."
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/petroperu-acuerda-nuevas-designaciones-en-puestos-de-confianza-estos-son-los-27-nombres-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "ab56939eb6",
@@ -631,7 +632,6 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://gestion.pe/peru/minsa-recibe-350000-vacunas-contra-el-dengue-se-amplia-inmunizacion-en-lima-y-callao-noticia/",
    "sintesis": "El Ministerio de Salud (Minsa) recibió un nuevo lote de 350,000 vacunas contra el dengue, cuya distribución a las regiones comenzará este miércoles 23 de diciembre, luego de los procesos de inspección y verificación.",
    "puntos": [
     "El Ministerio de Salud (Minsa) recibió un nuevo lote de 350,000 vacunas contra el dengue, cuya distribución a las regiones comenzará este miércoles 23 de diciembre, luego de los procesos de inspección y verificación."
@@ -643,7 +643,8 @@ window.NOTICIAS = {
      "c": "…cuya distribución a las regiones comenzará este miércoles 23 de diciembre, luego de los procesos de inspección y verificación."
     }
    ],
-   "acceso": "restringido"
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/peru/minsa-recibe-350000-vacunas-contra-el-dengue-se-amplia-inmunizacion-en-lima-y-callao-noticia/"
   },
   {
    "id": "e99f1c1f4a",
@@ -827,7 +828,6 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-segun-el-funvisis-y-ultimos-sismos-del-21-al-22-de-diciembre-de-2026-epicentro-hora-y-magnitud-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
    "sintesis": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS). Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
    "puntos": [
     "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
@@ -851,7 +851,8 @@ window.NOTICIAS = {
      "c": "Temblor en Venezuela hoy, martes 22 de diciembre: reporte de epicentro según la FUNVISIS."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-segun-el-funvisis-y-ultimos-sismos-del-21-al-22-de-diciembre-de-2026-epicentro-hora-y-magnitud-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
   },
   {
    "id": "50d02d81b6",
@@ -977,11 +978,26 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "imagen_intentos": 1,
-   "sintesis": "\"La administración Trump debe ofrecer respuestas al Congreso y al pueblo estadounidense sobre la costosa guerra contra Irán\", dijo Jack Reed.",
+   "sintesis": "\"La administración Trump debe ofrecer respuestas al Congreso y al pueblo estadounidense sobre la costosa guerra contra Irán\", dijo Jack Reed. A dos semanas antes de asumir su nuevo puesto, Reed escribió en X que ha \"solicitado la comparecencia del secretario Hegseth y de otros altos cargos del Departamento de Defensa en las primeras audiencias públicas sobre esta guerra, deliberadamente iniciada por Trump\".",
    "puntos": [
-    "\"La administración Trump debe ofrecer respuestas al Congreso y al pueblo estadounidense sobre la costosa guerra contra Irán\", dijo Jack Reed."
+    "\"La administración Trump debe ofrecer respuestas al Congreso y al pueblo estadounidense sobre la costosa guerra contra Irán\", dijo Jack Reed.",
+    "A dos semanas antes de asumir su nuevo puesto, Reed escribió en X que ha \"solicitado la comparecencia del secretario Hegseth y de otros altos cargos del Departamento de Defensa en las primeras audiencias públicas sobre esta guerra, deliberadamente iniciada por Trump\".",
+    "Los opositores buscarán que los altos cargos de la administración republicana rindan cuentas sobre su gestión en los dos primeros años del segundo mandato del presidente, Donald Trump, que hasta ahora ha gobernado con escasa o nula resistencia de un Congreso controlado por su partido."
    ],
-   "acceso": "sin_verificar"
+   "datos": [
+    {
+     "v": "12 de enero",
+     "t": "fecha",
+     "c": "La sesión, prevista para el 12 de enero, sería la primera desde julio en la que Hegseth comparece…"
+    },
+    {
+     "v": "3 de enero",
+     "t": "fecha",
+     "c": "…tras la toma de posesión del nuevo Congreso el próximo 3 de enero.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/dem%C3%B3cratas-convocan-a-hegseth-para-responder-sobre-guerra-contra-ir%C3%A1n/a-80282973"
   },
   {
    "id": "ed2b34546c",
@@ -1225,6 +1241,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mundo/internacional/fifa-aplicara-nuevas-normas-sobre-estabilidad-contractual-desde-el-1-de-enero-2027-noticia/",
    "sintesis": "La FIFA publicó este martes una guía detallada sobre la nueva reglamentación del sistema mundial de traspasos, que entrará en vigor el 1 de enero de 2027, que incluyen cambios en las normas que rigen la estabilidad contractual y el cálculo de la indemnización por incumplimiento…",
    "puntos": [
     "La FIFA publicó este martes una guía detallada sobre la nueva reglamentación del sistema mundial de traspasos, que entrará en vigor el 1 de enero de 2027, que incluyen cambios en las normas que rigen la estabilidad contractual y el cálculo de la indemnización por incumplimiento…"
@@ -1236,8 +1253,7 @@ window.NOTICIAS = {
      "c": "FIFA aplicará nuevas normas sobre estabilidad contractual desde el 1 de enero 2027."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mundo/internacional/fifa-aplicara-nuevas-normas-sobre-estabilidad-contractual-desde-el-1-de-enero-2027-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "9819ab32c8",
@@ -1361,31 +1377,18 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "El actor y director, protagonista de películas como ‘Harry el sucio’, ha fallecido en su hogar en California por causas naturales Clint Eastwood, el gran tipo duro del cine estadounidense, ha fallecido este martes a los 96 años.",
+   "sintesis": "El actor y director, protagonista de películas como ‘Harry el sucio’, ha fallecido en su hogar en California por causas naturales",
    "puntos": [
-    "El actor y director, protagonista de películas como ‘Harry el sucio’, ha fallecido en su hogar en California por causas naturales",
-    "Clint Eastwood, el gran tipo duro del cine estadounidense, ha fallecido este martes a los 96 años.",
-    "El actor ha muerto en su casa de Carmel, California, por causas naturales, según ha confirmado una portavoz de la familia en un comunicado."
+    "El actor y director, protagonista de películas como ‘Harry el sucio’, ha fallecido en su hogar en California por causas naturales"
    ],
    "datos": [
     {
      "v": "96 años",
      "t": "cantidad",
      "c": "Muere Clint Eastwood, tipo duro y héroe del cine de Hollywood, a los 96 años."
-    },
-    {
-     "v": "70 años",
-     "t": "cantidad",
-     "c": "Eastwood, que deja un legado imborrable delante y detrás de las cámaras, mantuvo una destacada trayectoria durante 70 años.."
-    },
-    {
-     "v": "75 dólares",
-     "t": "cantidad",
-     "c": "Desde sus inicios como actor por 75 dólares semanales en Universal-International, Eastwood se…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/entretenimiento/2026-12-23/muere-clint-eastwood-el-heroe-de-hollywood-a-los-96-anos.html"
+   "acceso": "sin_verificar"
   },
   {
    "id": "b49cc91296",
@@ -1976,6 +1979,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/",
    "sintesis": "Comerciantes de Gamarra, Polvos Azules y el Mercado Central levantan Central Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio. Además, abrirá en noviembre de 2027 con entre 40 y 50 marcas.",
    "puntos": [
     "Comerciantes de Gamarra, Polvos Azules y el Mercado Central levantan Central Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio.",
@@ -1993,8 +1997,7 @@ window.NOTICIAS = {
      "c": "…Plaza Los Olivos, el primer mall del distrito, con S/ 300 millones de capital propio."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/empresas/central-plaza-los-olivos-primer-mall-del-distrito-en-recta-final-se-revelan-tiendas-ancla-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "c5f0919e1e",
@@ -2015,6 +2018,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/empresas/rustica-invierte-mas-de-us-15-millones-en-cenco-lima-sur-y-avanza-su-salida-al-exterior-noticia/",
    "sintesis": "Rústica invierte más de US$ 1.5 millones en un espacio de 8,000 m2 en Cenco Lima Sur. Además, negocia máster franquicias con grupos de Ecuador y Chile.",
    "puntos": [
     "Rústica invierte más de US$ 1.5 millones en un espacio de 8,000 m2 en Cenco Lima Sur.",
@@ -2027,8 +2031,7 @@ window.NOTICIAS = {
      "c": "Rústica invierte más de US$ 1.5 millones en un espacio de 8,000 m2 en Cenco Lima Sur."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/empresas/rustica-invierte-mas-de-us-15-millones-en-cenco-lima-sur-y-avanza-su-salida-al-exterior-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "303ce661f9",
@@ -2333,13 +2336,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/gobierno-de-keiko-fujimori-declarara-en-emergencia-el-sistema-electrico-que-significa-noticia/",
-   "sintesis": "“Nuestro Gobierno anuncia un decreto supremo para declarar en emergencia el sistema eléctrico” , declaró la presidenta de la República, Keiko Fujimori, en conferencia. Al respecto, el titular del Ministerio de Energía y Minas (Minem), Guillermo Shinno, señaló que ante el…",
+   "sintesis": "“Lo peor que puede pasar es que esta infraestructura eléctrica, que ya está sobrecargada, pueda colapsar y dejar sin energía a muchas casas [...]”, alertó el ministro del Minem, Guillermo Shinno.",
    "puntos": [
-    "“Nuestro Gobierno anuncia un decreto supremo para declarar en emergencia el sistema eléctrico” , declaró la presidenta de la República, Keiko Fujimori, en conferencia.",
-    "Al respecto, el titular del Ministerio de Energía y Minas (Minem), Guillermo Shinno, señaló que ante el…"
+    "“Lo peor que puede pasar es que esta infraestructura eléctrica, que ya está sobrecargada, pueda colapsar y dejar sin energía a muchas casas [...]”, alertó el ministro del Minem, Guillermo Shinno."
    ],
-   "acceso": "restringido"
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/gobierno-de-keiko-fujimori-declarara-en-emergencia-el-sistema-electrico-que-significa-noticia/"
   },
   {
    "id": "52b60cda42",
@@ -2755,7 +2757,7 @@ window.NOTICIAS = {
    "fecha": "2026-12-23T01:35:00Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80282647_6.jpg",
+   "imagen": null,
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -2764,6 +2766,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "imagen_intentos": 1,
    "sintesis": "Ambos sostuvieron un encuentro en Florida y Trump aseguró que Israel ya \"no espera dinero\" de Estados Unidos.",
    "puntos": [
     "Ambos sostuvieron un encuentro en Florida y Trump aseguró que Israel ya \"no espera dinero\" de Estados Unidos."
@@ -2902,26 +2905,11 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "El republicano elogia al nuevo primer ministro israelí: “Es un gran guerrero” El presidente estadounidense, Donald Trump, ha asegurado este martes que ni Estados Unidos ni Israel tienen “planes” inmediatos para lanzar nuevos ataques sobre Irán.",
+   "sintesis": "El republicano elogia al nuevo primer ministro israelí: “Es un gran guerrero”",
    "puntos": [
-    "El republicano elogia al nuevo primer ministro israelí: “Es un gran guerrero”",
-    "El presidente estadounidense, Donald Trump, ha asegurado este martes que ni Estados Unidos ni Israel tienen “planes” inmediatos para lanzar nuevos ataques sobre Irán.",
-    "El régimen de Teherán, sobre el que ambos países lanzaron una ofensiva hace 10 meses, está “muy debilitado”, ha asegurado el magnate republicano durante una comparecencia junto al nuevo primer ministro israelí, Gadi Eisenkot, en su residencia de Mar-a-Lago, en Florida."
+    "El republicano elogia al nuevo primer ministro israelí: “Es un gran guerrero”"
    ],
-   "datos": [
-    {
-     "v": "12 días",
-     "t": "cantidad",
-     "c": "…cara entre ambos desde que el israelí formó gobierno hace 12 días, Netanyahu acusó a Eisenkot de haber frenado un…"
-    },
-    {
-     "v": "9 de diciembre",
-     "t": "fecha",
-     "c": "…que dejó aprobado en su penúltimo día en el cargo, el 9 de diciembre, y afirmó que estaba preparado para retomar la operación…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2026-12-23/trump-afirma-que-ee-uu-e-israel-no-tienen-planes-inmediatos-de-atacar-iran.html"
+   "acceso": "sin_verificar"
   },
   {
    "id": "c586811afc",
@@ -3169,7 +3157,7 @@ window.NOTICIAS = {
    "fecha": "2026-12-23T00:46:02Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/a88a3264-df29-11ef-857b-005056bfb2b6/w:1024/p:16x9/000_36WJ8XB.jpg",
+   "imagen": "https://s.france24.com/media/display/a88a3264-df29-11ef-857b-005056bfb2b6/w:1280/p:16x9/000_36WJ8XB.jpg",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -3178,7 +3166,6 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-la-casa-blanca-acelera-los-planes-para-atacar-cuba-nyt-reporta-el-despliegue-de-marines-en-guant%C3%A1namo",
    "sintesis": "El Pentágono anuncia un despliegue de tropas en la base naval de la Bahía de Guantánamo, en el sureste de Cuba, con el objetivo de realizar ejercicios militares, al tiempo que funcionarios de la Administración… Las tropas serían transportadas por mar y aire para la realización de ejercicios militares que se prolongarían durante un mes.",
    "puntos": [
     "El Pentágono anuncia un despliegue de tropas en la base naval de la Bahía de Guantánamo, en el sureste de Cuba, con el objetivo de realizar ejercicios militares, al tiempo que funcionarios de la Administración…",
@@ -3192,293 +3179,8 @@ window.NOTICIAS = {
      "c": "…en la isla, según una información revelada el martes 22 de diciembre por el periódico 'The New York Times' , con base en…"
     }
    ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "740ecbbbc1",
-   "sector": "politica",
-   "titulo": "Trump dice que “no hay un plan inmediato” sobre Irán tras su reunión con Eisenkot",
-   "resumen": "El presidente de Estados Unidos, Donald Trump, dijo este martes que “no hay un plan inmediato” sobre el conflicto en Irán tras su primera reunión con el nuevo primer ministro de Israel, Gadi Eisenkot, quien reemplazó a Benjamín Netanyahu, impulsor de la guerra.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-no-hay-un-plan-inmediato-sobre-iran-tras-su-reunion-con-gadi-eisenkot-israel-estados-unidos-benjamin-netanyahu-ultimas-noticia/",
-   "fecha": "2026-12-23T00:43:04Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/AP2SXTMANRCIZAAOWYODBY5LJU.jpg?auth=b9020d23cc67ebe9ee7f7f77e7a61e94df52a5f509e8c3820d9f9e35ad0d7d0c&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El presidente de Estados Unidos, Donald Trump, dijo este martes que “no hay un plan inmediato” sobre el conflicto en Irán tras su primera reunión con el nuevo primer ministro de Israel, Gadi Eisenkot, quien reemplazó a Benjamín Netanyahu, impulsor de la guerra. “ Militarmente somos más fuertes que nunca y ya veremos qué pasa.",
-   "puntos": [
-    "El presidente de Estados Unidos, Donald Trump, dijo este martes que “no hay un plan inmediato” sobre el conflicto en Irán tras su primera reunión con el nuevo primer ministro de Israel, Gadi Eisenkot, quien reemplazó a Benjamín Netanyahu, impulsor de la guerra.",
-    "“ Militarmente somos más fuertes que nunca y ya veremos qué pasa.",
-    "No tienen petróleo ”, declaró Trump a los medios en su residencia de Mar-a-Lago , donde fue el encuentro."
-   ],
-   "datos": [
-    {
-     "v": "301 %",
-     "t": "porcentaje",
-     "c": "Tienen una tasa de inflación del 301 %."
-    },
-    {
-     "v": "10 de diciembre",
-     "t": "fecha",
-     "c": "…reunión entre Trump y Eisenkot, quien asumió el cargo el 10 de diciembre pasado.."
-    },
-    {
-     "v": "4 de noviembre",
-     "t": "fecha",
-     "c": "…las elecciones de mitad de mandato de Estados Unidos del 4 de noviembre pasado, apuntó ahora que actuará si la República Islámica…"
-    }
-   ],
    "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mundo/eeuu/donald-trump-dice-que-no-hay-un-plan-inmediato-sobre-iran-tras-su-reunion-con-gadi-eisenkot-israel-estados-unidos-benjamin-netanyahu-ultimas-noticia/"
-  },
-  {
-   "id": "7c1a6c9543",
-   "sector": "deporte",
-   "titulo": "André Carrillo, listo para integrarse a Alianza Lima como el fichaje estelar de la Liga 1 2027: existencia de acuerdo verbal y firma próxima",
-   "resumen": "Los gestores del club campeón del fútbol peruano allanan la llegada de la ‘Culebra’ de cara a la siguiente temporada. Trazadas las condiciones para un fichaje inminente que ilusiona a La Victoria",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/23/andre-carrillo-listo-para-integrarse-a-alianza-lima-como-el-fichaje-estelar-de-la-liga-1-2027-existencia-de-acuerdo-verbal-y-firma-proxima/",
-   "fecha": "2026-12-23T00:40:08Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/V7OJFMHVAVDMDBUFNA5G426G3I.jpg?auth=49d60f85acd87ba3f441244c856b721333d0238a62b80fbd434c4edf930be26e&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Los gestores del club campeón del fútbol peruano allanan la llegada de la ‘Culebra’ de cara a la siguiente temporada. Trazadas las condiciones para un fichaje inminente que ilusiona a La Victoria",
-   "puntos": [
-    "Los gestores del club campeón del fútbol peruano allanan la llegada de la ‘Culebra’ de cara a la siguiente temporada.",
-    "Trazadas las condiciones para un fichaje inminente que ilusiona a La Victoria",
-    "André Carrillo saldrá de Corinthians con destino a Alianza Lima."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/23/andre-carrillo-listo-para-integrarse-a-alianza-lima-como-el-fichaje-estelar-de-la-liga-1-2027-existencia-de-acuerdo-verbal-y-firma-proxima/"
-  },
-  {
-   "id": "ee7bc8917f",
-   "sector": "economia",
-   "titulo": "Precio del dólar en Perú: consulta la cotización en compra y venta del miércoles 23 de diciembre",
-   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, miércoles 23 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-a-cuanto-esta-el-dolar-este-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/",
-   "fecha": "2026-12-23T00:38:33Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/QYVNO5FUCFGMHGYKNVSF4VWDNI.jpg?auth=58cc160937dc7240a0ddc21426d3d4ebd6394578f5b08ef0e2925cb4c588036c&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, miércoles 23 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-   "puntos": [
-    "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, miércoles 23 de diciembre.",
-    "Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-    "Soy Merlín , el agente de IA de El Comercio."
-   ],
-   "datos": [
-    {
-     "v": "23 de diciembre",
-     "t": "fecha",
-     "c": "Precio del dólar en Perú: consulta la cotización en compra y venta del miércoles 23 de diciembre."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/economia/mercados/precio-del-dolar-hoy-en-peru-a-cuanto-esta-el-dolar-este-miercoles-23-de-diciembre-de-2026-tipo-de-cambio-segun-el-bcrp-sbs-cotizacion-lbposting-noticia/"
-  },
-  {
-   "id": "eff202c484",
-   "sector": "deporte",
-   "titulo": "\"Sigamos construyendo nuestra historia juntos\": Alianza Lima anunció la renovación de Pablo Guede",
-   "resumen": "Alianza Lima informó que Pablo Guede seguirá siendo técnico del primer equipo por todo el 2027.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-anuncio-la-renovacion-de-pablo-guede-fichajes-liga-1-noticia-1724000",
-   "fecha": "2026-12-23T00:35:47Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/22/362836_1941916.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Alianza Lima informó que Pablo Guede seguirá siendo técnico del primer equipo por todo el 2027. A través de un comunicado emitido en sus redes sociales, el cuadro peruano anunció que el argentino se quedará una temporada más en el club.",
-   "puntos": [
-    "Alianza Lima informó que Pablo Guede seguirá siendo técnico del primer equipo por todo el 2027.",
-    "A través de un comunicado emitido en sus redes sociales, el cuadro peruano anunció que el argentino se quedará una temporada más en el club.",
-    "\"Sigamos construyendo esta historia juntos!"
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/alianza-lima-anuncio-la-renovacion-de-pablo-guede-fichajes-liga-1-noticia-1724000",
-   "datos": [
-    {
-     "v": "16 de diciembre de 2025",
-     "t": "fecha",
-     "c": "Pablo Guede llegó fue anuncado en Alianza Lima el 16 de diciembre de 2025, tras su paso por el Puebla de la Liga MX."
-    }
-   ]
-  },
-  {
-   "id": "1f9cfed0ac",
-   "sector": "investigacion",
-   "titulo": "Por qué el olor a pino, canela o galletas recién horneadas despierta recuerdos tan intensos de la infancia según los expertos en emociones",
-   "resumen": "Bastan apenas unos segundos frente a un árbol de pino o una bandeja de galletas calientes para que la mente viaje décadas atrás, directo a la infancia. Lejos de ser simple romanticismo decembrino, la neurociencia —respaldada por investigaciones de la Universidad de Brown—…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/por-que/navidad-por-que-el-olor-a-pino-canela-o-galletas-recien-horneadas-despierta-recuerdos-tan-intensos-de-la-infancia-segun-los-expertos-en-emociones-tdpe-noticia/",
-   "fecha": "2026-12-23T00:32:14Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/RJ3D2VECJNHSNP6A4SCM2HZME4.png?auth=bae487e1ce92f3f642695ea016bdc04bebfe7621a62c4dba2e527e1bd9efa6c9&smart=true&width=1227&height=693",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Bastan apenas unos segundos frente a un árbol de pino o una bandeja de galletas calientes para que la mente viaje décadas atrás, directo a la infancia. Lejos de ser simple romanticismo decembrino, la neurociencia —respaldada por investigaciones de la Universidad de Brown— revela que el olfato posee un atajo privilegiado hacia el sistema límbico, despertando recuerdos y emociones mucho más intensos que una fotografía o una canción.",
-   "puntos": [
-    "Bastan apenas unos segundos frente a un árbol de pino o una bandeja de galletas calientes para que la mente viaje décadas atrás, directo a la infancia.",
-    "Lejos de ser simple romanticismo decembrino, la neurociencia —respaldada por investigaciones de la Universidad de Brown— revela que el olfato posee un atajo privilegiado hacia el sistema límbico, despertando recuerdos y emociones mucho más intensos que una fotografía o una canción.",
-    "Entras a una casa en Navidad y te golpea el aroma a canela caliente mezclada con mantequilla y azúcar."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/por-que/navidad-por-que-el-olor-a-pino-canela-o-galletas-recien-horneadas-despierta-recuerdos-tan-intensos-de-la-infancia-segun-los-expertos-en-emociones-tdpe-noticia/"
-  },
-  {
-   "id": "dfb8ae04d9",
-   "sector": "deporte",
-   "titulo": "Alianza Lima confirmó la renovación de Pablo Guede: el técnico seguirá al mando del equipo en 2027",
-   "resumen": "Jean Ferrari responde a la actual administración de Universitario y defiende su gestión: “La verdad no necesita interpretaciones” Partidos de HOY, martes 22 de diciembre del 2026: a qué hora juegan y en qué canales ver fútbol EN VIVO ONLINE Alianza Lima confirmó la renovación…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-anuncio-oficialmente-la-continuidad-del-entrenador-argentino-para-la-proxima-temporada-noticia/",
-   "fecha": "2026-12-23T00:28:13Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/DFS6RN3UQNC23HT4BOBI64INGY.jpg?auth=65ecac2f9a7ac38c637fcddd43ae89ad9901c3b33692b2c2e269c22de23fb55d&smart=true&width=1080&height=673",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Alianza Lima anunció oficialmente la continuidad de Pablo Guede para la próxima temporada. Alianza Lima confirmó la renovación de Pablo Guede como entrenador del primer equipo para la temporada 2027.",
-   "puntos": [
-    "Alianza Lima anunció oficialmente la continuidad de Pablo Guede para la próxima temporada.",
-    "Alianza Lima confirmó la renovación de Pablo Guede como entrenador del primer equipo para la temporada 2027.",
-    "La institución victoriana hizo oficial la noticia este martes 22 de diciembre mediante una publicación en sus redes sociales, poniendo fin a las dudas sobre la continuidad del estratega argentino."
-   ],
-   "datos": [
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "…institución victoriana hizo oficial la noticia este martes 22 de diciembre mediante una publicación en sus redes sociales, poniendo…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-anuncio-oficialmente-la-continuidad-del-entrenador-argentino-para-la-proxima-temporada-noticia/"
-  },
-  {
-   "id": "dc1cede06c",
-   "sector": "politica",
-   "titulo": "PJ condena a excongresista Kira Alcarraz a 3 años de prisión suspendida por agredir a fiscalizador del SAT",
-   "resumen": "La exparlamentaria se acogió a la terminación anticipada. Deberá cumplir con estrictas reglas de conducta para que no sea ingresada a un penal",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/23/pj-condena-a-excongresista-kira-alcarraz-a-3-anos-de-prision-suspendida-por-agredir-a-fiscalizador-del-sat/",
-   "fecha": "2026-12-23T00:27:29Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/SVL53YT6YRHHXEYXSLFJSONTLM.jpg?auth=3178b7f743fb38493a45d5b02236f11c5a3d28c3c1090a1fa960831069688a6e&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La exparlamentaria se acogió a la terminación anticipada. Deberá cumplir con estrictas reglas de conducta para que no sea ingresada a un penal",
-   "puntos": [
-    "La exparlamentaria se acogió a la terminación anticipada.",
-    "Deberá cumplir con estrictas reglas de conducta para que no sea ingresada a un penal",
-    "Exparlamentaria negó en un inicio agresión pese a estar documentada. | Fotocomposición: Congreso / MML 22 Dic, 2026 07:27 p. m."
-   ],
-   "datos": [
-    {
-     "v": "3 años",
-     "t": "cantidad",
-     "c": "PJ condena a excongresista Kira Alcarraz a 3 años de prisión suspendida por agredir a fiscalizador del SAT."
-    },
-    {
-     "v": "5 de enero de 2026",
-     "t": "fecha",
-     "c": "Los hechos ocurrieron el 5 de enero de 2026 cerca del puente Atocongo, en Lima, cuando personal del…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/23/pj-condena-a-excongresista-kira-alcarraz-a-3-anos-de-prision-suspendida-por-agredir-a-fiscalizador-del-sat/"
-  },
-  {
-   "id": "1ccfdb346c",
-   "sector": "politica",
-   "titulo": "Sport Boys anunció la renuncia de Martín Noriega como administrador del club a puertas de su centenario",
-   "resumen": "Jean Ferrari responde a la actual administración de Universitario y defiende su gestión: “La verdad no necesita interpretaciones” Partidos de HOY, martes 22 de diciembre del 2026: a qué hora juegan y en qué canales ver fútbol EN VIVO ONLINE Sport Boys informó este martes 22 de…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/sport-boys-anuncio-la-renuncia-de-martin-noriega-como-administrador-del-club-a-puertas-de-su-centenario-noticia/",
-   "fecha": "2026-12-23T00:24:10Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/K3YB3MU6YFHCFFDELKRJTATXJM.jpeg?auth=4bc8cf4428a4d549c9dae5092a9bec846c868a959a8f29e0bc04db34990ad510&smart=true&width=1200&height=740",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Sport Boys confirmó la salida de Martín Noriega. Pese a este cambio, aseguró que la planificación deportiva y administrativa para la temporada 2027 continuará con normalidad.",
-   "puntos": [
-    "Sport Boys confirmó la salida de Martín Noriega.",
-    "Pese a este cambio, aseguró que la planificación deportiva y administrativa para la temporada 2027 continuará con normalidad.",
-    "La noticia fue comunicada mediante un pronunciamiento oficial dirigido a sus hinchas, socios y a la opinión pública."
-   ],
-   "datos": [
-    {
-     "v": "100 años",
-     "t": "cantidad",
-     "c": "…especial para Sport Boys, que se alista para celebrar sus 100 años de historia en 2027."
-    },
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "Sport Boys informó este martes 22 de diciembre la renuncia de Martín Noriega al cargo de administrador de la institución."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/sport-boys-anuncio-la-renuncia-de-martin-noriega-como-administrador-del-club-a-puertas-de-su-centenario-noticia/"
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261223-la-casa-blanca-acelera-los-planes-para-atacar-cuba-nyt-reporta-el-despliegue-de-marines-en-guant%C3%A1namo"
   },
   {
    "id": "8862448654",
@@ -3490,7 +3192,7 @@ window.NOTICIAS = {
    "fecha": "2026-12-23T00:24:00Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": null,
+   "imagen": "https://static.dw.com/image/76221924_6.jpg",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -3499,47 +3201,11 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 2,
    "sintesis": "Pyongyang lanzó su advertencia días después de que Tokio anunciara que aprobó un aumento sustancial del presupuesto de defensa ante la \"fuerte sensación de crisis\".",
    "puntos": [
     "Pyongyang lanzó su advertencia días después de que Tokio anunciara que aprobó un aumento sustancial del presupuesto de defensa ante la \"fuerte sensación de crisis\"."
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "85bd5eeca0",
-   "sector": "deporte",
-   "titulo": "Ale Venturo muestra el lujoso anillo que recibió del ‘Gato’ Cuba tras inesperada pedida de mano",
-   "resumen": "Tras una relación marcada por una polémica separación y una inesperada reconciliación, el futbolista y la empresaria sorprendieron al anunciar su compromiso. Ale Venturo compartió su felicidad en redes sociales y dedicó románticas palabras al ‘Gato’ Cuba.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/farandula/ale-venturo-muestra-el-lujoso-anillo-que-recibio-del-gato-cuba-tras-inesperada-pedida-de-mano-tdpe-noticia/",
-   "fecha": "2026-12-23T00:21:22Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/FOMXTZBO7NCHLIPWQAMZJNWH4U.png?auth=cc90d6b702599f54cfdaa4d853f1653c4329b6eb2411a749a9f2d489d269e323&smart=true&width=1280&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Tras una relación marcada por una polémica separación y una inesperada reconciliación, el futbolista y la empresaria sorprendieron al anunciar su compromiso. Ale Venturo compartió su felicidad en redes sociales y dedicó románticas palabras al ‘Gato’ Cuba.",
-   "puntos": [
-    "Tras una relación marcada por una polémica separación y una inesperada reconciliación, el futbolista y la empresaria sorprendieron al anunciar su compromiso.",
-    "Ale Venturo compartió su felicidad en redes sociales y dedicó románticas palabras al ‘Gato’ Cuba.",
-    "Las redes sociales se convirtieron en el escenario de una de las noticias más comentadas del mundo del espectáculo peruano."
-   ],
-   "datos": [
-    {
-     "v": "21 de diciembre",
-     "t": "fecha",
-     "c": "La publicación apareció este lunes 21 de diciembre en la cuenta de Instagram de Venturo."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/farandula/ale-venturo-muestra-el-lujoso-anillo-que-recibio-del-gato-cuba-tras-inesperada-pedida-de-mano-tdpe-noticia/"
   },
   {
    "id": "c98b002255",
@@ -3560,8 +3226,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://caretas.pe/tecnologia/en-que-se-diferencian-el-enfriador-de-aire-y-elventilador-y-cual-conviene-en-verano/",
-   "imagen_intentos": 2,
+   "imagen_intentos": 1,
    "sintesis": "El Senamhi prevé que, por El Niño, Lima podría llegar a 36 °C en el verano 2027.",
    "puntos": [
     "El Senamhi prevé que, por El Niño, Lima podría llegar a 36 °C en el verano 2027."
@@ -3573,143 +3238,8 @@ window.NOTICIAS = {
      "c": "El Senamhi prevé que, por El Niño, Lima podría llegar a 36 °C en el verano 2027."
     }
    ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "827b88327e",
-   "sector": "tecnologia",
-   "titulo": "Magaly Medina evalúa dejar la TV tras 30 años al aire y apostar por las plataformas digitales",
-   "resumen": "La conductora de 'Magaly TV, La Firme' admitió en una entrevista exclusiva con la revista Cosas que el desgaste emocional de la televisión en vivo la llevó a considerar un cambio de formato, aunque aclaró que no piensa en retirarse.",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/23/magaly-medina-evalua-dejar-la-tv-tras-30-anos-al-aire-y-apostar-por-las-plataformas-digitales/",
-   "fecha": "2026-12-23T00:18:12Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/MELQP2FXVNGSPOMTJO2UZPXQIU.png?auth=4678f37a2098568b5339d5088f229309cdaf47c034521b8ce8d3e5719fa32107&smart=true&width=1280&height=720",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La conductora de 'Magaly TV, La Firme' admitió en una entrevista exclusiva con la revista Cosas que el desgaste emocional de la televisión en vivo la llevó a considerar un cambio de formato, aunque aclaró que no piensa en retirarse. Magaly Medina en su programa digital, medio en el que prevé enfocar su trabajo profesional tras cumplir tres décadas en televisión.",
-   "puntos": [
-    "La conductora de 'Magaly TV, La Firme' admitió en una entrevista exclusiva con la revista Cosas que el desgaste emocional de la televisión en vivo la llevó a considerar un cambio de formato, aunque aclaró que no piensa en retirarse.",
-    "Magaly Medina en su programa digital, medio en el que prevé enfocar su trabajo profesional tras cumplir tres décadas en televisión.",
-    "EST Guardar Tras tres décadas frente a las cámaras, Magaly Medina admitió por primera vez en una entrevista a la revista Cosas que evalúa dejar la televisión al cumplir 30 años al aire , con la vista puesta en las plataformas digitales como siguiente etapa de su carrera."
-   ],
-   "datos": [
-    {
-     "v": "30 años",
-     "t": "cantidad",
-     "c": "Magaly Medina evalúa dejar la TV tras 30 años al aire y apostar por las plataformas digitales."
-    },
-    {
-     "v": "22 de diciembre de 2026",
-     "t": "fecha",
-     "c": "Me dedicaré a mis plataformas digitales”, declaró Medina en la entrevista publicada este 22 de diciembre de 2026.."
-    },
-    {
-     "v": "18 de diciembre",
-     "t": "fecha",
-     "c": "…un momento particular: Medina cerró la temporada 2026 el 18 de diciembre y tiene previsto regresar a la pantalla recién en febrero…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/23/magaly-medina-evalua-dejar-la-tv-tras-30-anos-al-aire-y-apostar-por-las-plataformas-digitales/"
-  },
-  {
-   "id": "3c8a3b9306",
-   "sector": "deporte",
-   "titulo": "La indirecta de Deyverson, exdelantero de LDU Quito, a Universitario en su despedida a Ricardo Adé: “Es un gran club”",
-   "resumen": "El delantero brasileño le deseó suerte a su excompañero Ricardo Adé en el club peruano y calificó a los ´’cremas’ como \"gran club\", en un gesto leído como una crítica velada a los ecuatorianos",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/23/la-indirecta-de-deyverson-exdelantero-de-ldu-quito-a-universitario-en-su-despedida-a-ricardo-ade-es-un-gran-club/",
-   "fecha": "2026-12-23T00:16:32Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/B3B7YTA7RJB7DEAMCABYA2IGFE.jpg?auth=848997de5fcaa5afbd85e66dc280f80e86c1c0f35041ab91a80b859cd094a04f&smart=true&width=1920&height=1009",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El delantero brasileño le deseó suerte a su excompañero Ricardo Adé en el club peruano y calificó a los ´’cremas’ como \"gran club\", en un gesto leído como una crítica velada a los ecuatorianos El delantero brasileño le deseó éxitos al defensor haitiano en Universitario, pero sus palabras sobre el trato que merece un profesional dejaron entrever un mensaje que muchos hinchas vincularon con su salida de LDU. (LDU) 22 Dic, 2026 07:16 p. m.",
-   "puntos": [
-    "El delantero brasileño le deseó suerte a su excompañero Ricardo Adé en el club peruano y calificó a los ´’cremas’ como \"gran club\", en un gesto leído como una crítica velada a los ecuatorianos",
-    "El delantero brasileño le deseó éxitos al defensor haitiano en Universitario, pero sus palabras sobre el trato que merece un profesional dejaron entrever un mensaje que muchos hinchas vincularon con su salida de LDU. (LDU) 22 Dic, 2026 07:16 p. m.",
-    "EST Guardar La salida de Ricardo Adé de Liga Deportiva Universitaria de Quito , confirmada oficialmente el lunes 21 de diciembre, trajo consigo una despedida inesperada por parte de uno de sus excompañeros de vestuario."
-   ],
-   "datos": [
-    {
-     "v": "21 de diciembre",
-     "t": "fecha",
-     "c": "…Universitaria de Quito , confirmada oficialmente el lunes 21 de diciembre, trajo consigo una despedida inesperada por parte de uno…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/23/la-indirecta-de-deyverson-exdelantero-de-ldu-quito-a-universitario-en-su-despedida-a-ricardo-ade-es-un-gran-club/"
-  },
-  {
-   "id": "bef9b02e8e",
-   "sector": "deporte",
-   "titulo": "Joao Grimaldo se dispone a salir del Sparta Praga, bajo un recorte institucional, al no dar la talla en la Chance Liga",
-   "resumen": "El propietario del club checo ha confirmado que habrá cambios sustanciales en el plantel por cuestiones de rendimiento. El atacante moldeado en el Rímac integra la lista de futbolistas que serán dados de baja, según ha detallado un periódico local. Otra aventura europea fallida",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/22/joao-grimaldo-se-dispone-a-salir-del-sparta-praga-bajo-un-recorte-institucional-al-no-dar-la-talla-en-la-chance-liga/",
-   "fecha": "2026-12-23T00:04:19Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/2EKS6WROYNFZDGNUSXV3OZVDIM.jpg?auth=6b779f5ab98681f0a2311c29ce4dec226715fdd9737763f4a9175012faea3a75&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El propietario del club checo ha confirmado que habrá cambios sustanciales en el plantel por cuestiones de rendimiento. El atacante moldeado en el Rímac integra la lista de futbolistas que serán dados de baja, según ha detallado un periódico local.",
-   "puntos": [
-    "El propietario del club checo ha confirmado que habrá cambios sustanciales en el plantel por cuestiones de rendimiento.",
-    "El atacante moldeado en el Rímac integra la lista de futbolistas que serán dados de baja, según ha detallado un periódico local.",
-    "Otra aventura europea fallida Por Renzo Galiano"
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/22/joao-grimaldo-se-dispone-a-salir-del-sparta-praga-bajo-un-recorte-institucional-al-no-dar-la-talla-en-la-chance-liga/"
-  },
-  {
-   "id": "409238a41b",
-   "sector": "investigacion",
-   "titulo": "La JNJ no solo quiere nombrar jueces y fiscales, también quiere “formarlos”",
-   "resumen": "Consejeros aprobaron presentar un proyecto de ley para absorber a la Academia de la Magistratura, que ha salido a defender su autonomía",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/22/la-jnj-no-solo-quiere-nombrar-jueces-y-fiscales-tambien-quiere-formarlos/",
-   "fecha": "2026-12-22T23:59:20Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/7VO5Z7Q7QVGF3O7PLZF4DS6CPA.jpg?auth=a7dd04b479f42c601e18186e4ce76cd574d57201c2f9d5ff8634f99f25d62826&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Consejeros aprobaron presentar un proyecto de ley para absorber a la Academia de la Magistratura, que ha salido a defender su autonomía Así lo informó la JNJ a través de una nota de prensa.",
-   "puntos": [
-    "Consejeros aprobaron presentar un proyecto de ley para absorber a la Academia de la Magistratura, que ha salido a defender su autonomía",
-    "Así lo informó la JNJ a través de una nota de prensa.",
-    "El proyecto aprobado propone modificar el artículo 151 de la Constitución Política del Perú, que establece que “la Academia de la Magistratura, que forma parte del Poder Judicial, se encarga de la formación y capacitación de jueces y fiscales en todos sus niveles, para los efectos de su selección” por parte de la Junta."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/22/la-jnj-no-solo-quiere-nombrar-jueces-y-fiscales-tambien-quiere-formarlos/"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/tecnologia/en-que-se-diferencian-el-enfriador-de-aire-y-elventilador-y-cual-conviene-en-verano/"
   },
   {
    "id": "d4bff76420",
@@ -3730,7 +3260,6 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo",
    "sintesis": "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial. ¿Cómo se explica la escalada de tensión entre los países vecinos?",
    "puntos": [
     "Las reiteradas amenazas de Trump hacia el gobierno de Díaz-Canel en la isla vuelven a captar la atención mundial.",
@@ -3744,7 +3273,8 @@ window.NOTICIAS = {
      "c": "…al presidente venezolano Nicolás Maduro en su domicilio el 3 de enero.."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://www.bbc.com/mundo/articles/cm0llw9yl1zyo"
   },
   {
    "id": "7322d85ab3",
@@ -3765,7 +3295,6 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://elbuho.pe/2026/12/ayacucho-transportistas-rechazan-anuncios-del-ministro-y-advierten-que-via-los-libertadores-seguira-deteriorandose/",
    "sintesis": "La visita del ministro de Transportes y Comunicaciones, José Angello Tangherlini Casal, a Ayacucho no logró despejar las preocupaciones sobre el estado de la vía Los Libertadores. Mientras el titular del sector anunció adelantos de inversión para realizar trabajos de mantenimiento periódico y garantizar la transitabilidad, los representantes del gremio de transportistas de carga pesada […]",
    "puntos": [
     "La visita del ministro de Transportes y Comunicaciones, José Angello Tangherlini Casal, a Ayacucho no logró despejar las preocupaciones sobre el estado de la vía Los Libertadores.",
@@ -3779,7 +3308,8 @@ window.NOTICIAS = {
      "c": "…que Provías Nacional asumirá el mantenimiento periódico de 121 kilómetros que actualmente se encuentran bajo una medida cautelar…"
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/12/ayacucho-transportistas-rechazan-anuncios-del-ministro-y-advierten-que-via-los-libertadores-seguira-deteriorandose/"
   },
   {
    "id": "9f4b1b604e",
@@ -3800,7 +3330,6 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://elbuho.pe/2026/12/por-segunda-vez-nos-dejo-plantados-alcalde-de-huayucachi-arremete-contra-keiko-fujimori/",
    "sintesis": "El alcalde Alex Myler Vásquez Remigio criticó a la presidenta Keiko Fujimori por no llegar al distrito el sábado 19 de diciembre. Autoridades y vecinos la esperaron varias horas.",
    "puntos": [
     "El alcalde Alex Myler Vásquez Remigio criticó a la presidenta Keiko Fujimori por no llegar al distrito el sábado 19 de diciembre.",
@@ -3819,7 +3348,8 @@ window.NOTICIAS = {
      "c": "…sismo de magnitud 5.1 que sacudió el valle del Mantaro el 18 de julio de 2026."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/12/por-segunda-vez-nos-dejo-plantados-alcalde-de-huayucachi-arremete-contra-keiko-fujimori/"
   },
   {
    "id": "ffba9f5bcf",
@@ -3831,7 +3361,7 @@ window.NOTICIAS = {
    "fecha": "2026-12-22T23:43:12Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/ecc987e4-fe59-11f1-9ece-93f4f5b28d02/w:1024/p:16x9/AP26356796414515.jpg",
+   "imagen": "https://s.france24.com/media/display/732cf108-fe4c-11f1-a4d3-c96e65c7c051/w:1024/p:16x9/2026-12-20T161841Z-466347481-RC2JBPA9H33V-RTRMADP-3-ISRAEL-EISENKOT-CABINET.jpg",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -3868,7 +3398,6 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://elbuho.pe/2026/12/contraloria-evalua-servicio-de-control-a-la-recepcion-del-hospital-antonio-lorena-de-cusco/",
    "sintesis": "Hoy 22 de diciembre del 2026, a su llegada a la ciudad de Cusco, el contralor general de la República, César Aguilar Surichaqui, anunció que se está planificando un servicio de control específico a la recepción del Hospital Antonio Lorena, que evaluará la ejecución presupuestal y la infraestructura. “Si es que hay un hospital con fallas, la autoridad no lo debe recepcionar”, sostuvo el contralor.",
    "puntos": [
     "Hoy 22 de diciembre del 2026, a su llegada a la ciudad de Cusco, el contralor general de la República, César Aguilar Surichaqui, anunció que se está planificando un servicio de control específico a la recepción del Hospital Antonio Lorena, que evaluará la ejecución presupuestal y la infraestructura.",
@@ -3902,7 +3431,8 @@ window.NOTICIAS = {
      "c": "El Hospital Antonio Lorena fue declarado viable el 1 de julio de 2009 por S/ 291 579 667,00 y al 2026 tiene un costo total…"
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/12/contraloria-evalua-servicio-de-control-a-la-recepcion-del-hospital-antonio-lorena-de-cusco/"
   },
   {
    "id": "9e707b3067",
@@ -3923,14 +3453,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-es-suficiente-la-guerra-de-todo-el-pueblo-la-estrategia-de-cuba-frente-a-un-eventual-ataque-de-ee-uu",
    "sintesis": "Ante la creciente presión de la administración de Donald Trump y la posibilidad de una operación militar para forzar un cambio político en la isla, Cuba reactiva su histórica doctrina defensiva de la… Entre ejercicios militares con equipos envejecidos y una profunda crisis económica, tres especialistas consultados por France 24 analizan el alcance real de la capacidad disuasiva de La Habana y los riesgos de una eventual intervención.",
    "puntos": [
     "Ante la creciente presión de la administración de Donald Trump y la posibilidad de una operación militar para forzar un cambio político en la isla, Cuba reactiva su histórica doctrina defensiva de la…",
     "Entre ejercicios militares con equipos envejecidos y una profunda crisis económica, tres especialistas consultados por France 24 analizan el alcance real de la capacidad disuasiva de La Habana y los riesgos de una eventual intervención.",
     "Por: FRANCE 24 Con videos de tanques saliendo de túneles, miles de ejercicios territoriales y una guía familiar para sobrevivir a ataques aéreos, el Gobierno cubano busca proyectar preparación frente a las amenazas constantes y renovadas de Washington."
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-es-suficiente-la-guerra-de-todo-el-pueblo-la-estrategia-de-cuba-frente-a-un-eventual-ataque-de-ee-uu"
   },
   {
    "id": "d7bfcfe510",
@@ -3951,14 +3481,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
-   "url_medio": "https://caretas.pe/entretenimiento/disney-escena-poscreditos-avengers-doomsday-sin-infinity-vision/",
-   "sintesis": "Disney elimina la exclusividad de Infinity Vision y permitirá que la escena poscréditos de Avengers: Doomsday se proyecte en todas las salas. Disney dio marcha atrás con una de las decisiones más polémicas alrededor del estreno de Avengers: Doomsday .",
+   "sintesis": "Disney dio marcha atrás con una de las decisiones más polémicas alrededor del estreno de Avengers: Doomsday.",
    "puntos": [
-    "Disney elimina la exclusividad de Infinity Vision y permitirá que la escena poscréditos de Avengers: Doomsday se proyecte en todas las salas.",
-    "Disney dio marcha atrás con una de las decisiones más polémicas alrededor del estreno de Avengers: Doomsday .",
-    "La compañía permitirá que la escena poscréditos de la película también esté disponible en las funciones convencionales, sin que los espectadores tengan que acudir exclusivamente a una sala con certificación Infinity Vision para conocer el contenido adicional."
+    "Disney dio marcha atrás con una de las decisiones más polémicas alrededor del estreno de Avengers: Doomsday."
    ],
-   "acceso": "abierto"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/entretenimiento/disney-escena-poscreditos-avengers-doomsday-sin-infinity-vision/"
   },
   {
    "id": "dde0947041",
@@ -3986,34 +3514,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "a909377735",
-   "sector": "deporte",
-   "titulo": "Entrenadora sugiere que hagas esto durante las fechas navideñas: “Si tienes menos tiempo para hacer deporte, podemos entrenar menos días, acortar una sesión o proteger una pequeña dosis de fuerza”",
-   "resumen": "Se puede entrenar con poco tiempo en estas fechas festivas por la navidad y el año nuevo, sin embargo se debe conocer los adecuados a nuestro cuerpo",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/que/entrenadora-sugiere-que-hagas-esto-durante-las-fechas-navidenas-si-tienes-menos-tiempo-para-hacer-deporte-podemos-entrenar-menos-dias-acortar-una-sesion-o-proteger-una-pequena-dosis-de-fuerza-tdpe-noticia/",
-   "fecha": "2026-12-22T23:09:43Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/EGL4GCVVZBBB7M5XN3CVOIUWMI.jpeg?auth=786ae4cc28c184e96683fd505ed21b897d880f476a15eb42996f89f30c7c0bb8&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Se puede entrenar con poco tiempo en estas fechas festivas por la navidad y el año nuevo, sin embargo se debe conocer los adecuados a nuestro cuerpo La Navidad llega acompañada de mesas llenas de pavo, panetón y chocolate, además de viajes, reuniones familiares y horarios que rompen con la rutina habitual.",
-   "puntos": [
-    "Se puede entrenar con poco tiempo en estas fechas festivas por la navidad y el año nuevo, sin embargo se debe conocer los adecuados a nuestro cuerpo",
-    "La Navidad llega acompañada de mesas llenas de pavo, panetón y chocolate, además de viajes, reuniones familiares y horarios que rompen con la rutina habitual.",
-    "Aunque es una de las temporadas más esperadas del año, tantos compromisos y cambios en la agenda hacen que el ejercicio termine quedando en segundo plano."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/que/entrenadora-sugiere-que-hagas-esto-durante-las-fechas-navidenas-si-tienes-menos-tiempo-para-hacer-deporte-podemos-entrenar-menos-dias-acortar-una-sesion-o-proteger-una-pequena-dosis-de-fuerza-tdpe-noticia/"
-  },
-  {
    "id": "e5ca79e63f",
    "sector": "nino",
    "titulo": "Gobierno declarará en emergencia el sistema eléctrico por el calor: estas medidas regirán desde el 1 de enero",
@@ -4032,196 +3532,15 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://caretas.pe/politica/gobierno-declarara-en-emergencia-el-sistema-electrico-por-el-calor-estas-medidas-regiran-desde-el-1-de-enero/",
-   "sintesis": "El Gobierno declarará en emergencia el sistema eléctrico desde el 1 de enero de 2027 por el aumento del consumo debido al calor. El incremento de las temperaturas asociadas al fenómeno El Niño encendió las alertas sobre la capacidad de respuesta del sistema eléctrico nacional.",
-   "puntos": [
-    "El Gobierno declarará en emergencia el sistema eléctrico desde el 1 de enero de 2027 por el aumento del consumo debido al calor.",
-    "El incremento de las temperaturas asociadas al fenómeno El Niño encendió las alertas sobre la capacidad de respuesta del sistema eléctrico nacional.",
-    "Ante el riesgo de sobrecarga en las redes y posibles interrupciones del suministro, el Gobierno anunció medidas extraordinarias que comenzarán a aplicarse desde enero."
-   ],
    "datos": [
-    {
-     "v": "10 %",
-     "t": "porcentaje",
-     "c": "Según explicó, el consumo de energía aumentó entre 10 % y 14 % a nivel nacional y alcanzó incrementos de hasta 20 % en determinadas zonas.."
-    },
-    {
-     "v": "14 %",
-     "t": "porcentaje",
-     "c": "Según explicó, el consumo de energía aumentó entre 10 % y 14 % a nivel nacional y alcanzó incrementos de hasta 20 % en determinadas zonas.."
-    },
-    {
-     "v": "20 %",
-     "t": "porcentaje",
-     "c": "Según explicó, el consumo de energía aumentó entre 10 % y 14 % a nivel nacional y alcanzó incrementos de hasta 20 % en determinadas zonas.."
-    },
     {
      "v": "1 de enero",
      "t": "fecha",
      "c": "Gobierno declarará en emergencia el sistema eléctrico por el calor: estas medidas regirán desde el 1 de enero."
     }
    ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "d95361fcd8",
-   "sector": "deporte",
-   "titulo": "Pol Deportes se graduó del colegio y su familia viajó desde Andahuaylas para verlo",
-   "resumen": "Clíver Huamán culminó la secundaria en el colegio Los Álamos de Lima y recibió la sorpresa de sus padres y hermano, que cruzaron cientos de kilómetros para acompañarlo en la ceremonia.",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/22/pol-deportes-se-graduo-del-colegio-y-su-familia-viajo-desde-andahuaylas-para-verlo/",
-   "fecha": "2026-12-22T23:05:56Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/6TXRXRQDIZFR3NU7YI2DOZ2EZY.png?auth=0f09bb71ba2323dc1c9ec74eaa09b604ff92792c4ff00495f40a2864747ec5bc&smart=true&width=1280&height=720",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Clíver Huamán culminó la secundaria en el colegio Los Álamos de Lima y recibió la sorpresa de sus padres y hermano, que cruzaron cientos de kilómetros para acompañarlo en la ceremonia. Clíver Huamán sostiene su diploma de secundaria acompañado por sus padres y hermano durante la ceremonia de graduación del colegio Los Álamos en Lima.",
-   "puntos": [
-    "Clíver Huamán culminó la secundaria en el colegio Los Álamos de Lima y recibió la sorpresa de sus padres y hermano, que cruzaron cientos de kilómetros para acompañarlo en la ceremonia.",
-    "Clíver Huamán sostiene su diploma de secundaria acompañado por sus padres y hermano durante la ceremonia de graduación del colegio Los Álamos en Lima.",
-    "El momento más recordado de la jornada no fue el diploma ni la medalla."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/22/pol-deportes-se-graduo-del-colegio-y-su-familia-viajo-desde-andahuaylas-para-verlo/"
-  },
-  {
-   "id": "13d646f819",
-   "sector": "investigacion",
-   "titulo": "Caso China Polo: PJ confirma prisión preventiva por 18 meses contra asesino confeso y el presunto financista",
-   "resumen": "Infobae accedió a la resolución de la Segunda Sala Penal de Apelaciones de Áncash que dispone que Luis Iván Obispo Díaz y Ronald José Toro Ardila permanezcan recluidos hasta marzo de 2028",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/22/caso-china-polo-pj-confirma-prision-preventiva-por-18-meses-contra-asesino-confeso-y-el-presunto-financista/",
-   "fecha": "2026-12-22T23:05:15Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/V7DPJZIBFRAQPJFB4U5AAGJR2I.jpg?auth=eb1f5ff7da0f964cdb18ee05ccf65d268162245309f3a80b3a5d52b372d08427&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Infobae accedió a la resolución de la Segunda Sala Penal de Apelaciones de Áncash que dispone que Luis Iván Obispo Díaz y Ronald José Toro Ardila permanezcan recluidos hasta marzo de 2028 EST Guardar La Segunda Sala Penal de Apelaciones de Áncash confirmó la prisión preventiva por 18 meses contra Luis Iván Obispo Díaz , autor confeso del asesinato por encargo de Susy Ysabel Aponte Polo , conocida como “China Polo” , y contra Ronald José Toro Ardila , señalado como presunto financista y cómplice primario del crimen.",
-   "puntos": [
-    "Infobae accedió a la resolución de la Segunda Sala Penal de Apelaciones de Áncash que dispone que Luis Iván Obispo Díaz y Ronald José Toro Ardila permanezcan recluidos hasta marzo de 2028",
-    "EST Guardar La Segunda Sala Penal de Apelaciones de Áncash confirmó la prisión preventiva por 18 meses contra Luis Iván Obispo Díaz , autor confeso del asesinato por encargo de Susy Ysabel Aponte Polo , conocida como “China Polo” , y contra Ronald José Toro Ardila , señalado como presunto financista y cómplice primario del crimen.",
-    "La resolución, a la que accedió Infobae , desestimó los recursos de apelación presentados por ambas defensas."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/22/caso-china-polo-pj-confirma-prision-preventiva-por-18-meses-contra-asesino-confeso-y-el-presunto-financista/"
-  },
-  {
-   "id": "a64a7f2146",
-   "sector": "investigacion",
-   "titulo": "Comando Unificado captura a “Los Chukis”, extorsionadores de transportistas",
-   "resumen": "En el marco de las acciones del Comando Unificado, una labor conjunta de la Dirección General de Inteligencia del Ministerio del Interior (Digimin y la Policía Nacional del Perú (PNP) permitió asestar un nuevo golpe contra las redes criminales que extorsionan al sector…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-comando-unificado-captura-a-los-chukis-extorsionadores-transportistas-1104752.aspx",
-   "fecha": "2026-12-22T22:49:34Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/22/001341911W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-comando-unificado-captura-a-los-chukis-extorsionadores-transportistas-1104752.aspx",
-   "sintesis": "En el marco de las acciones del Comando Unificado, una labor conjunta de la Dirección General de Inteligencia del Ministerio del Interior (Digimin y la Policía Nacional del Perú (PNP) permitió asestar un nuevo golpe contra las redes criminales que extorsionan al sector…",
-   "puntos": [
-    "En el marco de las acciones del Comando Unificado, una labor conjunta de la Dirección General de Inteligencia del Ministerio del Interior (Digimin y la Policía Nacional del Perú (PNP) permitió asestar un nuevo golpe contra las redes criminales que extorsionan al sector…"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "0a0ac2a800",
-   "sector": "deporte",
-   "titulo": "Arley Rodríguez, excampeón con Alianza Lima, volvería a Perú: el equipo que lo tiene en la mira de cara a la Liga 1 2027",
-   "resumen": "El bicampeón con los ‘blanquiazules’ tiene todo encaminado para firmar con su nuevo equipo y concretar su retorno al fútbol peruano",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/22/arley-rodriguez-excampeon-con-alianza-lima-volveria-a-peru-el-equipo-que-lo-tiene-en-la-mira-de-cara-a-la-liga-1-2027/",
-   "fecha": "2026-12-22T22:48:52Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/BUMOXXQRJNDGBKYSVIVIINS5LE.jpg?auth=2cdec20c075be6e691cdc4edb8223f16c5c47d00f90ca182cdda1d28921ba66b&smart=true&width=1197&height=648",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El bicampeón con los ‘blanquiazules’ tiene todo encaminado para firmar con su nuevo equipo y concretar su retorno al fútbol peruano El extremo colombiano, libre desde julio de 2026 tras salir de FC Cajamarca, aparece como refuerzo del campeón de la Liga 2, que prepara su retorno a la máxima categoría (Instagram) 22 Dic, 2026 05:48 p. m.",
-   "puntos": [
-    "El bicampeón con los ‘blanquiazules’ tiene todo encaminado para firmar con su nuevo equipo y concretar su retorno al fútbol peruano",
-    "El extremo colombiano, libre desde julio de 2026 tras salir de FC Cajamarca, aparece como refuerzo del campeón de la Liga 2, que prepara su retorno a la máxima categoría (Instagram) 22 Dic, 2026 05:48 p. m.",
-    "EST Guardar El mercado de pases de la Liga 1 sigue moviéndose a toda velocidad de cara a la temporada 2027 y uno de los nombres que más ruido generó en las últimas horas es el de Arley Rodríguez ."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/22/arley-rodriguez-excampeon-con-alianza-lima-volveria-a-peru-el-equipo-que-lo-tiene-en-la-mira-de-cara-a-la-liga-1-2027/"
-  },
-  {
-   "id": "838e61a573",
-   "sector": "deporte",
-   "titulo": "Natalia Málaga apunta a la excelencia con Géminis tras cerrar la fase 1 de la Liga Peruana de Vóley: “No estoy satisfecha”",
-   "resumen": "La entrenadora de las ‘guerreras’ señaló que su equipo mejoró en la victoria sobre Rebaza Acosta, pero enlistó aspectos a corregir para hacerse un lugar en la parte alta de la clasificación. “Se han visto cosas que han salido de lo hecho en los trabajos de entrenamiento”,…",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/22/natalia-malaga-apunta-a-la-excelencia-con-geminis-tras-cerrar-la-fase-1-de-la-liga-peruana-de-voley-no-estoy-satisfecha/",
-   "fecha": "2026-12-22T22:46:47Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/WYIKN6KNNRAOBOIY2VXNDBQPFM.jpg?auth=ddef72031d4aadb71986086be0d194e8bc881ad66ee383ec95b1f9573dbfefbe&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La entrenadora de las ‘guerreras’ señaló que su equipo mejoró en la victoria sobre Rebaza Acosta, pero enlistó aspectos a corregir para hacerse un lugar en la parte alta de la clasificación. “Se han visto cosas que han salido de lo hecho en los trabajos de entrenamiento”, consignó",
-   "puntos": [
-    "La entrenadora de las ‘guerreras’ señaló que su equipo mejoró en la victoria sobre Rebaza Acosta, pero enlistó aspectos a corregir para hacerse un lugar en la parte alta de la clasificación.",
-    "“Se han visto cosas que han salido de lo hecho en los trabajos de entrenamiento”, consignó",
-    "Natalia Málaga conversa con María Paula Rodríguez durante el duelo de Deportivo Géminis ante Rebaza Acosta."
-   ],
-   "datos": [
-    {
-     "v": "3-0",
-     "t": "marcador",
-     "c": "…etapa de la Liga Peruana de Vóley 2026/27 con una victoria 3-0 sobre Rebaza Acosta (25-16, 25-17 y 26-24), asegurando el…"
-    },
-    {
-     "v": "25-16",
-     "t": "marcador",
-     "c": "…de Vóley 2026/27 con una victoria 3-0 sobre Rebaza Acosta (25-16, 25-17 y 26-24), asegurando el sexto lugar y su pase a la…"
-    },
-    {
-     "v": "25-17",
-     "t": "marcador",
-     "c": "…2026/27 con una victoria 3-0 sobre Rebaza Acosta (25-16, 25-17 y 26-24), asegurando el sexto lugar y su pase a la segunda…"
-    },
-    {
-     "v": "26-24",
-     "t": "marcador",
-     "c": "…con una victoria 3-0 sobre Rebaza Acosta (25-16, 25-17 y 26-24), asegurando el sexto lugar y su pase a la segunda fase…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/22/natalia-malaga-apunta-a-la-excelencia-con-geminis-tras-cerrar-la-fase-1-de-la-liga-peruana-de-voley-no-estoy-satisfecha/"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/politica/gobierno-declarara-en-emergencia-el-sistema-electrico-por-el-calor-estas-medidas-regiran-desde-el-1-de-enero/"
   },
   {
    "id": "9cb6617626",
@@ -4242,7 +3561,6 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://rpp.pe/politica/gobierno/gobierno-declara-en-emergencia-el-sistema-electrico-desde-enero-de-2027-noticia-1723990",
    "sintesis": "La presidenta Keiko Fujimori anunció este martes que el Ejecutivo aprobará un decreto supremo ante el alza de hasta 20 % en la demanda eléctrica por el calor. Según precisó la mandataria, el consumo eléctrico se ha elevado entre 10 % y 14 % a nivel nacional e incluso ha llegado a incrementarse hasta en 20 % en determinadas zonas del país.",
    "puntos": [
     "La presidenta Keiko Fujimori anunció este martes que el Ejecutivo aprobará un decreto supremo ante el alza de hasta 20 % en la demanda eléctrica por el calor.",
@@ -4271,7 +3589,8 @@ window.NOTICIAS = {
      "c": "La medida regirá desde el 1 de enero.."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/politica/gobierno/gobierno-declara-en-emergencia-el-sistema-electrico-desde-enero-de-2027-noticia-1723990"
   },
   {
    "id": "c7346d97f3",
@@ -4292,14 +3611,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://caretas.pe/entretenimiento/cuto-guadalupe-motivo-distanciamiento-farfan-guerrero/",
-   "sintesis": "Cuto Guadalupe contó por qué Jefferson Farfán y Paolo Guerrero se distanciaron y expresó su confianza en que ambos puedan reconciliarse. Jefferson Farfán y Paolo Guerrero, dos de los futbolistas más representativos de la selección peruana, estarían atravesando un periodo de distanciamiento.",
+   "sintesis": "Jefferson Farfán y Paolo Guerrero, dos de los futbolistas más representativos de la selección peruana, estarían atravesando un periodo de distanciamiento.",
    "puntos": [
-    "Cuto Guadalupe contó por qué Jefferson Farfán y Paolo Guerrero se distanciaron y expresó su confianza en que ambos puedan reconciliarse.",
-    "Jefferson Farfán y Paolo Guerrero, dos de los futbolistas más representativos de la selección peruana, estarían atravesando un periodo de distanciamiento.",
-    "La situación fue revelada por Luis ‘Cuto’ Guadalupe, tío de la ‘Foquita’, quien contó que una entrevista realizada en el programa digital Enfocados habría provocado el malestar del ‘Depredador’."
+    "Jefferson Farfán y Paolo Guerrero, dos de los futbolistas más representativos de la selección peruana, estarían atravesando un periodo de distanciamiento."
    ],
-   "acceso": "abierto"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/entretenimiento/cuto-guadalupe-motivo-distanciamiento-farfan-guerrero/"
   },
   {
    "id": "d778ad9ab3",
@@ -4320,7 +3637,6 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-ni%C3%B1o-castiga-a-per%C3%BA-un-nuevo-alud-causa-23-muertos-entre-ellos-cinco-ni%C3%B1os",
    "sintesis": "Las autoridades advierten de que \"es posible que haya más víctimas mortales\" a medida que avanzan las labores de rescate. Se trata del segundo gran deslizamiento de tierra en dos semanas en Perú, que…",
    "puntos": [
     "Las autoridades advierten de que \"es posible que haya más víctimas mortales\" a medida que avanzan las labores de rescate.",
@@ -4344,35 +3660,8 @@ window.NOTICIAS = {
      "c": "…cinco niños, según informaron las autoridades el martes 22 de diciembre.."
     }
    ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "69d32b4ede",
-   "sector": "deporte",
-   "titulo": "Francisco Arancibia confiesa cómo se ganó el interés de Sporting Cristal: \"Los partidos contra Universitario y Alianza ayudaron\"",
-   "resumen": "El flamante refuerzo rimense conversó en exclusiva con RPP y admitió que su rendimiento ante actual campeón y subcampeón de la Liga1 fueron grandes factores que determinaron su fichaje por Cristal.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/descentralizado/francisco-arancibia-confiesa-como-se-gano-el-interes-de-sporting-cristal-los-partidos-contra-universitario-y-alianza-ayudaron-noticia-1723982",
-   "fecha": "2026-12-22T22:02:17Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/22/110111_1941892.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El flamante refuerzo rimense conversó en exclusiva con RPP y admitió que su rendimiento ante actual campeón y subcampeón de la Liga1 fueron grandes factores que determinaron su fichaje por Cristal. Sporting Cristal continúa reforzando su plantel de cara a la próxima temporada.",
-   "puntos": [
-    "El flamante refuerzo rimense conversó en exclusiva con RPP y admitió que su rendimiento ante actual campeón y subcampeón de la Liga1 fueron grandes factores que determinaron su fichaje por Cristal.",
-    "Sporting Cristal continúa reforzando su plantel de cara a la próxima temporada.",
-    "Hace tres días, el conjunto rimense anunció la incorporación del chileno Francisco Arancibia , quien llega procedente de Deportivo Garcilaso después de una temporada en la que consiguió llamar la atención de uno de los clubes más importantes del fútbol peruano."
-   ],
    "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/francisco-arancibia-confiesa-como-se-gano-el-interes-de-sporting-cristal-los-partidos-contra-universitario-y-alianza-ayudaron-noticia-1723982"
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261222-el-ni%C3%B1o-castiga-a-per%C3%BA-un-nuevo-alud-causa-23-muertos-entre-ellos-cinco-ni%C3%B1os"
   },
   {
    "id": "117d17141d",
@@ -4393,36 +3682,12 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://caretas.pe/mundo/condenados-muerte-maradona-leopoldo-luque-penas/",
-   "sintesis": "Seis profesionales fueron condenados por la muerte de Diego Maradona. Leopoldo Luque recibió 10 años de prisión y Agustina Cosachov, nueve.",
+   "sintesis": "El Tribunal Oral en lo Criminal (TOC) N.° 7 de San Isidro, Argentina, condenó a seis profesionales de la salud por su…",
    "puntos": [
-    "Seis profesionales fueron condenados por la muerte de Diego Maradona.",
-    "Leopoldo Luque recibió 10 años de prisión y Agustina Cosachov, nueve.",
-    "El veredicto fue anunciado este martes 22 de diciembre por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani."
+    "El Tribunal Oral en lo Criminal (TOC) N.° 7 de San Isidro, Argentina, condenó a seis profesionales de la salud por su…"
    ],
-   "datos": [
-    {
-     "v": "10 años",
-     "t": "cantidad",
-     "c": "Leopoldo Luque recibió 10 años de prisión y Agustina Cosachov, nueve.."
-    },
-    {
-     "v": "8 años",
-     "t": "cantidad",
-     "c": "En el caso de Luque, Cosachov y Forlini, estas sanciones fueron de 10, 9 y 8 años, respectivamente."
-    },
-    {
-     "v": "25 de noviembre de 2020",
-     "t": "fecha",
-     "c": "…en la muerte de Diego Armando Maradona, ocurrida el 25 de noviembre de 2020."
-    },
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "El veredicto fue anunciado este martes 22 de diciembre por los jueces Alberto Gaig, Pablo Rolón y Alberto Ortolani."
-    }
-   ],
-   "acceso": "abierto"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/mundo/condenados-muerte-maradona-leopoldo-luque-penas/"
   },
   {
    "id": "06cac6877a",
@@ -4443,12 +3708,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-monitoreo-ambiental-oefa-solicita-intervencion-de-fiscalia-cuatro-distritos-lima-1104740.aspx",
    "sintesis": "La Procuraduría Pública del Organismo de Evaluación y Fiscalización Ambiental (OEFA) solicitó la intervención de la Fiscalía ante la acumulación continua de residuos sólidos en las vías y espacios públicos de los distritos limeños de Chorrillos, Rímac, La Victoria y Villa El…",
    "puntos": [
     "La Procuraduría Pública del Organismo de Evaluación y Fiscalización Ambiental (OEFA) solicitó la intervención de la Fiscalía ante la acumulación continua de residuos sólidos en las vías y espacios públicos de los distritos limeños de Chorrillos, Rímac, La Victoria y Villa El…"
    ],
-   "acceso": "sin_verificar"
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-monitoreo-ambiental-oefa-solicita-intervencion-de-fiscalia-cuatro-distritos-lima-1104740.aspx"
   },
   {
    "id": "3ecee45a19",
@@ -4469,13 +3734,13 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-renovamos-confianza-sporting-cristal-renovo-contrato-del-delantero-irven-avila-1104735.aspx",
    "sintesis": "Sporting Cristal anunció la renovación de contrato del experimentado delantero Irven Ávila por toda la campaña 2027. El histótico futbolista de los rimenses jugará su temporada número 13 con el cuadro bajopontino.",
    "puntos": [
     "Sporting Cristal anunció la renovación de contrato del experimentado delantero Irven Ávila por toda la campaña 2027.",
     "El histótico futbolista de los rimenses jugará su temporada número 13 con el cuadro bajopontino."
    ],
-   "acceso": "sin_verificar"
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-renovamos-confianza-sporting-cristal-renovo-contrato-del-delantero-irven-avila-1104735.aspx"
   },
   {
    "id": "9563541da5",
@@ -4521,6 +3786,51 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2026/12/22/confirman-identidad-del-presunto-autor-intelectual-del-asesinato-de-china-polo-el-sicario-confeso-que-recibio-una-oferta-de-s15-mil/"
+  },
+  {
+   "id": "d1c353db0d",
+   "sector": "economia",
+   "titulo": "El dólar alcanza los S/3,49 impulsado por una mayor demanda de divisas en el mercado local",
+   "resumen": "El precio del dólar cerró la jornada de este martes en S/3,491 en el mercado cambiario peruano, registrando un avance de 0,58% frente a los S/3,471 de la apertura. La sesión estuvo marcada por una importante presión compradora de dólares en el mercado local, pese a un…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/peru/el-dolar-alcanza-los-s349-impulsado-por-una-mayor-demanda-de-divisas-en-el-mercado-local-l-ultimas-noticia/",
+   "fecha": "2026-12-22T21:47:20Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/LJER4EJJYRAEBKTCTVZVZQIJ6U.jpg?auth=480c59f562c8a3971c493a572d85b6b35318d87a3674fcbb5e8fb423a037bf4a&smart=true&width=611&height=458",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El precio del dólar cerró la jornada de este martes en S/3,491 en el mercado cambiario peruano, registrando un avance de 0,58% frente a los S/3,471 de la apertura. La sesión estuvo marcada por una importante presión compradora de dólares en el mercado local, pese a un comportamiento menos contundente de la moneda estadounidense a nivel internacional.",
+   "puntos": [
+    "El precio del dólar cerró la jornada de este martes en S/3,491 en el mercado cambiario peruano, registrando un avance de 0,58% frente a los S/3,471 de la apertura.",
+    "La sesión estuvo marcada por una importante presión compradora de dólares en el mercado local, pese a un comportamiento menos contundente de la moneda estadounidense a nivel internacional.",
+    "“ La mayor demanda de dólares en el mercado local impulsó el avance del tipo de cambio durante la jornada."
+   ],
+   "datos": [
+    {
+     "v": "S/3,49",
+     "t": "monto",
+     "c": "El dólar alcanza los S/3,49 impulsado por una mayor demanda de divisas en el mercado local."
+    },
+    {
+     "v": "S/3,471",
+     "t": "monto",
+     "c": "…peruano, registrando un avance de 0,58% frente a los S/3,471 de la apertura."
+    },
+    {
+     "v": "0,58%",
+     "t": "porcentaje",
+     "c": "…en el mercado cambiario peruano, registrando un avance de 0,58% frente a los S/3,471 de la apertura."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/economia/peru/el-dolar-alcanza-los-s349-impulsado-por-una-mayor-demanda-de-divisas-en-el-mercado-local-l-ultimas-noticia/"
   },
   {
    "id": "8a4a9fe353",
@@ -4597,41 +3907,47 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
-   "url_medio": "https://caretas.pe/entretenimiento/avengers-doomsday-supera-1000-millones-seis-dias/",
-   "sintesis": "\"Avengers: Doomsday\" supera los 1.000 millones en seis días, rompe récords de taquilla y genera debate por sus escenas poscréditos. \"Avengers: Doomsday\" no necesitó completar una semana en cartelera para convertirse en uno de los mayores fenómenos comerciales del cine.",
+   "sintesis": "\"Avengers: Doomsday\" no necesitó completar una semana en cartelera para convertirse en uno de los mayores fenómenos comerciales del cine.",
    "puntos": [
-    "\"Avengers: Doomsday\" supera los 1.000 millones en seis días, rompe récords de taquilla y genera debate por sus escenas poscréditos.",
-    "\"Avengers: Doomsday\" no necesitó completar una semana en cartelera para convertirse en uno de los mayores fenómenos comerciales del cine.",
-    "La nueva película de Marvel Studios superó los 1.000 millones de dólares de recaudación mundial en apenas seis días , una marca que confirma la expectativa que despertó el regreso de los Vengadores y la reunión de personajes de distintas etapas del universo cinematográfico de la compañía."
+    "\"Avengers: Doomsday\" no necesitó completar una semana en cartelera para convertirse en uno de los mayores fenómenos comerciales del cine."
    ],
    "datos": [
     {
      "v": "1.000 millones de dólares",
      "t": "escala",
      "c": "\"Avengers: Doomsday\" alcanza los 1.000 millones de dólares y marca un hito en el cine."
-    },
-    {
-     "v": "365 millones de dólares",
-     "t": "escala",
-     "c": "Durante su primer fin de semana, recaudó aproximadamente 365 millones de dólares en Estados Unidos y Canadá , con lo que estableció el…"
-    },
-    {
-     "v": "360 millones de dólares",
-     "t": "escala",
-     "c": "…a \"Spider-Man: Brand New Day\", que había alcanzado los 360 millones de dólares meses antes, y dejó atrás el registro que hasta entonces…"
-    },
-    {
-     "v": "977 millones de dólares",
-     "t": "escala",
-     "c": "La película consiguió alrededor de 977 millones de dólares en su primer fin de semana, convirtiéndose en el segundo…"
-    },
-    {
-     "v": "1.200 millones",
-     "t": "escala",
-     "c": "…por debajo de \"Avengers: Endgame\", que había superado los 1.200 millones en su lanzamiento."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/entretenimiento/avengers-doomsday-supera-1000-millones-seis-dias/"
+  },
+  {
+   "id": "b964948f57",
+   "sector": "politica",
+   "titulo": "Minem se reunió con ProInversión para el desarrollo del proyecto Sitgas",
+   "resumen": "El ministro de Energía y Minas señaló que el Sitgas permitirá el atender la demanda creciente de energía en el sur.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/minem-se-reunio-con-proinversion-para-el-desarrollo-del-proyecto-sitgas-noticia/",
+   "fecha": "2026-12-22T21:30:48Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/TEKFN4PJNZEOREDSWXBCHZXMN4.jpeg?auth=fcafff8f8e59119ec936febbb2fe0d38735db4b8daa23cefc93d9458594f5e40&smart=true&width=1316&height=703",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El ministro de Energía y Minas señaló que el Sitgas permitirá el atender la demanda creciente de energía en el sur. El titular del Ministerio de Energía y Minas (Minem), Guillermo Shinno , sostuvo una reunión de trabajo con representantes de ProInversión, entre ellos su director ejecutivo Luis del Carpio, para agilizar el proyecto del Sistema Integrado de Transporte de Gas Natural Zona Sur del Perú ( Sitgas ).",
+   "puntos": [
+    "El ministro de Energía y Minas señaló que el Sitgas permitirá el atender la demanda creciente de energía en el sur.",
+    "El titular del Ministerio de Energía y Minas (Minem), Guillermo Shinno , sostuvo una reunión de trabajo con representantes de ProInversión, entre ellos su director ejecutivo Luis del Carpio, para agilizar el proyecto del Sistema Integrado de Transporte de Gas Natural Zona Sur del Perú ( Sitgas ).",
+    "De acuerdo con el Minem, el ministro Shinno reafirmó el compromiso del gobierno para impulsar la masificación de gas natural ."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/economia/minem-se-reunio-con-proinversion-para-el-desarrollo-del-proyecto-sitgas-noticia/"
   },
   {
    "id": "8faf1dd11d",
@@ -4672,6 +3988,32 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "810490e7ee",
+   "sector": "politica",
+   "titulo": "Dictamen sobre prescripción de la acción penal pasa a Comisión de Constitución del Senado",
+   "resumen": "La Comisión Permanente aprobó por mayoría remitir a la Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado el dictamen sobre prescripción penal, que busca modificar el Código Penal (D. 635) y el Nuevo Código Procesal Penal (D. 957), y derogar la Ley…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-dictamen-sobre-prescripcion-de-accion-penal-pasa-a-comision-constitucion-del-senado-1104710.aspx",
+   "fecha": "2026-12-22T21:27:15Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/22/001341868W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La Comisión Permanente aprobó por mayoría remitir a la Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado el dictamen sobre prescripción penal, que busca modificar el Código Penal (D.",
+   "puntos": [
+    "La Comisión Permanente aprobó por mayoría remitir a la Comisión de Constitución, Reglamento y Relaciones Exteriores del Senado el dictamen sobre prescripción penal, que busca modificar el Código Penal (D."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-dictamen-sobre-prescripcion-de-accion-penal-pasa-a-comision-constitucion-del-senado-1104710.aspx"
   },
   {
    "id": "d04dd645b8",
@@ -4722,8 +4064,48 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/22/espanol/america-latina/costa-rica-democracia.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "52ba52527e",
+   "sector": "politica",
+   "titulo": "Congreso cita a titulares del BCR, SBS e Indecopi por interrupción de servicios del banco Interbank",
+   "resumen": "",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/interbank-congreso-cito-a-titulares-del-bcr-sbs-e-indecopi-por-interrupcion-de-servicios-del-banco-ultimas-noticia/",
+   "fecha": "2026-12-22T21:13:28Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/4L6KRTXNBJEJLPDTZOGEYA5MXU.jpg?auth=1dc4e5991d7d58c7b284e3880e13446ca435ec77563301c6cef16b71ec3efeb7&smart=true&width=1200&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "En esta convocatoria, el Pleno solicitará explicaciones sobre la continuidad operativa, la gestión de riesgos y la protección de los usuarios de Interbank . La citación se enmarca en las labores de fiscalización de la comisión, liderada por el diputado José Miguel Marcelo Salazar .",
+   "puntos": [
+    "En esta convocatoria, el Pleno solicitará explicaciones sobre la continuidad operativa, la gestión de riesgos y la protección de los usuarios de Interbank .",
+    "La citación se enmarca en las labores de fiscalización de la comisión, liderada por el diputado José Miguel Marcelo Salazar .",
+    "Al presidente del BCR se le solicitó evaluar el impacto de la interrupción en los servicios de pago , en específico, los que operan mediante interoperabilidad."
+   ],
+   "datos": [
+    {
+     "v": "23 de octubre",
+     "t": "fecha",
+     "c": "…una sesión extraordinaria que se realizará este miércoles 23 de octubre tras lo ocurrido, entre el domingo 20 y el lunes 21 de…"
+    },
+    {
+     "v": "21 de diciembre",
+     "t": "fecha",
+     "c": "…octubre tras lo ocurrido, entre el domingo 20 y el lunes 21 de diciembre, cuando usuarios reportaron la interrupción de los…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/economia/interbank-congreso-cito-a-titulares-del-bcr-sbs-e-indecopi-por-interrupcion-de-servicios-del-banco-ultimas-noticia/"
   },
   {
    "id": "72066427e3",
@@ -4841,6 +4223,81 @@ window.NOTICIAS = {
    "url_medio": "https://www.infobae.com/peru/2026/12/22/migraciones-entrega-pasaporte-electronico-en-menos-de-dos-horas-y-sin-cita-previa-conoce-como-tramitarlo/"
   },
   {
+   "id": "8001e7ff1d",
+   "sector": "deporte",
+   "titulo": "Drástico cambio en la legislación deportiva estadounidense: atletas peruanos verán afectadas sus chances de obtener becas universitarias",
+   "resumen": "El Senado del país norteamericano aprobó el Protect College Sports Act que reduce a 20% el máximo de deportistas extranjeros en las universidades. La medida altera las aspiraciones de voleibolistas y tenistas peruanos, principalmente",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/12/22/drastico-cambio-en-la-legislacion-deportiva-estadounidense-atletas-peruanos-veran-afectadas-sus-chances-de-obtener-becas-universitarias/",
+   "fecha": "2026-12-22T20:46:22Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/NVRB6D64NFEQJG5WAGORCTPXOM.jpg?auth=69e052d9b1980574c1140dd32547148dc73f72fb07de42336e0b99e8456e2d8f&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Senado del país norteamericano aprobó el Protect College Sports Act que reduce a 20% el máximo de deportistas extranjeros en las universidades. La medida altera las aspiraciones de voleibolistas y tenistas peruanos, principalmente",
+   "puntos": [
+    "El Senado del país norteamericano aprobó el Protect College Sports Act que reduce a 20% el máximo de deportistas extranjeros en las universidades.",
+    "La medida altera las aspiraciones de voleibolistas y tenistas peruanos, principalmente",
+    "Deportistas peruanos verán afectadas sus chances de obtener becas universitarias en Estados Unidos."
+   ],
+   "datos": [
+    {
+     "v": "20%",
+     "t": "porcentaje",
+     "c": "…aprobó el Protect College Sports Act que reduce a 20% el máximo de deportistas extranjeros en las universidades."
+    },
+    {
+     "v": "1 de julio de 2029",
+     "t": "fecha",
+     "c": "La disposición sobre deportistas internacionales entrará en vigor el 1 de julio de 2029 y se aplicará desde el año académico 2029-2030."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/22/drastico-cambio-en-la-legislacion-deportiva-estadounidense-atletas-peruanos-veran-afectadas-sus-chances-de-obtener-becas-universitarias/"
+  },
+  {
+   "id": "c8c2f240bc",
+   "sector": "deporte",
+   "titulo": "Por qué la FIFA aplicó un duro castigo a Deportivo Garcilaso: de qué se trata y tiempo de duración",
+   "resumen": "El club imperial deberá afrontar la fase preliminar de la Copa Sudamericana ante Cusco FC sin poder sumar a los cinco jugadores que ya había presentado oficialmente como refuerzos para encarar la próxima temporada deportiva",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/12/22/por-que-la-fifa-aplico-un-duro-castigo-a-deportivo-garcilaso-de-que-se-trata-y-tiempo-de-duracion/",
+   "fecha": "2026-12-22T20:45:36Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/ZNVZ7LQHX5ARFOW7FBUTH6X2JA.jpg?auth=e1391685512eb46466488e6527f1ce279619dad86cc1d42505cadd2024d1341d&smart=true&width=1920&height=1075",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El club imperial deberá afrontar la fase preliminar de la Copa Sudamericana ante Cusco FC sin poder sumar a los cinco jugadores que ya había presentado oficialmente como refuerzos para encarar la próxima temporada deportiva La FIFA impidió a Deportivo Garcilaso inscribir fichajes durante tres periodos, desde el 13 de noviembre de 2026, por deudas con exfutbolistas y extécnicos que el club cusqueño todavía no cancela antes de la Liga 1 2027. (Deportivo Garcilaso) 22 Dic, 2026 03:45 p. m.",
+   "puntos": [
+    "El club imperial deberá afrontar la fase preliminar de la Copa Sudamericana ante Cusco FC sin poder sumar a los cinco jugadores que ya había presentado oficialmente como refuerzos para encarar la próxima temporada deportiva",
+    "La FIFA impidió a Deportivo Garcilaso inscribir fichajes durante tres periodos, desde el 13 de noviembre de 2026, por deudas con exfutbolistas y extécnicos que el club cusqueño todavía no cancela antes de la Liga 1 2027. (Deportivo Garcilaso) 22 Dic, 2026 03:45 p. m.",
+    "EST Guardar Deportivo Garcilaso enfrenta un obstáculo inesperado en la planificación de su temporada 2027."
+   ],
+   "datos": [
+    {
+     "v": "13 de noviembre de 2026",
+     "t": "fecha",
+     "c": "…inscribir fichajes durante tres periodos, desde el 13 de noviembre de 2026, por deudas con exfutbolistas y extécnicos que el club…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/22/por-que-la-fifa-aplico-un-duro-castigo-a-deportivo-garcilaso-de-que-se-trata-y-tiempo-de-duracion/"
+  },
+  {
    "id": "ff209bac89",
    "sector": "mundo",
    "titulo": "La deuda externa de Argentina alcanza un récord de 330.147 millones",
@@ -4896,97 +4353,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "bfc190d976",
-   "sector": "mundo",
-   "titulo": "Informe desde Roma: aumentan las llegadas de migrantes a Italia por la ruta del Mediterráneo",
-   "resumen": "Más de 900 migrantes han llegado a Italia por la ruta del Mediterráneo central desde el 17 de diciembre, según cifras oficiales. El aumento coincide con un incremento de las salidas desde Libia, donde se producen importantes movimientos políticos y militares. Mientras continúan…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261222-informe-desde-roma-aumentan-las-llegadas-de-migrantes-a-italia-por-la-ruta-del-mediterr%C3%A1neo",
-   "fecha": "2026-12-22T20:38:39Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/3ad306a0-fe45-11f1-be1b-216aed18483f/w:1024/p:16x9/ES-20261222-131250-131423-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261222-informe-desde-roma-aumentan-las-llegadas-de-migrantes-a-italia-por-la-ruta-del-mediterr%C3%A1neo",
-   "sintesis": "Más de 900 migrantes han llegado a Italia por la ruta del Mediterráneo central desde el 17 de diciembre, según cifras oficiales. El aumento coincide con un incremento de las salidas desde Libia, donde…",
-   "puntos": [
-    "Más de 900 migrantes han llegado a Italia por la ruta del Mediterráneo central desde el 17 de diciembre, según cifras oficiales.",
-    "El aumento coincide con un incremento de las salidas desde Libia, donde…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "datos": [
-    {
-     "v": "17 de diciembre",
-     "t": "fecha",
-     "c": "Más de 900 migrantes han llegado a Italia por la ruta del Mediterráneo central desde el 17 de diciembre, según cifras oficiales."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "a5c4ea5cd3",
-   "sector": "mundo",
-   "titulo": "Ucrania celebra la Navidad entre alertas aéreas y amenazas de ataques rusos",
-   "resumen": "Ucrania se prepara para celebrar la Navidad en medio de los ataques rusos. En Zaporiyia, un árbol navideño fue protegido con una red antidrones, mientras que en Kiev los habitantes intentan mantener las tradiciones pese a las constantes alertas aéreas. Las decoraciones y…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261222-ucrania-celebra-la-navidad-entre-alertas-a%C3%A9reas-y-amenazas-de-ataques-rusos",
-   "fecha": "2026-12-22T20:24:31Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/0d66207c-fe44-11f1-98e5-216aed18483f/w:1024/p:16x9/ES-20261222-130731-130914-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261222-ucrania-celebra-la-navidad-entre-alertas-a%C3%A9reas-y-amenazas-de-ataques-rusos",
-   "sintesis": "Ucrania se prepara para celebrar la Navidad en medio de los ataques rusos. En Zaporiyia, un árbol navideño fue protegido con una red antidrones, mientras que en Kiev los habitantes intentan mantener…",
-   "puntos": [
-    "Ucrania se prepara para celebrar la Navidad en medio de los ataques rusos.",
-    "En Zaporiyia, un árbol navideño fue protegido con una red antidrones, mientras que en Kiev los habitantes intentan mantener…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "59a3316160",
-   "sector": "mundo",
-   "titulo": "Macron visita el Líbano y reafirma su apoyo a Beirut en medio de tensiones con Israel",
-   "resumen": "Emmanuel Macron visitó el Líbano y se reunió con el presidente Joseph Aoun para reafirmar el apoyo de Francia al Gobierno libanés en medio de las tensiones con Israel y Hezbolá. El mandatario francés abordó el futuro de la misión de la ONU en el país, respaldó el…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261222-macron-visita-el-l%C3%ADbano-y-reafirma-su-apoyo-a-beirut-en-medio-de-tensiones-con-israel",
-   "fecha": "2026-12-22T20:21:58Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/d3b935ea-fe42-11f1-8178-b345180e84f4/w:1024/p:16x9/ES-20261222-130510-130710-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261222-macron-visita-el-l%C3%ADbano-y-reafirma-su-apoyo-a-beirut-en-medio-de-tensiones-con-israel",
-   "sintesis": "Emmanuel Macron visitó el Líbano y se reunió con el presidente Joseph Aoun para reafirmar el apoyo de Francia al Gobierno libanés en medio de las tensiones con Israel y Hezbolá. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-   "puntos": [
-    "Emmanuel Macron visitó el Líbano y se reunió con el presidente Joseph Aoun para reafirmar el apoyo de Francia al Gobierno libanés en medio de las tensiones con Israel y Hezbolá.",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
-    "Para poder ver este contenido, debes desactivarla en este sitio."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "f6213a9046",
    "sector": "investigacion",
    "titulo": "Mesa Redonda: comerciantes venden globos con hidrógeno como si fueran de helio y exponen a compradores a incendios",
@@ -5005,7 +4371,6 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
-   "url_medio": "https://caretas.pe/sociedad/mesa-redonda-comerciantes-venden-globos-con-hidrogeno-como-si-fueran-de-helio-y-exponen-a-compradores-a-incendios/",
    "sintesis": "Comerciantes de Mesa Redonda venden globos con hidrógeno como si fueran de helio. Fiscalía intervino locales, pero la venta continuó.",
    "puntos": [
     "Comerciantes de Mesa Redonda venden globos con hidrógeno como si fueran de helio.",
@@ -5024,35 +4389,8 @@ window.NOTICIAS = {
      "c": "Una vendedora señaló que un tanque de este gas cuesta aproximadamente S/300, mientras que uno de helio puro alcanza los S/1800.."
     }
    ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "8a701c5935",
-   "sector": "mundo",
-   "titulo": "Gaza: desplazados enfrentan nuevos ataques israelíes, la crisis humanitaria se agrava",
-   "resumen": "Los habitantes de Gaza enfrentan nuevos ataques israelíes que han dejado muertos, heridos y refugios destruidos. En medio de los desplazamientos, cerca de dos millones de personas sobreviven en condiciones precarias, agravadas por el frío y las lluvias. Organizaciones…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/video/20261222-gaza-desplazados-enfrentan-nuevos-ataques-israel%C3%ADes-la-crisis-humanitaria-se-agrava",
-   "fecha": "2026-12-22T20:06:40Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/de32c668-fe41-11f1-8a24-216aed18483f/w:1024/p:16x9/ES-130443-CS.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/video/20261222-gaza-desplazados-enfrentan-nuevos-ataques-israel%C3%ADes-la-crisis-humanitaria-se-agrava",
-   "sintesis": "Los habitantes de Gaza enfrentan nuevos ataques israelíes que han dejado muertos, heridos y refugios destruidos. En medio de los desplazamientos, cerca de dos millones de personas sobreviven en condiciones…",
-   "puntos": [
-    "Los habitantes de Gaza enfrentan nuevos ataques israelíes que han dejado muertos, heridos y refugios destruidos.",
-    "En medio de los desplazamientos, cerca de dos millones de personas sobreviven en condiciones…",
-    "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
-   ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://caretas.pe/sociedad/mesa-redonda-comerciantes-venden-globos-con-hidrogeno-como-si-fueran-de-helio-y-exponen-a-compradores-a-incendios/"
   },
   {
    "id": "ff96b0452b",
@@ -5074,7 +4412,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/18/espanol/estados-unidos/migracion-cae-estadisticas.html",
-   "imagen_intentos": 4,
+   "imagen_intentos": 2,
    "sintesis": "UU. cae con claridad por primera vez desde la década de 1950 The New York Times",
    "puntos": [
     "UU. cae con claridad por primera vez desde la década de 1950 The New York Times"
@@ -5140,36 +4478,11 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "sintesis": "El deslizamiento de tierra ha arrastrado dos autobuses de pasajeros en la región Puno, seis días después de que otro alud dejara 25 muertos en el centro del país Algunos pasajeros lograron sobrevivir escapando por las ventanas de los autobuses en los que viajaban.",
+   "sintesis": "El deslizamiento de tierra ha arrastrado dos autobuses de pasajeros en la región Puno, seis días después de que otro alud dejara 25 muertos en el centro del país",
    "puntos": [
-    "El deslizamiento de tierra ha arrastrado dos autobuses de pasajeros en la región Puno, seis días después de que otro alud dejara 25 muertos en el centro del país",
-    "Algunos pasajeros lograron sobrevivir escapando por las ventanas de los autobuses en los que viajaban.",
-    "Otros no lograron escapar: quedaron sepultados por una avalancha de lodo y piedras que la noche del lunes arrasó varios vehículos en un tramo de la carretera Interoceánica, en el sureste de Perú."
+    "El deslizamiento de tierra ha arrastrado dos autobuses de pasajeros en la región Puno, seis días después de que otro alud dejara 25 muertos en el centro del país"
    ],
-   "datos": [
-    {
-     "v": "1,23 millones de habitantes",
-     "t": "escala",
-     "c": "En Puno, una región del altiplano de más de 1,23 millones de habitantes y escenario de esta nueva tragedia, los equipos de rescate…"
-    },
-    {
-     "v": "23 personas",
-     "t": "cantidad",
-     "c": "Al menos 23 personas, entre ellas cinco menores de edad, han muerto y más de un centenar han resultado heridas, según el Gobierno peruano.."
-    },
-    {
-     "v": "48 fallecidos",
-     "t": "cantidad",
-     "c": "En menos de una semana, dos deslizamientos de grandes proporciones han dejado al menos 48 fallecidos en el país."
-    },
-    {
-     "v": "16 de diciembre",
-     "t": "fecha",
-     "c": "El 16 de diciembre, un alud sepultó varias viviendas en la región andina de…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/america/2026-12-22/una-avalancha-de-lodo-causa-al-menos-23-muertos-en-peru-la-segunda-en-menos-de-una-semana.html"
+   "acceso": "sin_verificar"
   },
   {
    "id": "eecb947d70",
@@ -5210,6 +4523,41 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "8b54dfd225",
+   "sector": "deporte",
+   "titulo": "¿Quieres ir a la Noche Crema 2027? Conoce cuándo y dónde comprar las entradas",
+   "resumen": "Universitario de Deportes continúa con la planificación de la temporada 2027 y se prepara para presentar a su nuevo plantel en la… The post ¿Quieres ir a la Noche Crema 2027? Conoce cuándo y dónde comprar las entradas appeared first on Caretas .",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/deportes/noche-crema-2027-venta-entradas-universitario-barcelona-sc/",
+   "fecha": "2026-12-22T19:53:17Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/image-20-1-1280x720.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Universitario anunció las fechas de venta de entradas para la Noche Crema 2027. Conoce cuándo comprar los boletos y cuáles son los precios.",
+   "puntos": [
+    "Universitario anunció las fechas de venta de entradas para la Noche Crema 2027.",
+    "Conoce cuándo comprar los boletos y cuáles son los precios.",
+    "Universitario de Deportes continúa con la planificación de la temporada 2027 y se prepara para presentar a su nuevo plantel en la tradicional Noche Crema."
+   ],
+   "datos": [
+    {
+     "v": "16 de enero",
+     "t": "fecha",
+     "c": "El evento se realizará el sábado 16 de enero, a las 8:00 p. m., en el estadio Monumental de Ate, donde…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://caretas.pe/deportes/noche-crema-2027-venta-entradas-universitario-barcelona-sc/"
   },
   {
    "id": "f13b144d23",
@@ -5293,48 +4641,13 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2026/12/22/espanol/america-latina/cuba-ataques-invasion-estados-unidos-trump.html",
-   "imagen_intentos": 3,
    "sintesis": "UU. intensifica los planes de posibles ataques a Cuba The New York Times",
    "puntos": [
     "UU. intensifica los planes de posibles ataques a Cuba The New York Times"
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "bba0bebe9e",
-   "sector": "mundo",
-   "titulo": "Tras la acusación de Netanyahu, Eisenkot niega haber cancelado un ataque de Israel en Irán",
-   "resumen": "Antes de su primer encuentro con Donald Trump en Florida, el primer ministro israelí Gadi Eisenkot aseguró que su antecesor Benjamin Netanyahu nunca le informó durante el traspaso de mando sobre un supuesto ataque inminente de Israel en Irán. El ahora líder opositor insistió,…",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/medio-oriente/20261222-tras-la-acusaci%C3%B3n-de-netanyahu-eisenkot-niega-haber-cancelado-un-ataque-de-israel-en-ir%C3%A1n",
-   "fecha": "2026-12-22T19:05:05Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/ffd206ca-fe33-11f1-8bbb-dda51d11c6f2/w:1024/p:16x9/FOTO-PORTADA-ISRAEL-EISENKOT-IRAN.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/medio-oriente/20261222-tras-la-acusaci%C3%B3n-de-netanyahu-eisenkot-niega-haber-cancelado-un-ataque-de-israel-en-ir%C3%A1n",
-   "sintesis": "Antes de su primer encuentro con Donald Trump en Florida, el primer ministro israelí Gadi Eisenkot aseguró que su antecesor Benjamin Netanyahu nunca le informó durante el traspaso de mando sobre un supuesto… El ahora líder opositor insistió, en una entrevista con 'Fox News', que él ordenó los preparativos para una ofensiva justo antes de dejar el cargo y advirtió al Gobierno actual que \"el tiempo se agota\" para \"actuar\" contra Teherán.",
-   "puntos": [
-    "Antes de su primer encuentro con Donald Trump en Florida, el primer ministro israelí Gadi Eisenkot aseguró que su antecesor Benjamin Netanyahu nunca le informó durante el traspaso de mando sobre un supuesto…",
-    "El ahora líder opositor insistió, en una entrevista con 'Fox News', que él ordenó los preparativos para una ofensiva justo antes de dejar el cargo y advirtió al Gobierno actual que \"el tiempo se agota\" para \"actuar\" contra Teherán.",
-    "Primera modificación: 22/12/2026 - 20:05 Última modificación: 22/12/2026 - 20:05"
-   ],
-   "datos": [
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "Durante el vuelo hacia Estados Unidos este martes 22 de diciembre, Eisenkot comentó a los periodistas presentes en el avión…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "11e6087e37",
@@ -5428,21 +4741,11 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elpais.com/us/2026-12-22/trump-y-el-primer-ministro-israeli-eisenkot-hablaran-de-gaza-y-la-guerra-de-iran-en-su-reunion-en-florida.html",
-   "sintesis": "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado El presidente de EE UU, Donald Trump, se reunirá este martes con el recién elegido primer ministro israelí , Gadi Eisenkot, en la residencia del republicano en Mar-a-Lago (Florida).",
+   "sintesis": "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado",
    "puntos": [
-    "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado",
-    "El presidente de EE UU, Donald Trump, se reunirá este martes con el recién elegido primer ministro israelí , Gadi Eisenkot, en la residencia del republicano en Mar-a-Lago (Florida).",
-    "Será la primera reunión del magnate con el nuevo líder israelí, que encabeza un gobierno minoritario que Benjamin Netanyahu —al que el magnate republicano había apoyado durante años— ha prometido derribar."
+    "Netanyahu roba protagonismo al encuentro al acusar a Eisenkot de frenar un “contundente” ataque a Irán que había dejado aprobado"
    ],
-   "datos": [
-    {
-     "v": "20 puntos",
-     "t": "cantidad",
-     "c": "Sobre la mesa de esa visita relámpago está el plan de 20 puntos de EE UU para la Franja de Gaza, que incluye la mediación…"
-    }
-   ],
-   "acceso": "abierto"
+   "acceso": "sin_verificar"
   },
   {
    "id": "6f9a874dcf",
@@ -5513,7 +4816,6 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elpais.com/mexico/economia/2026-12-22/el-gobierno-mexicano-aprueba-la-fusion-de-volaris-con-viva-aerobus-con-el-compromiso-de-mantener-precios-bajos.html",
    "sintesis": "Las aerolíneas mexicanas concretarán la operación “sujeta a condiciones” en las próximas semanas La Comisión Nacional Antimonopolio (CNA) ha aprobado la fusión de las aerolíneas mexicanas Volaris y Viva Aerobus, un año después de que las compañías anunciaran su intención de emprender negocios juntas .",
    "puntos": [
     "Las aerolíneas mexicanas concretarán la operación “sujeta a condiciones” en las próximas semanas",
@@ -5542,7 +4844,8 @@ window.NOTICIAS = {
      "c": "…fue autorizada por el Gobierno mexicano el pasado 19 de diciembre y que su cierre está “sujeto al cumplimiento de ciertas…"
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/mexico/economia/2026-12-22/el-gobierno-mexicano-aprueba-la-fusion-de-volaris-con-viva-aerobus-con-el-compromiso-de-mantener-precios-bajos.html"
   },
   {
    "id": "c681d456de",
@@ -5654,7 +4957,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/16/espanol/negocios/analisis-sangre-cancer-fda.html",
-   "imagen_intentos": 4,
+   "imagen_intentos": 2,
    "acceso": "sin_verificar"
   },
   {
@@ -5693,6 +4996,34 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "86704cb3e6",
+   "sector": "deporte",
+   "titulo": "Rodrigo Cuba le pide matrimonio a Ale Venturo y ella acepta emocionada: así fue la romántica propuesta",
+   "resumen": "La Navidad llegó con una noticia especial para Rodrigo Cuba y Ale Venturo. El futbolista le pidió matrimonio a la empresaria durante…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/ellosellas/rodrigo-cuba-le-pide-matrimonio-a-ale-venturo-y-ella-acepta-emocionada-asi-fue-la-romantica-propuesta/",
+   "fecha": "2026-12-22T17:13:09Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/victoria-40-1280x720.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Rodrigo Cuba sorprendió a Ale Venturo con una romántica pedida de mano en Miami. La empresaria aceptó y mostró su anillo de compromiso.",
+   "puntos": [
+    "Rodrigo Cuba sorprendió a Ale Venturo con una romántica pedida de mano en Miami.",
+    "La empresaria aceptó y mostró su anillo de compromiso.",
+    "La Navidad llegó con una noticia especial para Rodrigo Cuba y Ale Venturo."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://caretas.pe/ellosellas/rodrigo-cuba-le-pide-matrimonio-a-ale-venturo-y-ella-acepta-emocionada-asi-fue-la-romantica-propuesta/"
+  },
+  {
    "id": "593dabb788",
    "sector": "mundo",
    "titulo": "Estados Unidos realiza ejercicios militares cerca de Guantánamo y planea el envío de más personal a la base",
@@ -5711,14 +5042,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elpais.com/us/2026-12-22/estados-unidos-realiza-ejercicios-militares-cerca-de-guantanamo-y-planea-el-envio-de-mas-personal-a-la-base.html",
    "sintesis": "El Comando Sur confirmó las operaciones, elevando aún más las tensiones entre Washington y La Habana Las Fuerzas Armadas de Estados Unidos llevan a cabo ejercicios militares en el Caribe y cerca de la bahía de Guantánamo , en Cuba, según reportes que citan a un portavoz del Comando Sur, en Doral, Florida.",
    "puntos": [
     "El Comando Sur confirmó las operaciones, elevando aún más las tensiones entre Washington y La Habana",
     "Las Fuerzas Armadas de Estados Unidos llevan a cabo ejercicios militares en el Caribe y cerca de la bahía de Guantánamo , en Cuba, según reportes que citan a un portavoz del Comando Sur, en Doral, Florida.",
     "Se trata de entrenamientos marítimos y anfibios en el marco de una agudización de las ya tensas relaciones entre Washington y La Habana."
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/us/2026-12-22/estados-unidos-realiza-ejercicios-militares-cerca-de-guantanamo-y-planea-el-envio-de-mas-personal-a-la-base.html"
   },
   {
    "id": "1d4b726012",
@@ -5740,8 +5071,35 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://es.marketscreener.com/noticias/los-gigantes-de-la-inteligencia-artificial-buscan-moldear-la-regulaci-n-en-ee-uu-ante-el-avance-de-ce7850d3de81f022",
-   "imagen_intentos": 5,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "8f5cd61d81",
+   "sector": "deporte",
+   "titulo": "Ricardo Adé: el nuevo refuerzo de Universitario y su relación con Paolo Guerrero",
+   "resumen": "Ricardo Adé, nuevo futbolista de Universitario de Deportes, tiene un vínculo con Paolo Guerrero, futbolista de Alianza Lima. Ambos jugadores coincidieron en LDU de Quito en 2023 y Adé le mandó saludos al 'Depredador' en junio de este año.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-ricardo-ade-nuevo-refuerzo-universitario-y-su-relacion-paolo-guerrero-1104676.aspx",
+   "fecha": "2026-12-22T16:38:33Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/22/001341790W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Ricardo Adé, nuevo futbolista de Universitario de Deportes, tiene un vínculo con Paolo Guerrero, futbolista de Alianza Lima. Ambos jugadores coincidieron en LDU de Quito en 2023 y Adé le mandó saludos al 'Depredador' en junio de este año.",
+   "puntos": [
+    "Ricardo Adé, nuevo futbolista de Universitario de Deportes, tiene un vínculo con Paolo Guerrero, futbolista de Alianza Lima.",
+    "Ambos jugadores coincidieron en LDU de Quito en 2023 y Adé le mandó saludos al 'Depredador' en junio de este año."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-ricardo-ade-nuevo-refuerzo-universitario-y-su-relacion-paolo-guerrero-1104676.aspx"
   },
   {
    "id": "784d709237",
@@ -5779,6 +5137,34 @@ window.NOTICIAS = {
    "url_medio": "https://www.infobae.com/peru/2026/12/22/quien-es-augusto-polo-campos-linares-hijo-del-fallecido-compositor-denunciado-por-sus-hermanos/"
   },
   {
+   "id": "4ae28cb921",
+   "sector": "deporte",
+   "titulo": "Universitario anunció la salida de Caín Fara: “Gracias por tu garra”",
+   "resumen": "Universitario confirmó que Caín Fara no continuará en 2027. Conoce cuántos partidos jugó y qué números dejó el defensa argentino.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-anuncio-la-salida-de-cain-fara-gracias-por-tu-garra-ultimas-noticia/",
+   "fecha": "2026-12-22T16:37:18Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/MHKSGQ2SZJAFPJ5VFBIRVD3W3M.jpg?auth=a72b0e042b86f56fab467d74a1276fdc91f01e80b6432cf52e9fedb6d55366b8&smart=true&width=1200&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "contexto_latinoamerica_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Universitario confirmó que Caín Fara no continuará en 2027. Conoce cuántos partidos jugó y qué números dejó el defensa argentino.",
+   "puntos": [
+    "Universitario confirmó que Caín Fara no continuará en 2027.",
+    "Conoce cuántos partidos jugó y qué números dejó el defensa argentino.",
+    "Universitario de Deportes continúa definiendo su plantel para la temporada 2027 y confirmó una nueva salida."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-anuncio-la-salida-de-cain-fara-gracias-por-tu-garra-ultimas-noticia/"
+  },
+  {
    "id": "091cbb93cf",
    "sector": "salud",
    "titulo": "¿Qué es el «Batallón de la Salud»? La nueva medida de Keiko Fujimori frente al avance del dengue (VIDEO)",
@@ -5807,6 +5193,34 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "d6b2cb7012",
+   "sector": "deporte",
+   "titulo": "Franco Velazco apuntó contra la gestión de Jean Ferrari en Universitario: “La improvisación ha generado un perjuicio de 500 mil dólares”",
+   "resumen": "El administrador de la ‘U’ realizó una inesperada publicación en la que expuso las decisiones que cuestiona del actual director general de la Federación Peruana de Fútbol (FPF) durante su etapa en Ate",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/12/22/franco-velazco-apunto-contra-la-gestion-de-jean-ferrari-en-universitario-la-improvisacion-ha-generado-un-perjuicio-de-500-mil-dolares/",
+   "fecha": "2026-12-22T16:34:48Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/7TGSKUDR6NB4NAPG2DCGSKW234.jpg?auth=dcc76e17dc37f89b1f5fdabfdde8c6d01b2a24bc928af3d4c64d477729198135&smart=true&width=1201&height=629",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El administrador de la ‘U’ realizó una inesperada publicación en la que expuso las decisiones que cuestiona del actual director general de la Federación Peruana de Fútbol (FPF) durante su etapa en Ate EST Guardar Franco Velazco volvió a cuestionar decisiones de la anterior gestión de Universitario de Deportes , encabezada por Jean Ferrari .",
+   "puntos": [
+    "El administrador de la ‘U’ realizó una inesperada publicación en la que expuso las decisiones que cuestiona del actual director general de la Federación Peruana de Fútbol (FPF) durante su etapa en Ate",
+    "EST Guardar Franco Velazco volvió a cuestionar decisiones de la anterior gestión de Universitario de Deportes , encabezada por Jean Ferrari .",
+    "El administrador ‘crema’, que en los últimos días respondió a la renuncia de Adrián Gilabert y criticó una publicación de L1 Max , se pronunció esta vez sobre el proyecto del Mini Estadio Vidu."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/22/franco-velazco-apunto-contra-la-gestion-de-jean-ferrari-en-universitario-la-improvisacion-ha-generado-un-perjuicio-de-500-mil-dolares/"
+  },
+  {
    "id": "210a851f25",
    "sector": "investigacion",
    "titulo": "Abogado de la expareja de Maradona tras las condenas: se demostró que “a Diego lo mataron”",
@@ -5833,6 +5247,86 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://elcomercio.pe/mundo/latinoamerica/diego-maradona-abogado-de-veronica-ojeda-afirma-que-lo-mataron-tras-las-condenas-en-argentina-mario-baudry-noticia/"
+  },
+  {
+   "id": "8a69e11749",
+   "sector": "deporte",
+   "titulo": "Universitario anunció la salida de Caín Fara: las 5 bajas confirmadas para el 2027",
+   "resumen": "El club ‘merengue’ hizo oficial la partida del defensor argentino que destacó en el Torneo Apertura 2026",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/12/22/universitario-anuncio-la-salida-de-cain-fara-las-5-bajas-confirmadas-para-el-2027/",
+   "fecha": "2026-12-22T16:34:18Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/ML5FQSJGIZGOZJXKOUREGTDMQU.jpg?auth=cebbd9fe72a75af3bb45de18f6ff449710c800b073242fcc6d40fdecbc6ea007&smart=true&width=1201&height=629",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "contexto_latinoamerica_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El club ‘merengue’ hizo oficial la partida del defensor argentino que destacó en el Torneo Apertura 2026 EST Guardar Universitario de Deportes anunció este martes 22 de diciembre la salida de Caín Fara .",
+   "puntos": [
+    "El club ‘merengue’ hizo oficial la partida del defensor argentino que destacó en el Torneo Apertura 2026",
+    "EST Guardar Universitario de Deportes anunció este martes 22 de diciembre la salida de Caín Fara .",
+    "El club ‘merengue’ agradeció al defensor argentino por su paso por la institución y le deseó éxitos en sus próximos desafíos."
+   ],
+   "datos": [
+    {
+     "v": "22 de diciembre",
+     "t": "fecha",
+     "c": "EST Guardar Universitario de Deportes anunció este martes 22 de diciembre la salida de Caín Fara ."
+    },
+    {
+     "v": "14 de diciembre",
+     "t": "fecha",
+     "c": "La institución ‘crema’ despidió a Rivera el 14 de diciembre, un día después de la derrota ante Alianza Lima en la…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/22/universitario-anuncio-la-salida-de-cain-fara-las-5-bajas-confirmadas-para-el-2027/"
+  },
+  {
+   "id": "e1b112fa03",
+   "sector": "investigacion",
+   "titulo": "Sheinbaum considera “violación de derechos humanos” muerte de mexicano custodiado por el ICE en Estados Unidos",
+   "resumen": "Claudia Sheinbaum denunció la muerte de 19 mexicanos bajo custodia del ICE desde 2024 y anunció acciones para exigir investigaciones y proteger sus derechos humanos.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mundo/mexico/claudia-sheinbaum-considera-violacion-de-derechos-humanos-muerte-de-mexicano-custodiado-por-el-ice-en-estados-unidos-ricardo-rojas-morales-mexico-ultimas-noticia/",
+   "fecha": "2026-12-22T16:28:59Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/4AUK4J3RANBA5PZDYZRS3Y6X54.jpg?auth=6b6670e51c57e93320087c1d88049b65c5125cad0daec7b63545ba2dad936ab1&smart=true&width=1200&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Claudia Sheinbaum denunció la muerte de 19 mexicanos bajo custodia del ICE desde 2024 y anunció acciones para exigir investigaciones y proteger sus derechos humanos. Tras la muerte del mexicano Ricardo Rojas Morales bajo custodia del Servicio de Inmigración y Control de Aduanas (ICE , en inglés) de Estados Unidos, la presidenta de México , Claudia Sheinbaum , anunció este martes que su Gobierno estudia nuevas acciones para defender a sus compatriotas al denunciar violaciones de sus derechos humanos.",
+   "puntos": [
+    "Claudia Sheinbaum denunció la muerte de 19 mexicanos bajo custodia del ICE desde 2024 y anunció acciones para exigir investigaciones y proteger sus derechos humanos.",
+    "Tras la muerte del mexicano Ricardo Rojas Morales bajo custodia del Servicio de Inmigración y Control de Aduanas (ICE , en inglés) de Estados Unidos, la presidenta de México , Claudia Sheinbaum , anunció este martes que su Gobierno estudia nuevas acciones para defender a sus compatriotas al denunciar violaciones de sus derechos humanos.",
+    "Rojas Morales, de 37 años, falleció el pasado 18 de diciembre en un hospital de Knoxville (Tennessee), cuatro días después de su detención, mientras que el ICE atribuyó su muerte a una hemorragia intracerebral hipertensiva, aunque el dictamen definitivo sigue pendiente."
+   ],
+   "datos": [
+    {
+     "v": "37 años",
+     "t": "cantidad",
+     "c": "Rojas Morales, de 37 años, falleció el pasado 18 de diciembre en un hospital de…"
+    },
+    {
+     "v": "18 de diciembre",
+     "t": "fecha",
+     "c": "Rojas Morales, de 37 años, falleció el pasado 18 de diciembre en un hospital de Knoxville (Tennessee), cuatro días…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mundo/mexico/claudia-sheinbaum-considera-violacion-de-derechos-humanos-muerte-de-mexicano-custodiado-por-el-ice-en-estados-unidos-ricardo-rojas-morales-mexico-ultimas-noticia/"
   },
   {
    "id": "848087089a",
@@ -5916,6 +5410,144 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "e8f6eedb21",
+   "sector": "deporte",
+   "titulo": "¡La crema de siempre! Universitario apuesta por su historia en la nueva camiseta para el 2027",
+   "resumen": "Universitario ya tiene la camiseta con la que buscará escribir una nueva historia en el 2027. El club crema presentó su nueva… The post ¡La crema de siempre! Universitario apuesta por su historia en la nueva camiseta para el 2027 appeared first on Caretas .",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/deportes/la-crema-de-siempre-universitario-apuesta-por-su-historia-en-la-nueva-camiseta-para-el-2027/",
+   "fecha": "2026-12-22T16:19:12Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/foto-7-2-960x768.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Universitario presentó su camiseta para el 2027 junto a Marathon. Conoce el diseño inspirado en sus títulos, los precios y dónde comprarla",
+   "puntos": [
+    "Universitario presentó su camiseta para el 2027 junto a Marathon.",
+    "Conoce el diseño inspirado en sus títulos, los precios y dónde comprarla",
+    "Universitario ya tiene la camiseta con la que buscará escribir una nueva historia en el 2027."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://caretas.pe/deportes/la-crema-de-siempre-universitario-apuesta-por-su-historia-en-la-nueva-camiseta-para-el-2027/",
+   "datos": [
+    {
+     "v": "22 de diciembre",
+     "t": "fecha",
+     "c": "La colección está disponible desde este martes 22 de diciembre en Marathon Sports, con diferentes versiones y precios:."
+    }
+   ]
+  },
+  {
+   "id": "0d7df801ad",
+   "sector": "deporte",
+   "titulo": "\"Gracias por tu garra\": Universitario anunció la salida de Caín Fara",
+   "resumen": "Universitario agradeció los servicios prestados del defensor central, quien fue titular en el cuadro Crema en el 2026.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/descentralizado/universitario-de-deportes-anuncio-la-no-continuida-de-cain-fara-liga-1-fichajes-noticia-1723910",
+   "fecha": "2026-12-22T16:17:53Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/22/361436_1941761.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Universitario agradeció los servicios prestados del defensor central, quien fue titular en el cuadro Crema en el 2026. Universitario de Deportes anunció que Caín Fara no continuará en la institución para el 2027.",
+   "puntos": [
+    "Universitario agradeció los servicios prestados del defensor central, quien fue titular en el cuadro Crema en el 2026.",
+    "Universitario de Deportes anunció que Caín Fara no continuará en la institución para el 2027.",
+    "A través de un comunicado publicado en sus redes sociales, el cuadro Crema agradeció los servicios del argentino, quien llegó en el 2026 a la 'U' proveniente de Atlanta de Argentina."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/descentralizado/universitario-de-deportes-anuncio-la-no-continuida-de-cain-fara-liga-1-fichajes-noticia-1723910"
+  },
+  {
+   "id": "551e836b17",
+   "sector": "deporte",
+   "titulo": "Universitario: Franco Velazco anunció suspensión de “Mini Estadio VIDU” y revela irregularidades de gestión de Ferrari",
+   "resumen": "El administrador de Universitario se pronunció en redes sociales sobre la gestión de Jean Ferrari, en relación a algunas irregularidades que afectaron la construcción del mini estadio en VIDU.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-franco-velazco-anuncio-suspension-de-mini-estadio-vidu-y-revela-irregularidades-de-gestion-de-jean-ferrari-noticia/",
+   "fecha": "2026-12-22T16:12:29Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/J7P5EGY7BNH65GG5CDWOHSC6XU.jpg?auth=9b3725bc24d2541d990d054dff11b0134ac08f9fc09d619bb97c3479880b4bc3&smart=true&width=1200&height=680",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El administrador de Universitario se pronunció en redes sociales sobre la gestión de Jean Ferrari, en relación a algunas irregularidades que afectaron la construcción del mini estadio en VIDU. A través de sus redes sociales, el directivo informó que el proyecto, anunciado a finales de 2024 durante la gestión de Jean Ferrari, habría ocasionado un perjuicio económico cercano a los 500 mil dólares.",
+   "puntos": [
+    "El administrador de Universitario se pronunció en redes sociales sobre la gestión de Jean Ferrari, en relación a algunas irregularidades que afectaron la construcción del mini estadio en VIDU.",
+    "A través de sus redes sociales, el directivo informó que el proyecto, anunciado a finales de 2024 durante la gestión de Jean Ferrari, habría ocasionado un perjuicio económico cercano a los 500 mil dólares.",
+    "Velazco explicó que la obra avanzó sin contar con un expediente técnico debidamente desarrollado ni un presupuesto de construcción sustentado."
+   ],
+   "datos": [
+    {
+     "v": "$ 500,000",
+     "t": "monto",
+     "c": "…deportiva han generado un perjuicio estimado de $ 500,000 (...) Hemos perdido la posibilidad de contar con una…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/universitario-franco-velazco-anuncio-suspension-de-mini-estadio-vidu-y-revela-irregularidades-de-gestion-de-jean-ferrari-noticia/"
+  },
+  {
+   "id": "e46286a0d3",
+   "sector": "investigacion",
+   "titulo": "Brevetes en Lima: denuncian demora para habilitar centro de evaluación de manejo en Chorrillos",
+   "resumen": "Los postulantes que viven en Lima Sur todavía deben trasladarse hasta Comas para rendir sus exámenes de manejo y obtener así sus…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/sociedad/brevetes-en-lima-denuncian-demora-para-habilitar-centro-de-evaluacion-de-manejo-en-chorrillos/",
+   "fecha": "2026-12-22T16:10:54Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/image-2026-12-22T110750.759-1280x720.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La demora en habilitar la sede de Chorrillos obliga a los postulantes de Lima Sur a trasladarse hasta Comas para tramitar sus brevetes. La sede aún no recibe al público debido a trámites pendientes para su habilitación.",
+   "puntos": [
+    "La demora en habilitar la sede de Chorrillos obliga a los postulantes de Lima Sur a trasladarse hasta Comas para tramitar sus brevetes.",
+    "La sede aún no recibe al público debido a trámites pendientes para su habilitación.",
+    "CARETAS recibió una denuncia ciudadana que expone esta situación."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://caretas.pe/sociedad/brevetes-en-lima-denuncian-demora-para-habilitar-centro-de-evaluacion-de-manejo-en-chorrillos/",
+   "datos": [
+    {
+     "v": "30 de noviembre",
+     "t": "fecha",
+     "c": "…de Lima solicitó el acceso al sistema de conductores el 30 de noviembre y reiteró el pedido el 16 de diciembre, pero hasta la…"
+    },
+    {
+     "v": "16 de diciembre",
+     "t": "fecha",
+     "c": "…de conductores el 30 de noviembre y reiteró el pedido el 16 de diciembre, pero hasta la fecha mencionada en la denuncia no había…"
+    }
+   ]
   },
   {
    "id": "3e08c08f7a",
@@ -6046,7 +5678,6 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html",
    "sintesis": "Los seis acusados reciben penas de entre tres y diez años, aunque ninguno entrará en prisión ahora El 25 de noviembre de 2020, Argentina se tiñó de luto por la muerte de Diego Armando Maradona .",
    "puntos": [
     "Los seis acusados reciben penas de entre tres y diez años, aunque ninguno entrará en prisión ahora",
@@ -6080,7 +5711,8 @@ window.NOTICIAS = {
      "c": "El 25 de noviembre de 2020, Argentina se tiñó de luto por la muerte de Diego Armando Maradona ."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/argentina/2026-12-22/la-justicia-argentina-condena-a-penas-de-hasta-10-anos-al-equipo-medico-de-maradona-por-homicidio.html"
   },
   {
    "id": "68327176c8",
@@ -6421,6 +6053,46 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "3755bd9001",
+   "sector": "investigacion",
+   "titulo": "Cusco: Ronderos y vecinos encaran a policías y exigen cambio total en comisaría (VIDEO)",
+   "resumen": "Ciudadanos y rondas campesinas protestaron frente a la comisaría de Ocongate (Cusco) denunciando presuntas coimas de S/ 2,800 y exigiendo cambio total.",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2026/12/cusco-ronderos-y-vecinos-encaran-a-policias-y-exigen-cambio-total-en-comisaria-video/",
+   "fecha": "2026-12-22T14:19:32Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2026/12/ocongate-policia-protesta-indignacion-cusco-2-2.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://elbuho.pe/2026/12/cusco-ronderos-y-vecinos-encaran-a-policias-y-exigen-cambio-total-en-comisaria-video/",
+   "sintesis": "Ciudadanos y rondas campesinas protestaron frente a la comisaría de Ocongate (Cusco) denunciando presuntas coimas de S/ 2,800 y exigiendo cambio total. Decenas de ciudadanos e integrantes de las rondas campesinas del distrito de Ocongate, en la provincia de Quispicanchi, región Cusco, protagonizaron una multitudinaria protesta frente a la comisaría local para denunciar presuntos cobros de coimas y actos de corrupción por parte de efectivos policiales.",
+   "puntos": [
+    "Ciudadanos y rondas campesinas protestaron frente a la comisaría de Ocongate (Cusco) denunciando presuntas coimas de S/ 2,800 y exigiendo cambio total.",
+    "Decenas de ciudadanos e integrantes de las rondas campesinas del distrito de Ocongate, en la provincia de Quispicanchi, región Cusco, protagonizaron una multitudinaria protesta frente a la comisaría local para denunciar presuntos cobros de coimas y actos de corrupción por parte de efectivos policiales.",
+    "Las imágenes muestran a uno de los ciudadanos encarando directamente a los agentes y denunciando que le habrían exigido el pago de 2.800 soles como presunta coima, con la participación de varios involucrados."
+   ],
+   "datos": [
+    {
+     "v": "S/ 2,800",
+     "t": "monto",
+     "c": "…de Ocongate (Cusco) denunciando presuntas coimas de S/ 2,800 y exigiendo cambio total.."
+    },
+    {
+     "v": "2.800 soles",
+     "t": "cantidad",
+     "c": "…agentes y denunciando que le habrían exigido el pago de 2.800 soles como presunta coima, con la participación de varios…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "d31c44b28c",
    "sector": "mundo",
    "titulo": "Exembajador de Estados Unidos que fue espía de Cuba acepta ser despojado de su ciudadanía",
@@ -6603,14 +6275,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html",
    "sintesis": "Pekín acusa a Washington de “coaccionar” a terceros países para que acepten una legislación “arbitraria”, mientras los republicanos avisan: “No permitiremos que China robe nuestra tecnología” La Cámara de Representantes de Estados Unidos aprobó el lunes por unanimidad un paquete de regulaciones para restringir la venta de chips avanzados de inteligencia artificial a China, Las medidas, aprobadas primero por el Senado el fin de semana, pasan ahora a la mesa de Donald Trump, que debe dar la luz verde final.",
    "puntos": [
     "Pekín acusa a Washington de “coaccionar” a terceros países para que acepten una legislación “arbitraria”, mientras los republicanos avisan: “No permitiremos que China robe nuestra tecnología”",
     "La Cámara de Representantes de Estados Unidos aprobó el lunes por unanimidad un paquete de regulaciones para restringir la venta de chips avanzados de inteligencia artificial a China, Las medidas, aprobadas primero por el Senado el fin de semana, pasan ahora a la mesa de Donald Trump, que debe dar la luz verde final.",
     "La aprobación llega en medio del escándalo por el desvío a China de microchips punteros de la empresa estadounidense Nvidia y de la relación de su presidente, Jensen Huang, con una supuesta espía de Pekín vinculada a la red de contrabando."
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/internacional/2026-12-22/el-congreso-de-ee-uu-aprueba-restricciones-al-comercio-de-chips.html"
   },
   {
    "id": "de0a2d8239",
@@ -6662,8 +6334,188 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/22/espanol/mundo/dominio-ee-uu-cuba-combustible-alimentos.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "fd7b237a13",
+   "sector": "mundo",
+   "titulo": "Catherine Pollard: una carrera entre bastidores en las Naciones Unidas",
+   "resumen": "La veterana funcionaria con décadas de experiencia en la Organización, ha sido recomendada por el Consejo de Seguridad para ejercer como Secretaria General interina. Si la Asamblea General la nombra, se convertirá en la primera mujer al frente de la ONU.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542328",
+   "fecha": "2026-12-22T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/21-12-2026-UN-Photo-Catherine-Pollard.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La veterana funcionaria con décadas de experiencia en la Organización, ha sido recomendada por el Consejo de Seguridad para ejercer como Secretaria General interina. Si la Asamblea General la nombra, se convertirá en la primera mujer al frente de la ONU.",
+   "puntos": [
+    "La veterana funcionaria con décadas de experiencia en la Organización, ha sido recomendada por el Consejo de Seguridad para ejercer como Secretaria General interina.",
+    "Si la Asamblea General la nombra, se convertirá en la primera mujer al frente de la ONU.",
+    "El Consejo de Seguridad de la ONU aprobó este lunes una resolución en la que recomienda a la Asamblea General que nombre a Catherine Pollard como Secretaria General interina."
+   ],
+   "datos": [
+    {
+     "v": "31 de diciembre",
+     "t": "fecha",
+     "c": "…General , António Guterres, cuyo mandato termina el 31 de diciembre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542328"
+  },
+  {
+   "id": "5f82ae0122",
+   "sector": "mundo",
+   "titulo": "Ucrania: cientos de miles de niños se ven obligados a vivir su infancia bajo tierra",
+   "resumen": "Los ataques incesantes obligan a cientos de miles de niños de todo el país a pasar cada vez más tiempo de su infancia bajo tierra, alerta UNICEF.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542327",
+   "fecha": "2026-12-22T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/28-08-2023_UNICEF_Ukraine.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Los ataques incesantes obligan a cientos de miles de niños de todo el país a pasar cada vez más tiempo de su infancia bajo tierra, alerta UNICEF. Según el Fondo de la ONU para la Infancia ( UNICEF ), el fuerte aumento del número de niños víctimas de la guerra en Ucrania refleja el peligro creciente al que están expuestos.",
+   "puntos": [
+    "Los ataques incesantes obligan a cientos de miles de niños de todo el país a pasar cada vez más tiempo de su infancia bajo tierra, alerta UNICEF.",
+    "Según el Fondo de la ONU para la Infancia ( UNICEF ), el fuerte aumento del número de niños víctimas de la guerra en Ucrania refleja el peligro creciente al que están expuestos.",
+    "Al menos 1253 niños murieron o resultaron heridos en el país durante los once primeros meses de 2026, un 80% más que en el mismo periodo del año pasado."
+   ],
+   "datos": [
+    {
+     "v": "80%",
+     "t": "porcentaje",
+     "c": "…en el país durante los once primeros meses de 2026, un 80% más que en el mismo periodo del año pasado.."
+    },
+    {
+     "v": "50%",
+     "t": "porcentaje",
+     "c": "…de 81 horas de clase en toda Ucrania, alrededor de un 50% más que en el mismo periodo del año pasado."
+    },
+    {
+     "v": "1 de septiembre",
+     "t": "fecha",
+     "c": "Entre el 1 de septiembre y el 19 de diciembre de 2026, las alertas aéreas…"
+    },
+    {
+     "v": "19 de diciembre de 2026",
+     "t": "fecha",
+     "c": "Entre el 1 de septiembre y el 19 de diciembre de 2026, las alertas aéreas interrumpieron una media de 81 horas…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542327"
+  },
+  {
+   "id": "fed09ebc16",
+   "sector": "mundo",
+   "titulo": "Los seguros climáticos ayudan a proteger a miles de familias ante la amenaza de El Niño en América Latina",
+   "resumen": "El fenómeno se acerca a su punto máximo, pero sus efectos sobre las cosechas, los medios de vida y la seguridad alimentaria se prolongarán durante 2027. Hasta 16 millones de personas más podrían sufrir hambre aguda en la región a medida que se intensifique.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542326",
+   "fecha": "2026-12-22T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/11-07-2025-UNDP-Peru-agrobiodiversity-06.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El fenómeno se acerca a su punto máximo, pero sus efectos sobre las cosechas, los medios de vida y la seguridad alimentaria se prolongarán durante 2027. Hasta 16 millones de personas más podrían sufrir hambre aguda en la región a medida que se intensifique.",
+   "puntos": [
+    "El fenómeno se acerca a su punto máximo, pero sus efectos sobre las cosechas, los medios de vida y la seguridad alimentaria se prolongarán durante 2027.",
+    "Hasta 16 millones de personas más podrían sufrir hambre aguda en la región a medida que se intensifique.",
+    "El Programa Mundial de Alimentos ( PMA ) ha activado seguros climáticos por valor de 4,24 millones de dólares para ayudar a 116.000 personas en Guatemala, Honduras y Haití a recuperarse de las pérdidas provocadas por la sequía durante esta temporada de El Niño."
+   ],
+   "datos": [
+    {
+     "v": "16 millones de personas",
+     "t": "escala",
+     "c": "Hasta 16 millones de personas más podrían sufrir hambre aguda en la región a medida que se intensifique.."
+    },
+    {
+     "v": "4,24 millones de dólares",
+     "t": "escala",
+     "c": "…( PMA ) ha activado seguros climáticos por valor de 4,24 millones de dólares para ayudar a 116.000 personas en Guatemala, Honduras y…"
+    },
+    {
+     "v": "2,15 millones de dólares",
+     "t": "escala",
+     "c": "Los desembolsos incluyen más de 2,15 millones de dólares para 62.000 personas en Guatemala, 1,02 millones para…"
+    },
+    {
+     "v": "1,02 millones",
+     "t": "escala",
+     "c": "…millones de dólares para 62.000 personas en Guatemala, 1,02 millones para 20.000 personas en Honduras y 1,07 millones para…"
+    },
+    {
+     "v": "1,07 millones",
+     "t": "escala",
+     "c": "…1,02 millones para 20.000 personas en Honduras y 1,07 millones para 34.000 personas en Haití ."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542326"
+  },
+  {
+   "id": "a141958333",
+   "sector": "mundo",
+   "titulo": "La ONU pide 4600 millones de dólares para atender las necesidades humanitarias en Gaza y Cisjordania",
+   "resumen": "Millones de palestinos tienen dificultades para conseguir lo más básico: seguridad, refugio, alimentos, agua, atención sanitaria y educación. Mientras tanto, las restricciones de acceso impuestas por Israel siguen limitando gravemente la entrada de la ayuda de la que depende…",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542325",
+   "fecha": "2026-12-22T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/12/09-12-2026-UNICEF-Gaza.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Millones de palestinos tienen dificultades para conseguir lo más básico: seguridad, refugio, alimentos, agua, atención sanitaria y educación. Mientras tanto, las restricciones de acceso impuestas por Israel siguen limitando gravemente la entrada de la ayuda de la que depende toda la población.",
+   "puntos": [
+    "Millones de palestinos tienen dificultades para conseguir lo más básico: seguridad, refugio, alimentos, agua, atención sanitaria y educación.",
+    "Mientras tanto, las restricciones de acceso impuestas por Israel siguen limitando gravemente la entrada de la ayuda de la que depende toda la población.",
+    "La situación humanitaria sigue empeorando en Gaza y Cisjordania, donde las necesidades aumentan con rapidez."
+   ],
+   "datos": [
+    {
+     "v": "4600 millones de dólares",
+     "t": "escala",
+     "c": "La ONU pide 4600 millones de dólares para atender las necesidades humanitarias en Gaza y Cisjordania."
+    },
+    {
+     "v": "3,3 millones de personas",
+     "t": "escala",
+     "c": "\"La necesidad más extendida, que afecta a 3,3 millones de personas, es lo que llamamos protección."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542325"
   },
   {
    "id": "c03504fde6",
@@ -7014,6 +6866,41 @@ window.NOTICIAS = {
    "url_medio": "https://elcomercio.pe/mag/usa/en-vivo-us/a-que-hora-empieza-y-donde-ver-sorteo-la-loteria-de-navidad-2026-en-directo-hoy-con-el-el-gordo-canales-tv-transmision-en-vivo-espana-nnda-nnrt-noticia/"
   },
   {
+   "id": "fd06057013",
+   "sector": "investigacion",
+   "titulo": "Kate Candela denuncia la desaparición de sus ahorros de 7 años y frustra sueño de comprar su casa: “No voy a tener pena”",
+   "resumen": "La cantante contó que se llevó una desagradable sorpresa cuando buscaba mudarse o adquirir una vivienda. Advirtió que, si no consigue recuperar su dinero, revelará los nombres de quienes estarían involucrados",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/22/kate-candela-denuncia-la-desaparicion-de-sus-ahorros-de-7-anos-y-frustra-sueno-de-comprar-su-casa-no-voy-a-tener-pena/",
+   "fecha": "2026-12-22T05:51:56Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/CNSQQJLB5FG3NANMI55CYXMVI4.png?auth=e2383d9e467f1505e0adf58f52ed1a7e1dbae1bb236db91ce96aa0d33702cec3&smart=true&width=2752&height=1536",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La cantante contó que se llevó una desagradable sorpresa cuando buscaba mudarse o adquirir una vivienda. Advirtió que, si no consigue recuperar su dinero, revelará los nombres de quienes estarían involucrados",
+   "puntos": [
+    "La cantante contó que se llevó una desagradable sorpresa cuando buscaba mudarse o adquirir una vivienda.",
+    "Advirtió que, si no consigue recuperar su dinero, revelará los nombres de quienes estarían involucrados",
+    "La cantante Kate Candela canta frente a los asistentes a un concierto y revisa su teléfono móvil dentro de un vehículo. (Imagen Ilustrativa Infobae) 22 Dic, 2026 12:51 a. m."
+   ],
+   "datos": [
+    {
+     "v": "7 años",
+     "t": "cantidad",
+     "c": "Kate Candela denuncia la desaparición de sus ahorros de 7 años y frustra sueño de comprar su casa: “No voy a tener pena”."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/12/22/kate-candela-denuncia-la-desaparicion-de-sus-ahorros-de-7-anos-y-frustra-sueno-de-comprar-su-casa-no-voy-a-tener-pena/"
+  },
+  {
    "id": "6bc79b4939",
    "sector": "mundo",
    "titulo": "A los refugiados etíopes que huyen de los combates se les pide que abandonen los refugios escolares en Kenia",
@@ -7307,7 +7194,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://www.usatoday.com/story/tech/2026/12/21/openai-cierra-experimento-agentes-boda-escondidas/93335702007/",
-   "imagen_intentos": 4,
+   "imagen_intentos": 2,
    "acceso": "sin_verificar"
   },
   {
@@ -7330,7 +7217,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/21/espanol/rebelion-agentes-ia-boda-poesia-hija.html",
-   "imagen_intentos": 6,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -7463,8 +7350,8 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2026/12/21/espanol/cultura/peliculas-2026-odisea-spiderman.html",
-   "imagen_intentos": 3,
    "sintesis": "Las 25 películas más destacadas de 2026 The New York Times",
    "puntos": [
     "Las 25 películas más destacadas de 2026 The New York Times"
@@ -7526,7 +7413,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/21/espanol/mundo/petroleo-guerra-iran.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 5,
    "acceso": "sin_verificar"
   },
   {
@@ -8452,6 +8339,181 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "38e444aba5",
+   "sector": "mundo",
+   "titulo": "El Consejo de Seguridad recomienda a Catherine Pollard como Secretaria General interina de la ONU",
+   "resumen": "La propuesta será ahora examinada por la Asamblea General, integrada por 193 miembros, que tiene la autoridad para realizar el nombramiento.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542316",
+   "fecha": "2026-12-21T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-2026-UN-Photo-Catherine-Pollard-03.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542316",
+   "sintesis": "La propuesta será ahora examinada por la Asamblea General, integrada por 193 miembros, que tiene la autoridad para realizar el nombramiento. El Consejo de Seguridad de la ONU ha aprobado por aclamación una resolución en la que recomienda a la Asamblea General que nombre a Catherine Pollard como Secretaria General interina, mientras continúa el proceso de selección de la persona sucesora de António Guterres.",
+   "puntos": [
+    "La propuesta será ahora examinada por la Asamblea General, integrada por 193 miembros, que tiene la autoridad para realizar el nombramiento.",
+    "El Consejo de Seguridad de la ONU ha aprobado por aclamación una resolución en la que recomienda a la Asamblea General que nombre a Catherine Pollard como Secretaria General interina, mientras continúa el proceso de selección de la persona sucesora de António Guterres.",
+    "Según los términos de la resolución, Catherine Pollard ejercería como Secretaria General interina durante dos meses, del 1 de enero al 28 de febrero de 2027."
+   ],
+   "datos": [
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "…como Secretaria General interina durante dos meses, del 1 de enero al 28 de febrero de 2027.."
+    },
+    {
+     "v": "28 de febrero de 2027",
+     "t": "fecha",
+     "c": "…General interina durante dos meses, del 1 de enero al 28 de febrero de 2027.."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "aac93dfcbc",
+   "sector": "mundo",
+   "titulo": "China confirma tres casos de coronavirus MERS-CoV, uno de ellos mortal",
+   "resumen": "El virus se transmite a las personas a través de camellos y dromedarios infectados y puede causar el síndrome respiratorio de Oriente Medio. La enfermedad se conoce desde 2012. Los tres casos se detectaron en la ciudad china de Urumqi y uno de ellos acabó en fallecimiento.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542322",
+   "fecha": "2026-12-21T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/21-01-2020-Coronavirus-NIH.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542322",
+   "sintesis": "El virus se transmite a las personas a través de camellos y dromedarios infectados y puede causar el síndrome respiratorio de Oriente Medio. Los tres casos se detectaron en la ciudad china de Urumqi y uno de ellos acabó en fallecimiento.",
+   "puntos": [
+    "El virus se transmite a las personas a través de camellos y dromedarios infectados y puede causar el síndrome respiratorio de Oriente Medio.",
+    "Los tres casos se detectaron en la ciudad china de Urumqi y uno de ellos acabó en fallecimiento.",
+    "China ha confirmado tres casos de infección por el coronavirus causante del síndrome respiratorio de Oriente Medio, conocido como MERS-CoV."
+   ],
+   "datos": [
+    {
+     "v": "50 años",
+     "t": "cantidad",
+     "c": "Todos los afectados tenían más de 50 años y padecían enfermedades previas.."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "6fd9d4c121",
+   "sector": "mundo",
+   "titulo": "RD Congo: el director de la OMS pide paz para poder hacer frente al ébola",
+   "resumen": "Centros de salud saqueados e incendiados, trabajadores sanitarios que huyen y pacientes de ébola en paradero desconocido. En el país africano, la violencia armada está alimentando la epidemia.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542321",
+   "fecha": "2026-12-21T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/20-12-2026-drtedros-RDC-malabako.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542321",
+   "sintesis": "Centros de salud saqueados e incendiados, trabajadores sanitarios que huyen y pacientes de ébola en paradero desconocido. En el país africano, la violencia armada está alimentando la epidemia.",
+   "puntos": [
+    "Centros de salud saqueados e incendiados, trabajadores sanitarios que huyen y pacientes de ébola en paradero desconocido.",
+    "En el país africano, la violencia armada está alimentando la epidemia.",
+    "Unos diez días después de pedir al Consejo de Seguridad de la ONU que respaldara una tregua de al menos seis meses, el director general de la Organización Mundial de la Salud ( OMS ), Tedros Adhanom Ghebreyesus, viajó a la zona para apoyar a los trabajadores sanitarios, que siguen movilizados en plena temporada festiva y en condiciones peligrosas."
+   ],
+   "datos": [
+    {
+     "v": "13.500 casos",
+     "t": "cantidad",
+     "c": "…por el virus Bundibugyo ha dejado 6800 muertos y más de 13.500 casos confirmados hasta el 18 de diciembre, según datos de la…"
+    },
+    {
+     "v": "42 heridos",
+     "t": "cantidad",
+     "c": "…y servicios sanitarios, que han causado siete muertos y 42 heridos .."
+    },
+    {
+     "v": "18 de diciembre",
+     "t": "fecha",
+     "c": "…6800 muertos y más de 13.500 casos confirmados hasta el 18 de diciembre, según datos de la agencia.."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "1e7f1da610",
+   "sector": "mundo",
+   "titulo": "La ONU advierte de una hambruna inminente en tres zonas de Sudán del Sur",
+   "resumen": "Tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo del año que viene, según advierten varias agencias de la ONU, que reclaman un aumento inmediato de la financiación y acceso humanitario sin obstáculos.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542320",
+   "fecha": "2026-12-21T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/13-06-2025-UNICEF-South-Sudan.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542320",
+   "sintesis": "Tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo del año que viene, según advierten varias agencias de la ONU, que reclaman un aumento inmediato de la financiación y acceso humanitario sin obstáculos. La alerta de la Organización de las Naciones Unidas para la Alimentación y la Agricultura ( FAO ), el Fondo de las Naciones Unidas para la Infancia ( UNICEF ) y el Programa Mundial de Alimentos ( PMA ) advirtieron este lunes que tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo de 2027.",
+   "puntos": [
+    "Tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo del año que viene, según advierten varias agencias de la ONU, que reclaman un aumento inmediato de la financiación y acceso humanitario sin obstáculos.",
+    "La alerta de la Organización de las Naciones Unidas para la Alimentación y la Agricultura ( FAO ), el Fondo de las Naciones Unidas para la Infancia ( UNICEF ) y el Programa Mundial de Alimentos ( PMA ) advirtieron este lunes que tres zonas del estado de Junqali podrían sufrir una hambruna a finales de marzo de 2027."
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "c3ef8a320f",
+   "sector": "mundo",
+   "titulo": "Mucho más que un juego: el baloncesto ayuda a los jóvenes a protegerse del extremismo",
+   "resumen": "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida. Con motivo del Día Mundial del…",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542319",
+   "fecha": "2026-12-21T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/18-12-2026_Basketball.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542319",
+   "sintesis": "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida. Con motivo del Día Mundial del Baloncesto, la ONU y su federación internacional unen fuerzas para impulsarlo.",
+   "puntos": [
+    "Desde las calles de Brooklyn hasta las canchas de todo el mundo, el baloncesto ofrece a los jóvenes algo que no siempre es fácil encontrar: un sentimiento de pertenencia, un propósito y la confianza necesaria para afrontar los desafíos de la vida.",
+    "Con motivo del Día Mundial del Baloncesto, la ONU y su federación internacional unen fuerzas para impulsarlo.",
+    "Tras crecer entre Brooklyn y Baltimore, la leyenda de la NBA Carmelo Anthony recuerda una infancia en la que no era habitual animar a los jóvenes a imaginar cómo sería su vida dentro de diez años."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "d5a2fa13e8",
    "sector": "ia",
    "titulo": "¿Puede la inteligencia artificial actuar por voluntad propia? Un experto analiza el caso de OpenAI",
@@ -8538,6 +8600,94 @@ window.NOTICIAS = {
      "t": "fecha",
      "c": "La investigación comenzó el 17 de diciembre, cuando un empleado de OpenAI puso en funcionamiento varias decenas de agentes basados en EIM1."
     }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "b051cfecf7",
+   "sector": "mundo",
+   "titulo": "Las buenas noticias de Scrooge",
+   "resumen": "¡Hola, Bob Cratchit! ¡Conozco a los mejores médicos de Londres y tienen formas de curar a Tiny Tim! ¡Flebotomía! Sanguijuelas! Y si eso no funciona, ¡relámpago!",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2026/12/28/scrooges-good-news",
+   "fecha": "2026-12-21T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b22b4377327f9df7912a717/master/pass/r50442.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Scrooge’s Good News",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/magazine/2026/12/28/scrooges-good-news",
+   "sintesis": "Shouts & Murmurs by Jack Handey: Hey, Bob Cratchit! I know the finest doctors in London, and they have ways to cure Tiny Tim!",
+   "puntos": [
+    "Shouts & Murmurs by Jack Handey: Hey, Bob Cratchit!",
+    "I know the finest doctors in London, and they have ways to cure Tiny Tim!",
+    "Search Search Open Navigation Menu Menu The New Yorker Shouts & Murmurs Scrooge’s Good News By Jack Handey December 21, 2026 Save this story Save this story Save this story Save this story Bob!"
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "086688d808",
+   "sector": "mundo",
+   "titulo": "¡Saludos amigos!",
+   "resumen": "¡Hurra, hurra, es nuestro poema navideño anual!",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2026/12/28/greetings-friends",
+   "fecha": "2026-12-21T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b2404c5d8a84d3499a0516f/master/pass/greetings-4x3.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Greetings, Friends!",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/magazine/2026/12/28/greetings-friends",
+   "sintesis": "¡Hurra, hurra, es nuestro poema navideño anual!",
+   "puntos": [
+    "¡Hurra, hurra, es nuestro poema navideño anual!"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "c09b05a0f3",
+   "sector": "mundo",
+   "titulo": "Etiqueta de la fiesta navideña",
+   "resumen": "Una guía de dibujos animados para la diversión festiva.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2026/12/28/holiday-party-etiquette",
+   "fecha": "2026-12-21T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b24045afcf23eb4737a5450/master/pass/funnies-4x3.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Holiday Party Etiquette",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/magazine/2026/12/28/holiday-party-etiquette",
+   "sintesis": "Search Search Open Navigation Menu Menu The New Yorker Showcase Holiday Party Etiquette A cartoon guide for festive fun. By The New Yorker December 21, 2026 Save this story Save this story Save this story Save this story New Yorker Favorites The Essential Reads of 2026.",
+   "puntos": [
+    "Search Search Open Navigation Menu Menu The New Yorker Showcase Holiday Party Etiquette A cartoon guide for festive fun.",
+    "By The New Yorker December 21, 2026 Save this story Save this story Save this story Save this story New Yorker Favorites The Essential Reads of 2026.",
+    "Baby boomers are in the process of handing down trillions of dollars, and it’s getting messy ."
    ],
    "acceso": "abierto"
   },
@@ -9196,81 +9346,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "192778d10b",
-   "sector": "mundo",
-   "titulo": "\"El secreto de los sobrevivientes\": el periodista que investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron",
-   "resumen": "Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran.",
-   "fuente": "BBC Mundo",
-   "url": "https://www.bbc.com/mundo/articles/crlyej0v1w8lo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-20T09:57:03Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/23e7/live/2f319b80-fc66-11f1-b7f3-55e8567b0163.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.bbc.com/mundo/articles/crlyej0v1w8lo",
-   "sintesis": "Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran. La noche del 28 de noviembre de 2016, el avión que transportaba al equipo de fútbol brasileño Chapecoense a la primera final internacional de la historia del club se quedó sin combustible y se estrelló en una zona montañosa cerca de Medellín, en Colombia.",
-   "puntos": [
-    "Un periodista argentino pasó diez años investigando la caída del avión que transportaba al Chapecoense y las circunstancias que hicieron posible que seis personas sobrevivieran.",
-    "La noche del 28 de noviembre de 2016, el avión que transportaba al equipo de fútbol brasileño Chapecoense a la primera final internacional de la historia del club se quedó sin combustible y se estrelló en una zona montañosa cerca de Medellín, en Colombia.",
-    "De las 77 personas que iban a bordo, 71 murieron y seis sobrevivieron."
-   ],
-   "datos": [
-    {
-     "v": "6 personas",
-     "t": "cantidad",
-     "c": "…investigó el accidente de avión del Chapecoense en el que 6 personas se salvaron y 71 murieron."
-    },
-    {
-     "v": "77 personas",
-     "t": "cantidad",
-     "c": "De las 77 personas que iban a bordo, 71 murieron y seis sobrevivieron.."
-    },
-    {
-     "v": "28 de noviembre de 2016",
-     "t": "fecha",
-     "c": "La noche del 28 de noviembre de 2016, el avión que transportaba al equipo de fútbol brasileño…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "d0722efa5a",
-   "sector": "mundo",
-   "titulo": "Esta chica ganó 120 millones de dólares en OnlyFans. ¿La IA le quitará su trabajo? - The New York Times",
-   "resumen": "Esta chica ganó 120 millones de dólares en OnlyFans. ¿La IA le quitará su trabajo? The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV0VvaW5YTm40LUU1TUN1VXUyekZ0US1NRmxBVE1iMGdDTDFHcnBLejNIZVZwc01KUGNhZ0N3MzhCcmFoLUJaREpqdm9pYmdMVFRBSDZIZldIdEZNTHRBclcycC1VUmxtanBJVjk2UW1fRXlOWVlLRnpWOUl5SktCbmhyT2w?oc=5",
-   "fecha": "2026-12-20T09:00:05Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "imagen_intentos": 1,
-   "url_medio": "https://www.nytimes.com/es/2026/12/20/espanol/cultura/onlyfans-trabajo-ia.html",
-   "datos": [
-    {
-     "v": "120 millones de dólares",
-     "t": "escala",
-     "c": "Esta chica ganó 120 millones de dólares en OnlyFans."
-    }
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "bbd902427e",
    "sector": "ia",
    "titulo": "De Lima al mundo: escolar de 10 años logra un premio con robot para adultos mayores",
@@ -9289,8 +9364,8 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "imagen_intentos": 1,
    "url_medio": "https://peru21.pe/tecnologia/escolar-peruano-de-10-anos-gana-premio-mundial-con-robot-de-inteligencia-artificial/",
-   "imagen_intentos": 3,
    "datos": [
     {
      "v": "10 años",
@@ -9574,31 +9649,49 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "8c968cc3cc",
-   "sector": "mundo",
-   "titulo": "De qué sirve quejarse cuando tienes un problema - The New York Times",
-   "resumen": "De qué sirve quejarse cuando tienes un problema The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQXzJWWTE3a0wwM29zOUU4aFZPOTM5aldCZmxmLWlVZDZlRjdWb0liOE5qMkJyempRajNrOFdBQjZjQlBfdWhWcHgzVUVqNFViRzNFV3JnT202Z19sU0FJTWJXSXFaTHNuWUtvWXE3TG9NaUNGVEotaEpyWFdqcnVQUTBodDg1QVIzR2pvdzhxeFZxSW5Y?oc=5",
-   "fecha": "2026-12-19T10:02:00Z",
-   "tipo": "internacional",
+   "id": "e99a3ef458",
+   "sector": "tecnologia",
+   "titulo": "¿Viaje a la Luna hace un siglo? Así concebían en 1926 la posibilidad de llegar al satélite de la Tierra",
+   "resumen": "Artemis II: el histórico viaje de 10 días alrededor de la Luna, misión clave para volver a pisarla Artemis II: sigue en directo el amerizaje tras su misión alrededor de la Luna En diciembre de 1926 , cuando la aviación todavía representaba una de las grandes conquistas…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/archivo-elcomercio/viaje-a-la-luna-hace-100-anos-asi-concebian-en-1926-la-posibilidad-de-llegar-al-satelite-de-la-tierra-nnsp-noticia/",
+   "fecha": "2026-12-19T12:18:23Z",
+   "tipo": "comercial",
    "genero": "noticia",
-   "imagen": null,
+   "imagen": "https://elcomercio.pe/resizer/v2/52P6M6UOTVFPPLDV4AMKHVK7LY.jpg?auth=653651a8dfc2d2b99b9caa77c46d2f93cb8cbbcde995ea5df48d2d8ff1a6cb69&smart=true&width=1200&height=628",
    "geografia": {
     "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
    },
-   "ambito": "mundo",
+   "ambito": "pendiente",
    "procedencia": "directa",
-   "imagen_intentos": 1,
-   "url_medio": "https://www.nytimes.com/es/2026/12/19/espanol/estilos-de-vida/problemas-quejas-rumiar.html",
-   "sintesis": "De qué sirve quejarse cuando tienes un problema The New York Times",
+   "sintesis": "Han transcurrido 100 años exactamente desde que dos científicos europeos proyectaban construir un cohete capaz de llevar pasajeros a la Luna en menos de dos días. El Comercio recogió desde Nueva York, EE.UU., aquella iniciativa que buscaba hacer realidad un sueño de la literatura y el cine.",
    "puntos": [
-    "De qué sirve quejarse cuando tienes un problema The New York Times"
+    "Han transcurrido 100 años exactamente desde que dos científicos europeos proyectaban construir un cohete capaz de llevar pasajeros a la Luna en menos de dos días.",
+    "El Comercio recogió desde Nueva York, EE.UU., aquella iniciativa que buscaba hacer realidad un sueño de la literatura y el cine.",
+    "Solo para suscriptores ¿Viaje a la Luna hace un siglo?"
    ],
-   "acceso": "sin_verificar"
+   "datos": [
+    {
+     "v": "100 años",
+     "t": "cantidad",
+     "c": "Han transcurrido 100 años exactamente desde que dos científicos europeos proyectaban…"
+    },
+    {
+     "v": "10 días",
+     "t": "cantidad",
+     "c": "Artemis II: el histórico viaje de 10 días alrededor de la Luna, misión clave para volver a pisarla…"
+    },
+    {
+     "v": "7 de diciembre de 1926",
+     "t": "fecha",
+     "c": "El 7 de diciembre de 1926 , el diario publicó una colaboración de J."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/archivo-elcomercio/viaje-a-la-luna-hace-100-anos-asi-concebian-en-1926-la-posibilidad-de-llegar-al-satelite-de-la-tierra-nnsp-noticia/"
   },
   {
    "id": "8d990b48c6",
@@ -9683,7 +9776,6 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://redaccion.lamula.pe/2026/12/18/keiko-fujimori-promulga-la-ley-mape-y-pone-fin-al-reinfo-que-pasara-con-los-31-mil-mineros-que-deberan-formalizarse-en-2027/redaccionmulera/",
    "sintesis": "Tras cinco prórrogas, el registro dejará de funcionar el 31 de diciembre. Sin embargo, la nueva ley establece un año adicional de adecuación.",
    "puntos": [
     "Tras cinco prórrogas, el registro dejará de funcionar el 31 de diciembre.",
@@ -9717,7 +9809,8 @@ window.NOTICIAS = {
      "c": "La norma, aprobada el pasado 12 de diciembre por el Pleno del Senado con 40 votos a favor, 13 en contra…"
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://redaccion.lamula.pe/2026/12/18/keiko-fujimori-promulga-la-ley-mape-y-pone-fin-al-reinfo-que-pasara-con-los-31-mil-mineros-que-deberan-formalizarse-en-2027/redaccionmulera/"
   },
   {
    "id": "92cdafd479",
@@ -9863,29 +9956,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "f222f48605",
-   "sector": "mundo",
-   "titulo": "De héroes a villanos: la historia de los bomberos que iniciaron el peor incendio de Chile - The New York Times",
-   "resumen": "De héroes a villanos: la historia de los bomberos que iniciaron el peor incendio de Chile The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV3RMMi1hcmt5NjVyazNoSWVJWElGenJNT0o1MUVVcFNHUmFYMmpxcl9lYkFYWXEtZkRsOEFIekpZelpCY2cwMnRGelBOdV9mekFEbExfRFlfc3NjZHdQMjYtSFRnZU10b2Y2ai0zbld5T3cxc09WYVpjWWRaQ1ZJTjBEMWVLNlM0cXoyVTFMSTYzUFlaZGVMNlZvQmRuTmtLR2F3VC1nYTNWdkREbU1OajFaRGF2aHNrYnE5Z2dMb2w1V25ZcUw2MHRlRE1hRnlXWS01c0c3akdDUVZJMEd1ZDVZbzJFYjRGeUE?oc=5",
-   "fecha": "2026-12-18T10:10:13Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "imagen_intentos": 1,
-   "url_medio": "https://www.nytimes.com/es/2026/12/18/espanol/america-latina/de-heroes-a-villanos-la-historia-de-los-bomberos-que-iniciaron-el-peor-incendio-de-chile.html",
-   "acceso": "sin_verificar"
   },
   {
    "id": "1ff80f4fcb",
@@ -10069,29 +10139,6 @@ window.NOTICIAS = {
    "url_medio": "https://rpp.pe/peru/actualidad/dengue-en-peru-minsa-anuncia-adelanto-de-un-millon-150-mil-vacunas-para-fines-de-diciembre-noticia-1723269"
   },
   {
-   "id": "a6a57612e6",
-   "sector": "mundo",
-   "titulo": "Funcionarios del régimen de Maduro son acusados de crímenes de lesa humanidad - The New York Times",
-   "resumen": "Funcionarios del régimen de Maduro son acusados de crímenes de lesa humanidad The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTk8zZFdteV9BTjBHSzVjcnNMM0FSbnllbUNHaVdibzJ4eEhOY3hFcHpKbVVWWDZhZ0tneHV2dGJQZHlnbjBGMy1FakZnaEZSSU9tN1p1OHUwX3paVXN2TmFQbUpSNVpDZm16dTdONHpfalFYb2p2STFzRnNLOUdmQmVwSUhuYnN0b1J3aXFqTlppMzB0bTJsaWFGZ3c?oc=5",
-   "fecha": "2026-12-17T19:42:59Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "imagen_intentos": 1,
-   "url_medio": "https://www.nytimes.com/es/2026/12/17/espanol/america-latina/venezuela-maduro-cpi-detencion.html",
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "92d6133e1c",
    "sector": "nino",
    "titulo": "ENFEN prevé que las condiciones del mar peruano volverán a la normalidad entre julio y agosto",
@@ -10189,8 +10236,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://www.bloomberg.com/news/features/2026-12-17/inteligencia-artificial-gigantes-tecnologicos-sacuden-wall-street",
-   "imagen_intentos": 6,
-   "acceso": "sin_verificar"
+   "imagen_intentos": 6
   },
   {
    "id": "9e988e476b",
@@ -10218,29 +10264,6 @@ window.NOTICIAS = {
     "En Doral, Florida, donde se celebró la reunión del G20 –el foro que reúne a las principales economías del mundo para coordinar políticas sobre economía, finanzas y comercio–, el presidente Donald Trump dejó claro que no está dispuesto a aceptar un régimen regulatorio mundial para la IA."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "08221d13fe",
-   "sector": "mundo",
-   "titulo": "Anne Carson aceptó su Premio Nobel en botas vaqueras y frac - The New York Times",
-   "resumen": "Anne Carson aceptó su Premio Nobel en botas vaqueras y frac The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSzVIQU44WDV1Z2FxZ3BLVWtHa1RIRjZtT2pwZEJjVnUydW9kRF9CRmlQQmhPX2NOdmVlSlMzSGlERUs1UEdXSmJETDVmVGlMTW4wU3pmTkxyWjB0WnVPSWpYbkk4dUNtZnhTdjV5TDZjc3VBcWJHTDNhQkd3aTFiZnUyel9aSktoajAyVUlJbGFUQQ?oc=5",
-   "fecha": "2026-12-16T19:20:29Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "imagen_intentos": 1,
-   "url_medio": "https://www.nytimes.com/es/2026/12/16/espanol/anne-carson-nobel-botas-vaqueras-frac.html",
-   "acceso": "sin_verificar"
   },
   {
    "id": "818a9936d5",
@@ -10365,8 +10388,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://www.facebook.com/login",
-   "imagen_intentos": 6,
-   "acceso": "sin_verificar"
+   "imagen_intentos": 6
   },
   {
    "id": "c862b2e3f4",
@@ -10443,33 +10465,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "90a00d139c",
-   "sector": "mundo",
-   "titulo": "EE. UU. ya comenzó a tomar el control de la economía de Cuba - The New York Times",
-   "resumen": "UU. ya comenzó a tomar el control de la economía de Cuba The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQNkxKanhWYnpQQUw5SjhNblJpZHJncXpEaTl6RnNwYjJlM0dnTGI4Mm52cnE5OEM1MnBESTJfMTBCUkF0R0NBVzM4bkI5WTNHRmEyQkdQOVNiT2MxeVgzYWhqX3hMdzE2blBYR295bzdocWtyeENjZHhjWVVVTTc5Y1Q2aDBDNnZOMjFIbjVGcm5Fci1tVlY2Q0d3?oc=5",
-   "fecha": "2026-12-16T10:05:31Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "imagen_intentos": 1,
-   "url_medio": "https://www.nytimes.com/es/2026/12/16/espanol/america-latina/cuba-estados-unidos-economia.html",
-   "sintesis": "UU. ya comenzó a tomar el control de la economía de Cuba The New York Times",
-   "puntos": [
-    "UU. ya comenzó a tomar el control de la economía de Cuba The New York Times"
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "ed53e37124",
@@ -10581,8 +10576,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://www.tvperu.gob.pe/noticias/nacionales/enfen-magnitud-extraordinaria-sin-precedentes-de-el-nino-costero-podria",
-   "imagen_intentos": 5,
-   "acceso": "sin_verificar"
+   "imagen_intentos": 3
   },
   {
    "id": "0b6bbb72b0",
@@ -11019,7 +11013,6 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/",
    "sintesis": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones... Así lo muestra el informe que el Departamento de Estado de Estados Unidos publicó sobre la administración de esos fondos.",
    "puntos": [
     "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...",
@@ -11053,7 +11046,8 @@ window.NOTICIAS = {
      "c": "…de 95 millones para construir y desarrollar la mina, y 16.4 millones en deuda convertible en acciones.."
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/"
   },
   {
    "id": "ac46cee8aa",
@@ -11074,7 +11068,6 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "url_medio": "https://www.idl-reporteros.pe/al-menos-el-banco-gano-dinero-una-filtracion-revela-los-entresijos-de-deutsche-bank-en-brasil/",
    "sintesis": "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez? Además de ser empresas brasileñas, mover miles de millones y operar más allá de…",
    "puntos": [
     "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez?",
@@ -11108,7 +11101,8 @@ window.NOTICIAS = {
      "c": "…04 DE diciembre, 2026 A LAS 14:13 ACTUALIZADO lunes 14 DE diciembre, 2026 A LAS 14:13 ¿Qué tienen en común la minera Vale, el…"
     }
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/al-menos-el-banco-gano-dinero-una-filtracion-revela-los-entresijos-de-deutsche-bank-en-brasil/"
   },
   {
    "id": "b08582cf1d",
@@ -12068,10 +12062,45 @@ window.NOTICIAS = {
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-23T03:19:01Z",
+  "comprobado": "2026-12-23T03:19:15Z",
   "ok": true
  },
  "registro": [
+  {
+   "t": "2026-12-14T00:50:41Z",
+   "fuentes_ok": 26,
+   "fuentes": 28,
+   "nuevas": 349,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": [
+    "ONU Noticias",
+    "Google Noticias · El Niño"
+   ]
+  },
+  {
+   "t": "2026-12-14T15:36:12Z",
+   "fuentes_ok": 28,
+   "fuentes": 28,
+   "nuevas": 353,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": []
+  },
   {
    "t": "2026-12-15T13:17:47Z",
    "fuentes_ok": 28,
@@ -12542,7 +12571,7 @@ window.NOTICIAS = {
    "sin_datos": []
   },
   {
-   "t": "2026-12-22T23:17:33Z",
+   "t": "2026-12-23T03:17:58Z",
    "fuentes_ok": 28,
    "fuentes": 28,
    "nuevas": 365,
@@ -12556,40 +12585,6 @@ window.NOTICIAS = {
     "Expreso"
    ],
    "sin_datos": []
-  },
-  {
-   "t": "2026-12-23T00:47:32Z",
-   "fuentes_ok": 28,
-   "fuentes": 28,
-   "nuevas": 361,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": []
-  },
-  {
-   "t": "2026-12-23T03:17:35Z",
-   "fuentes_ok": 27,
-   "fuentes": 28,
-   "nuevas": 347,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "ONU Noticias"
-   ]
   }
  ]
 };
