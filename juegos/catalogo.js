@@ -17,6 +17,11 @@ window.JUEGOS = [
     texto: 'Disparos en tercera persona con coberturas, tres zonas y un jefe final.',
   },
   {
+    id: 'curva-brava', nombre: 'Curva Brava', genero: 'Carreras', url: 'https://willy4903.github.io/curva-brava/',
+    imagen: 'img/curva-brava.webp', equipos: ['PC', 'Celular'], jugadores: '1',
+    texto: 'Carreras en 3D con seis autos en pista. Versión de prueba técnica: mide el rendimiento y el control táctil. Se instala en el iPhone desde Compartir.',
+  },
+  {
     id: 'memoria', nombre: 'Juego de Memoria', genero: 'Memoria', url: 'memoria/',
     imagen: 'img/memoria.webp', equipos: ['PC', 'Celular'], jugadores: '1',
     texto: 'Encuentra las parejas de cartas.',
