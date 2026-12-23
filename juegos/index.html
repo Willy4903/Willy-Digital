@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Willy Digital | Juegos</title>
+<meta name="theme-color" content="#091a2e">
+<link rel="icon" href="icono.svg" type="image/svg+xml">
+<link rel="icon" href="icono-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="icono-180.png">
+<meta name="apple-mobile-web-app-title" content="Mis juegos">
 <style>
 :root{color-scheme:dark;--line:#ffffff22;--gold:#e8a537;--dim:#b9cbdd}
 *{box-sizing:border-box}
@@ -12,6 +17,8 @@ main{max-width:1180px;margin:auto;padding:40px 20px}
 a{color:inherit}
 header{border-bottom:1px solid var(--line);padding-bottom:20px}
 h1{font-size:clamp(40px,7vw,72px);margin:0;line-height:1.05}
+.titulo{display:flex;align-items:center;gap:clamp(12px,2vw,20px)}
+.titulo img{width:clamp(52px,8vw,84px);height:auto;flex:none}
 h1 strong,.eyebrow{color:var(--gold)}
 .eyebrow{letter-spacing:.17em;font-size:13px;margin:0 0 6px}
 p{color:var(--dim);margin:.5em 0}
@@ -39,7 +46,7 @@ footer{margin-top:32px;border-top:1px solid var(--line);padding-top:16px;font-si
 <main>
 <header>
 <p class="eyebrow">WILLY DIGITAL</p>
-<h1>Mis <strong>juegos</strong></h1>
+<div class="titulo"><img src="icono.svg" alt="" width="84" height="84"><h1>Mis <strong>juegos</strong></h1></div>
 <p id="resumen"></p>
 </header>
 <div class="barra">
