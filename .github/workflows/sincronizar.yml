@@ -16,7 +16,7 @@ on:
         default: true
   push:
     branches: [main]
-    paths: ['index.html', 'auto-actualizar.js', 'img/**', '.github/workflows/sincronizar.yml']
+    paths: ['index.html', 'auto-actualizar.js', 'img/**', 'proyectos/bastion-blindado/**', '.github/workflows/sincronizar.yml']
 permissions:
   contents: write
   pages: write
@@ -213,6 +213,18 @@ jobs:
           npm run build
           test -s dist/index.html
           cp -a dist "$GITHUB_WORKSPACE/_site/garua"
+      - name: Compilar Bastión Blindado
+        # Un fallo del juego no debe impedir la publicación del portal.
+        continue-on-error: true
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd "$RUNNER_TEMP/build/bastion-blindado"
+          npm ci
+          npm test
+          npm run build
+          test -s dist/index.html
+          cp -a dist "$GITHUB_WORKSPACE/_site/bastion-blindado"
       - name: Construir observatorio con los últimos datos conservados
         shell: bash
         run: |
@@ -226,14 +238,14 @@ jobs:
         run: |
           set -euo pipefail
           # Cada página abierta revisa sync-status.json y se recarga cuando hay un corte nuevo (cada 2 horas).
-          # Salar Rojo y Garúa son juegos: se excluyen para no interrumpir una partida.
+          # Salar Rojo, Garúa y Bastión son juegos: se excluyen para no interrumpir una partida.
           python - <<'PY'
           import re
           from pathlib import Path
           tag='<script src="/Willy-Digital/auto-actualizar.js" defer></script>'
           n=0
           for p in Path('_site').rglob('*.html'):
-              if 'salar-rojo' in p.parts or 'garua' in p.parts: continue
+              if {'salar-rojo', 'garua', 'bastion-blindado'} & set(p.parts): continue
               try: s=p.read_text(encoding='utf-8')
               except UnicodeDecodeError: continue
               if 'auto-actualizar.js' in s: continue

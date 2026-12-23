@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>Bastión Blindado 3D</title>
+    <meta name="description" content="Arcade 3D original de tanques: defiende la baliza en 35 fases, solo o en cooperativo." />
+    <meta name="theme-color" content="#0f1727" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="./icon-180.png" />
+  </head>
+  <body>
+    <canvas id="board"></canvas>
+    <div id="hud" hidden></div>
+    <div id="touch"></div>
+    <div id="screen"><div class="panel"><p>Cargando...</p></div></div>
+    <p id="rotate">Gira el dispositivo para jugar en horizontal.</p>
+    <noscript>Este juego necesita JavaScript.</noscript>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
