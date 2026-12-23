@@ -4,19 +4,22 @@
 #pragma once
 #include "tordo.h"
 static const float YV = 61;                                                        // eje del visor
-/** El visor va aparte: el ocular queda a un palmo del ojo y necesita su propia cuota de triángulos. */
+/** El visor va aparte: el ocular queda a un palmo del ojo y necesita su propia cuota de triángulos. Con `LISO` sale sin estrías ni tornillos: la malla
+ *  final parte de esa versión, para gastar los triángulos en las curvas, y las estrías llegan en el relieve. */
+static bool LISO = false;
 static R cerni_visor(V p) {
   float ax = fabsf(p.x); R r = {1e9f, 0};
   // Visor: tubo, campana del objetivo, ocular, tres torretas y dos anillas
-  float rv = L2(p.x, p.y-YV), av = atan2f(p.y-YV, p.x), tu = umax(rv-15.2f, fabsf(p.z+8)-100, 1); float cz = lim((-66-p.z)/50, 0, 1), camp = umax(rv-mez(15.2f, 27.6f, cz*cz*(3-2*cz)), fabsf(p.z+122)-58, 1.6f); camp = umin(camp, umax(rv-28.8f, fabsf(p.z+172)-7, 1.4f), 1); float oc = lim((p.z-46)/18, 0, 1), ocu = umax(rv-mez(15.2f, 21.4f, oc*oc*(3-2*oc)), fabsf(p.z-84)-38, 1.4f); { float k = 3.14159265f/20, b = av-roundf(av/k)*k; if (p.z > 72 && p.z < 98) ocu = umax(ocu, -(L2(rv*cosf(b)-21.9f, rv*sinf(b))-.95f), .3f); }
-  float vi = umin(umin(tu, camp, 2), ocu, 2); vi = umin(vi, caja(p, {0, YV, -10}, {18.6f, 18.6f, 16}, 7), 3); vi = umax(vi, -max(rv-24.6f, p.z+168), 1); vi = umax(vi, -max(rv-17.6f, 113-p.z), 1); for (float z : {-66.f, 58.f}) vi = umax(vi, -(L2(p.z-z, rv-(z < 0 ? 15.4f : 19.5f))-.7f), .3f); une(r, vi, 4);
-  auto perilla = [&](float a, float b, float l0, float l1, float R0, float l) { float s = L2(a, b), t = atan2f(b, a), k = 3.14159265f/16, c = t-roundf(t/k)*k, d = extru(s-R0, fabsf(l-(l0+l1)*.5f)-(l1-l0)*.5f, 1.4f); if (l > l0+5 && l < l1-1.5f) d = umax(d, -(L2(s*cosf(c)-R0-.35f, s*sinf(c))-.95f), .25f); d = umax(d, -(L2(l-l0-3.4f, s-R0-.2f)-.8f), .3f); return d; };
+  float rv = L2(p.x, p.y-YV), av = atan2f(p.y-YV, p.x), tu = umax(rv-15.2f, fabsf(p.z+8)-100, 1); float cz = lim((-66-p.z)/50, 0, 1), camp = umax(rv-mez(15.2f, 27.6f, cz*cz*(3-2*cz)), fabsf(p.z+122)-58, 1.6f); camp = umin(camp, umax(rv-28.8f, fabsf(p.z+172)-7, 1.4f), 1); float oc = lim((p.z-46)/18, 0, 1), ocu = umax(rv-mez(15.2f, 21.4f, oc*oc*(3-2*oc)), fabsf(p.z-84)-38, 1.4f); { float k = 3.14159265f/20, b = av-roundf(av/k)*k; if (!LISO && p.z > 72 && p.z < 98) ocu = umax(ocu, -(L2(rv*cosf(b)-21.9f, rv*sinf(b))-.95f), .3f); }
+  float vi = umin(umin(tu, camp, 2), ocu, 2); vi = umin(vi, caja(p, {0, YV, -10}, {18.6f, 18.6f, 16}, 7), 3); vi = umax(vi, -max(rv-24.6f, p.z+168), 1); vi = umax(vi, -max(rv-17.6f, 113-p.z), 1); if (!LISO) for (float z : {-66.f, 58.f}) vi = umax(vi, -(L2(p.z-z, rv-(z < 0 ? 15.4f : 19.5f))-.7f), .3f); une(r, vi, 4);
+  auto perilla = [&](float a, float b, float l0, float l1, float R0, float l) { float s = L2(a, b), t = atan2f(b, a), k = 3.14159265f/16, c = t-roundf(t/k)*k, d = extru(s-R0, fabsf(l-(l0+l1)*.5f)-(l1-l0)*.5f, 1.4f); if (!LISO && l > l0+5 && l < l1-1.5f) d = umax(d, -(L2(s*cosf(c)-R0-.35f, s*sinf(c))-.95f), .25f); if (!LISO) d = umax(d, -(L2(l-l0-3.4f, s-R0-.2f)-.8f), .3f); return d; };
   une(r, perilla(p.x, p.z+10, YV+17, YV+40, 13.4f, p.y), 4); une(r, perilla(p.y-YV, p.z+10, 17, 37, 12.4f, p.x), 4); une(r, perilla(p.y-YV, p.z+10, 17, 34, 14, -p.x), 4);
   une(r, umax(umax(rv-22.6f, 19.2f-rv, .8f), fabsf(p.z-121)-4, 1.6f), 1);                                                                                                     // goma del ocular
   une(r, umax(rv-17.8f, fabsf(p.z-114+rv*rv*.006f)-.7f, .3f), 15); une(r, umax(rv-24.8f, fabsf(p.z+170-rv*rv*.004f)-.7f, .3f), 15);
-  for (float z : {-46.f, 34.f}) { float a = umax(umax(caja2(p.x, p.y-YV, 20.4f, 20.4f, 13), rv-20.8f, 1), fabsf(p.z-z)-8.5f, 1.4f), b = caja(p, {0, 36, z}, {14.4f, 10, 8.5f}, 2); a = umin(a, b, 5); a = umax(a, -(rv-15.0f), .2f); a = umax(a, -max(fabsf(p.y-YV)-.7f, 15.f-ax), .3f); une(r, a, 0); for (float s : {-5.f, 5.f}) { float k = L2(ax-18.2f, p.z-z-s); r.d = umax(r.d, -max(k-2.2f, YV+9.5f-p.y), .3f); une(r, umax(k-1.8f, fabsf(p.y-YV-7)-5, .5f), 2); } }
+  for (float z : {-46.f, 34.f}) { float a = umax(umax(caja2(p.x, p.y-YV, 20.4f, 20.4f, 13), rv-20.8f, 1), fabsf(p.z-z)-8.5f, 1.4f), b = caja(p, {0, 36, z}, {14.4f, 10, 8.5f}, 2); a = umin(a, b, 5); a = umax(a, -(rv-15.0f), .2f); a = umax(a, -max(fabsf(p.y-YV)-.7f, 15.f-ax), .3f); une(r, a, 0); if (!LISO) for (float s : {-5.f, 5.f}) { float k = L2(ax-18.2f, p.z-z-s); r.d = umax(r.d, -max(k-2.2f, YV+9.5f-p.y), .3f); une(r, umax(k-1.8f, fabsf(p.y-YV-7)-5, .5f), 2); } }
   return r;
 }
+static R cerni_visorl(V p) { LISO = true; return cerni_visor(p); }
 static R cerniP(V p, int parte) {
   float ax = fabsf(p.x), ro = L2(p.x, p.y);
   if (parte == 2) { float mz = p.z+60, mg = umax(caja2(p.x, mz, 11.2f, 22.5f, 3), umax(p.y+30, -126-p.y, .5f), .8f); for (float z : {-9.f, 9.f}) mg = umax(mg, -max(caja2(p.y+82, mz-z, 34, 3.4f, 3.2f), 10.3f-ax), .5f); for (int i = 0; i < 4; i++) mg = umax(mg, -max(L2(p.y+58+i*16, ax-11.8f)-1.2f, fabsf(mz)-17), .4f); R q = {mg, 0}; float t = umax(caja2(p.x, mz+1, 13.4f, 26, 5), fabsf(p.y+128)-5, 1.8f); if (p.y > -131) { float k = p.z-roundf(p.z/4)*4; t = umax(t, -(L2(k, ax-13.7f)-1.1f), .4f); } une(q, t, 1); float ca = umax(L2(p.x, p.y+27)-5.6f, fabsf(mz+2)-19, 1); une(q, ca, 7); return q; }

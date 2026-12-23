@@ -49,6 +49,7 @@ async function entrar(p: Partida | null): Promise<boolean> {
       const e = new Escena(render); let a = 0, b = 0; const ver = () => barra((a * .32 + b * .66)); ajustarTamano(); e.tamano(innerWidth, innerHeight, 1, 1); esc = e; e.n.motor.U.uExpo.value = expo();
       await Promise.all([e.preparar(f => { a = f; ver(); }), e.traer(zona, camara, f => { b = f; ver(); })]); e.efectos.alCaer = q => sonido.casquillo(q); juego = new Juego(e, entrada, sonido, camara); sonido.visible = (a, b, c, d, f, g) => e.mundo.visible(a, b, c, d, f, g);
     }
+    if (p?.arma.actual && p.arma.actual !== 'vencejo') await esc.arma3d.traer(p.arma.actual, esc.personajes);   // sigue con el arma que tenía en la mano
     const prep = performance.now(); ajustarTamano(); juego!.empezar(p?.dif ?? ajustes.dif, p); ubicar(); await esc.n.motor.compilar(camara); esc.calentar(camara, juego!.jugador, juego!.arma); barra(1); carga = { fin: performance.now(), ms: performance.now() - ini, prep: performance.now() - prep, mb: (performance.getEntriesByType('resource').slice(n) as PerformanceResourceTiming[]).reduce((s, r) => s + r.encodedBodySize, 0) / 1e6 }; return true;
   } catch (e) {
     console.warn('No se pudo cargar', zona, e); salir(); menu('menu'); texto('#m-datos', `No se pudo cargar (${e instanceof Error ? e.message : e}). Revisa la conexión y vuelve a intentarlo.`); return false;
@@ -63,7 +64,7 @@ function ubicar() { const j = juego!.jugador, m = modo === 'muerte'; camara.posi
 /** De dónde se abrió el mapa o el manual: al cerrarlos se vuelve ahí. */
 let desdeJuego = false; const consejos = new Consejos();
 function reanudar() {
-  desdeJuego = false; sonido.menu(false); modo = 'juego'; entrada.limpiar(); cerrarHojas(); $('#menu').hidden = $('#portada').hidden = $('#plano').hidden = true; $('#hud').hidden = false; rend.reiniciar(); medirMapa(); if (vertical.matches) return menu('pausa'); entrada.tomar();
+  desdeJuego = false; sonido.menu(false); modo = 'juego'; entrada.limpiar(); cerrarHojas(); $('#menu').hidden = $('#portada').hidden = $('#plano').hidden = true; $('#hud').hidden = false; rend.reiniciar(); medirMapa(); if (vertical.matches) return menu('pausa'); entrada.tomar(true);
 }
 /** La pantalla de carga se quita cuando ya se dibujó la partida: antes se alcanzaría a ver el último cuadro de la preparación. */
 const destapar = async () => { for (let i = 0; i < 3; i++) await new Promise(r => requestAnimationFrame(r)); $('#carga').hidden = true; };
@@ -110,7 +111,7 @@ const cerrarHoja = () => { if (desdeJuego) reanudar(); else cerrarHojas(); };
 const AJUSTES: Boton = ['m-ajustes', 'Ajustes', () => hoja('#m-panel')], MANUAL: Boton = ['m-manual-abrir', 'Manual', () => manual()], MAPA: Boton = ['m-mapa', 'Mapa', () => abrirMapa()], SALIR: Boton = ['m-salir', 'Menú principal', () => { salir(); menu('menu'); }];
 let perdida = false; const vertical = matchMedia('(orientation:portrait) and (max-width:700px)');
 function menu(m: 'menu' | 'pausa' | 'muerte' | 'final') {
-  modo = m; entrada.limpiar(); entrada.soltar(); $('#hud').hidden = $('#plano').hidden = $('#empieza').hidden = true; $('#menu').hidden = false; cerrarHojas(); $('#portada').hidden = !!esc && m !== 'menu' && !perdida; $('#m-dif').hidden = m !== 'menu' || perdida; $('#menu').className = m;
+  modo = m; desdeJuego = false; entrada.limpiar(); entrada.soltar(); $('#hud').hidden = $('#plano').hidden = $('#empieza').hidden = true; $('#menu').hidden = false; cerrarHojas(); $('#portada').hidden = !!esc && m !== 'menu' && !perdida; $('#m-dif').hidden = m !== 'menu' || perdida; $('#menu').className = m;
   if (perdida) {
     texto('#m-titulo', 'Se perdió la imagen'); texto('#m-texto', 'Safari liberó la memoria gráfica del juego. Vuelve a cargarlo para seguir: tu avance está guardado.'); texto('#m-datos', ''); ponerLista([]); botones(['m-recargar', 'Volver a cargar', () => location.reload()]); return;
   }
@@ -202,7 +203,7 @@ entrada.alTeclear = c => {
 };
 /** Textos que dependen de con qué se juega o de las teclas elegidas. */
 function rotular() {
-  $('#atajos').innerHTML = conTeclas('{mapa}|{manual}|{pausa}').split('|').map((t, i) => `<span>${t}${['Mapa', 'Manual', 'Pausa'][i]}</span>`).join(''); texto('#b-usar kbd', tecla('usar')); $('#a-parte-teclas').textContent = entrada.modo === 'raton' ? 'Teclas' : 'Botones';
+  $('#atajos').innerHTML = conTeclas('{mapa}|{manual}|{pausa}').split('|').map((t, i) => `<span>${t}${['Mapa', 'Manual', 'Pausa'][i]}</span>`).join(''); texto('#b-usar kbd', tecla('usar')); $('#a-parte-teclas').textContent = entrada.modo === 'raton' ? 'Teclas' : 'Botones'; texto('#girar p', entrada.modo === 'raton' ? 'Ensancha la ventana para jugar' : 'Gira el teléfono a horizontal');
   $('#empieza ul').innerHTML = ([['{adelante}{izquierda}{atras}{derecha}', 'Caminar'], ['<kbd>Ratón</kbd>', 'Mirar'], ['{fuego}', 'Disparar o atacar'], ['{apuntar}', 'Apuntar, o visor'], ['{correr}', 'Correr'], ['{agachar}', 'Agacharse'], ['{recargar}', 'Recargar'], ['{golpe}', 'Cuchillada rápida'], ['<kbd>1</kbd> a <kbd>5</kbd>', 'Cambiar de arma, o la rueda'], ['{usar}', 'Usar y hackear (mantener)']] as const).map(([t, d]) => `<li><span>${t.startsWith('<') ? t : conTeclas(t)}</span><span>${d}</span></li>`).join(''); $('#empieza p').innerHTML = conTeclas('{mapa} abre el mapa y {manual} el manual completo. Las teclas se cambian en Ajustes.');
   if (!$('#m-manual').hidden && parteManual) verManual(parteManual); medirMapa();
 }

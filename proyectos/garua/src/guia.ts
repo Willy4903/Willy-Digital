@@ -32,7 +32,7 @@ export class Guia {
   }
   actualizar(dt: number) {
     const J = this.J, j = J.jugador.p; this.t -= dt; const r = this.ruta; while (r.length > 1 && dist(r[0], j) < .8) r.shift(); this.medir(); if (this.t > 0) return; this.t = .3;
-    const m = this.destino(), k = m ? m.id + J.zona + J.esperando + J.cerrojos : ''; this.meta = m; if (!m) { this.ruta = []; this.clave = ''; return; } if (k === this.clave && dist(j, this.desde) < .9) return; this.clave = k; this.desde = { x: j.x, z: j.z }; this.ruta = this.calcular(m); this.medir();
+    const m = this.destino(), k = m ? m.id + J.zona + J.esperando + J.cerrojos : ''; this.meta = m; if (!m) { this.ruta = []; this.clave = ''; return; } if (k === this.clave && dist(j, this.desde) < .9) return; this.clave = k; this.desde = { x: j.x, z: j.z }; this.ruta = this.calcular(m); const f = this.ruta.at(-1); if (f && f !== m && dist(f, m) > .3) this.ruta.push(m); this.medir();   // la malla termina en la celda libre más cercana: el último tramo llega al punto exacto
   }
   private medir() { let d = 0, a: Punto = this.J.jugador.p; for (const q of this.ruta) { d += dist(a, q); a = q; } this.metros = d; }
 }

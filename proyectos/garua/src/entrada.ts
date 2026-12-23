@@ -14,7 +14,7 @@ export class Entrada {
   /** El navegador no deja atrapar el ratón (por ejemplo, dentro de otra página): se juega igual, con el puntero suelto. */ libre = false;
   alCambiarModo: (m: Modo) => void = () => {}; /** El jugador soltó el ratón con Esc o cambió de ventana. */ alPerder: () => void = () => {}; /** Teclas que funcionan también fuera de la partida. */ alTeclear: (codigo: string) => boolean = () => false;
   private dx = 0; private dy = 0; private pulsos = new Set<string>(); private abajo = new Map<Accion, number>(); private palancaId = -1; private ox = 0; private oy = 0; private miradas = new Map<number, { x: number; y: number }>(); private palanca = $('#palanca'); private perilla = $('#palanca i');
-  private tomado = false; private pedido = false; private tSalida = -1e4; private tGesto = -1e4; /** El juego avisa cuando se mira por el visor: ahí correr significa contener la respiración. */ conVisor = false; private rueda = 0; private tRueda = 0; private bx = 0; private by = 0; private tBorde = 0; private centrado = false;
+  private tomado = false; private pedido = false; private intento = 0; private tSalida = -1e4; private tGesto = -1e4; /** El juego avisa cuando se mira por el visor: ahí correr significa contener la respiración. */ conVisor = false; private rueda = 0; private tRueda = 0; private bx = 0; private by = 0; private tBorde = 0; private centrado = false;
 
   constructor(private activo: () => boolean) {
     const izq = $('#zona-izq'), der = $('#zona-der'); document.documentElement.dataset.modo = this.modo;
@@ -59,7 +59,7 @@ export class Entrada {
       if (!this.activo() || this.modo !== 'raton') return; e.preventDefault(); const n = performance.now(); if (n - this.tRueda > 250) this.rueda = 0; this.tRueda = n; this.rueda += e.deltaMode ? e.deltaY * 40 : e.deltaY;   // los paneles táctiles mandan muchos pasos chicos: se juntan
       if (Math.abs(this.rueda) >= 50) { const c = this.rueda > 0 ? 'WheelDown' : 'WheelUp'; this.rueda = 0; this.baja(c); this.sube(c); }
     }, { passive: false });
-    document.addEventListener('pointerlockchange', () => { const antes = this.tomado; this.tomado = !!document.pointerLockElement; if (this.tomado) { this.esperaClic = this.libre = false; this.pedido = false; } else if (antes) { this.tSalida = performance.now(); if (this.activo() && !this.soltado) this.alPerder(); } this.soltado = false; });
+    document.addEventListener('pointerlockchange', () => { const antes = this.tomado; this.tomado = !!document.pointerLockElement; if (this.tomado) { this.esperaClic = this.libre = false; this.pedido = false; if (!this.activo()) this.soltar(); } else if (antes) { this.tSalida = performance.now(); if (this.activo() && !this.soltado) this.alPerder(); } this.soltado = false; });
     document.addEventListener('pointerlockerror', () => this.fallo());
     addEventListener('blur', () => { if (this.activo() && this.modo === 'raton') this.alPerder(); });
     // Ctrl + W con el dedo en la W cierra la pestaña: solo en ese caso se pide confirmación
@@ -70,10 +70,10 @@ export class Entrada {
 
   // ---------- Atrapar el ratón ----------
   private soltado = false;
-  /** Pide el ratón. El navegador solo lo entrega poco después de un clic: si la carga tardó más que eso, se espera otro. */
-  tomar() {
-    if (this.modo !== 'raton' || this.tomado || this.pedido) return; if (this.libre) { this.esperaClic = false; return; } const l = $('#lienzo'); if (!l.requestPointerLock) { this.libre = true; this.esperaClic = false; return; }
-    this.pedido = true; try { (l.requestPointerLock() as unknown as Promise<void> | undefined)?.catch?.(() => this.fallo()); } catch { this.fallo(); }
+  /** Pide el ratón. El navegador solo lo entrega poco después de un clic: si la carga tardó más que eso, se espera otro. `otraVez` vuelve a intentarlo aunque antes no se haya podido. */
+  tomar(otraVez = false) {
+    if (otraVez) this.libre = false; if (this.modo !== 'raton' || this.tomado || this.pedido) return; if (this.libre) { this.esperaClic = false; return; } const l = $('#lienzo'); if (!l.requestPointerLock) { this.libre = true; this.esperaClic = false; return; }
+    this.pedido = true; const n = ++this.intento; setTimeout(() => { if (n === this.intento && !this.tomado) this.fallo(); }, 1500); try { (l.requestPointerLock() as unknown as Promise<void> | undefined)?.catch?.(() => this.fallo()); } catch { this.fallo(); }
   }
   private fallo() {
     if (!this.pedido) return; this.pedido = false; if (!this.activo() || this.modo !== 'raton') return; const ahora = performance.now(), gesto = navigator.userActivation?.isActive ?? ahora - this.tGesto < 900;

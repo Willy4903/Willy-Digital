@@ -14,5 +14,5 @@ for a in "$@"; do case $a in
   manosl) pieza lapa_mano .5 5200; uv manosl lapa_mano=1;;
   filos) pieza colibri .3 5600; pieza hacha .4 5200; uv filos colibri=1.2 hacha=.8;;
   manosf) pieza filo_der .5 5600; uv manosf filo_der=1;;
-  cerni) pieza cerni_cuerpo .5 13000; pieza cerni_visor .4 10500; pieza cerni_cargador .45 900; pieza cerni_cierre .35 800; pieza cerni_gatillo .3 260; uv cerni cerni_cuerpo=1 cerni_visor=1.1 cerni_cargador=.8 cerni_cierre=.5 cerni_gatillo=.8;;
+  cerni) pieza cerni_cuerpo .5 13000; pieza cerni_visor .4 9000; pieza cerni_visorl .4 11000; mv $A/cerni_visorl_lp.bin $A/cerni_visor_lp.bin; pieza cerni_cargador .45 900; pieza cerni_cierre .35 800; pieza cerni_gatillo .3 260; uv cerni cerni_cuerpo=1 cerni_visor=1.1 cerni_cargador=.8 cerni_cierre=.5 cerni_gatillo=.8;;
 esac; done

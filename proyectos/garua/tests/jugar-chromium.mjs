@@ -102,7 +102,7 @@ await p.tap('#b-pausa'); await p.tap('#m-ajustes'); await p.tap('#a-parte-teclas
   await p.setViewportSize({ width: 852, height: 310 }); await p.waitForTimeout(300); await p.screenshot({ path: carpeta + 'giro-bajo.png' });
 } else {
   // Ajustes y licencias
-  await p.tap('#m-ajustes'); await p.tap('#a-licencias summary'); await p.waitForFunction(() => document.querySelector('#a-licencias pre').textContent.length > 5000, null, { timeout: 5000 }).catch(() => {});
+  await p.tap('#m-ajustes'); await p.tap('#a-partes button:nth-child(3)'); await p.tap('#a-licencias summary'); await p.waitForFunction(() => document.querySelector('#a-licencias pre').textContent.length > 5000, null, { timeout: 5000 }).catch(() => {});
   ver('muestra las licencias', await p.evaluate(() => /Microsoft Rocketbox/.test(document.querySelector('#a-licencias pre').textContent))); await p.screenshot({ path: carpeta + 'ajustes.png' }); await p.tap('#a-volver');
 
   // Medición: cancelar a mitad, terminar, copiar y desplazar la tabla
@@ -116,7 +116,7 @@ await p.tap('#b-pausa'); await p.tap('#m-ajustes'); await p.tap('#a-parte-teclas
 
   // Brillo en vivo
   await zona('muelle'); const expo = () => p.evaluate(() => __garua.esc.n.motor.U.uExpo.value); const e0 = await expo();
-  await p.tap('#b-pausa'); await p.waitForSelector('#m-ajustes'); await p.tap('#m-ajustes'); await p.evaluate(() => { const i = document.querySelector('#a-brillo'); i.value = '150'; i.dispatchEvent(new Event('input')); }); ver('el brillo cambia al momento', Math.abs(await expo() / e0 - 1.5) < .01); await p.waitForTimeout(500); await p.screenshot({ path: carpeta + 'brillo.png' }); await p.tap('#a-volver'); await p.tap('#m-seguir'); await jugando();
+  await p.tap('#b-pausa'); await p.waitForSelector('#m-ajustes'); await p.tap('#m-ajustes'); await p.tap('#a-partes button:nth-child(3)'); await p.evaluate(() => { const i = document.querySelector('#a-brillo'); i.value = '150'; i.dispatchEvent(new Event('input')); }); ver('el brillo cambia al momento', Math.abs(await expo() / e0 - 1.5) < .01); await p.waitForTimeout(500); await p.screenshot({ path: carpeta + 'brillo.png' }); await p.tap('#a-volver'); await p.tap('#m-seguir'); await jugando();
 
   // Vertical: avisa y pausa; al volver a horizontal se puede seguir
   await p.setViewportSize({ width: 393, height: 852 }); await p.waitForTimeout(800); a = await est(); ver('aviso para girar y pausa', a.modo === 'pausa' && await p.isVisible('#girar'));

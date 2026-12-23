@@ -40,8 +40,8 @@ export class Escena {
   async preparar(avance: (f: number) => void) {
     const l = this.personajes; l.avance = avance; const [a, m, v] = await Promise.all([Arma3D.cargar(this.n, l), ModeloGuardia.cargar(this.n, l), Vigias.cargar(this.n, l)]); this.arma3d = a; a.alMostrar = (id, p, t) => this.vigias.mostrar(id, p, t); this.modelo = m; this.vigias = v; this.efectos = new Efectos(this.n, this.mundo);
   }
-  /** Las otras armas y la Lapa llegan con la partida en marcha. */
-  async traerArmas() { const l = this.personajes, a = this.arma3d; l.avance = () => {}; if (a.conLapa && a.tiene('pelicano') && a.tiene('hacha')) return; await a.traer('colibri', l); await a.traer('cernicalo', l); await a.traerLapa(l); await a.traer('hacha', l); await a.traer('tordo', l); await a.traer('pelicano', l); }
+  /** Las otras armas y la Lapa llegan con la partida en marcha: primero las que el jugador ya lleva. */
+  async traerArmas(lleva: Iterable<IdArma> = []) { const l = this.personajes, a = this.arma3d; l.avance = () => {}; if (a.conLapa && a.tiene('pelicano') && a.tiene('hacha')) return; for (const k of lleva) await a.traer(k, l); await a.traerLapa(l); for (const k of ['colibri', 'cernicalo', 'hacha', 'tordo', 'pelicano'] as const) await a.traer(k, l); }
   /** Trae una zona. Con el juego en marcha, `suave` reparte el trabajo entre cuadros. */
   async traer(z: Zona, cam: THREE.Camera, avance: (f: number) => void = () => {}) { if (this.listas.has(z)) return; await this.n.cargarZona(z, avance); if (!this.n.zonas.has(z)) return; await this.n.motor.compilar(cam); await this.n.subirMallas(z); this.nav.recalcular(); this.listas.add(z); }
   tiene(z: Zona) { return this.listas.has(z); }

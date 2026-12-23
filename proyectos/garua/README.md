@@ -69,7 +69,7 @@ Menú, "Medir rendimiento". Dura cerca de un minuto y termina en una tabla con e
 
 Al empezar se baja lo común y el muelle. La zona siguiente llega en segundo plano mientras se juega, con un tope de 3 ms por cuadro para subirla a la GPU. La puerta entre dos zonas se traba al cruzarla y la anterior sale de la memoria: nunca hay más de dos a la vez. Las texturas que comparten dos zonas no se vuelven a pedir.
 
-Peso medido con `jugar-chromium.mjs descarga`: 36,7 MB antes de poder jugar; ya jugando, PESO_ARMAS MB de armas y música, 50,6 MB de la estación, 8,8 MB de servidores y 10,1 MB del hangar.
+Peso medido con `jugar-chromium.mjs descarga`: 36,8 MB antes de poder jugar; ya jugando, 14,9 MB de armas y música, 50,6 MB de la estación, 8,8 MB de servidores y 10,1 MB del hangar.
 
 ## Luz
 

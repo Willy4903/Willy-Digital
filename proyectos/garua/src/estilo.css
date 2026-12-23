@@ -75,7 +75,7 @@ kbd{display:inline-block;min-width:23px;padding:2px 6px;border:1px solid #ffffff
 #b-usar i{position:absolute;inset:0;background:#ffb45c80;transform:scaleX(0);transform-origin:0 0}
 
 /* Teléfono: el lugar y los avisos no pisan el objetivo, y los seis botones de la pausa caben en una fila */
-[data-modo=tactil] #rotulo{top:calc(var(--st) + 86px)}[data-modo=tactil] #aviso{top:41%}[data-modo=tactil] #menu{padding-left:calc(var(--sl) + 16px);padding-right:calc(var(--sr) + 16px)}[data-modo=tactil] #menu nav button{padding:0 13px}
+[data-modo=tactil] #rotulo{top:calc(var(--st) + 86px)}[data-modo=tactil] #aviso{top:41%}[data-modo=tactil] #menu{padding-left:calc(var(--sl) + 16px);padding-right:calc(var(--sr) + 16px)}[data-modo=tactil] #menu nav button{padding:0 13px}[data-modo=tactil] #m-contenido{max-width:600px}#m-texto{max-width:470px}#m-dif{width:100%;max-width:470px}
 /* Computadora: vida y balas abajo a la derecha, sobre la barra de armas */
 [data-modo=raton] #b-usar{display:flex;gap:10px;align-items:center;border-radius:8px;height:48px;top:64%}[data-modo=raton] #b-usar[hidden]{display:none}
 [data-modo=raton] #armas{right:24px;bottom:20px;grid-auto-flow:column;pointer-events:none}[data-modo=raton] #armas button{opacity:.82}[data-modo=raton] #hud #armas button.puesta{opacity:1;width:104px}[data-modo=raton] #m-contenido{max-width:600px}[data-modo=raton] #hud #armas button.puesta svg{width:66px;height:25px}[data-modo=raton] #armas button.sin{opacity:.42}

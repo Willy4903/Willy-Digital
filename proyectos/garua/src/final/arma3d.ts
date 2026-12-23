@@ -108,7 +108,10 @@ export class Arma3D {
 
   private material(def: Record<string, string>, t: Record<string, THREE.Texture>, n?: string) { return this.p.motor.propio({ vert: VERT, frag: 'uniform vec3 uFocoArma;\n' + FRAG, def, uni: { ...this.U, tTela: u(this.tramas.tela), tGam: u(this.tramas.gamuza), ...(n ? { tC: u(t.c), tN: u(t.n), tO: u(t.o) } : {}) } }); }
   private async atlas(c: Lote, n: string) { const [a, b, o] = await Promise.all(['color', 'normal', 'orm'].map(k => c.textura(`arma/${n}_${k}.ktx2`, { aniso: 4 }))); return { c: a, n: b, o }; }
-  async traer(id: IdArma, c: Lote) {
+  private enCurso = new Map<IdArma, Promise<void>>();
+  /** Si el arma ya se está cargando, devuelve la misma espera. */
+  traer(id: IdArma, c: Lote): Promise<void> { const v = this.enCurso.get(id); if (v) return v; const p = this.traer1(id, c).finally(() => this.enCurso.delete(id)); this.enCurso.set(id, p); return p; }
+  private async traer1(id: IdArma, c: Lote) {
     if (this.modelos.has(id)) return; const F = CARPETA[id], [g, metal, manos, otra] = await Promise.all([c.modelo(`arma/${F.glb}.glb`), this.atlas(c, F.metal), this.atlas(c, F.manos), F.izq ? this.atlas(c, F.izq) : null]), mA = this.material({}, metal, 'a'), mG = this.material({ GUANTE: '' }, manos, 'm'), mI = otra ? this.material({ GUANTE: '' }, otra, 'm') : mG, mM = this.material({ MANGA: '' }, {}); (g as any).scene.updateMatrixWorld(true);
     const m: Modelo = { id, cuerpo: new THREE.Group(), izq: new THREE.Group(), carga: new THREE.Group(), piezas: {}, base: {}, fogon: null as any }, S = POSTURA[id];
     for (const x of [...(g as any).scene.children] as THREE.Mesh[]) {
