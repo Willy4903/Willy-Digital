@@ -55,77 +55,106 @@ export class Input {
     this.root.querySelectorAll<HTMLElement>('.knob').forEach((k) => (k.style.transform = ''));
   }
 
-  /** Dibuja los controles táctiles; con dos jugadores se reparten la pantalla. */
+  /**
+   * Controles táctiles. Con un jugador, la mitad izquierda entera es joystick
+   * (aparece donde se apoya el pulgar) y la derecha entera dispara. Con dos,
+   * cada uno tiene su joystick y su botón.
+   */
   build(players: 1 | 2, showTouch: boolean): void {
     this.players = players;
     this.reset();
     this.root.innerHTML = '';
     if (!showTouch) return;
+    const add = (tag: string, cls: string, text = '') => {
+      const el = document.createElement(tag);
+      el.className = cls;
+      el.textContent = text;
+      this.root.append(el);
+      return el;
+    };
     const two = players === 2;
     for (let p = 0; p < players; p++) {
-      const right = two && p === 1;
-      const stick = document.createElement('div');
-      stick.className = `stick ${right ? 'right' : 'left'}`;
+      const side = p === 1 ? 'right' : 'left';
+      const stick = add('div', `stick ${side}`);
       stick.innerHTML = '<div class="knob"></div>';
-      const fire = document.createElement('button');
-      fire.className = `fire ${two ? `two ${right ? 'right' : 'left'}` : 'right'}`;
-      fire.textContent = two ? `FUEGO ${p + 1}` : 'FUEGO';
-      this.root.append(stick, fire);
-      this.bindStick(stick, p);
-      this.bindFire(fire, p);
+      const fire = add('div', `fire ${two ? `two ${side}` : 'right'}`, two ? `FUEGO ${p + 1}` : 'FUEGO');
+      this.bindStick(two ? stick : add('div', 'zone left'), stick, p, !two);
+      this.bindFire(two ? fire : add('div', 'zone right'), fire, p);
     }
+    // Safari: sin esto aparecen la lupa, el zoom por doble toque y el arrastre de página.
+    for (const el of this.root.children) el.addEventListener('touchstart', (e) => e.preventDefault(), { passive: false });
   }
 
-  private bindStick(el: HTMLElement, p: number): void {
-    const knob = el.firstElementChild as HTMLElement;
+  private bindStick(area: HTMLElement, stick: HTMLElement, p: number, floating: boolean): void {
+    const knob = stick.firstElementChild as HTMLElement;
+    const t = this.touch[p];
     let pointer: number | null = null;
+    let cx = 0;
+    let cy = 0;
+    let max = 40;
     const move = (e: PointerEvent) => {
       if (e.pointerId !== pointer) return;
-      const r = el.getBoundingClientRect();
-      const dx = e.clientX - (r.left + r.width / 2);
-      const dy = e.clientY - (r.top + r.height / 2);
+      let dx = e.clientX - cx;
+      let dy = e.clientY - cy;
       const len = Math.hypot(dx, dy);
-      const max = r.width * 0.32;
-      const k = len > max ? max / len : 1;
-      knob.style.transform = `translate(${dx * k}px, ${dy * k}px)`;
-      const t = this.touch[p];
-      if (len < r.width * 0.1) {
+      if (len > max) {
+        // El centro sigue al pulgar: invertir la marcha responde de inmediato.
+        const pull = floating ? 1 - max / len : 0;
+        cx += dx * pull;
+        cy += dy * pull;
+        dx *= max / len;
+        dy *= max / len;
+      }
+      knob.style.transform = `translate(${dx}px, ${dy}px)`;
+      if (len < 9) {
         t.dir = null;
         return;
       }
       // Histéresis para que las diagonales no alternen de dirección.
-      const horizontal = t.dir === 1 || t.dir === 3 ? Math.abs(dx) * 1.3 > Math.abs(dy) : Math.abs(dx) > Math.abs(dy) * 1.3;
+      const horizontal = t.dir === 1 || t.dir === 3 ? Math.abs(dx) * 1.3 > Math.abs(dy) : Math.abs(dx) > Math.abs(dy) * (t.dir === null ? 1 : 1.3);
       t.dir = (horizontal ? (dx > 0 ? 1 : 3) : dy > 0 ? 2 : 0) as Dir;
     };
     const end = (e: PointerEvent) => {
       if (e.pointerId !== pointer) return;
       pointer = null;
-      this.touch[p].dir = null;
+      t.dir = null;
       knob.style.transform = '';
+      stick.style.transform = '';
+      stick.classList.remove('on');
     };
-    el.addEventListener('pointerdown', (e) => {
+    area.addEventListener('pointerdown', (e) => {
+      if (pointer !== null) return;
       pointer = e.pointerId;
-      el.setPointerCapture(e.pointerId);
+      area.setPointerCapture(e.pointerId);
+      stick.style.transform = '';
+      const r = stick.getBoundingClientRect();
+      cx = r.left + r.width / 2;
+      cy = r.top + r.height / 2;
+      max = floating ? 28 : r.width * 0.32;
+      if (floating) {
+        stick.style.transform = `translate(${e.clientX - cx}px, ${e.clientY - cy}px)`;
+        cx = e.clientX;
+        cy = e.clientY;
+      }
+      stick.classList.add('on');
       move(e);
-      e.preventDefault();
     });
-    el.addEventListener('pointermove', move);
-    el.addEventListener('pointerup', end);
-    el.addEventListener('pointercancel', end);
-    el.addEventListener('lostpointercapture', end);
+    area.addEventListener('pointermove', move);
+    for (const type of ['pointerup', 'pointercancel', 'lostpointercapture'] as const) area.addEventListener(type, end);
   }
 
-  private bindFire(el: HTMLElement, p: number): void {
-    const off = () => (this.touch[p].fire = false);
-    el.addEventListener('pointerdown', (e) => {
+  private bindFire(area: HTMLElement, button: HTMLElement, p: number): void {
+    area.addEventListener('pointerdown', (e) => {
       this.touch[p].fire = true;
       this.fireTap[p] = true;
-      el.setPointerCapture(e.pointerId);
-      e.preventDefault();
+      button.classList.add('on');
+      area.setPointerCapture(e.pointerId);
     });
-    el.addEventListener('pointerup', off);
-    el.addEventListener('pointercancel', off);
-    el.addEventListener('lostpointercapture', off);
+    const off = () => {
+      this.touch[p].fire = false;
+      button.classList.remove('on');
+    };
+    for (const type of ['pointerup', 'pointercancel', 'lostpointercapture'] as const) area.addEventListener(type, off);
   }
 
   private gamepad(i: number): Pad {
