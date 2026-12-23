@@ -33,6 +33,7 @@ export const INICIO = { x: 0, z: 46.4, yaw: 0 };
 export const zonaDe = (x: number, z: number): Zona => z > -.05 ? 'muelle' : z > -28 ? 'base' : x > 2 ? 'hangar' : 'servidores';
 
 import type { Parada } from '../guardia';
+import type { IdArma } from '../arsenal';
 const PI = Math.PI;
 /** Rondas. `dif` es la dificultad mínima en que aparece el guardia: 0 Llovizna, 1 Garúa, 2 Temporal. */
 export const GUARDIAS: { id: string; zona: Zona; dif: number; ronda: Parada[] }[] = [
@@ -63,9 +64,9 @@ export const REFUERZOS: Record<Zona, { x: number; z: number }[]> = {
   servidores: [{ x: -16.9, z: -29.4 }, { x: .9, z: -44.6 }, { x: -2.9, z: -29.8 }], hangar: [{ x: 32.6, z: -36.0 }, { x: 13.0, z: -29.8 }, { x: 8.6, z: -60.4 }, { x: 22.6, z: -31.0 }],
 };
 
-/** Cajas de munición y el armero de la sala de guardia. */
-export const MUNICION: { id: string; zona: Zona; x: number; y: number; z: number; escopeta?: boolean }[] = [
-  { id: 'armero', zona: 'base', x: 14.5, y: 1.0, z: -11.9, escopeta: true }, { id: 'cm', zona: 'base', x: 8.95, y: .85, z: -12.62 }, { id: 'cs', zona: 'servidores', x: -13.9, y: .9, z: -29.1 }, { id: 'ch', zona: 'hangar', x: 14.6, y: .95, z: -49.6 }, { id: 'ch2', zona: 'hangar', x: 17.4, y: .95, z: -28.7 },
+/** Cajas de munición, el armero de la sala de guardia y la hachuela del vestíbulo. */
+export const MUNICION: { id: string; zona: Zona; x: number; y: number; z: number; arma?: IdArma }[] = [
+  { id: 'armero', zona: 'base', x: 14.5, y: 1.0, z: -11.9, arma: 'pelicano' }, { id: 'hachuela', zona: 'base', x: -3.57, y: 1.4, z: -5.8, arma: 'hacha' }, { id: 'cm', zona: 'base', x: 8.95, y: .85, z: -12.62 }, { id: 'cs', zona: 'servidores', x: -13.9, y: .9, z: -29.1 }, { id: 'ch', zona: 'hangar', x: 14.6, y: .95, z: -49.6 }, { id: 'ch2', zona: 'hangar', x: 17.4, y: .95, z: -28.7 },
 ];
 export type Suelo = 'madera' | 'mojado' | 'baldosa' | 'concreto' | 'metal' | 'tecnico';
 /** Qué se pisa en cada lugar, para que los pasos suenen distinto. */

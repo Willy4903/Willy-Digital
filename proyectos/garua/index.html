@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Garúa</title>
-<meta name="claude:search" content="Juego de espías en primera persona para teléfono en horizontal, con controles táctiles. Una misión completa de 8 a 10 minutos en una base secreta de la costa, de noche y con lluvia: muelle, pasillos, sala de servidores y hangar, con sigilo o en combate, cámaras que se hackean, tres armas y tres dificultades. Shooter, sigilo, infiltración, 3D.">
+<meta name="claude:search" content="Juego de espías en primera persona para teléfono en horizontal y para computadora con teclado y ratón. Una misión completa de 8 a 10 minutos en una base secreta de la costa, de noche y con lluvia: muelle, pasillos, sala de servidores y hangar, con sigilo o en combate, mapa con la ruta, cámaras que se hackean, fusil con visor de francotirador, cuchillo, seis armas en total y tres dificultades. Shooter, sigilo, infiltración, 3D.">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
@@ -19,7 +19,7 @@
 <div id="portada"></div>
 
 <div id="hud" hidden>
-  <div id="dano"></div>
+  <div id="visor"><svg viewBox="-100 -100 200 200" aria-hidden="true"><g id="v-fina"></g><path d="M-99 0H-24M24 0H99M0 24V99M0-99V-42" class="gruesa"/><circle r="1.1" id="v-punto"/></svg><div id="v-datos"><b></b><span></span></div><div id="v-aire"><i></i></div></div>
   <div id="mira"><i></i><i></i><i></i><i></i></div>
   <div id="acierto"></div>
   <div id="marcas"><div class="marca"><b></b><span></span></div><div class="marca"><b></b><span></span></div><div class="marca"><b></b><span></span></div><div class="marca"><b></b><span></span></div></div>
@@ -30,26 +30,46 @@
   <div id="palanca" class="reposo"><i></i></div>
 
   <div id="arriba">
-    <div id="objetivo"><small>Objetivos</small><ul></ul></div>
-    <div id="alarma" hidden>Alarma <span></span></div>
+    <canvas id="mapa" role="button" aria-label="Abrir el mapa"></canvas>
+    <div id="objetivo"><small>Objetivo</small><b></b><span></span><div id="alarma" hidden>Alarma <span></span></div></div>
   </div>
   <div id="deteccion"><i></i><span></span></div>
   <div id="radio"></div>
   <div id="aviso"></div>
   <div id="rotulo"><b></b><span></span></div>
+  <div id="consejo"></div>
 
   <div id="estado">
     <div id="vida"><i></i></div>
     <div id="balas"><small></small><b>12</b><span>48</span></div>
   </div>
+  <div id="armas"></div>
+  <div id="atajos"></div>
 
-  <button id="b-usar" hidden><i></i><span></span></button>
-  <button id="b-fuego" aria-label="Disparar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></svg></button>
-  <button id="b-apuntar">Apuntar</button>
-  <button id="b-agachar">Agachar</button>
-  <button id="b-recargar">Recargar</button>
-  <button id="b-arma">Arma</button>
-  <button id="b-pausa" aria-label="Pausa"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+  <button id="b-usar" hidden><i></i><kbd></kbd><span></span></button>
+  <button id="b-fuego" class="tactil" aria-label="Disparar o atacar"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="6"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></svg></button>
+  <button id="b-apuntar" class="tactil">Apuntar</button>
+  <button id="b-agachar" class="tactil">Agachar</button>
+  <button id="b-recargar" class="tactil">Recargar</button>
+  <button id="b-golpe" class="tactil">Cuchillo</button>
+  <button id="b-arma" class="tactil" aria-label="Cambiar de arma"><span></span>Arma</button>
+  <button id="b-aumento" class="tactil" hidden>×8</button>
+  <button id="b-manual" class="tactil" aria-label="Manual">?</button>
+  <button id="b-pausa" class="tactil" aria-label="Pausa"><svg viewBox="0 0 24 24"><path d="M8 5v14M16 5v14"/></svg></button>
+</div>
+
+<div id="empieza" hidden><div><h2>Haz clic para empezar</h2><ul></ul><p></p></div></div>
+
+<div id="editor" hidden><p>Arrastra cada botón a donde lo alcances mejor.</p><button id="e-listo" class="principal">Listo</button><button id="e-origen">Restablecer</button></div>
+
+<div id="plano" hidden>
+  <div id="p-dibujo"><canvas></canvas></div>
+  <div id="p-lado">
+    <header><h2>Mapa</h2><button id="p-volver">Volver</button></header>
+    <div class="partes" id="p-vista" role="radiogroup" aria-label="Qué se muestra"><button role="radio">Zona</button><button role="radio">Estación</button></div>
+    <ul id="p-lista"></ul>
+    <ul id="p-leyenda"></ul>
+  </div>
 </div>
 
 <div id="menu">
@@ -57,23 +77,45 @@
     <header><h1 id="m-titulo">Garúa</h1><p id="m-texto"></p></header>
     <div id="m-datos"></div>
     <ul id="m-lista" hidden></ul>
-    <div id="m-dif" role="radiogroup" aria-label="Dificultad" hidden></div>
+    <div id="m-dif" class="partes" role="radiogroup" aria-label="Dificultad" hidden></div>
     <nav id="m-botones"></nav>
   </div>
-  <div id="m-panel" hidden>
-    <header><h2>Ajustes</h2><button id="a-volver">Volver</button></header>
-    <div><label for="a-sens">Sensibilidad <output></output></label><input id="a-sens" type="range" min="30" max="250" step="5"></div>
-    <div><label for="a-sensmira">Sensibilidad al apuntar <output></output></label><input id="a-sensmira" type="range" min="30" max="250" step="5"></div>
-    <div><label for="a-asist">Asistencia de puntería <output></output></label><input id="a-asist" type="range" min="0" max="100" step="10"></div>
-    <div><label for="a-efectos">Efectos <output></output></label><input id="a-efectos" type="range" min="0" max="100" step="5"></div>
-    <div><label for="a-musica">Música <output></output></label><input id="a-musica" type="range" min="0" max="100" step="5"></div>
-    <div><label for="a-brillo">Brillo <output></output></label><input id="a-brillo" type="range" min="60" max="200" step="5"></div>
-    <div><label id="a-giro-t">Giroscopio <output id="a-giro-aviso"></output></label><div id="a-giro" role="radiogroup" aria-labelledby="a-giro-t"><button role="radio">No</button><button role="radio">Al apuntar</button><button role="radio">Siempre</button></div></div>
-    <div><label for="a-sensgiro">Sensibilidad del giroscopio <output></output></label><input id="a-sensgiro" type="range" min="50" max="400" step="10"></div>
-    <label class="fila"><input id="a-invertir" type="checkbox"> Invertir eje vertical</label>
-    <label class="fila"><input id="a-silencio" type="checkbox"> Sonar con el iPhone en silencio</label>
-    <label class="fila"><input id="a-debug" type="checkbox"> Mostrar rendimiento</label>
-    <details id="a-licencias"><summary>Licencias de terceros</summary><pre></pre></details>
+  <div id="m-manual" class="hoja" hidden>
+    <header><h2>Manual</h2><div class="pestanas" id="man-partes" role="tablist"></div><button id="man-volver">Volver</button></header>
+    <div id="man-cuerpo"></div>
+  </div>
+  <div id="m-panel" class="hoja" hidden>
+    <header><h2>Ajustes</h2><div class="pestanas" id="a-partes" role="tablist"><button role="tab">Control</button><button role="tab" id="a-parte-teclas">Teclas</button><button role="tab">Imagen y sonido</button></div><button id="a-volver">Volver</button></header>
+    <section class="dos">
+      <div class="con-raton"><label for="a-sensraton">Sensibilidad del ratón <output></output></label><input id="a-sensraton" type="range" min="20" max="300" step="5"></div>
+      <div class="con-dedo"><label for="a-sens">Sensibilidad <output></output></label><input id="a-sens" type="range" min="30" max="250" step="5"></div>
+      <div><label for="a-sensmira">Sensibilidad al apuntar <output></output></label><input id="a-sensmira" type="range" min="30" max="250" step="5"></div>
+      <div><label for="a-sensvisor">Sensibilidad con el visor <output></output></label><input id="a-sensvisor" type="range" min="30" max="250" step="5"></div>
+      <div class="con-raton"><label id="a-mantener-t">Apuntar con clic derecho</label><div id="a-mantener" class="partes" role="radiogroup" aria-labelledby="a-mantener-t"><button role="radio">Mantener</button><button role="radio">Alternar</button></div></div>
+      <div class="con-raton"><label id="a-manteneragachado-t">Agacharse</label><div id="a-manteneragachado" class="partes" role="radiogroup" aria-labelledby="a-manteneragachado-t"><button role="radio">Mantener</button><button role="radio">Alternar</button></div></div>
+      <div class="con-dedo"><label for="a-asist">Asistencia de puntería <output></output></label><input id="a-asist" type="range" min="0" max="100" step="10"></div>
+      <div class="con-dedo"><label id="a-giro-t">Giroscopio <output id="a-giro-aviso"></output></label><div id="a-giro" class="partes" role="radiogroup" aria-labelledby="a-giro-t"><button role="radio">No</button><button role="radio">Al apuntar</button><button role="radio">Siempre</button></div></div>
+      <div class="con-dedo"><label for="a-sensgiro">Sensibilidad del giroscopio <output></output></label><input id="a-sensgiro" type="range" min="50" max="400" step="10"></div>
+      <label class="fila"><input id="a-invertir" type="checkbox"> Invertir eje vertical</label>
+      <label class="fila"><input id="a-consejos" type="checkbox"> Consejos durante la misión</label>
+      <label class="fila"><input id="a-mapa" type="checkbox"> Mapa pequeño en pantalla</label>
+      <label class="fila"><input id="a-ruta" type="checkbox"> Ruta marcada hasta el objetivo</label>
+    </section>
+    <section hidden>
+      <div class="con-raton"><p id="t-ayuda">Elige una casilla y pulsa la tecla, el botón del ratón o la rueda que quieras. Esc cancela.</p><p id="t-aviso" role="status"></p><div id="t-tabla"></div><button id="t-origen">Restablecer teclas</button></div>
+      <div class="con-dedo"><div class="dos"><div><label for="a-tam">Tamaño de los botones <output></output></label><input id="a-tam" type="range" min="80" max="130" step="5"></div><label class="fila"><input id="a-zurdo" type="checkbox"> Botones a la izquierda y palanca a la derecha</label></div><button id="a-mover">Mover botones</button></div>
+    </section>
+    <section class="dos" hidden>
+      <div><label for="a-brillo">Brillo <output></output></label><input id="a-brillo" type="range" min="60" max="200" step="5"></div>
+      <div><label for="a-vision">Campo de visión <output></output></label><input id="a-vision" type="range" min="45" max="70" step="1"></div>
+      <div><label id="a-calidad-t">Calidad de imagen</label><div id="a-calidad" class="partes" role="radiogroup" aria-labelledby="a-calidad-t"><button role="radio">Automática</button><button role="radio">Alta</button><button role="radio">Ligera</button></div></div>
+      <div id="a-completa-caja"><label>Pantalla</label><button id="a-completa">Pantalla completa</button></div>
+      <div><label for="a-efectos">Efectos <output></output></label><input id="a-efectos" type="range" min="0" max="100" step="5"></div>
+      <div><label for="a-musica">Música <output></output></label><input id="a-musica" type="range" min="0" max="100" step="5"></div>
+      <label class="fila"><input id="a-silencio" type="checkbox"> Sonar con el iPhone en silencio</label>
+      <label class="fila"><input id="a-debug" type="checkbox"> Mostrar rendimiento</label>
+      <details id="a-licencias"><summary>Licencias de terceros</summary><pre></pre></details>
+    </section>
   </div>
 </div>
 

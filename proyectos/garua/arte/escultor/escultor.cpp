@@ -5,12 +5,16 @@
 #include "manos.h"
 #include "armas2.h"
 #include "tordo.h"
+#include "filos.h"
+#include "cernicalo.h"
 struct Pieza { const char* n; R (*f)(V); V a, b; };
 static const Pieza P[] = { {"corredera", corredera, {-17, -15, -104}, {17, 27, 90}}, {"armazon", armazon2, {-20, -124, -266}, {20, 20, 128}}, {"gatillo", gatillo, {-7, -57, -4}, {7, -24, 18}}, {"cargador", cargador, {-18, -131, 34}, {18, -6, 126}},
   {"mano_der", mano_der, {-46, -130, -18}, {66, 6, 215}}, {"mano_izq", mano_izq, {-100, -150, -14}, {58, -8, 210}}, {"mano_carga", mano_carga, {-100, -260, 28}, {50, -44, 205}}, {"tordo", tordo, {-40, -190, -276}, {24, 72, 312}},
   {"tordo_cuerpo", tordo_cuerpo, {-22, -120, -276}, {22, 72, 312}}, {"tordo_cargador", tordo_cargador, {-15, -188, -92}, {15, -26, -20}}, {"tordo_cierre", tordo_cierre, {-38, -2, -66}, {17, 21, 4}}, {"tordo_gatillo", tordo_gatillo, {-6, -51, -2}, {6, -17, 20}}, {"tordo_der", tordo_der, {-46, -130, -14}, {70, 0, 220}}, {"tordo_izq", tordo_izq, {-110, -150, -225}, {42, 8, 30}}, {"tordo_carga", tordo_carga, {-102, -316, -134}, {50, -98, 46}},
   {"peli_cuerpo", peli_cuerpo, {-42, -122, -424}, {26, 44, 308}}, {"peli_bomba", peli_bomba, {-28, -58, -256}, {28, -2, -136}}, {"peli_gatillo", peli_gatillo, {-6, -51, -2}, {6, -17, 20}}, {"peli_der", peli_der, {-46, -130, -14}, {70, 0, 220}}, {"peli_izq", peli_izq, {-84, -112, -262}, {52, 16, 0}}, {"cartucho", cartucho, {-13, -13, -36}, {13, 13, 36}},
-  {"lapa", lapa, {-44, -70, -22}, {44, 96, 18}}, {"lapa_mano", lapa_mano, {-78, -186, -66}, {60, 44, 34}} };
+  {"lapa", lapa, {-44, -70, -22}, {44, 96, 18}}, {"lapa_mano", lapa_mano, {-78, -186, -66}, {60, 44, 34}},
+  {"colibri", colibri, {-14, -150, -26}, {14, 132, 132}}, {"hacha", hacha, {-17, -152, -74}, {17, 192, 134}}, {"filo_der", filo_der, {-50, -142, -18}, {76, 24, 216}},
+  {"cerni_cuerpo", cerni_cuerpo, {-24, -120, -656}, {24, 38, 314}}, {"cerni_visor", cerni_visor, {-37, 24, -184}, {40, 104, 128}}, {"cerni_cargador", cerni_cargador, {-15, -135, -90}, {15, -20, -30}}, {"cerni_cierre", cerni_cierre, {-13, -10, -44}, {35, 18, 60}}, {"cerni_gatillo", cerni_gatillo, {-6, -51, -2}, {6, -17, 20}} };
 static const Pieza& busca(const char* n) { for (auto& p : P) if (!strcmp(p.n, n)) return p; fprintf(stderr, "pieza desconocida %s\n", n); exit(1); }
 static V grad(R (*f)(V), V p, float e) { static const V k[4] = {{1, -1, -1}, {-1, -1, 1}, {-1, 1, -1}, {1, 1, 1}}; V g = {0, 0, 0}; for (auto& q : k) g = g+q*f(p+q*e).d; return uni(g); }
 int main(int ac, char** av) {
@@ -48,7 +52,7 @@ int main(int ac, char** av) {
       V d = uni(z+x*((i+.5f-W*.5f)/H*2*fo)+y*((H*.5f-j-.5f)/H*2*fo)); float t = 0; int hit = -1, m = 0; float t1 = 1500; const Pieza* pz = nullptr; vector<const Pieza*> act; float te = 1500;
       for (auto* k : q) { V a = k->a, b2 = k->b; float n0 = 0, n1 = 1500; float O[3] = {o.x, o.y, o.z}, Dd[3] = {d.x, d.y, d.z}, A[3] = {a.x, a.y, a.z}, B[3] = {b2.x, b2.y, b2.z}; for (int c = 0; c < 3; c++) { float u = (A[c]-O[c])/Dd[c], w = (B[c]-O[c])/Dd[c]; n0 = max(n0, min(u, w)); n1 = min(n1, max(u, w)); } if (n0 >= n1 || n0 > t1) continue; float s = n0; for (int c = 0; c < 170 && s < min(n1, t1); c++) { R r = k->f(o+d*s); if (r.d < .02f) { t1 = s; pz = k; m = r.m; hit = 1; break; } s += r.d*.75f; } }
       (void)t; (void)te; float c[3] = {.10f, .11f, .12f};
-      if (hit > 0) { V p = o+d*t1, n = grad(pz->f, p, .05f); static const float col[8][3] = {{.10f,.105f,.115f},{.055f,.058f,.06f},{.42f,.42f,.43f},{.075f,.075f,.07f},{.05f,.05f,.055f},{.2f,1.f,.45f},{.8f,.8f,.78f},{.7f,.5f,.2f}}, cm[4][3] = {{.12f,.125f,.13f},{.085f,.08f,.075f},{.04f,.04f,.042f},{.06f,.062f,.066f}}; const float* a = !strncmp(pz->n, "mano", 4) ? cm[m&3] : col[m&7]; float ao = 1; for (int k = 1; k < 5; k++) { float s = k*k*.9f, e = 1e9f; for (auto* w : q) { V pp = p+n*s; if (pp.x < w->a.x-9 || pp.y < w->a.y-9 || pp.z < w->a.z-9 || pp.x > w->b.x+9 || pp.y > w->b.y+9 || pp.z > w->b.z+9) continue; e = min(e, w->f(pp).d); } ao *= lim(.35f+.65f*e/s, 0, 1); }
+      if (hit > 0) { V p = o+d*t1, n = grad(pz->f, p, .05f); static const float col[16][3] = {{.10f,.105f,.115f},{.055f,.058f,.06f},{.42f,.42f,.43f},{.075f,.075f,.07f},{.05f,.05f,.055f},{.2f,1.f,.45f},{.8f,.8f,.78f},{.7f,.5f,.2f},{.3f,.03f,.03f},{.01f,.01f,.012f},{.10f,.105f,.115f},{.42f,.035f,.025f},{.045f,.046f,.05f},{.75f,.42f,.12f},{.13f,.088f,.052f},{.02f,.018f,.04f}}, cm[4][3] = {{.12f,.125f,.13f},{.085f,.08f,.075f},{.04f,.04f,.042f},{.06f,.062f,.066f}}; const float* a = (!strncmp(pz->n, "mano", 4) || strstr(pz->n, "_der") || strstr(pz->n, "_izq") || strstr(pz->n, "_carga") || strstr(pz->n, "_mano")) ? cm[m&3] : col[m&15]; float ao = 1; for (int k = 1; k < 5; k++) { float s = k*k*.9f, e = 1e9f; for (auto* w : q) { V pp = p+n*s; if (pp.x < w->a.x-9 || pp.y < w->a.y-9 || pp.z < w->a.z-9 || pp.x > w->b.x+9 || pp.y > w->b.y+9 || pp.z > w->b.z+9) continue; e = min(e, w->f(pp).d); } ao *= lim(.35f+.65f*e/s, 0, 1); }
         V h1 = uni(l1-d), h2 = uni(l2-d); float df = max(dot(n, l1), 0.f)*2.6f+max(dot(n, l2), 0.f)*.9f+.35f+.25f*n.y, sp = powf(max(dot(n, h1), 0.f), 40)*.55f+powf(max(dot(n, h2), 0.f), 40)*.30f; for (int k = 0; k < 3; k++) c[k] = (a[k]*df+sp*(a[0] > .3f ? .9f : .35f))*ao; }
       for (int k = 0; k < 3; k++) im[(size_t(j)*W+i)*3+k] = (unsigned char)(255*powf(lim(c[k]*1.5f/(1+c[k]*.5f), 0, 1), .4545f));
     }

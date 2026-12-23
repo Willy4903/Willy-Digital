@@ -16,7 +16,7 @@ export async function abrir({ n = 1, ancho = 852, alto = 393, escala = 1, hilos 
     const s = await pedir('POST', '/session', { capabilities: { alwaysMatch: { 'webkitgtk:browserOptions': { binary: '/usr/lib/x86_64-linux-gnu/webkit2gtk-4.1/MiniBrowser', args: ['--automation'] } } } }); S = '/session/' + s.sessionId;
     const js = c => pedir('POST', S + '/execute/sync', { script: c, args: [] }), foto = async f => writeFileSync(`${carpeta}${f}.png`, Buffer.from(await pedir('GET', S + '/screenshot'), 'base64'));
     await pedir('POST', S + '/window/rect', { width: ancho, height: alto }); await dormir(300); const d = await js('return [innerWidth,innerHeight]'); await pedir('POST', S + '/window/rect', { width: 2 * ancho - d[0], height: 2 * alto - d[1] });
-    await pedir('POST', S + '/url', { url: url + ruta }); for (let i = 0; i < 60 && !await js('return !!window.__garua'); i++) await dormir(200);
+    await pedir('POST', S + '/url', { url: url + ruta }); for (let i = 0; i < 60 && !await js('return !!window.__garua'); i++) await dormir(200); await js('window.__garua.entrada.cambiar("tactil")');   // esta ventana tiene ratón: se le dice que es un teléfono
     console.log(await js('return navigator.userAgent'), await js('return [innerWidth,innerHeight].join("x")+" a "+devicePixelRatio'));
     /** Espera a que una expresión sea verdadera; devuelve si lo fue. */
     const hasta = async (c, seg = 60) => { const l = Date.now() + seg * 1000; while (Date.now() < l) { if (await js('return !!(' + c + ')')) return true; await dormir(200); } return false; };

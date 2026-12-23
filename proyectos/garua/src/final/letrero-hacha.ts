@@ -1,0 +1,18 @@
+import * as THREE from 'three';
+/** Tablero claro con la hachuela de emergencia: rótulo pintado, dos ganchos y un borde gastado. Se dibuja al vuelo para no sumar descargas. */
+export function letreroHacha() {
+  const W = 256, H = 416, l = document.createElement('canvas'); l.width = W; l.height = H; const k = l.getContext('2d')!, azar = (n: number) => { const s = Math.sin(n * 127.1) * 43758.5453; return s - Math.floor(s); };
+  k.fillStyle = '#cfc8b2'; k.fillRect(0, 0, W, H); for (let i = 0; i < 900; i++) { k.fillStyle = `rgba(${azar(i) < .55 ? '92,74,48' : '240,234,214'},${(.03 + azar(i + 9) * .07).toFixed(3)})`; k.fillRect(azar(i + 1) * W, azar(i + 2) * H, 2 + azar(i + 3) * 26, 1 + azar(i + 4) * 5); }
+  k.strokeStyle = '#93190f'; k.lineWidth = 7; k.strokeRect(12, 12, W - 24, H - 24); k.fillStyle = '#93190f'; k.textAlign = 'center'; k.textBaseline = 'middle'; k.font = '700 30px "Arial Narrow","Helvetica Neue",Arial,sans-serif'; k.fillText('HACHA DE', W / 2, 42); k.fillText('EMERGENCIA', W / 2, 74); k.font = '600 19px "Arial Narrow","Helvetica Neue",Arial,sans-serif'; k.fillText('USAR SOLO EN CASO', W / 2, H - 50); k.fillText('DE SINIESTRO', W / 2, H - 28);
+  // Pintura saltada en las orillas y óxido
+  for (let i = 0; i < 150; i++) { const b = Math.floor(azar(i + 40) * 4), t = azar(i + 41), x = b === 0 ? t * W : b === 1 ? t * W : b === 2 ? azar(i + 42) * 9 : W - azar(i + 42) * 9, y = b === 0 ? azar(i + 43) * 9 : b === 1 ? H - azar(i + 43) * 9 : t * H; k.fillStyle = azar(i + 44) < .6 ? '#4a2a1c' : '#8d8a83'; k.beginPath(); k.ellipse(x, y, 1 + azar(i + 45) * 5, 1 + azar(i + 46) * 4, azar(i) * 3, 0, 7); k.fill(); }
+  k.fillStyle = '#141516'; k.fillRect(0, 0, 8, 8);
+  const c = new THREE.CanvasTexture(l); c.colorSpace = THREE.SRGBColorSpace; c.anisotropy = 4; const uno = (r: number, g: number, b: number, a: number) => { const t = new THREE.DataTexture(new Uint8Array([r, g, b, a]), 1, 1); t.needsUpdate = true; return t; }, n = uno(128, 128, 128, 128), o = uno(235, 118, 0, 255);
+  // Tablero de 32 × 52 cm y 1,6 cm de fondo; los ganchos toman el color de la esquina negra
+  const P: number[] = [], N: number[] = [], T: number[] = [], U: number[] = [], I: number[] = [], caja = (x: number, y: number, z0: number, z1: number, w: number, h: number, negro: boolean) => {
+    for (const [nx, ny, nz] of [[0, 0, 1], [1, 0, 0], [-1, 0, 0], [0, 1, 0], [0, -1, 0]]) { const ux = nz ? 1 : 0, uy = nx ? 1 : 0, uz = ny ? 1 : 0, vx = ny ? 1 : 0, vy = nz ? 1 : 0, vz = nx ? 1 : 0, i = P.length / 3, cz = (z0 + z1) / 2, d = (z1 - z0) / 2; for (const [a, b] of [[-1, -1], [1, -1], [1, 1], [-1, 1]]) { const X = x + w * (nx + a * ux + b * vx), Y = y + h * (ny + a * uy + b * vy); P.push(X, Y, cz + d * (nz + a * uz + b * vz)); N.push(nx, ny, nz); T.push(ux, uy, uz, 1); if (negro) U.push(.012, .99); else U.push((X - x + w) / (2 * w) * (nz ? 1 : .98) + (nz ? 0 : .01), (Y - y + h) / (2 * h) * (nz ? 1 : .98) + (nz ? 0 : .01)); } if (nx + ny + nz > 0 && !ny) I.push(i, i + 1, i + 2, i, i + 2, i + 3); else I.push(i, i + 2, i + 1, i, i + 3, i + 2); }
+  };
+  caja(0, 0, 0, .016, .16, .26, false); for (const y of [-.035, .075]) { caja(-.024, y, .016, .072, .005, .010, true); caja(.024, y, .016, .072, .005, .010, true); }
+  const geo = new THREE.BufferGeometry(); geo.setAttribute('position', new THREE.Float32BufferAttribute(P, 3)); geo.setAttribute('normal', new THREE.Float32BufferAttribute(N, 3)); geo.setAttribute('tangent', new THREE.Float32BufferAttribute(T, 4)); geo.setAttribute('uv', new THREE.Float32BufferAttribute(U, 2)); geo.setIndex(I);
+  return { geo, tex: { c, n, o }, liberar: () => { geo.dispose(); c.dispose(); n.dispose(); o.dispose(); } };
+}

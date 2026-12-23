@@ -1,6 +1,6 @@
 # Garúa
 
-Juego de espías en primera persona para Safari en iPhone 14 Pro, en horizontal. Three.js, Vite y TypeScript.
+Juego de espías en primera persona para Safari en iPhone 14 Pro, en horizontal, y para computadora con teclado y ratón. Three.js, Vite y TypeScript.
 
 Zarcillo entra de noche a la Estación Bajamar, donde el consorcio Talasa desvía barcos con balizas falsas. Una misión en cuatro zonas (muelle, estación, sala de servidores y hangar), tres dificultades, sigilo o combate.
 
@@ -10,7 +10,30 @@ npm run dev
 npm run build
 ```
 
-`?debug=1` (o `#debug`) muestra fps, memoria y llamadas de dibujo; también se activa en Ajustes. En computadora: WASD, Mayús para correr, ratón, clic derecho para apuntar, C agacharse, R recargar, Q cambiar de arma, E usar.
+`?debug=1` (o `#debug`) muestra fps, memoria y llamadas de dibujo; también se activa en Ajustes.
+
+## Controles
+
+El juego detecta solo con qué se juega: al tocar la pantalla aparecen los botones táctiles; al mover el ratón o pulsar una tecla, la versión de computadora. El menú "Manual" explica cada botón de las dos (H o F1 en computadora, "?" en el teléfono).
+
+| Acción | Computadora | Teléfono |
+|---|---|---|
+| Caminar, correr | WASD o flechas, Mayús | palanca izquierda, a fondo para correr |
+| Mirar | ratón | pulgar derecho, giroscopio opcional |
+| Disparar o atacar | clic izquierdo | botón de disparo |
+| Apuntar o visor | clic derecho (mantener o alternar) | "Apuntar" |
+| Aumento del visor | rueda, con el visor puesto | "×4" y "×8" |
+| Agacharse, recargar | C, R | botones |
+| Cuchillada rápida | V o clic en la rueda | "Cuchillo" |
+| Cambiar de arma | rueda, 1 a 5, Q la última | "Arma" y la barra |
+| Usar y hackear | mantener E o F | botón del centro |
+| Mapa, manual, pausa | M, H, Esc | tocar el mapa, "?", pausa |
+
+Las teclas se cambian en Ajustes, pestaña Teclas (dos por acción; ratón y rueda cuentan). En el teléfono, esa pestaña es Botones: tamaño, lado y posición de cada uno.
+
+## Armas
+
+Zarcillo entra con la pistola Vencejo 9, el fusil Cernícalo 7 (visor ×4 y ×8) y el cuchillo Colibrí. En la estación se consiguen el subfusil Tordo C, la escopeta Pelícano 12 y la hachuela. Sin balas se pasa a otra arma cargada y, si no queda ninguna, a la hoja. Las cifras están en `src/arsenal.ts`; el manual las lee de ahí.
 
 ## Dificultades
 
@@ -31,7 +54,10 @@ Menú, "Medir rendimiento". Dura cerca de un minuto y termina en una tabla con e
 
 - `src/main.ts`: bucle, menús, interfaz y guardado. `src/juego.ts`: reglas de la partida, objetivos, alarma y paso de una zona a otra.
 - `src/guardia.ts`: decisiones del guardia (visión, oído, patrulla, búsqueda, cobertura, alarma, compañeros caídos). No sabe cómo se dibuja. `src/camara.ts`: cámaras de vigilancia.
-- `src/arsenal.ts`: las tres armas (munición, cadencia, dispersión) y la Lapa. `src/entrada.ts`, `src/giro.ts`: controles táctiles y giroscopio opcional.
+- `src/arsenal.ts`: las seis armas (munición, cadencia, dispersión, tajos, visor) y la Lapa. `src/siluetas.ts`: sus iconos, sacados de las mallas con `arte/siluetas.py`.
+- `src/entrada.ts`: pantalla táctil, teclado y ratón, con la captura del puntero. El navegador solo la concede poco después de un clic: si la carga tardó más, el juego espera otro; si la página no la permite, se juega con el puntero suelto. `src/teclas.ts`: acciones, teclas de fábrica y las que cambió el jugador. `src/tactil.ts`: posición de los botones. `src/giro.ts`: giroscopio.
+- `src/guia.ts`: objetivo que conviene seguir, ruta hasta él y dibujo del mapa. El plano (`src/plano-mapa.json`) sale de los choques reales del nivel con `node herramientas/mapa.mjs`: hay que volver a correrlo si cambia un bloque.
+- `src/manual.ts`, `src/consejos.ts`, `src/panel-teclas.ts`: ayuda, consejos durante la misión y tabla de teclas.
 - `src/mundo.ts`, `src/nav.ts`: colisiones, rayos y rutas A* sobre una malla que se rehace al cargar cada zona.
 - `src/sonido.ts`: audio espacial, eco por lugar, oclusión por muros y música por capas.
 - `src/final/plano.ts`: el mapa: zonas, puertas, rondas, refuerzos y munición.
@@ -43,7 +69,7 @@ Menú, "Medir rendimiento". Dura cerca de un minuto y termina en una tabla con e
 
 Al empezar se baja lo común y el muelle. La zona siguiente llega en segundo plano mientras se juega, con un tope de 3 ms por cuadro para subirla a la GPU. La puerta entre dos zonas se traba al cruzarla y la anterior sale de la memoria: nunca hay más de dos a la vez. Las texturas que comparten dos zonas no se vuelven a pedir.
 
-Peso medido con `jugar-chromium.mjs descarga`: 36,7 MB antes de poder jugar; ya jugando, 9,2 MB de armas y música, 50,6 MB de la estación, 8,8 MB de servidores y 10,1 MB del hangar.
+Peso medido con `jugar-chromium.mjs descarga`: 36,7 MB antes de poder jugar; ya jugando, PESO_ARMAS MB de armas y música, 50,6 MB de la estación, 8,8 MB de servidores y 10,1 MB del hangar.
 
 ## Luz
 
@@ -55,7 +81,7 @@ La luz está precalculada con un trazador de rayos propio (Embree) y se guarda e
 
 - Nivel: `kit.py` es el juego de piezas común. Cada bloque tiene su guion (`pasillo.py` para el pasillo sur, `norte.py`, `oficinas.py`, `control.py`, `servidores.py`, `hangar.py`, `muelle.py`) y sigue el mismo camino: `<bloque>.py`, `hornear.py <bloque> 24 192 5`, `exportar.py <bloque>` y `node comprimir.mjs bloque <bloque>`.
 - Texturas: `tex_*.py` y `node comprimir.mjs ktx texturas.json <filtro>` (KTX2). Las pantallas de vigilancia usan capturas reales del juego (`arte/camaras/`).
-- Personaje: `guardia_bl.py` y `guardia.py`. Armas, manos y Lapa: `escultor/`, `armas.sh` y `arma.py`.
+- Personaje: `guardia_bl.py` y `guardia.py`. Armas, manos y Lapa: `escultor/`, `armas.sh` y `arma.py`. El Cernícalo usa las manos ya hechas del Tordo y la Pelícano, y las dos armas blancas comparten mano y mango.
 - Sonido y música: `sonido.py efectos|ambientes|musica`. Todo es síntesis; no hay grabaciones.
 
 Las letras de los carteles salen de `arte/node_modules` (`npm install` dentro de `arte/`). Licencias en `CREDITS.md`.
@@ -67,8 +93,9 @@ Las letras de los carteles salen de `arte/node_modules` (`npm install` dentro de
 
 ## Pruebas (después de `npm run build`)
 
-- `node tests/jugar-webkit.mjs mision 0|1|2 [combate|sigilo]`: WebKitGTK por WebDriver a 852 × 393. Un jugador automático termina la misión con la interfaz táctil y el reloj adelantado; exige cero errores en consola y nunca más de dos zonas en memoria. Requiere el paquete `webkit2gtk-driver`.
+- `node tests/jugar-pc.mjs raton|armas|filos|teclas|ayuda|rutas`: ratón y teclado reales en Chromium: captura del puntero (también tras una carga lenta), visor, cambio de armas, cuchilladas, reasignar teclas, manual, mapa y rutas a todos los objetivos.
+- `node tests/jugar-webkit.mjs mision 0|1|2 [combate|sigilo|filo]`: WebKitGTK por WebDriver a 852 × 393. Un jugador automático termina la misión con la interfaz táctil y el reloj adelantado; exige cero errores en consola y nunca más de dos zonas en memoria. Requiere el paquete `webkit2gtk-driver`.
 - `node tests/jugar-webkit.mjs vistas muelle|base|servidores|hangar`: capturas a doble resolución de cada sala. Otros modos: `menus`, `bajo` (alto de Safari con sus barras), `guardar`, `memoria`, `medir`. Las imágenes quedan en `capturas/webkit/`.
-- `node tests/jugar-chromium.mjs controles|menus|giro|descarga`: toques simultáneos, mantener para usar, alarma, escalera, caída y giro; ajustes, licencias, medición y pérdida del contexto gráfico; giroscopio con lecturas simuladas; peso de la descarga inicial y de cada zona.
+- `node tests/jugar-chromium.mjs controles|interfaz|menus|giro|descarga`: toques simultáneos, mantener para usar, alarma, escalera, caída y giro; barra de armas, visor, mapa, manual y mover botones; ajustes, licencias, medición y pérdida del contexto gráfico; giroscopio con lecturas simuladas; peso de la descarga inicial y de cada zona.
 
 Los fps de estas pruebas no dicen nada del iPhone: dibujan sin tarjeta gráfica. WebKitGTK usa el mismo motor que Safari, pero no es Safari de iOS.

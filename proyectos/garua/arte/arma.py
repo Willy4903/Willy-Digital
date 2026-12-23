@@ -2,17 +2,21 @@
 import sys, os, struct, subprocess; sys.path.insert(0, __file__.rsplit('/', 1)[0])
 from comun import *; from glb import *
 A = f'{FUENTE}/arma'; N = 2048; UV = {'arma': ['corredera', 'armazon', 'gatillo', 'cargador'], 'manos': ['mano_der', 'mano_izq', 'mano_carga'], 'tordo1': ['tordo_cuerpo', 'tordo_cargador', 'tordo_cierre', 'tordo_gatillo'], 'manost': ['tordo_der', 'tordo_izq', 'tordo_carga'],
-  'peli': ['peli_cuerpo', 'peli_bomba', 'peli_gatillo', 'cartucho'], 'manosp': ['peli_der', 'peli_izq'], 'lapa': ['lapa'], 'manosl': ['lapa_mano']}
+  'peli': ['peli_cuerpo', 'peli_bomba', 'peli_gatillo', 'cartucho'], 'manosp': ['peli_der', 'peli_izq'], 'lapa': ['lapa'], 'manosl': ['lapa_mano'], 'filos': ['colibri', 'hacha'], 'manosf': ['filo_der'], 'cerni': ['cerni_cuerpo', 'cerni_visor', 'cerni_cargador', 'cerni_cierre', 'cerni_gatillo']}
 # Cada arma en primera persona: atlas de metal, atlas de manos y mangas (muñeca, codo, giro y mano que cubre)
 ARMAS = {'arma': (['arma', 'manos'], [('der', (25, -76, 146), (62, -176, 330), 2.2, 1, 'mano_der'), ('izq', (-50, -92, 136), (-168, -196, 300), -.6, -1, 'mano_izq'), ('carga', (-40, -196, 142), (-150, -330, 250), .4, -1, 'mano_carga')]),
   'tordo': (['tordo1', 'manost'], [('der', (25, -79, 151), (62, -178, 335), 2.2, 1, 'tordo_der'), ('izq', (-46, -90, -80), (-158, -216, 100), -.6, -1, 'tordo_izq'), ('carga', (-40, -254, -20), (-150, -388, 88), .4, -1, 'tordo_carga')]),
-  'pelicano': (['peli', 'manosp'], [('der', (25, -79, 151), (62, -178, 335), 2.2, 1, 'peli_der'), ('izq', (-20, -78, -112), (-128, -190, 92), -.6, -1, 'peli_izq')]), 'lapa': (['lapa', 'manosl'], [('izq', (-36, -92, -34), (-104, -262, 96), .3, -1, 'lapa_mano')])}
-GRUPO = {'tordo_carga': ['tordo_cargador', 'tordo_carga'], 'tordo_cargador': ['tordo_cuerpo', 'tordo_cargador'], 'cartucho': ['cartucho'], 'mano_carga': ['cargador', 'mano_carga'], 'tordo': ['tordo']}
+  'pelicano': (['peli', 'manosp'], [('der', (25, -79, 151), (62, -178, 335), 2.2, 1, 'peli_der'), ('izq', (-20, -78, -112), (-128, -190, 92), -.6, -1, 'peli_izq')]), 'lapa': (['lapa', 'manosl'], [('izq', (-36, -92, -34), (-104, -262, 96), .3, -1, 'lapa_mano')]),
+  # Las armas blancas comparten mano y atlas; el fusil usa las manos del Tordo y la izquierda del Pelícano. «atlas:piezas» toma solo esas piezas
+  'colibri': (['filos:colibri', 'manosf'], [('der', (27, -84, 146), (70, -176, 332), 2.2, 1, 'filo_der')]), 'hacha': (['filos:hacha', 'manosf'], [('der', (27, -84, 146), (70, -176, 332), 2.2, 1, 'filo_der')]),
+  'cernicalo': (['cerni', 'manost:tordo_der,tordo_carga', 'manosp:peli_izq'], [('der', (25, -79, 151), (62, -178, 335), 2.2, 1, 'tordo_der'), ('izq', (-20, -78, -112), (-128, -190, 92), -.6, -1, 'peli_izq'), ('carga', (-40, -254, -20), (-150, -388, 88), .4, -1, 'tordo_carga')])}
+def piezas(at): n, _, l = at.partition(':'); return n, (l.split(',') if l else UV[n])
+GRUPO = {**{n: ['cerni_cuerpo', 'cerni_visor', 'cerni_cargador', 'cerni_cierre', 'cerni_gatillo', 'tordo_der', 'peli_izq@28'] for n in UV['cerni']}, 'colibri': ['colibri', 'filo_der'], 'hacha': ['hacha', 'filo_der'], 'filo_der': ['colibri', 'filo_der'], 'tordo_carga': ['tordo_cargador', 'tordo_carga'], 'tordo_cargador': ['tordo_cuerpo', 'tordo_cargador'], 'cartucho': ['cartucho'], 'mano_carga': ['cargador', 'mano_carga'], 'tordo': ['tordo']}
 def vecinas(n):
     """Piezas que le hacen sombra a otra: las que se ven junto a ella en reposo."""
     if n in GRUPO: return GRUPO[n]
     for at, _ in ARMAS.values():
-        l = [q for g in at for q in UV[g] if q not in ('mano_carga', 'tordo_carga', 'cartucho')]
+        l = [q for g in at for q in piezas(g)[1] if q not in ('mano_carga', 'tordo_carga', 'cartucho')]
         if n in l: return l
     return [n]
 def lp(n, k='lp'): d = open(f'{A}/{n}_{k}.bin', 'rb').read(); nv, nt = np.frombuffer(d, np.uint32, 2); return np.frombuffer(d, np.float32, nv*3, 8).reshape(-1, 3), np.frombuffer(d, np.float32, nv*3, 8+nv*12).reshape(-1, 3), np.frombuffer(d, np.uint32, nt*3, 8+nv*24).reshape(-1, 3)
@@ -46,7 +50,9 @@ def sellos():
     for _ in range(n): w, h, mm = struct.unpack('<iif', f.read(12)); S.append((np.frombuffer(f.read(w*h*4), np.float32).reshape(h, w), mm))
     return S
 def en(s, u, v): d, mm = s; x, y = u/mm+d.shape[1]*.5-.5, d.shape[0]*.5-.5-v/mm; return remapea(d, x, y, borderMode=cv2.BORDER_CONSTANT, borderValue=9) if len(x) else x
-def sopa(nn): return np.concatenate([(lambda q: q[0][q[2]].reshape(-1, 9))(lp(n, 'hp')) for n in nn])        # malla fina: con la simplificada hay puntos que quedan dentro
+def sopa(nn):                                               # «pieza@dy» la pone más arriba, donde la lleva otra arma
+    def una(n): n, _, dy = n.partition('@'); V, _, F = lp(n, 'hp'); return (V+np.array([0, float(dy or 0), 0], np.float32))[F].reshape(-1, 9)
+    return np.concatenate([una(n) for n in nn])        # malla fina: con la simplificada hay puntos que quedan dentro
 def oclusion(nombres, P, Nn, rayos=40, dist=55, extra=None):
     T = sopa(nombres); T = T if extra is None else np.concatenate([T, extra]); w = lambda r, a: open(r, 'wb').write(np.int32(len(a)).tobytes()+np.ascontiguousarray(a, np.float32).tobytes()); z = os.getpid(); w(f'{A}/t{z}.bin', T); w(f'{A}/p{z}.bin', np.c_[P+Nn*.35, Nn]); subprocess.run([f'{FUENTE}/oclusion', f'{A}/t{z}.bin', f'{A}/p{z}.bin', f'{A}/o{z}.bin', str(rayos), str(dist)], check=True); o = np.fromfile(f'{A}/o{z}.bin', np.float32); [os.remove(f'{A}/{k}{z}.bin') for k in 'tpo']; return o
 
@@ -56,7 +62,7 @@ def hornea(at):
         V, Nn, U, F = (Z[f'{n}|{k}'] for k in 'VNUF'); T = tangentes(V, Nn, U, F); a = prof.copy(); raster(V, Nn, T, U, F, buf, prof); pid[prof > a] = i
     o = np.zeros((N, N, 10), np.float32)
     for i, n in enumerate(UV[at]):
-        m = pid == i; b = buf[m]; open(f'{A}/q_{n}.bin', 'wb').write(np.int32(len(b)).tobytes()+np.c_[b[:, :3], norma(b[:, 3:6])].astype(np.float32).tobytes()); subprocess.run([f'{FUENTE}/escultor', 'hornea', n, f'{A}/q_{n}.bin', f'{A}/r_{n}.bin', '1.0' if at in ('arma', 'tordo1', 'peli', 'lapa') else '2.0' if at == 'tordo' else '1.6'], check=True); r = np.fromfile(f'{A}/r_{n}.bin', np.float32).reshape(-1, 9)
+        m = pid == i; b = buf[m]; open(f'{A}/q_{n}.bin', 'wb').write(np.int32(len(b)).tobytes()+np.c_[b[:, :3], norma(b[:, 3:6])].astype(np.float32).tobytes()); subprocess.run([f'{FUENTE}/escultor', 'hornea', n, f'{A}/q_{n}.bin', f'{A}/r_{n}.bin', '1.0' if at in ('arma', 'tordo1', 'peli', 'lapa', 'filos', 'cerni') else '2.0' if at == 'tordo' else '1.6'], check=True); r = np.fromfile(f'{A}/r_{n}.bin', np.float32).reshape(-1, 9)
         o[m] = np.c_[r, oclusion(vecinas(n), r[:, :3], r[:, 3:6])]
     np.savez(f'{A}/horneado_{at}.npz', buf=buf, pid=pid, o=o); print(at, 'cobertura', round(float((pid >= 0).mean()), 3))
 
@@ -70,8 +76,9 @@ def pinta(at):
     if not at.startswith('manos'):
         var = (.86+.28*f3)[:, None]
         pon(mat == 0, np.array([.088, .091, .099])*var, 1, .37+.13*(f3-.5)+.10*(f2-.5)); pon(mat == 1, np.array([.0175, .0180, .0190])*(.8+.4*f3)[:, None]+.006*np.clip(cur, 0, 1)[:, None], 0, .60+.16*(f3-.5)-.10*sp(.1, .8, cur)); pon(mat == 2, np.array([.46, .445, .425])*var, 1, .27+.16*(raya-.5)); pon(mat == 3, np.array([.060, .056, .048])*var, 0, .56+.18*(f3-.5)); pon(mat == 4, np.array([.080, .081, .086])*var, 1, .40+.12*(f2-.5)); pon(mat == 5, (.10, .55, .26), 0, .25); pon(mat == 6, (.62, .62, .58), 0, .5); pon(mat == 7, (.78, .50, .20), 1, .24); pon(mat == 8, np.array([.150, .0105, .0085])*var, 0, .46+.14*(f2-.5)); pon(mat == 9, (.004, .005, .006), 0, .10)
-        ac = (mat == 0)|(mat == 4); capa(filo(.62, 1.5)*ac*.85, (.43, .42, .40), 1, .30); capa(filo(.55, 1.3)*(mat == 3)*.9, (.50, .50, .49), 1, .36); capa(sp(.735, .80, raya)*ac*.35*(cur > -.2), (.20, .20, .20), 1, .30)
-        rug[:] = np.clip(rug-.10*sp(.35, .8, huella)*ac+.13*sp(.45, .85, imp)*ac, .18, .95); capa(hondo*.55*(mat != 5)*(mat != 6)*sp(.3, .7, f3+.2), (.016, .0155, .0145), 0, .88)
+        pon(mat == 10, np.array([.052, .054, .060])*var, 1, .40+.12*(f3-.5)+.12*(raya-.5)); pon(mat == 11, np.array([.300, .0165, .0110])*var, 0, .34+.14*(f2-.5)); pon(mat == 12, np.array([.0185, .0190, .0205])*(.8+.4*f3)[:, None]+.007*np.clip(cur, 0, 1)[:, None], 0, .72-.12*sp(.1, .8, cur)); pon(mat == 13, np.array([.52, .30, .10])*var, 1, .30); pon(mat == 14, np.array([.128, .088, .053])*(.84+.32*f3)[:, None], 0, .52+.14*(f2-.5)); pon(mat == 15, (.062, .046, .098), 1, .07)
+        ac = ((mat == 0)|(mat == 4))*np.where((at == 'cerni') & (p == 1), .22, 1.); capa(filo(.62, 1.5)*ac*.85, (.43, .42, .40), 1, .30); capa(filo(.55, 1.3)*(mat == 3)*.9, (.50, .50, .49), 1, .36); capa(filo(.60, 1.4)*(mat == 14)*.8, (.47, .46, .44), 1, .34); capa(filo(.45, 1.1)*(mat == 11)*.95, (.36, .35, .34), 1, .36); capa(sp(.70, .80, raya)*(mat == 11)*.30, (.12, .012, .009), 0, .5); capa(sp(.735, .80, raya)*ac*.35*(cur > -.2), (.20, .20, .20), 1, .30)
+        rug[:] = np.clip(rug-.10*sp(.35, .8, huella)*ac+.13*sp(.45, .85, imp)*ac, .18, .95); capa(hondo*.55*(mat != 5)*(mat != 6)*(mat != 15)*sp(.3, .7, f3+.2), (.016, .0155, .0145), 0, .88)
         # Hollín en la boca y rótulos pintados sobre el grabado
         S = sellos(); x, y, z = P.T; t = np.full(n, 9., np.float32); bl = (.30, .31, .31)
         if at == 'arma':
@@ -86,6 +93,18 @@ def pinta(at):
             tapa_ = np.abs(np.where(suelto, G[:, 2], G[:, 1])) > .8; k = np.where(tapa_, .55*np.sign(np.sin(8*th))*np.exp(-(np.sin(4*th)*R_/1.1)**2)*(R_ > 1.4), .42*np.sin(30*th))*q; nt[:, :2] += np.stack([(et*T).sum(1), (et*B).sum(1)], 1)*k[:, None]
             c[q & tapa_] *= (1-.65*np.exp(-(np.sin(4*th)*R_/.8)**2))[q & tapa_][:, None]; c[q & (R_ < 1.6) & tapa_] *= .35; capa(q*.35*sp(.35, .8, f1), (.020, .014, .012), 0, .7)
             c0 = p == 0; q = c0 & (x > 12); t[q] = en(S[8], -(z[q]-76), y[q]+6); q = c0 & (x < -12) & (z > 88); t[q] = en(S[9], z[q]-92, y[q]+13); capa((1-sp(-.02, .06, t))*.92, bl, 0, .62); capa(sp(-392, -412, z)*c0*sp(-8, 2, y)*.75*sp(.3, .6, f3+.25), (.012, .011, .010), 0, .8)
+        elif at == 'cerni':
+            c0 = p == 0; q = c0 & (x < -11) & (mat == 0); t[q] = en(S[14], z[q]-34, y[q]-3); q = c0 & (x > 11) & (mat == 14); t[q] = en(S[15], -(z[q]-40), y[q]+15.5); capa((1-sp(-.02, .06, t))*.92, bl, 0, .62); capa(sp(-628, -650, z)*c0*(mat == 3)*.8*sp(.3, .6, f3+.25), (.012, .011, .010), 0, .8)
+            # Marcas blancas de las torretas y un aro de color en el ocular
+            rv = np.hypot(x, y-61); ar = np.arctan2(z+10, x); k = (p == 1) & (mat == 4); q = k & (y > 79) & (y < 82.6); u = ar/(2*np.pi)*40; t[:] = 9; t[q] = np.abs(u-np.round(u))[q]*2.1-.28; ar = np.arctan2(z+10, y-61); u = ar/(2*np.pi)*40; q = k & (np.abs(x) > 18.2) & (np.abs(x) < 21.4); t[q] = np.abs(u-np.round(u))[q]*2-.28; capa((1-sp(-.02, .06, t))*.85, (.42, .42, .40), 0, .6)
+        elif at == 'filos':
+            # Coordenadas del mango (las mismas de filos.h): w hacia la palma y s hacia la hoja
+            q_s, q_w = (y+38)*.9465-(z-64)*.3227, (z-64)*.9465+(y+38)*.3227; hoja = mat == 10; s_ = q_s-22; tt = np.clip(s_/142, 0, 1); lomo = 13.2-9.6*sp(.60, 1, tt)*tt; vien = -15.6+1.2*np.sin(tt*3.1)+19*np.maximum(0, (tt-.56)/.44)**2.1; b1, b2 = q_w-vien, lomo-q_w
+            bis = np.maximum(1-sp(4.6, 5.0, b1+(f2-.5)*.25), (1-sp(3.0, 3.4, b2+(f2-.5)*.25))*(tt > .62)); capa(bis*hoja, np.array([.50, .49, .475])*(.86+.28*raya)[:, None], 1, .22+.12*(raya-.5)); capa((1-sp(.12, .5, b1))*hoja, (.74, .73, .71), 1, .16); capa(sp(.72, .82, raya)*hoja*.45, (.24, .24, .245), 1, .30)
+            q = hoja & (x < 0); t[q] = en(S[11], -(s_[q]-54), q_w[q]+.6); q = hoja & (x > 0); t[q] = en(S[12], s_[q]-66, q_w[q]+5.6); capa((1-sp(-.02, .06, t))*.92, (.40, .40, .39), 0, .55)
+            # Cabeza de la hachuela: filo desnudo de borde irregular y letras blancas gastadas
+            roja = mat == 11; w2 = q_w-5.5*np.clip((q_s-20)/190, 0, 1)**2; hf, hs = -w2, q_s-176; fl = 108-np.hypot(hf+46, hs+4)+(f1-.5)*2.4+(f2-.5)*1.4; capa((1-sp(8.6, 9.2, fl))*roja*(hf > 12), np.array([.46, .45, .435])*(.84+.32*raya)[:, None], 1, .25+.14*(raya-.5)); capa((1-sp(.2, .8, 108-np.hypot(hf+46, hs+4)))*roja, (.72, .71, .69), 1, .17)
+            t[:] = 9; q = roja & (x < 0); t[q] = en(S[13], -(hf[q]-36), hs[q]); capa((1-sp(-.03, .08, t))*.9*sp(.12, .3, f1), (.55, .54, .50), 0, .6)
         elif at == 'lapa': q = z > 9; t[q] = en(S[10], x[q]+4, y[q]-55.3); capa((1-sp(-.02, .06, t))*.92, (.42, .43, .42), 0, .6)
         emi[mat == 5] = 1; sel = met
         g = tri(ruido(512, 512, 7, 31, .8), P, G, 7)-.5; nt[:, :2] += (np.stack([g, tri(ruido(512, 512, 7, 32, .8), P, G, 7)-.5], 1)*.20)*(mat == 1)[:, None]
@@ -123,9 +142,9 @@ def mangas(arma='arma'):
 
 def glb(arma='arma'):
     M = []; ats, _ = ARMAS[arma]
-    for at in ats:
+    for at, pz in map(piezas, ats):
         Z = np.load(f'{A}/uv_{at}.npz')
-        for n in UV[at]:
+        for n in pz:
             V, Nn, U, F = (Z[f'{n}|{k}'] for k in 'VNUF'); T = tangentes(V, Nn, U, F); p, e, t = cuantiza(V); M.append(dict(n=n, at=dict(POSITION=p, NORMAL=i2(Nn), TANGENT=i1(T), TEXCOORD_0=u2(np.c_[U[:, 0], 1-U[:, 1]])), idx=F, esc=e/1000, tras=t/1000))
     for n, (V, Nn, U, F, ao) in mangas(arma).items(): T = tangentes(V, Nn, U, F); p, e, t = cuantiza(V); M.append(dict(n=f'manga_{n}', at=dict(POSITION=p, NORMAL=i2(Nn), TANGENT=i1(T), TEXCOORD_0=(np.round(np.c_[U[:, 0], -U[:, 1]]*4096)/4096).astype(np.float32), COLOR_0=u1(np.c_[ao, ao, ao, ao*0+1])), idx=F, esc=e/1000, tras=t/1000))
     escribe(f'{FUENTE}/salida/{arma}_crudo.glb', M); print(arma, sum(len(m['idx']) for m in M), 'triángulos')

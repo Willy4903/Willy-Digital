@@ -138,6 +138,6 @@ Blender 4.5 con Open Image Denoise, Embree, ktx2-encoder, glTF Transform, meshop
 
 ## Obra propia
 
-Historia, nombres, mapa, carteles, pantallas, las tres armas ficticias (Vencejo 9, Tordo C y Pelícano 12), la Lapa, las manos con guantes, la lancha, los contenedores, la grúa del patio, los bastidores de servidores, la iluminación precalculada y los sombreadores son originales de este proyecto. No se usa ningún elemento de sagas de espías existentes.
+Historia, nombres, mapa, carteles, pantallas, las seis armas ficticias (Vencejo 9, Tordo C, Pelícano 12, Cernícalo 7, Colibrí y la hachuela), sus iconos, el tablero de la hachuela, la Lapa, las manos con guantes, la lancha, los contenedores, la grúa del patio, los bastidores de servidores, la iluminación precalculada y los sombreadores son originales de este proyecto. No se usa ningún elemento de sagas de espías existentes.
 
 Todo el sonido es sintetizado por código en `arte/sonido.py`: pasos, disparos, puertas, ambientes, alarma, murmullos de radio y la música. No contiene grabaciones ni muestras de terceros. La música es una composición original en re menor, con timbres sintetizados de charango, quena y bombo.

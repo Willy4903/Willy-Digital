@@ -80,6 +80,8 @@ export class Guardia {
     if (!this.alerta) this.entrarCombate(c);
     this.tCobertura = Math.min(this.tCobertura, 0.15);
   }
+  /** Un golpe de cerca lo deja sin disparar un momento. */
+  aturdir(s: number) { this.rafaga = 0; this.tDisparo = Math.max(this.tDisparo, s); }
   caer() { this.estado = 'caido'; this.vida = 0; this.deteccion = 0; this.veo = false; this.vel = 0; }
 
   /** Un ruido llega entero con línea directa y a la mitad a través de muros. */

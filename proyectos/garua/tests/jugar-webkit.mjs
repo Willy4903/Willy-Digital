@@ -1,5 +1,5 @@
 // Pruebas en WebKit. Uso: node tests/jugar-webkit.mjs modo [opciones]
-//   mision 0|1|2 [combate|sigilo]   juega la misión entera con los controles táctiles y el reloj adelantado; exige terminar sin errores y nunca más de dos zonas en memoria
+//   mision 0|1|2 [combate|sigilo|filo]   juega la misión entera con los controles táctiles y el reloj adelantado; exige terminar sin errores y nunca más de dos zonas en memoria
 //   vistas zona [a,b]               capturas a doble resolución de cada sala de esa zona, o solo de las nombradas
 //   menus | bajo                    portada, ajustes, pausa, alarma, caída y final | lo mismo con las barras de Safari a la vista
 //   guardar                         recarga la página a mitad de la misión y continúa

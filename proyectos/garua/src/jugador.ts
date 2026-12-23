@@ -10,8 +10,8 @@ export class Jugador {
 
   get alto() { return this.agachado ? 1.15 : 1.75; }
 
-  mover(dt: number, m: { x: number; y: number; correr: boolean }, mundo: Mundo, apuntando: boolean) {
-    const tope = this.agachado ? 1.8 : apuntando ? 2.1 : m.correr ? 5.6 : 3.7;
+  mover(dt: number, m: { x: number; y: number; correr: boolean }, mundo: Mundo, apuntando: boolean, paso = 1) {
+    const tope = (this.agachado ? 1.8 : apuntando ? 2.1 : m.correr ? 5.6 : 3.7) * paso;
     const s = Math.sin(this.yaw), c = Math.cos(this.yaw);
     const tx = (m.x * c - m.y * s) * tope, tz = (-m.x * s - m.y * c) * tope;
     const k = 1 - Math.exp(-12 * dt);
@@ -37,5 +37,6 @@ export class Jugador {
     if (this.agachado && !mundo.techoLibre(this.p.x, this.p.y, this.p.z, 0.3, 1.75)) return;
     this.agachado = !this.agachado;
   }
+  empujar(x: number, z: number) { this.vx += x; this.vz += z; }
   herir(d: number) { this.vida = Math.max(0, this.vida - d); this.sinDano = 0; }
 }

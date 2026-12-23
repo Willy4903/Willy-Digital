@@ -78,7 +78,7 @@ export class Sonido {
   musica(sospecha: number, combate: number) { const m = this.tension, a = { calma: .75 - combate * .35, tension: Math.max(sospecha, combate * .8), accion: combate }; for (const k of ['calma', 'tension', 'accion'] as const) if (Math.abs(a[k] - m[k]) > .04 || (a[k] > 0 && !this.bucles.has(k))) { m[k] = a[k]; if (this.ind) this.bucle(k, a[k], this.mus, a[k] > m[k] ? .8 : 3); } }
 
   // ---------- Efectos ----------
-  disparo(a: IdArma) { this.clip('armas', a, a === 'vencejo' ? .55 : a === 'tordo' ? .75 : 1.15, { eco: a === 'vencejo' ? .5 : 1.5 }); if (a === 'pelicano') this.clip('armas', 'bomba', .6, { t: .16 }); }
+  disparo(a: IdArma) { this.clip('armas', a, a === 'vencejo' ? .55 : a === 'tordo' ? .75 : a === 'cernicalo' ? .95 : 1.15, { eco: a === 'vencejo' ? .5 : a === 'cernicalo' ? 1 : 1.5 }); if (a === 'pelicano') this.clip('armas', 'bomba', .6, { t: .16 }); }
   disparoGuardia(p: P2) { this.clip('armas', 'lejos', 1.7, { p: { ...p, y: 1.4 }, eco: 1.6, dist: 5 }); }
   impacto(p: P2, metal = false) { this.clip('armas', metal ? 'metal' : 'concreto', .55, { p }); if (Math.random() < .14) this.clip('armas', 'silba', .3, { p }); }
   casquillo(p: P2) { this.clip('armas', 'casquillo', .22, { p }); }
@@ -87,7 +87,8 @@ export class Sonido {
   paso(v: number, s: Suelo, p?: P2) { this.clip('pasos', s, v * (p ? 1.25 : .62), p ? { p: { ...p, y: .1 }, eco: .8 } : { eco: .7 }); if (!p && Math.random() < .3) this.clip('avisos', 'tela', v * .3, { seco: true }); }
   puerta(p: P2, abre = true) { this.clip('avisos', abre ? 'abre' : 'cierra', .75, { p }); }
   vacio() { this.clip('armas', 'vacio', .5); } recarga(a: IdArma) { if (a !== 'pelicano') this.clip('armas', 'recarga_' + a, .5, { eco: .5 }); } cartucho() { this.clip('armas', 'cartucho', .5, { eco: .5 }); }
-  cambio() { this.clip('avisos', 'cambio', .4, { eco: .4 }); } recoger() { this.clip('avisos', 'recoger', .5, { eco: .4 }); } tela() { this.clip('avisos', 'tela', .3, { seco: true }); }
+  tajo(a: IdArma) { this.clip('armas', a === 'hacha' ? 'tajo_hacha' : 'tajo', a === 'hacha' ? .6 : .45, { eco: .4 }); } filo(a: IdArma) { this.clip('armas', a === 'hacha' ? 'filo_hacha' : 'filo', .85, { eco: .5 }); } filoMuro(p: P2) { this.clip('armas', 'filo_muro', .6, { p }); } visor() { this.clip('armas', 'visor', .45, { seco: true }); } aumento() { this.clip('armas', 'aumento', .5, { seco: true }); }
+  cambio(filo?: unknown) { if (filo) this.clip('armas', 'saca', .5, { eco: .4 }); else this.clip('avisos', 'cambio', .4, { eco: .4 }); } recoger() { this.clip('avisos', 'recoger', .5, { eco: .4 }); } tela() { this.clip('avisos', 'tela', .3, { seco: true }); }
   aviso() { this.clip('avisos', 'aviso', .7, { seco: true }); } sospecha() { this.clip('avisos', 'sospecha', .35, { seco: true }); } exito() { this.clip('avisos', 'exito', .5, { seco: true }); } listo() { this.clip('avisos', 'listo', .5, { seco: true }); } toca() { this.clip('avisos', 'toca', .35, { seco: true }); }
   camara(p: P2) { this.clip('avisos', 'camara', .8, { p }); } apagon() { this.clip('avisos', 'apagon', 1.1, { eco: 1.2 }); this.atenuar('servidores', .10); } compuerta(p: P2) { this.clip('avisos', 'compuerta', 1.7, { p: { ...p, y: 5 }, dist: 9, eco: 1.3 }); } lancha() { this.clip('avisos', 'lancha', .9); }
   /** Goteras y crujidos sueltos alrededor del jugador. */

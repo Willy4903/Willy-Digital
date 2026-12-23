@@ -38,10 +38,10 @@ export class Escena {
   }
   /** Lo que se usa en todas las zonas: arma, manos, guardias y efectos. */
   async preparar(avance: (f: number) => void) {
-    const l = this.personajes; l.avance = avance; const [a, m, v] = await Promise.all([Arma3D.cargar(this.n, l), ModeloGuardia.cargar(this.n, l), Vigias.cargar(this.n, l)]); this.arma3d = a; a.alArmero = (p, t) => this.vigias.armero(p, t); this.modelo = m; this.vigias = v; this.efectos = new Efectos(this.n, this.mundo);
+    const l = this.personajes; l.avance = avance; const [a, m, v] = await Promise.all([Arma3D.cargar(this.n, l), ModeloGuardia.cargar(this.n, l), Vigias.cargar(this.n, l)]); this.arma3d = a; a.alMostrar = (id, p, t) => this.vigias.mostrar(id, p, t); this.modelo = m; this.vigias = v; this.efectos = new Efectos(this.n, this.mundo);
   }
   /** Las otras armas y la Lapa llegan con la partida en marcha. */
-  async traerArmas() { const l = this.personajes, a = this.arma3d; l.avance = () => {}; if (a.conLapa && a.tiene('pelicano')) return; await a.traerLapa(l); await a.traer('tordo', l); await a.traer('pelicano', l); }
+  async traerArmas() { const l = this.personajes, a = this.arma3d; l.avance = () => {}; if (a.conLapa && a.tiene('pelicano') && a.tiene('hacha')) return; await a.traer('colibri', l); await a.traer('cernicalo', l); await a.traerLapa(l); await a.traer('hacha', l); await a.traer('tordo', l); await a.traer('pelicano', l); }
   /** Trae una zona. Con el juego en marcha, `suave` reparte el trabajo entre cuadros. */
   async traer(z: Zona, cam: THREE.Camera, avance: (f: number) => void = () => {}) { if (this.listas.has(z)) return; await this.n.cargarZona(z, avance); if (!this.n.zonas.has(z)) return; await this.n.motor.compilar(cam); await this.n.subirMallas(z); this.nav.recalcular(); this.listas.add(z); }
   tiene(z: Zona) { return this.listas.has(z); }
@@ -72,9 +72,9 @@ export class Escena {
   centro(g: Guardia) { const c = this.cuerpos.find(c => c.de === g); return c && c.g.nivel >= 0 ? c.g.centro : this.pv.set(g.p.x, g.p.y, g.p.z); }
 
   // ---------- Disparos ----------
-  impacto(p: THREE.Vector3, n: THREE.Vector3) { const s = this.n.salaEn(p.x, p.z).d.id, metal = s === 'hangar' || s === 'servidores' || s === 'muelle' ? n.y < .5 && !(s === 'hangar' && p.y < 2.4 && (p.x < 2.3 || p.x > 33.6)) && !(s === 'muelle' && p.z < .4) : n.y < -.5 || this.puertas.some(q => Math.abs(p.x - q.x) < (q.eje === 'x' ? q.w / 2 : .3) && Math.abs(p.z - q.z) < (q.eje === 'z' ? q.w / 2 : .3)); this.efectos.impacto(p, n, metal, this.n.motor.U.uT.value); return metal; }
+  impacto(p: THREE.Vector3, n: THREE.Vector3, tam = 1) { const s = this.n.salaEn(p.x, p.z).d.id, metal = s === 'hangar' || s === 'servidores' || s === 'muelle' ? n.y < .5 && !(s === 'hangar' && p.y < 2.4 && (p.x < 2.3 || p.x > 33.6)) && !(s === 'muelle' && p.z < .4) : n.y < -.5 || this.puertas.some(q => Math.abs(p.x - q.x) < (q.eje === 'x' ? q.w / 2 : .3) && Math.abs(p.z - q.z) < (q.eje === 'z' ? q.w / 2 : .3)); this.efectos.impacto(p, n, metal, this.n.motor.U.uT.value, tam); return metal; }
   golpe(p: THREE.Vector3, d: THREE.Vector3) { this.efectos.roce(p, d, this.n.motor.U.uT.value); }
-  disparoJugador(cam: THREE.PerspectiveCamera, arma: IdArma = 'vencejo') { const a = this.arma3d; a.disparar(); this.tFuego = 0; this.efectos.casquillo(cam, a.cuerpo.matrixWorld, a.proy.fov, a.expulsa, arma === 'pelicano' ? 2.1 : 1); }
+  disparoJugador(cam: THREE.PerspectiveCamera, arma: IdArma = 'vencejo') { const a = this.arma3d; a.disparar(); this.tFuego = 0; if (cam.fov > 20) this.efectos.casquillo(cam, a.cuerpo.matrixWorld, a.proy.fov, a.expulsa, arma === 'pelicano' ? 2.1 : arma === 'cernicalo' ? 1.9 : 1); }
   disparoGuardia(g: Guardia, b: THREE.Vector3) { const c = this.cuerpos.find(c => c.de === g); if (c) this.efectos.disparoLejano(c.g.boca, b); }
 
   tamano(w: number, h: number, maxima: number, techo = maxima) { this.max = techo; this.n.motor.tamano(w, h, maxima, techo); }
@@ -101,11 +101,11 @@ export class Escena {
       if (g.linterna > 0) { g.alumbra(s); for (const p of s.pasos) if ((!p.puerta || n.abertura.get(p.puerta)! > .3) && p.c.distanceToSquared(g.lampara) < 16) g.alumbra(p.a === s ? p.b : p.a); }
       if (g.fuego > 0) for (const q of S) if (q.visible) q.U.uDes.value.set(g.boca.x, g.boca.y, g.boca.z, 6 * g.fuego);
     }
-    const a = this.arma3d; a.grupo.visible = conArma; this.tFuego += d; if (conArma) { a.actualizar(d, cam, arma.pose); a.sombras(); const f = Math.max(0, 1 - this.tFuego / .045); if (f > 0) { const k = arma.actual === 'vencejo' ? 1.1 : 5; for (const q of S) if (q.visible && q.U.uDes.value.w <= 0) q.U.uDes.value.set(o.x - Math.sin(cam.rotation.y) * .75, o.y - .08, o.z - Math.cos(cam.rotation.y) * .75, k * f); } }
+    const a = this.arma3d; a.grupo.visible = conArma; this.tFuego += d; if (conArma) { a.actualizar(d, cam, arma.pose); a.sombras(); const f = Math.max(0, 1 - this.tFuego / .045); if (f > 0) { const k = arma.actual === 'vencejo' ? 1.1 : arma.actual === 'cernicalo' ? 1.6 : 5; for (const q of S) if (q.visible && q.U.uDes.value.w <= 0) q.U.uDes.value.set(o.x - Math.sin(cam.rotation.y) * .75, o.y - .08, o.z - Math.cos(cam.rotation.y) * .75, k * f); } }
     // Los objetos sueltos usan la luz de la sala de la cámara: se copia otra vez, ya con linternas y destellos
     const q = n.actual.U; for (let i = 0; i < 2; i++) { M.sala.uLin.value[i].copy(q.uLin.value[i]); M.sala.uLinD.value[i].copy(q.uLinD.value[i]); } M.sala.uDes.value.copy(q.uDes.value);
     if ((this.tSombra -= d) <= 0) { this.tSombra = .2; const p = jugador.p; jugador.sombra += (this.penumbra(p.x, p.y, p.z) - jugador.sombra) * .5; }
-    this.vigias.actualizar(d, t, cam, this.camaras); this.efectos.actualizar(d); M.acabado.uniforms.uF.value.w = dano; M.dibujar(cam); n.rec.cuadro();
+    this.vigias.actualizar(d, t, cam, this.camaras); this.efectos.actualizar(d); M.acabado.uniforms.uF.value.w = dano; M.visor(conArma ? arma.lente : 0); M.dibujar(cam); n.rec.cuadro();
   }
   memoria() { return this.n.bytes + this.personajes.bytes + 512 * 512 * 8; }
   liberar() { for (const c of this.cuerpos) c.g.liberar(); this.efectos?.liberar(); this.arma3d?.liberar(); this.vigias?.liberar(); this.personajes.liberar(); this.n.liberar(); }

@@ -4,12 +4,12 @@ import type * as THREE from 'three';
 export class Rendimiento {
   escala = 1; private inicio = 1; private techo = 1; private tiempos: number[] = []; private anterior = 0;
   private fijo = 0; private inutiles = 0; private antesDe = 0; private tPanel = 0;
-  cpu = 0; llamadas = 0; triangulos = 0;
+  cpu = 0; llamadas = 0; triangulos = 0; private piso = 1; private malos = 0; /** Ni con la resolución más baja llega a unos 40 cuadros por segundo. */ agotado = false;
   private panel = document.querySelector('#depuracion') as HTMLElement;
 
   constructor(private r: THREE.WebGLRenderer) {}
-  /** `inicial` es la escala que dejó la medición: se usa como punto de partida y como techo. */
-  configurar(maxima: number, inicial = maxima) { this.inicio = this.escala = this.techo = Math.min(maxima, Math.max(1, inicial)); this.inutiles = 0; this.fijo = 0; this.reiniciar(); }
+  /** `techo` es la mayor escala permitida; `inicial`, con la que se parte; `piso`, hasta dónde puede bajar. */
+  configurar(techo: number, inicial = techo, piso = 1) { this.piso = Math.min(piso, techo); this.techo = techo; this.inicio = this.escala = Math.min(techo, Math.max(this.piso, inicial)); this.inutiles = this.malos = 0; this.agotado = false; this.fijo = 0; this.reiniciar(); }
 
   /** Devuelve true si cambió la escala. */
   cuadro(ahora: number): boolean {
@@ -17,14 +17,14 @@ export class Rendimiento {
     if (d > 0 && d < 500) { this.tiempos.push(d); if (this.tiempos.length > 240) this.tiempos.shift(); }
     if (ahora < this.fijo || this.tiempos.length < 60) return false;
     let m = 0; for (let i = this.tiempos.length - 60; i < this.tiempos.length; i++) m += this.tiempos[i]; m /= 60;
-    this.fijo = ahora + 1000;
+    this.fijo = ahora + 1000; this.malos = m > 25 && (this.escala <= this.piso + .02 || this.inutiles > 1) ? this.malos + 1 : 0; if (this.malos >= 5) this.agotado = true;
     if (this.antesDe) {
       // Si bajar la resolución no ayuda, el límite es otro (modo de bajo consumo o CPU): se restaura la nitidez
       if (m > this.antesDe * 0.95 && m > 18) this.inutiles++; else this.inutiles = 0;
       this.antesDe = 0;
-      if (this.inutiles >= 3) { this.escala = this.inicio; this.fijo = Infinity; return true; }
+      if (this.inutiles >= 3) { this.escala = this.inicio; this.fijo = Infinity; if (m > 25) this.agotado = true; return true; }
     }
-    if (m > 17.9 && this.escala > 1) { this.antesDe = m; this.techo = Math.max(1, this.escala * 0.96); this.escala = Math.max(1, this.escala * 0.9); this.tiempos.length = 0; return true; }
+    if (m > 17.9 && this.escala > this.piso) { this.antesDe = m; this.techo = Math.max(this.piso, this.escala * 0.96); this.escala = Math.max(this.piso, this.escala * (m > 30 ? .8 : 0.9)); this.tiempos.length = 0; return true; }
     // Sube de a poco y nunca por encima de donde ya falló
     if (m < 17 && this.escala < this.techo - 0.01) { this.escala = Math.min(this.techo, this.escala * 1.05); this.fijo = ahora + 6000; return true; }
     return false;

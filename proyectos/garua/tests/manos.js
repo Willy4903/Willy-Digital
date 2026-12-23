@@ -8,6 +8,8 @@ window.__manos ??= (() => {
     $, ang,
     mantener(sel, id, si) { const b = $(sel); if (si && !presos.has(id) && !b.hidden) { presos.add(id); ev(b, 'pointerdown', id, 700, 300); } if (!si && presos.has(id)) { presos.delete(id); ev(b, 'pointerup', id, 700, 300); } },
     toque(sel, id = 5) { ev($(sel), 'pointerdown', id, 700, 300); ev($(sel), 'pointerup', id, 700, 300); },
+    /** Abre la barra de armas y toca una. */
+    arma(a) { this.toque('#b-arma', 6); this.toque(`#armas [data-a="${a}"]`, 7); },
     /** Palanca izquierda: x derecha, y adelante, de 0 a 1. */
     mover(x, y, correr) {
       if (Math.hypot(x, y) < 0.05) { if (palanca) { ev(window, 'pointerup', 1, PX, PY); palanca = false; } return; }

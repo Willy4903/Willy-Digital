@@ -60,18 +60,22 @@ export class Motor {
     this.mats.brillo = paso(LEE + 'void main() { vec2 p = u * uE.xy; vec4 s = vec4(0.); for (int i = 0; i < 4; i++) { vec4 c = lee(p + (vec2(i & 1, i >> 1) * 2. - 1.) * uE.zw); s.rgb += c.rgb * c.a; } o = s * .25; }');
     this.mats.baja = paso(LEE + 'void main() { vec2 p = u * uE.xy, e = uE.zw; o = (lee(p) * 4. + lee(p + e) + lee(p - e) + lee(p + vec2(e.x, -e.y)) + lee(p - vec2(e.x, -e.y))) * .125; }');
     this.mats.sube = paso(LEE + 'uniform float uK; void main() { vec2 p = u * uE.xy, e = uE.zw * .5; vec4 s = lee(p + vec2(-2. * e.x, 0.)) + lee(p + vec2(2. * e.x, 0.)) + lee(p + vec2(0., 2. * e.y)) + lee(p - vec2(0., 2. * e.y)) + (lee(p + e) + lee(p - e) + lee(p + vec2(e.x, -e.y)) + lee(p - vec2(e.x, -e.y))) * 2.; o = s * uK / 12.; }', { uK: u(1) }, { blending: THREE.CustomBlending, blendSrc: THREE.OneFactor, blendDst: THREE.OneFactor });
-    this.acabado = this.mats.final = paso(LEE + `uniform sampler2D tB; uniform vec4 uF; uniform vec2 uB; uniform vec3 uTinte; uniform vec2 uLado;   // uF: tiempo, nitidez, resplandor, daño
+    this.acabado = this.mats.final = paso(LEE + `uniform sampler2D tB; uniform vec4 uF; uniform vec2 uB; uniform vec3 uTinte; uniform vec2 uLado, uVis;   // uVis: visor puesto y radio del círculo, en alturas de pantalla. uF: tiempo, nitidez, resplandor, daño
       float az(vec2 p) { vec3 q = fract(vec3(p.xyx) * .1031); q += dot(q, q.yzx + 33.33); return fract((q.x + q.y) * q.z); }
       void main() {
-        vec2 p = u * uE.xy, e = uE.zw; vec3 c = lee(p).rgb, a = lee(p + vec2(e.x, 0.)).rgb, b = lee(p - vec2(e.x, 0.)).rgb, d = lee(p + vec2(0., e.y)).rgb, f = lee(p - vec2(0., e.y)).rgb;
+        vec2 zv = (u - .5) * vec2(uLado.x / uLado.y, 1.); float rv = uVis.x > 0. ? length(zv) / uVis.y : 0., qv = smoothstep(.5, 1., rv); vec2 p = ((u - .5) * (1. - .045 * qv * qv) + .5) * uE.xy, e = uE.zw; vec3 c = lee(p).rgb, a = lee(p + vec2(e.x, 0.)).rgb, b = lee(p - vec2(e.x, 0.)).rgb, d = lee(p + vec2(0., e.y)).rgb, f = lee(p - vec2(0., e.y)).rgb;
         vec3 mn = min(c, min(min(a, b), min(d, f))), mx = max(c, max(max(a, b), max(d, f))), w = -sqrt(clamp(min(mn, 1. - mx) / max(mx, 1e-3), 0., 1.)) * uF.y; c = clamp((c + (a + b + d + f) * w) / (1. + 4. * w), 0., 1.);
         c = 1. - (1. - c) * (1. - texture(tB, min(u * uB, uB - .001)).rgb * uF.z);
         // Color de cine: sombras frías, luces apenas cálidas, viñeta y grano
         float l = dot(c, vec3(.2126, .7152, .0722)); c += (vec3(-.012, .004, .010) * (1. - l) * smoothstep(0., .18, l) + vec3(.022, .008, -.020) * smoothstep(.45, 1., l)); c = mix(vec3(l), c, 1.04) * uTinte;
         vec2 q = (u - .5) * vec2(uLado.x / uLado.y, 1.); float v = 1. - smoothstep(.35, 1.25, length(q)) * .42; c *= v; c = mix(c, c * vec3(.62, .10, .07) + vec3(.10, 0., 0.) * (1. - v), uF.w * smoothstep(.2, 1.1, length(q)));
-        float g = az(gl_FragCoord.xy + fract(uF.x * 7.13) * 311.) + az(gl_FragCoord.yx * 1.7 + fract(uF.x * 5.37) * 173.) - 1.; c += g * mix(.012, .022, smoothstep(0., .25, l)) * (1. - l * .6); o = vec4(c, 1.);
-      }`, { tB: u(null), uF: u(new THREE.Vector4(0, .10, .9, 0)), uB: u(new THREE.Vector2(1, 1)), uTinte: u(new THREE.Vector3(1, 1, 1)), uLado: u(new THREE.Vector2(1, 1)) });
+        float g = az(gl_FragCoord.xy + fract(uF.x * 7.13) * 311.) + az(gl_FragCoord.yx * 1.7 + fract(uF.x * 5.37) * 173.) - 1.; c += g * mix(.012, .022, smoothstep(0., .25, l)) * (1. - l * .6); if (uVis.x > 0.) { c *= (1. - smoothstep(.955, 1., rv)) * (1. - .5 * qv); c += vec3(.030, .034, .038) * smoothstep(1.004, 1.012, rv) * (1. - smoothstep(1.02, 1.07, rv)) * (.35 + .65 * max(0., dot(normalize(zv + 1e-4), vec2(-.45, .89)))); } o = vec4(c, 1.);
+      }`, { tB: u(null), uF: u(new THREE.Vector4(0, .10, .9, 0)), uB: u(new THREE.Vector2(1, 1)), uTinte: u(new THREE.Vector3(1, 1, 1)), uLado: u(new THREE.Vector2(1, 1)), uVis: u(new THREE.Vector2()) });
   }
+  /** Radio del círculo del visor, en alturas de pantalla: el dibujo de la retícula usa el mismo. */
+  static readonly RADIO = .47;
+  /** `k` va de 0 (sin visor) a 1. El ojo se acerca y la imagen se cierra; a la mitad, ya ampliada, se vuelve a abrir. */
+  visor(k: number) { this.acabado.uniforms.uVis.value.set(+(k > .001), k < .5 ? 1.5 - 2.9 * k : .05 + (Motor.RADIO - .05) * (k * 2 - 1) ** .6); }
 
   /** Material de una superficie fija. `mapa` indica luz por lightmap; si no, luz por vértice. `tex` trae las texturas del material y los lightmaps del bloque. */
   material(tipo: string, mapa: boolean, tex: Record<string, THREE.Texture>, sala: UniSala, espejo = false, exterior = false, corte = false): THREE.RawShaderMaterial {
