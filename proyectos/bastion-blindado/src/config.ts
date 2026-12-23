@@ -32,9 +32,9 @@ export const POWER_LABEL: Record<PowerKind, string> = {
 };
 
 export const REGIONS = [
-  { name: 'Costa', ground: 0xc9a66b, ground2: 0xb8935a, brick: 0xb4532f, sky: 0x1b2a3f, leaf: 0x5f8f3a },
-  { name: 'Sierra', ground: 0x8d7a5c, ground2: 0x7a684d, brick: 0xa8613a, sky: 0x1d2540, leaf: 0x7d8c35 },
-  { name: 'Selva', ground: 0x55703c, ground2: 0x466031, brick: 0x96542c, sky: 0x0f2a24, leaf: 0x1f7a3a },
-  { name: 'Nevados', ground: 0xc3d0dc, ground2: 0xafbfce, brick: 0x8f5a50, sky: 0x18263c, leaf: 0x3f7566 },
-  { name: 'Ciudadela', ground: 0x5d6066, ground2: 0x4f5258, brick: 0xaa4434, sky: 0x1a1726, leaf: 0x4d7740 },
+  { name: 'Costa', ground: '#2a2117', ground2: '#4a3a26', brick: '#d0693a', leaf: '#6fae45', frame: '#8a6a3c' },
+  { name: 'Sierra', ground: '#1f1b24', ground2: '#3a3342', brick: '#b97845', leaf: '#9aa83c', frame: '#6d5a72' },
+  { name: 'Selva', ground: '#0d1c12', ground2: '#1c3a24', brick: '#a96032', leaf: '#2e9e4b', frame: '#3f6a3a' },
+  { name: 'Nevados', ground: '#101c2e', ground2: '#2a3f60', brick: '#a86a62', leaf: '#4f9486', frame: '#6c88aa' },
+  { name: 'Ciudadela', ground: '#17171c', ground2: '#303038', brick: '#c04c38', leaf: '#5c9150', frame: '#6a6470' },
 ];

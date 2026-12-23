@@ -1,4 +1,4 @@
-/** Editor de mapas sobre el propio tablero 3D. */
+/** Editor de mapas sobre el propio tablero. */
 import { COLS, DEFAULT_BASE, ENEMY_SPAWNS, ENEMY_STATS, PLAYER_SPAWNS, REGIONS, ROWS } from '../config';
 import { buildGrid, expandRow } from '../levels/parse';
 import type { View } from '../render/view';
@@ -47,7 +47,7 @@ export class Editor {
     this.view.setEditing(true);
     this.abort?.abort();
     this.abort = new AbortController();
-    const canvas = this.view.renderer.domElement;
+    const canvas = this.view.canvas;
     const signal = this.abort.signal;
     canvas.addEventListener('pointerdown', (e) => {
       this.painting = true;

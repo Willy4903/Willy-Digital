@@ -1,6 +1,6 @@
-# Bastión Blindado 3D
+# Bastión Blindado
 
-Arcade 3D de tanques, original: nombre, mapas, modelos, sonidos y música son de este proyecto. Defiende la baliza en 35 fases, solo o entre dos.
+Arcade de tanques en 2D con pixel art, original: nombre, mapas, sprites, sonidos y música son de este proyecto. Defiende la baliza en 35 fases, solo o entre dos.
 
 ## Uso
 
@@ -45,8 +45,8 @@ En táctil, el cooperativo divide la pantalla en dos juegos de controles; se rec
 | Carpeta | Contenido |
 |---|---|
 | `src/levels` | Las 35 fases como texto (13 filas de casillas) y su carga |
-| `src/sim` | Reglas, colisiones, IA con A* y modos. No depende de Three.js, por eso se prueba sin navegador |
-| `src/render` | Escena, terrenos instanciados, vehículos y partículas |
+| `src/sim` | Reglas, colisiones, IA con A* y modos. No depende de la parte gráfica, por eso se prueba sin navegador |
+| `src/render` | Sprites dibujados por código y tablero 2D en canvas, sin librerías |
 | `src/ui`, `src/input`, `src/audio`, `src/save` | Menús y editor, controles, sonido sintetizado y progreso local |
 
 Para cambiar o añadir una fase se edita `src/levels/campaign.ts`; la leyenda está en el encabezado. Para un multijugador en línea, el punto de entrada es `Game.update(dt, commands)`: recibe los comandos de cada jugador y no lee el teclado.
@@ -59,7 +59,7 @@ Para cambiar o añadir una fase se edita `src/levels/campaign.ts`; la leyenda es
 ## Limitaciones conocidas
 
 - No probado en iPhone, Android ni Safari o Firefox reales; las pruebas táctiles usan Chromium emulando un iPhone.
-- Los 60 fps no están medidos en hardware real. La calidad "auto" baja sombras y partículas si el equipo no sostiene la fluidez.
+- Los 60 fps no están medidos en hardware real.
 - El equilibrio de dificultad de las 35 fases necesita partidas humanas.
 - Sin mandos físicos en el entorno de pruebas: el soporte de Gamepad API está sin verificar.
 - En iOS, la pantalla completa y el silencio dependen del sistema: el interruptor de silencio del iPhone también calla el juego.

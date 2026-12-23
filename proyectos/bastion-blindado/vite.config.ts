@@ -35,5 +35,4 @@ self.addEventListener('fetch',e=>{if(e.request.method!=='GET')return;e.respondWi
 export default defineConfig({
   base: './',
   plugins: [serviceWorker()],
-  build: { chunkSizeWarningLimit: 900 },
 });

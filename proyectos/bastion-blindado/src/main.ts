@@ -3,7 +3,7 @@ import { Audio } from './audio/audio';
 import { ENEMY_STATS, REGIONS } from './config';
 import { Input } from './input/input';
 import { CAMPAIGN } from './levels/campaign';
-import { View, type Quality } from './render/view';
+import { View } from './render/view';
 import { load, record, save, defaults, type Checkpoint } from './save/storage';
 import { Game, type Modifiers } from './sim/game';
 import { CHALLENGES, levelFor, SCORE_TIME, type ModeId } from './sim/modes';
@@ -38,7 +38,7 @@ let view: View;
 try {
   view = new View($<HTMLCanvasElement>('board'));
 } catch (error) {
-  fatal('Este navegador no tiene WebGL disponible. Activa la aceleración por hardware o prueba con otro navegador.');
+  fatal('Este navegador no puede dibujar en pantalla. Actualízalo o prueba con otro.');
   throw error;
 }
 
@@ -57,16 +57,12 @@ let introLeft = 0;
 let last = performance.now();
 let demoTime = 0;
 let demoDir: PlayerCommand = { dir: 0, fire: true };
-let slow = 0;
-let frames = 0;
-let autoQuality: Quality = input.isTouch ? 'media' : 'alta';
 
 function applySettings(): void {
   audio.music = data.settings.music;
   audio.sfx = data.settings.sfx;
   audio.muted = data.settings.muted;
   audio.apply();
-  view.setQuality(data.settings.quality === 'auto' ? autoQuality : data.settings.quality);
 }
 
 // ---------- Pantallas ----------
@@ -79,7 +75,7 @@ function show(node: HTMLElement | null, dim = false): void {
 }
 
 const panel = (title: string, ...children: Array<Node | string>) => h('div', { class: 'panel' }, h('h2', {}, title), ...children);
-const logo = () => h('div', { class: 'logo' }, h('b', {}, 'BASTIÓN'), h('span', {}, 'BLINDADO 3D'));
+const logo = () => h('div', { class: 'logo' }, h('b', {}, 'BASTIÓN'), h('span', {}, 'BLINDADO'));
 const fmt = (n: number) => n.toLocaleString('es-PE');
 
 function setPlaying(on: boolean): void {
@@ -205,16 +201,10 @@ function settings(): void {
     applySettings();
     save(data);
   } });
-  const quality = h('select', { onchange: () => {
-    data.settings.quality = quality.value as typeof data.settings.quality;
-    applySettings();
-    save(data);
-  } }, ...(['auto', 'baja', 'media', 'alta'] as const).map((q) => h('option', { value: q, selected: q === data.settings.quality }, q)));
   show(panel('Configuración',
     slider('Música', 'music'),
     slider('Efectos', 'sfx'),
     h('div', { class: 'field' }, 'Silenciar todo', mute),
-    h('div', { class: 'field' }, 'Calidad gráfica', quality),
     h('div', { class: 'row' },
       button('Pantalla completa', () => {
         if (document.fullscreenElement) void document.exitFullscreen();
@@ -421,23 +411,9 @@ function consume(): void {
 }
 
 function frame(now: number): void {
-  const elapsed = (now - last) / 1000;
-  const dt = Math.min(0.1, elapsed);
+  const dt = Math.min(0.1, (now - last) / 1000);
   last = now;
   input.poll();
-
-  // Calidad automática: si el equipo no sostiene ~40 fps, baja un nivel.
-  if (data.settings.quality === 'auto' && state === 'play' && elapsed < 0.25) {
-    frames++;
-    if (elapsed > 0.025) slow++;
-    if (frames >= 180) {
-      if (slow > 120 && autoQuality !== 'baja') {
-        autoQuality = autoQuality === 'alta' ? 'media' : 'baja';
-        view.setQuality(autoQuality);
-      }
-      frames = slow = 0;
-    }
-  }
 
   let viewDt = dt;
   if (state === 'intro') {
@@ -513,12 +489,9 @@ document.addEventListener('visibilitychange', () => {
 });
 addEventListener('resize', () => view.resize());
 addEventListener('contextmenu', (e) => e.preventDefault());
-$<HTMLCanvasElement>('board').addEventListener('webglcontextlost', (e) => {
-  e.preventDefault();
-  location.reload();
-});
 
 applySettings();
+view.resize();
 toMenu();
 requestAnimationFrame(frame);
 

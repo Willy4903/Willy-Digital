@@ -1,22 +1,22 @@
 :root { --bg: #0f1727; --panel: rgba(14, 22, 38, 0.9); --line: #2c4064; --teal: #19c3ae; --amber: #ffc21f; --text: #eaf2ff; --dim: #93a6c6; }
 * { box-sizing: border-box; margin: 0; padding: 0; }
 html, body { width: 100%; height: 100%; overflow: hidden; background: var(--bg); color: var(--text); overscroll-behavior: none; }
-body { font-family: 'Segoe UI', system-ui, -apple-system, Roboto, sans-serif; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
-#board { position: fixed; inset: 0; width: 100%; height: 100%; height: 100dvh; display: block; }
+body { font-family: ui-monospace, 'Cascadia Mono', Menlo, Consolas, 'Courier New', monospace; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; touch-action: none; }
+#board { position: fixed; inset: 0; width: 100%; height: 100%; height: 100dvh; display: block; image-rendering: pixelated; }
 body.editing #board { width: calc(100% - var(--editor-w)); }
 [hidden] { display: none !important; }
 button, input, select, textarea { font: inherit; color: inherit; }
-button { cursor: pointer; background: #1b2942; border: 1px solid var(--line); border-radius: 6px; padding: 0.55em 0.9em; letter-spacing: 0.02em; }
+button { cursor: pointer; background: #1b2942; border: 1px solid var(--line); border-radius: 0; padding: 0.55em 0.9em; letter-spacing: 0.02em; }
 button:hover:not(:disabled), button:focus-visible { border-color: var(--amber); outline: none; background: #243657; }
 button:disabled { opacity: 0.35; cursor: default; }
 button.primary { background: var(--amber); border-color: var(--amber); color: #171207; font-weight: 700; }
 button.primary:hover:not(:disabled), button.primary:focus-visible { background: #ffd45c; box-shadow: 0 0 0 2px #fff6; }
-input, select, textarea { background: #0b1220; border: 1px solid var(--line); border-radius: 5px; padding: 0.35em 0.5em; user-select: text; -webkit-user-select: text; }
+input, select, textarea { background: #0b1220; border: 1px solid var(--line); border-radius: 0; padding: 0.35em 0.5em; user-select: text; -webkit-user-select: text; }
 
 #screen { position: fixed; inset: 0; display: flex; padding: max(10px, env(safe-area-inset-top)) max(10px, env(safe-area-inset-right)) max(10px, env(safe-area-inset-bottom)) max(10px, env(safe-area-inset-left)); overflow: auto; touch-action: pan-y; z-index: 5; }
 #screen:empty { display: none; }
 #screen.dim { background: rgba(6, 10, 20, 0.55); }
-.panel { margin: auto; width: min(460px, 100%); background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--teal); border-radius: 10px; padding: clamp(14px, 3vh, 26px); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.panel { margin: auto; width: min(460px, 100%); background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--teal); border-radius: 0; padding: clamp(14px, 3vh, 26px); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
 .panel.wide { width: min(880px, 100%); }
 .panel h2 { font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.12em; margin-bottom: 0.7em; }
 .panel h3 { font-size: 0.8rem; color: var(--dim); text-transform: uppercase; letter-spacing: 0.14em; margin: 0.9em 0 0.4em; }
@@ -44,7 +44,7 @@ td:first-child, th:first-child { text-align: left; }
 .banner span { color: var(--amber); letter-spacing: 0.3em; text-transform: uppercase; }
 
 #hud { position: fixed; top: 0; left: 0; right: 0; display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 8px; padding: max(4px, env(safe-area-inset-top)) max(8px, env(safe-area-inset-right)) 4px max(8px, env(safe-area-inset-left)); font-size: clamp(0.68rem, 1.7vw, 0.92rem); font-variant-numeric: tabular-nums; z-index: 3; pointer-events: none; }
-.chip { background: var(--panel); border: 1px solid var(--line); border-radius: 5px; padding: 2px 8px; white-space: nowrap; }
+.chip { background: var(--panel); border: 1px solid var(--line); border-radius: 0; padding: 2px 8px; white-space: nowrap; }
 .chip b { color: var(--amber); }
 .chip.p1 { border-left: 3px solid var(--teal); }
 .chip.p2 { border-left: 3px solid #8b5cf6; }

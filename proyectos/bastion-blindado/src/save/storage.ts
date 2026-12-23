@@ -7,7 +7,6 @@ export interface Settings {
   music: number;
   sfx: number;
   muted: boolean;
-  quality: 'auto' | 'baja' | 'media' | 'alta';
 }
 
 export interface Checkpoint {
@@ -34,7 +33,7 @@ export const defaults = (): SaveData => ({
   completed: Array(35).fill(false),
   records: {},
   checkpoint: null,
-  settings: { music: 0.5, sfx: 0.8, muted: false, quality: 'auto' },
+  settings: { music: 0.5, sfx: 0.8, muted: false },
   maps: [],
 });
 
