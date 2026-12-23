@@ -1,6 +1,6 @@
 {
  "temporada": 2027,
- "generado": "2026-12-23T14:19:28Z",
+ "generado": "2026-12-23T18:19:39Z",
  "oficial": [
   {
    "title": "Hernán Lupú vuelve a casa para defender la camiseta de Universitario",
@@ -8,6 +8,14 @@
    "date": "2026-12-22",
    "type": "alta",
    "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fcover.jpg%2520(1).jpg&w=640&q=75",
+   "source": "Universitario de Deportes (oficial)"
+  },
+  {
+   "title": "Álvaro Rojas se reincorpora al primer equipo de Universitario",
+   "url": "https://universitario.pe/noticias/alvaro-rojas-se-reincorpora-al-primer-equipo-de-universitario",
+   "date": "2026-12-22",
+   "type": "alta",
+   "image": "https://universitario.pe/_next/image?url=%2Fapi%2Fmedia%2Ffile%2Fcover.jpg%2520(2).jpg&w=640&q=75",
    "source": "Universitario de Deportes (oficial)"
   },
   {
@@ -68,6 +76,94 @@
   }
  ],
  "prensa": [
+  {
+   "title": "¿Con cuál te quedas, crema? Universitario y sus últimas diez camisetas",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEJPYWJrU1pJRTM3T2cyTEx4SFJWZlh6cmJra2NONGE4Z1ozMkU4cTIxWGVIUGliTXpLd0gtQktoU1h4STc5eUlYZ3VkQkVEVVJ5Ml81TFBhZ2E4dXlwOWJ3ZHdzRmFnZks4eTlWUFFKcENvaFBVOE81TDJPVVh4eEt5Y3A5VHd6TWMtZkpybXdhMmVuZzdJakFENlBvSVZLVXpwY2dTb29UZkdBcGpLOWMwWTlmZ2xXNDZ1T05SamNRcGJSOWJ1WmJMMUo?oc=5",
+   "source": "RPP Noticias",
+   "source_url": "https://rpp.pe",
+   "date": "2026-12-23T17:55:31Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Giancarlo Granda señaló el 11 ideal de Alianza Lima para la Copa Libertadores 2027: “Van a tratar por todos los medios”",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQRHBCTFlHSTlHdWViRXdfMVFZUmV0eDBNbXJTMTRKZlpQd0JaODBSV3RzNU1EdXowLWZRaHAtX1k3T2lwcmpLQnU2OTVHeFBQVlhOQjRQSVlJQnAxSy0yZE9fRjhKcWl5QVNCb1ppMTNZTGVfd1doQUtLRldrLWRlRnVhc1pyRGF0VjZJcFpUR3BGXzdfdm9fbDhqMWhmVVFoVURhZWU0QmVfZFJtOWpETUVTX3hsTVRKTkpXeVEzblBuR3k5eXBLVjlVaTUxVzY3ZkhEa0ZpLUhqSGRRWHJKa1NYYVE2MzlZelJjMDVSbXpMR2d0OVFYOUJR0gGUAkFVX3lxTE1Vb0dwM1JqZ29FRjNIN2ZsVzJRTEhWYUZGbkQ1elhoYXdQOVRhWF9lSlVhR0pqNXRNS3VNY3hyeUZDLWo4Vnl1cUhMMl9WOGgyeUNNV0pRMHBMd25kd2JNSTBvZnRZWVJNbGtYczI4andHRnVCWWlEVmYzYUx2d1dIaDFvTFh6VjhPLXpCQzFuRTRPNVVBUlhPc0lLUHN2dkJoV21RY1dfQ0hza3NrODlGM1JCUEhEa3FYay1rajU3TXJhMHNRRE1fVmN2dXc5RkVXLVBQZE5hRGNuWHlFRkpOYUVHR24xMWs3ZTZKMDFyZjJZYlY4TXNta2JJVGZlOHE3WXV6YjZjQUEzXzJTRlhzbzZaZA?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-23T17:48:00Z",
+   "section": "libertadores",
+   "type": "libertadores",
+   "rumor": false,
+   "u": false
+  },
+  {
+   "title": "Fichajes Universitario: Altas, bajas, rumores y renovaciones para la Liga 1 2027",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGVoX193WEF2TGVYSTRETXJJYW91QmdlWktWZ3d2TVZzdHB2b1hSbWYyd3E5OGdlR29nc1UwaEVhN0tMbjNHa1VXTjc4Zk50VFdwczY3bVh4aFQ2SXAxNEIyTjFjODJWLXZTY2dWWEdCVl9pYlRMZXhuazBNOXZlQ0pSMDNuTmxXejBBT0xBenRzb1hPa1BtdW1UOEdacV95OEJFcDBFZjNxWW9kYVpBb21wM0tXR0NlMTNHYnREVzIzMHZlcUx1WFpETDNDd9IB0wFBVV95cUxOYnl3OF8yTDZGVlVrV3kwZnZhOVc1eHpNYndwbHdNa25MWUhRbkFDLVJrMkRzTDNwbkktRTloY0VJOW5NUTJxT0R0MXotRHk4OWhqWVlvWndlM2pFYzRDcERDVFhHanI5SV9pWS11OHRjYXR3Q2pGbS1IUGR5OFdTVHU3NGFEcmQtd2FlcG5la0lndGdFa2tTamRKUXh1NnU5dVBfV1JfUlZDSHk3akQ5dXl5X1VMQkxIb1RhclhFMkNvRjl5TTB2OXRWM3VSOWZMSGJ3?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-23T17:15:56Z",
+   "section": "mercado",
+   "type": "resumen",
+   "rumor": true,
+   "u": true
+  },
+  {
+   "title": "Universitario de Deportes anunció una nueva incorporación y ya suma 8 refuerzos para el 2027",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSWlONGVGYVpydDhxQktTZE53SEJvZG56bHhsX3poSFN1aExHM05EajY0NGlROG1xX2JwU1Rwd092QVZhbERKaWhGTDdXWkRSbGZXNVpZdS1UdXBYRThDUWdMaTd4ZGxxOFN4c0x5MTM3Zm1OekxnUWczODhyZm1kcG9KMXVqSEtPZEQ4LS1RZkdTOFg1OFpZUXhnTWJhUzdPWlhWb2RDWERvNzQxalM5YUdmNl9aQ2xLQTZFTzRoSXdfSHlCRld2a1h5cnE?oc=5",
+   "source": "Futbolperuano.com",
+   "source_url": "https://www.futbolperuano.com",
+   "date": "2026-12-23T15:15:07Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "El nuevo 11 titular de Universitario para el 2027: con apenas tres extranjeros y el sub 23 elegido por Fabián Bustos",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQZXBjRmdDQkdoVTRuakFzWGEwYUlTNU5DQUJJSGpRQk9vUzg3dUpiQzROWlFUUDdOV0dNN2ZvZlFkZXdhb1lDeXhGa2l6U0d4cW5STUN3NGtpVldMZW96UkdUdzRMVUxhZVJlNGFUb1Jxd3NXdm5xZ25kek8tbzFSdnRCMGhLTXRrSDFjRlVxRngwNmRnV1VCVVVSZ3B6SVc2SE9tb0E3NTJfWjBucExMS2k5TWZuM1ZaZ2ZYUW1rcFpQaEJva09kY0FzQmNoYVZLTEdBTWJybTRjYU54R3Nqci0yRVoxUTJFeGN0TjZNdzM1a1FEMmo1TtIBkwJBVV95cUxPVmFiXzRiQ1ltdUJEcHBLRjNZM2FON0ltVWppdTMxUGIxTXJxUHY0TERoTXc1RURKTkRxYmpyZDE3NDltRUVxSVdmOERJaG13Rl90bV9mY3p4N2ZvRlFaVkowMEJJUWtDMHJRTHQ1NGNEeFQwNmtOb2QtOTRaUWhhbk41TTBqLTlESUpMVzJQTHJ5VkpaWG41bGEzcWo2QVdXLXJmWlYzblZlanIzamdkNFpnVmtkRUxxSVBrUHdtN3hGOGpfcFUwZ0R5S2Rib0FEdXlVaVZjdEVLaV9wNVlUSlZqOFBSUmlaalczek1ZWWtIXzJlQ1R1TDFKNlpSVURaM2g1UzFUcG5DU1pfaUZYSmZFVQ?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-23T15:06:00Z",
+   "section": "mercado",
+   "type": "general",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Se conoció que la Noche Crema 2027 de Universitario será transmitido por señal abierta",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWlpMVk12alhraUE4ZmNwMEJZcUptTmM4SUxZUFEyd3NkSmd5NVpvc1d0c1VjZUptb1p0UTJJNkMzNHY4UjBqUWhEdTFmNFlGNzEtRkxrU2N2Wll1X2Nybkx5dnBldXBFZjRVRGFzQ3pwUWdmUzB0V0t4ejFTRW1rTmpsYkhaTjVBODBmVWM2UE8yZnZfOExFcFd2bTNHTWplVXBKTm9zTkxEMnQ3cW1ZMHl3Y3J0Q1ZsNG9id0oxeW1hUmRQNmJ5YlEzWGo2dlZ3M2fSAewBQVVfeXFMTk8wWlVBc0MtR2x5alo0RHoyb2VNVV9NYkVNLVhVdjNISHhNNWtFT0wwb2l2MVpidlEzZGUwaXdkQWtmcl9ZaEJFVS15azN1Tm1ZcVAtN3NDRVluenJTZVJRWmdtZWl5TU9WSTZSdHZlRDUwaFVWcHdOTHhCbTMtTWgzR0NicU5vSHdlQVZVTF9RR3Q3bG1rVGFGc2hJdlQtdW1iWE40ZzVodVpsdFhyMm1MeHRrS3c1a1pyVEU3OHpITWZZX1g2RWtLZG5uLThuTUxxM01BUjI1YTE5T0JHVkpKRy1MR3k5QjJVR2I?oc=5",
+   "source": "Infobae",
+   "source_url": "https://www.infobae.com",
+   "date": "2026-12-23T14:41:00Z",
+   "section": "mercado",
+   "type": "pretemporada",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "Francisco Arancibia, refuerzo de Sporting Cristal, reveló qué pasó con Alianza Lima y Universitario",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNVng5TzBySnpLcjA5TmRUbUh3Z0l6RGhGMXpobWVZQjNkaG05bWV6eVZPLXJhdXNBc3cyRGlxQ0g5dVBJLS1PYzlBRUJCamlKOW5tbmpGSER4QkQxd1gzZklwSWVpcWw5VnpfNUZEWUdUUUlqTXk2SS04TE03MzZ6RTRwYW1EVmR2X25DWFBucE53cFNKM01lMTlYWFlKNHBKdkZ2SXc3Q1Q5SkZCUHZWMExtOGh0dEhwWTZkYnNreFhCV2syeDlsTUp6dXYtalpUdVQ0NHpFY1dTQnNCdUoyb1YwQVJsdw?oc=5",
+   "source": "América TV",
+   "source_url": "https://www.americatv.com.pe",
+   "date": "2026-12-23T14:21:37Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
+  {
+   "title": "ExBanfield se pronunció tras confirmarse que jugará con Universitario en 2027: \"Mucha ilusión\"",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSEZuSHp6QlQwd01JZHZjcnJUNEYyalhnYkVfT0Ewd3FMVEFSN0N5bHF3eWJCX2VWSkZBd0pla1JFQnJPeVFkam5saGRfeXFySk92RUdyZHlpdmhiSlp6Sm5PRXdmczN6a3VYeG44Y2xxQ3czelRnTVpvOXBHMjZhT0p4WVRIZHd1THkyNDlYNjF4RDl3VFJqSkdIOUFDRzBnVFpqNktNT3h5LW12NkJlU21wdDZubVhUSlVxcWg0WFFPT1FUMXBmaWZkVFhDUDJzenp5eUo5NE81ZFo40gHiAUFVX3lxTE5LQnIyTmUtbU9FY2JPQVZRT3RJdnh4RllDWC1LaWFXRnpPY0lRZGw4NVBnVmNzZmREYlhxVlJYbnd1WElpdDlSczRGc2tISnd4dW1OWkttWFhWS3I3enlTZDEySnE0THlxdmJKWmt2dEt3TEpheDl0cHo1RnppRjZ3RlJ3SHJyYVRCVjhKR0lXUkJpd3lpZnJRWXpyRDRRR3lVdE12UUhyLThFaWNjTlY3c3BEMWhKRFZ2OGcyalVyZ2JsMlNVaWhPQU9RTEZOZnVxdnQyRnN1X0tuVUYwWkRhdUE?oc=5",
+   "source": "Diario Libero",
+   "source_url": "https://libero.pe",
+   "date": "2026-12-23T14:12:53Z",
+   "section": "mercado",
+   "type": "alta",
+   "rumor": false,
+   "u": true
+  },
   {
    "title": "Hernán Lupu por su fichaje a Universitario: \"Un paso muy importante en este camino\"",
    "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQWXdlNWcyVlR5WF84S3FKSzdpb3ByTU5TZU5iaW1NNE9uSVpSZWpBTGhIX2dmdlJBVlRFNldhOXROc0FFd0hRbzZ1UVg1UVVwVWRNRDYyRHducG5mRFktWUVnSVVlUFBZUWxCOTlmbWkxSE91QlJOU2h5MVhwTXhOY2lRdVh2Ql9tZXV3TVU0N3dRU3Ewbk9aZ3FIdzliQXZxeDdYNjZYN0wxUGw2Q0NvODNyVFc4em5zMHRLM3REVzRZUWJXN0RfSGxoSXVjR0dib0UzN21oVQ?oc=5",
@@ -151,83 +247,6 @@
    "source": "Diario Libero",
    "source_url": "https://libero.pe",
    "date": "2026-12-23T02:08:11Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Álvaro Rojas regresa a Universitario para el 2027",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaGI4SDIzR19wUWNaZHl1cG51NXh6YTZXTlkxYUstVXpyTlhqWnV4dEFIMmNLMktUbG9sbnZaTW50bDFjNmxsNS1idTBycU5iUGdXdlhMeS1xR2k3dnl1UDNtbEItdGptMWFOeWZpZV9KS3lWVlF2cHZXMWJfTGY0bVhPeW1ERUN1VUgxcW5PaVREOHZpNEtJRFJzUUNCSUZpYjdJV1RiT190dDB2WjNJcGN1NzVjX2hLWDc0?oc=5",
-   "source": "ESPN Argentina",
-   "source_url": "https://www.espn.com.ar",
-   "date": "2026-12-23T01:51:00Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "\"Nuevo baluarte crema\": Universitario anunció la incorporación de Hernán Lupu",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb09sM0E3VmpJWFZldXlzV2I0RlNHUVNBSWJVMTZZNHRiSGdsSXB5Z0JpNHA4Z0RsS1RiWG9lOGxzT2JLMUJ3Z3FXVjJEUlQ3WnVSN3haVVI0NG5ocURvSE9iUG9RNGo4SVFCRmpiMi1GTlk0UGJMbENzZnZBU1FVclVzM19uRTg1dHJFdUFKOVB3Mm5UYXk3VTNrZnBKS3dfSEpWVjdnVVoxR2RNUm84QmdKZmhQMHJGT3FRTUxQZWk?oc=5",
-   "source": "RPP Noticias",
-   "source_url": "https://rpp.pe",
-   "date": "2026-12-23T01:47:13Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "(VIDEO) Universitario oficializó fichaje de Hernán Lupú para la temporada 2027",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRHkzbkJ1TW9VTEVBVHAzS3ZwTHlWSTRwZDFpOVBQUzFSaEFMcGNLeVRzSU9vd3BvbGVLdFVaYWNCLTc2cmZkdE52VmI5V0x6RnJlMWVCbXEzSmVmYjhSR2xSdnMwT2JrSDlYY2ZJNEdnVUl5NGduMzNXdWsyQm4wbmJIRVQ4MDNPYl9RS1FSTEhwSVJqM3dLdlJNMGZCZEtsS2hUOVNQMjNQNVE?oc=5",
-   "source": "ovacion.pe",
-   "source_url": "https://ovacion.pe",
-   "date": "2026-12-23T00:55:20Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Fichajes Universitario: Altas, bajas, rumores y renovaciones para la Liga 1 2027",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdGVoX193WEF2TGVYSTRETXJJYW91QmdlWktWZ3d2TVZzdHB2b1hSbWYyd3E5OGdlR29nc1UwaEVhN0tMbjNHa1VXTjc4Zk50VFdwczY3bVh4aFQ2SXAxNEIyTjFjODJWLXZTY2dWWEdCVl9pYlRMZXhuazBNOXZlQ0pSMDNuTmxXejBBT0xBenRzb1hPa1BtdW1UOEdacV95OEJFcDBFZjNxWW9kYVpBb21wM0tXR0NlMTNHYnREVzIzMHZlcUx1WFpETDNDd9IB0wFBVV95cUxOYnl3OF8yTDZGVlVrV3kwZnZhOVc1eHpNYndwbHdNa25MWUhRbkFDLVJrMkRzTDNwbkktRTloY0VJOW5NUTJxT0R0MXotRHk4OWhqWVlvWndlM2pFYzRDcERDVFhHanI5SV9pWS11OHRjYXR3Q2pGbS1IUGR5OFdTVHU3NGFEcmQtd2FlcG5la0lndGdFa2tTamRKUXh1NnU5dVBfV1JfUlZDSHk3akQ5dXl5X1VMQkxIb1RhclhFMkNvRjl5TTB2OXRWM3VSOWZMSGJ3?oc=5",
-   "source": "Diario Libero",
-   "source_url": "https://libero.pe",
-   "date": "2026-12-23T00:55:15Z",
-   "section": "mercado",
-   "type": "resumen",
-   "rumor": true,
-   "u": true
-  },
-  {
-   "title": "Universitario anunció a Hernán Lupú como nuevo refuerzo para la temporada 2027",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNa05EYzRQUmtGeFdjZ0lsdy16MGZ6ek1yMmhZU19ONloydGRPeTRfeWdJdXNQQ0d6NUVrVFNnLTF2MTZjZUxXNmJWZVNxcFdoc0VFMjUwWXc2d0xBT21oa2tBMS02NWFlUi1jLXN6V19SZDFnTVh5enRCTlpUWm1EWlhoS3ltSkxKcXgtS05lYjVlQnllTEU4VFJNVlpRdW8tVGh5OURIRUxCemRWZGpBMnl2Z0lYVi1FOUZ0MUQ1Q3lQVXFkVjRqeFFFNFAwZ0ZaUm1tTNIB6AFBVV95cUxORGV2WXB6Ulhoak5PSGxmeTZKUnBab1ZILXVWRlhhQmFGLTVmSE14Zzk3cVVNZHFRSTV1Vy02SGluUDdxdHpRekk4QUxLZ2prTlBxRlB6VDcyUUpOVDIyMW4zTnlRR3dqRlBKSUlDbkMzd1pLY1RHai1pUjA4V2gtc0xQeG5PTWIxamlQckNzd0luSmFlZ1V2RWhTUk5IaXBnOFFpVUM3aU5lelVnVTk5U3hBUTNvOFNqYzRHdVZOYXhwQy1KNUpmZGNWMjJkMU9lZ0ZIV242akVkUVRCRTh1WUFOZTlnSXF6?oc=5",
-   "source": "El Comercio Perú",
-   "source_url": "https://elcomercio.pe",
-   "date": "2026-12-23T00:45:15Z",
-   "section": "mercado",
-   "type": "alta",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Claudia Domínguez seguirá en Universitario el 2027",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY1pLTnMwS2hNY1BQbjNwdTBHM0gxa2ZSNWNXaU9meWJXUjFIZzJWWGNGM0tPMVRsV29IQlFmcDhmR2pyZFlIbF8wN0dlREx5Y1l3b0JXc3NFVWJtaWptczVxd21zRWRsREdzVGFQbDItNDM4Y2V0Y0JraVplbG55MkNhX1lXdGxQcnNZR0ljNE5DZXNrUEhHc0xiNU9lb0xBQTZqZw?oc=5",
-   "source": "ovacion.pe",
-   "source_url": "https://ovacion.pe",
-   "date": "2026-12-23T00:38:07Z",
-   "section": "mercado",
-   "type": "renovacion",
-   "rumor": false,
-   "u": true
-  },
-  {
-   "title": "Universitario anunció importante incorporación para buscar el título en 2027: \"Bienvenido\"",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQYmpwVUVkdVNzWnUxdExWNFZrX3BPNzFzM0RtVjI3a1lZS1hUQUdCQlUxRlp6ejFiRElPRHZlclFlS2w4ZHc4VXlPOWlycVVuYU5Dc2pHbHdGXzlSWGl4X2twd1NQUEFSSTZqWTd6TjB6RDlCNHhGQ1R5Zk8wSWhIWi1rU0l5ME53RmZNcW01SlpHNm84eGh0QmxzQVJfd2hRNnhDZ1lVWlhGLXRxSnAzU0o4OGN6dEtJMTc0X1Q3cGJiTldsQll4RXhYLVltR1k5VTZmRUNtRHZxOWxaX3lCWWVpbVA0ZWp1NU5iRjlPOVA5bEgwWTA5Mmd4WG9oWVBZeGhGQ0pSR1JkcklpOFJLMnJLdzU1VzFLYkpvTA?oc=5",
-   "source": "América TV",
-   "source_url": "https://www.americatv.com.pe",
-   "date": "2026-12-23T00:00:33Z",
    "section": "mercado",
    "type": "alta",
    "rumor": false,
@@ -364,17 +383,6 @@
    "type": "libertadores",
    "rumor": false,
    "u": true
-  },
-  {
-   "title": "Sport Huancayo vs Atlético Nacional: programación confirmada de los partidos por la fase 2 de la Copa Libertadores 2027",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPTTNucWgtV3FxQmtzM0V3TVVoQWFTVlJQOXE4Zjlma2dWWWJUdk02dVNpOE50UFE1TGpQZDR2d0gtSDdUNXR3WXpHbHpFNjVwTi11RVNRcDBGSmJlajJpZ2oxMHhEaHl1MFVLeDRKVHBuaEZRX2JicVU0MTlwSkVRT29DZjltWGx6X3RUYi1hQUM4aUhldGRUaVZzVjNZSlJqZ2FXb0tvYW01OGJadFJJMzFVbjVxRDllU1NjNnNpU0tUY2VBcHZsbzYzNEpGaW1fWFpLZXYwNXpfNG1paGhKdWNwaDQ2VEh6OHZyVWxWNDJVRmlpcGNzWVVkMFfSAZcCQVVfeXFMT3pycUpDNF8yQVBYUG1lX0pyZEpzT01sb29WT0hWTjI1UGRTTGhPRW5Fc0ptM0pEeXVJYTRMa1B0d1dPQ3B0TF90WW9ucGxLU205SGpYb0h0dzkzVlBWVUlzS2FCSHdCMC1ObVBSVjNXb3plR1d1RzVjWXdIRHpnUkItQ2w5bG1HRVItWHNmRmFSci1tX252NGRiODZwQVRsQV9PQUc1ZDV2Y25jelNrNkxPWWpEZEJkV0xWNDZ2RFpvWERSNXI5WV9BSkpWZ2EtOWw0NlBpNHdmUE1PR0twdWFyS2lndzAzQXFzWnJ6Y3d2a1EtSTZFb1k0MDBMMmYzVERQV08tY3VibWIzMy1Zc0xLYnFyZlVF?oc=5",
-   "source": "Infobae",
-   "source_url": "https://www.infobae.com",
-   "date": "2026-12-18T22:58:00Z",
-   "section": "libertadores",
-   "type": "libertadores",
-   "rumor": false,
-   "u": false
   },
   {
    "title": "Liga 1 2027: Deportivo Binacional y otros 18 clubes figuran en una…",
@@ -534,11 +542,11 @@
  "estado": {
   "universitario.pe": {
    "ok": true,
-   "detalle": "33 notas leídas, 0 anuncios nuevos"
+   "detalle": "33 notas leídas, 1 anuncios nuevos"
   },
   "Google Noticias · Universitario 2027": {
    "ok": true,
-   "detalle": "86 titulares 2027"
+   "detalle": "84 titulares 2027"
   },
   "Google Noticias · Universitario fichajes": {
    "ok": true,
@@ -546,11 +554,11 @@
   },
   "Google Noticias · Universitario renovó OR refuerzo OR salida": {
    "ok": true,
-   "detalle": "74 titulares 2027"
+   "detalle": "80 titulares 2027"
   },
   "Google Noticias · \"Liga 1 2027\"": {
    "ok": true,
-   "detalle": "7 titulares 2027"
+   "detalle": "6 titulares 2027"
   },
   "Google Noticias · Liga 1 2027 calendario OR formato OR inicio": {
    "ok": true,
@@ -558,11 +566,11 @@
   },
   "Google Noticias · Copa Libertadores 2027 Universitario": {
    "ok": true,
-   "detalle": "30 titulares 2027"
+   "detalle": "36 titulares 2027"
   },
   "Google Noticias · Libertadores 2027 equipos peruanos": {
    "ok": true,
-   "detalle": "27 titulares 2027"
+   "detalle": "25 titulares 2027"
   }
  },
  "nota": "Anuncios oficiales: universitario.pe. Prensa: titulares de Google Noticias (Perú); los marcados como rumor usan condicional o hablan de interés, no de contratos firmados."
