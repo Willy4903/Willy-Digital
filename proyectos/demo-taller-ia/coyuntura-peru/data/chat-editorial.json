@@ -1,0 +1,1324 @@
+{
+ "docs": [
+  {
+   "id": "i:0",
+   "tipo": "dato",
+   "titulo": "PBI 2026 · proyección BCRP",
+   "fuente": "BCRP",
+   "fecha": "",
+   "sector": "",
+   "url": "https://www.bcrp.gob.pe",
+   "texto": "PBI 2026 · proyección BCRP: 3,2 % (% de variación anual). Corte: Proyección para 2026. Recortada citando El Niño."
+  },
+  {
+   "id": "i:1",
+   "tipo": "dato",
+   "titulo": "Inflación 2026 · proyección BCRP",
+   "fuente": "BCRP",
+   "fecha": "",
+   "sector": "",
+   "url": "https://forbes.pe/economia-y-finanzas/2026-09-10/bcp-elevo-su-proyeccion-de-inflacion-de-42-a-47-para-cierre-de-ano/",
+   "texto": "Inflación 2026 · proyección BCRP: ~4,2 % (% anual). Corte: Proyección para 2026. Meta 1 %-3 %; proyección previa a octubre: la inflación observada (4,83 % nacional) ya la supera."
+  },
+  {
+   "id": "i:2",
+   "tipo": "dato",
+   "titulo": "Tasa de referencia BCRP",
+   "fuente": "BCRP",
+   "fecha": "",
+   "sector": "",
+   "url": "https://andina.pe/agencia/noticia-bcr-eleva-tasa-interes-referencia-a-450-inflacion-1099738.aspx",
+   "texto": "Tasa de referencia BCRP: 4,50 % (% anual). Corte: Vigente desde noviembre de 2026. Subió desde 4,25 % tras 14 meses sin cambios."
+  },
+  {
+   "id": "i:3",
+   "tipo": "dato",
+   "titulo": "El Niño costero · estado ENFEN",
+   "fuente": "ENFEN",
+   "fecha": "",
+   "sector": "",
+   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
+   "texto": "El Niño costero · estado ENFEN: Alerta (estado). Corte: Comunicado ENFEN N.° 20-2026 (13 de noviembre de 2026). Magnitud extraordinaria hasta febrero de 2027 (según prensa); ver la sección El Niño."
+  },
+  {
+   "id": "i:4",
+   "tipo": "dato",
+   "titulo": "Dengue · fallecidos 2026",
+   "fuente": "CDC-Minsa",
+   "fecha": "",
+   "sector": "",
+   "url": "https://www.dge.gob.pe/portal/docs/vigilancia/sala/2026/SE44/dengue.pdf",
+   "texto": "Dengue · fallecidos 2026: 125 (fallecidos). Corte: Semana epidemiológica 44 de 2026. Corte semana epidemiológica 44."
+  },
+  {
+   "id": "i:5",
+   "tipo": "dato",
+   "titulo": "Congreso bicameral",
+   "fuente": "Congreso",
+   "fecha": "",
+   "sector": "",
+   "url": "https://www.diariolibre.com/mundo/america-latina/2026/07/24/peru-establece-un-sistema-parlamentario-bicameral/3610006",
+   "texto": "Congreso bicameral: 60 + 130 (senadores + diputados). Corte: Julio de 2026. Senadores y diputados."
+  },
+  {
+   "id": "i:ia-ia-bm-exposicion",
+   "tipo": "dato",
+   "titulo": "Empleos expuestos a la IA generativa",
+   "fuente": "Banco Mundial y OIT · documento de trabajo 10863",
+   "fecha": "",
+   "sector": "ia",
+   "url": "https://doi.org/10.1596/1813-9450-10863",
+   "texto": "Empleos expuestos a la IA generativa: 26–38 % (% de los empleos). Corte: Estudio regional publicado en 2024. América Latina y el Caribe. Estima la proporción de empleos en los que la IA generativa podría cambiar algunas de las tareas. Según el escenario, entre 26 y 38 de cada 100 empleos de la región podrían verse afectados en alguna de sus tareas."
+  },
+  {
+   "id": "i:ia-ia-bm-mejora",
+   "tipo": "dato",
+   "titulo": "Empleos con potencial de mejora",
+   "fuente": "Banco Mundial y OIT · documento de trabajo 10863",
+   "fecha": "",
+   "sector": "ia",
+   "url": "https://doi.org/10.1596/1813-9450-10863",
+   "texto": "Empleos con potencial de mejora: 8–14 % (% de los empleos). Corte: Estudio regional publicado en 2024. América Latina y el Caribe. Estima la proporción de empleos en los que la IA generativa podría complementar las tareas de las personas y elevar su productividad. La IA puede ayudar a preparar un borrador o resumir documentos que luego revisa la persona responsable."
+  },
+  {
+   "id": "i:ia-ia-bm-automatizacion",
+   "tipo": "dato",
+   "titulo": "Empleos con potencial de automatización",
+   "fuente": "Banco Mundial y OIT · documento de trabajo 10863",
+   "fecha": "",
+   "sector": "ia",
+   "url": "https://doi.org/10.1596/1813-9450-10863",
+   "texto": "Empleos con potencial de automatización: 2–5 % (% de los empleos). Corte: Estudio regional publicado en 2024. América Latina y el Caribe. Estima la proporción de empleos con potencial de automatización completa según los escenarios del estudio. El intervalo equivale a entre 2 y 5 de cada 100 empleos clasificados con ese potencial en la región."
+  },
+  {
+   "id": "i:ia-ia-rrhh",
+   "tipo": "dato",
+   "titulo": "IA integrada en recursos humanos",
+   "fuente": "Infobae Perú · sondeo binacional",
+   "fecha": "",
+   "sector": "ia",
+   "url": "https://www.infobae.com/peru/2026/11/08/chatgpt-gemini-y-copilot-dominan-el-uso-de-ia-en-las-areas-de-rrhh-en-peru-pero-solo-el-15-la-integra-a-su-plataforma/",
+   "texto": "IA integrada en recursos humanos: 15 % (% de los líderes consultados). Corte: Sondeo difundido el 8 de noviembre de 2026. 226 responsables de Perú y Argentina. ChatGPT fue la herramienta más mencionada (62,4 %). Mide cuántos responsables consultados usan IA dentro de su plataforma de gestión de personas. En este sondeo, 15 de cada 100 líderes reportaron una integración en su plataforma."
+  },
+  {
+   "id": "i:ia-ia-chatgpt",
+   "tipo": "dato",
+   "titulo": "ChatGPT fuera del trabajo",
+   "fuente": "NBER · documento de trabajo",
+   "fecha": "",
+   "sector": "ia",
+   "url": "https://www.nber.org/papers/w34255",
+   "texto": "ChatGPT fuera del trabajo: Más de 70 % (% de los mensajes analizados). Corte: Estudio publicado en setiembre de 2025. Uso de cuentas personales de ChatGPT en el mundo. El estudio distingue los mensajes relacionados con el trabajo de los dedicados a otros fines. Una consulta personal sobre un viaje o una receta entra en la segunda categoría."
+  },
+  {
+   "id": "i:tecnologia-hogint",
+   "tipo": "dato",
+   "titulo": "Hogares con conexión a internet",
+   "fuente": "INEI (ENAHO)",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "https://www.gob.pe/institucion/inei/noticias/1412359-el-62-7-de-los-hogares-del-pais-tuvo-conexion-a-internet-entre-los-meses-de-enero-y-marzo-de-2026",
+   "texto": "Hogares con conexión a internet: 62,7 % (% de los hogares). Corte: I trimestre de 2026. Conexión disponible en la vivienda. Porcentaje de hogares que cuentan con conexión a internet en la vivienda. Con 62,7 %, unos 6 de cada 10 hogares tienen conexión y casi 4 de cada 10 no."
+  },
+  {
+   "id": "i:tecnologia-intcel",
+   "tipo": "dato",
+   "titulo": "Usuarios que acceden desde un celular",
+   "fuente": "INEI (ENAHO)",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "https://www.gob.pe/institucion/inei/noticias/1405641-se-incremento-el-uso-de-internet-en-mujeres-y-hombres-en-el-primer-trimestre-2026",
+   "texto": "Usuarios que acceden desde un celular: 90,7 % (% de las personas usuarias de internet). Corte: I trimestre de 2026. Personas usuarias de 6 años o más. De las personas que usan internet, qué parte se conecta desde un teléfono celular. Con 90,7 %, casi 9 de cada 10 usuarios acceden por celular."
+  },
+  {
+   "id": "i:deporte-liga1equipos",
+   "tipo": "dato",
+   "titulo": "Equipos de la Liga 1",
+   "fuente": "Liga 1 · fixture oficial",
+   "fecha": "",
+   "sector": "deporte",
+   "url": "https://liga1.pe/fixture-y-resultados-del-clausura-liga1-te-apuesto-2026/",
+   "texto": "Equipos de la Liga 1: 18 (clubes). Corte: Torneo Clausura 2026. Primera división del fútbol peruano. Cuenta a los clubes que participan en el Clausura de la Liga 1. El calendario de cada fecha reúne hasta nueve partidos si participan los 18 equipos."
+  },
+  {
+   "id": "i:eco-canasta4",
+   "tipo": "dato",
+   "titulo": "Canasta básica para cuatro personas",
+   "fuente": "La República · cálculo",
+   "fecha": "",
+   "sector": "eco",
+   "url": "https://larepublica.pe/economia/2026/11/13/sueldo-minimo-de-s1230-queda-s618-por-debajo-de-la-canasta-basica-para-una-familia-de-cuatro-personas-hnews-600405",
+   "texto": "Canasta básica para cuatro personas: 1 848 (soles al mes). Corte: Comparación publicada el 13 de noviembre de 2026. Referencia de gasto para un hogar de cuatro integrantes. Monto calculado a partir de la comparación publicada entre el sueldo mínimo y el costo de la canasta básica. La publicación reportó un sueldo mínimo de S/ 1 230 y una brecha de S/ 618. La suma da S/ 1 848."
+  },
+  {
+   "id": "i:eco-pagos-alias",
+   "tipo": "dato",
+   "titulo": "Transferencias inmediatas entre entidades",
+   "fuente": "BCRPData",
+   "fecha": "",
+   "sector": "eco",
+   "url": "https://estadisticas.bcrp.gob.pe/estadisticas/series/mensuales/resultados/PN42675EM/html",
+   "texto": "Transferencias inmediatas entre entidades: 267,1 (millones de operaciones). Corte: Julio de 2026. Pagos con alias, como un número de celular. Cuenta las operaciones entre distintas entidades financieras. Una persona puede hacer varias transferencias. En julio de 2025 se registraron 186,0 millones. El volumen creció 43,6 % en un año."
+  },
+  {
+   "id": "i:eco-inflobs",
+   "tipo": "dato",
+   "titulo": "Inflación anual · Lima Metropolitana",
+   "fuente": "INEI",
+   "fecha": "",
+   "sector": "eco",
+   "url": "https://infomercado.pe/inei-inflacion-en-lima-supera-el-5-por-el-nino-y-el-alza-de-combustibles/",
+   "texto": "Inflación anual · Lima Metropolitana: 5,25 % (% anual). Corte: Octubre de 2026. Octubre de 2026: la más alta en 38 meses y octavo mes sobre la meta (1 %-3 %). A nivel nacional, 4,83 %. Cuánto subieron los precios en Lima en los últimos 12 meses, según el INEI. La meta del BCRP es entre 1 % y 3 %. Con 5,25 %, lo que costaba S/ 100 hace un año cuesta hoy unos S/ 105,25."
+  },
+  {
+   "id": "i:eco-desemp",
+   "tipo": "dato",
+   "titulo": "Desempleo en Lima Metropolitana",
+   "fuente": "INEI",
+   "fecha": "",
+   "sector": "eco",
+   "url": "https://www.expreso.com.pe/actualidad/empleo-en-lima-metropolitana-crecio-6-y-supero-los-seis-millones-de-trabajadores-que-revela-el-avance-del-mercado-laboral-mtpe-keiko-fujimori-juan-sheput-noticia/1322978/",
+   "texto": "Desempleo en Lima Metropolitana: 4,4 % (% de la población económicamente activa). Corte: Trimestre móvil julio-setiembre de 2026. Trimestre móvil julio-setiembre de 2026 (5,7 % un año antes). Cifra citada por prensa: confirma en el INEI. Tasa de desempleo: porcentaje de la población que quiere trabajar y busca empleo, pero no lo tiene. Un trimestre móvil promedia tres meses seguidos. Una tasa de 4,4 % equivale a unas 4 personas sin empleo por cada 100 que trabajan o buscan trabajo."
+  },
+  {
+   "id": "i:eco-tasa",
+   "tipo": "dato",
+   "titulo": "Tasa de referencia BCRP",
+   "fuente": "BCRP",
+   "fecha": "",
+   "sector": "eco",
+   "url": "https://andina.pe/agencia/noticia-bcr-eleva-tasa-interes-referencia-a-450-inflacion-1099738.aspx",
+   "texto": "Tasa de referencia BCRP: 4,50 % (% anual). Corte: Vigente desde noviembre de 2026. Subió desde 4,25 % tras 14 meses sin cambios. Tasa de interés que fija el BCRP. Sirve de guía para el costo del crédito en la economía. Ejemplo simplificado: 4,50 % anual sobre S/ 1 000 son S/ 45 al año; las tasas que cobran los bancos son mayores."
+  },
+  {
+   "id": "i:eco-pobreza",
+   "tipo": "dato",
+   "titulo": "Pobreza monetaria",
+   "fuente": "INEI (ENAHO)",
+   "fecha": "",
+   "sector": "eco",
+   "url": "https://elperuano.pe/noticia/295035-inei-pobreza-se-redujo-en-19-en-el-2025-y-afecta-al-257-de-peruanos",
+   "texto": "Pobreza monetaria: 25,7 % (% de la población). Corte: Año 2025. Año 2025 (27,6 % en 2024); unos 8,8 millones de personas. Pobreza monetaria: personas cuyo gasto por persona no alcanza para comprar una canasta básica de alimentos y otros bienes y servicios. Un 25,7 % de la población equivale a unos 8,8 millones de personas."
+  },
+  {
+   "id": "i:salud-dengue",
+   "tipo": "dato",
+   "titulo": "Dengue · fallecidos 2026",
+   "fuente": "CDC-Minsa",
+   "fecha": "",
+   "sector": "salud",
+   "url": "https://www.dge.gob.pe/portal/docs/vigilancia/sala/2026/SE44/dengue.pdf",
+   "texto": "Dengue · fallecidos 2026: 125 (fallecidos). Corte: Semana epidemiológica 44 de 2026. Semana epidemiológica 44 · 100 644 casos. Fallecidos por dengue acumulados en el año, según la sala situacional del CDC-Minsa. De los fallecidos, 94 están relacionados a dengue y 31 siguen en investigación. La Libertad (20 530 casos) y Piura (17 459) encabezan los casos."
+  },
+  {
+   "id": "i:ambiente-lluvias-tumbes",
+   "tipo": "dato",
+   "titulo": "Cultivos afectados por lluvias en Tumbes",
+   "fuente": "Andina · reporte de la alcaldía",
+   "fecha": "",
+   "sector": "ambiente",
+   "url": "https://andina.pe/agencia/noticia-tumbes-lluvias-intensas-causaron-danos-700-hectareas-cultivo-pampas-hospital-1100551.aspx",
+   "texto": "Cultivos afectados por lluvias en Tumbes: Alrededor de 700 (hectáreas). Corte: 16 y 17 de noviembre de 2026. Distrito de Pampas de Hospital. Estima la superficie de cultivo con daños reportada por el alcalde después de las lluvias. 700 hectáreas equivalen a 7 kilómetros cuadrados."
+  },
+  {
+   "id": "i:cultura-cine-corte",
+   "tipo": "dato",
+   "titulo": "Títulos con funciones de cine",
+   "fuente": "CineScope Perú · conteo de Contexto Perú",
+   "fecha": "",
+   "sector": "cultura",
+   "url": "https://github.com/jhannfrank/cartelera-cine/tree/45064bd76480c574033123fe2b8633ac527ee6b5",
+   "texto": "Títulos con funciones de cine: 55 (títulos). Corte: Cartelera del 18 de noviembre de 2026. Carteleras de seis cadenas peruanas. Cuenta los títulos con funciones registradas durante las dos semanas siguientes al corte de la cartelera. Si distintas cadenas programan la misma película, el conteo reúne sus funciones en una sola ficha."
+  },
+  {
+   "id": "i:educacion-coar-vacantes",
+   "tipo": "dato",
+   "titulo": "Vacantes en los Colegios de Alto Rendimiento",
+   "fuente": "Minedu vía RPP",
+   "fecha": "",
+   "sector": "educacion",
+   "url": "https://rpp.pe/peru/actualidad/minedu-este-24-de-noviembre-se-cierran-las-inscripciones-para-postular-a-los-colegios-de-alto-rendimiento-noticia-1717960",
+   "texto": "Vacantes en los Colegios de Alto Rendimiento: 2 698 (vacantes). Corte: Proceso de admisión 2027. Oferta anunciada para 25 COAR del país. Cuenta las plazas ofrecidas para estudiantes destacados de colegios públicos. La cifra nacional suma las plazas de los 25 colegios del programa."
+  },
+  {
+   "id": "i:otros-pob",
+   "tipo": "dato",
+   "titulo": "Población total",
+   "fuente": "INEI",
+   "fecha": "",
+   "sector": "otros",
+   "url": "https://andina.pe/agencia/noticia-poblacion-total-del-peru-se-eleva-a-34-millones-157-mil-732-habitantes-informa-inei-1077241.aspx",
+   "texto": "Población total: 34 157 732 (habitantes). Corte: Censos Nacionales 2025. Número de personas que viven en el país, contadas en el censo. Lima Metropolitana reúne a 10 129 708 habitantes, cerca del 30 % de la población nacional."
+  },
+  {
+   "id": "i:otros-agua",
+   "tipo": "dato",
+   "titulo": "Personas sin acceso a agua potable",
+   "fuente": "El Comercio · cifra citada",
+   "fecha": "",
+   "sector": "otros",
+   "url": "https://elcomercio.pe/opinion/columnistas/peruana-veronica-huacasi-gana-en-mexico-persiste-la-brecha-de-acceso-al-agua-potable-y-rio-tumbes-en-alerta-noticia/",
+   "texto": "Personas sin acceso a agua potable: 3,3 (millones de personas). Corte: Cifra publicada el 18 de noviembre de 2026. Estimación para todo el país citada por El Comercio. La cifra se refiere a personas que carecen del servicio de agua potable. Una obra anunciada aún no cambia el acceso de un hogar. El indicador mide personas con y sin servicio."
+  },
+  {
+   "id": "e:nino",
+   "tipo": "análisis",
+   "titulo": "El Niño costero: estado, pronóstico y riesgos",
+   "fuente": "PERÚ INFORMADO, con datos del ENFEN",
+   "fecha": "2026-11-18",
+   "sector": "nino",
+   "url": "#/s/nino",
+   "texto": "Estado oficial: Alerta de El Niño Costero. El ENFEN mantiene el estado de alerta por las condiciones del mar frente a la costa peruana. Fuente: ENFEN · comunicado oficial. Pronóstico del comunicado 20-2026: Extraordinario hasta febrero de 2027. La magnitud extraordinaria se mantendría hasta febrero. Luego el evento perdería intensidad y podría continuar hasta inicios del invierno de 2027. Fuente: ENFEN · comunicado del 13 de noviembre. Riesgos locales: Consulta los avisos de tu región. Las condiciones del mar pueden favorecer lluvias intensas. Para lluvias, desbordes o huaicos en tu zona, revisa los avisos diarios del Senamhi y las recomendaciones de Indeci. Fuente: Senamhi e Indeci. Corte del texto: comunicado N.° 20-2026."
+  },
+  {
+   "id": "e:nino-linea",
+   "tipo": "análisis",
+   "titulo": "Cronología de los comunicados del ENFEN sobre El Niño",
+   "fuente": "PERÚ INFORMADO, con datos del ENFEN",
+   "fecha": "2026-11-18",
+   "sector": "nino",
+   "url": "#/s/nino",
+   "texto": "N.° 01-2026 (15 de enero): El ENFEN pasa de No activo a Vigilancia. Se esperaban condiciones cálidas débiles desde abril hasta al menos octubre. N.° 08-2026: El Niño costero se presentaría con magnitud débil y podría alcanzar nivel moderado entre junio y julio. N.° 11-2026: Se eleva la proyección: magnitud fuerte entre junio y septiembre y evento prolongado hasta el verano de 2027. N.° 12-2026: Magnitud fuerte hasta octubre y moderada desde noviembre. Para diciembre de 2026 a marzo de 2027 se preveía magnitud fuerte o moderada. N.° 16-2026 (14 de septiembre): Magnitud extraordinaria más probable entre setiembre de 2026 y enero de 2027. Para el verano, 48 % de probabilidad de magnitud extraordinaria y 45 % de fuerte. El evento se extendería hasta mediados del otoño de 2027. N.° 19-2026 (30 de octubre): El ENFEN mantiene la alerta de El Niño costero. Prevé magnitud extraordinaria hasta febrero de 2027 y un descenso gradual hasta fines del otoño de 2027, con lluvias por encima de lo normal de noviembre a enero en la costa norte, la costa central y la sierra occidental. N.° 20-2026 (13 de noviembre): Se mantiene la alerta. El Niño costero conservaría una magnitud extraordinaria hasta febrero de 2027 y podría prolongarse, con menor intensidad, hasta inicios del invierno."
+  },
+  {
+   "id": "e:hilo",
+   "tipo": "análisis",
+   "titulo": "Primer año de gobierno: poder fragmentado, economía más lenta y emergencias que no esperan",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "2026-11-05",
+   "sector": "coyuntura",
+   "url": "#/a/hilo",
+   "texto": "Poder: gobierno nuevo y Congreso bicameral nuevo, sin una mayoría clara: casi todo se negocia. Bolsillo: crecimiento recortado y precios por encima de la meta del BCRP, según proyecciones recientes. Vida diaria: El Niño y el dengue presionan los servicios de salud (sobre todo en el norte) y los ciberataques suben. Mundo: nuevos aranceles de EE. UU. a la región pueden afectar comercio, metales y tipo de cambio."
+  },
+  {
+   "id": "e:politica",
+   "tipo": "análisis",
+   "titulo": "Perú estrena Congreso bicameral y un gobierno que depende de alianzas",
+   "fuente": "PERÚ INFORMADO, con El Comercio · proclamación, Model Diplomat · Senado, Diario Libre · bicameralidad",
+   "fecha": "2026-11-05",
+   "sector": "politica",
+   "url": "#/a/politica",
+   "texto": "Keiko Fujimori juró como presidenta el 28 de julio de 2026 (periodo 2026-2031), tras una segunda vuelta decidida por un margen mínimo, según las cifras difundidas por la prensa tras la proclamación del JNE (3 de julio). El Congreso volvió a tener dos cámaras: 60 senadores y 130 diputados. Fuerza Popular presidió el Senado gracias a una alianza, sin mayoría propia. Las reformas importantes (seguridad, economía, salud) necesitan acuerdos entre bancadas: mira quién se alía con quién, más que quién grita más. Hasta 2026 el Perú tuvo un Congreso de una sola cámara, vigente desde la Constitución de 1993. Con el regreso del Senado y la Cámara de Diputados, las leyes pasan por ambas cámaras. Cuando los escaños están repartidos entre varios partidos, ningún grupo decide solo: el Gobierno necesita pactos para aprobar medidas y evitar enfrentamientos como una censura o una cuestión de confianza fallida."
+  },
+  {
+   "id": "e:economia",
+   "tipo": "análisis",
+   "titulo": "Crece menos y los precios suben más de lo previsto",
+   "fuente": "PERÚ INFORMADO, con Infomercado · inflación supera el 5 % (INEI), Forbes Perú · inflación de octubre, Forbes Perú · inflación (10-sep-2026), Andina · tasa 4,50 %, BCRP · fuente oficial",
+   "fecha": "2026-11-05",
+   "sector": "economia",
+   "url": "#/a/economia",
+   "texto": "Según el INEI, la inflación anual de Lima Metropolitana llegó a 5,25 % en octubre de 2026 (la más alta en 38 meses y el octavo mes sobre la meta de 1 %-3 %), con alzas en alimentos y combustibles; a nivel nacional fue de 4,83 %. Según reportes de prensa económica, el BCRP recortó su proyección de crecimiento 2026 a 3,2 % (citando El Niño) y mantuvo la tasa de referencia en 4,25 % en octubre. Alimentos y servicios pueden seguir encareciéndose; los créditos no se abaratan pronto. Confirma cifras en la nota oficial del BCRP antes de decidir. La inflación mide cuánto suben los precios y el BCRP busca mantenerla entre 1 % y 3 %. Cuando se ubica por encima, el banco central suele sostener tasas altas para enfriar la demanda, lo que encarece los créditos. El crecimiento depende de la inversión, el consumo y las exportaciones; fenómenos climáticos como El Niño pueden golpear la pesca, la agricultura y el transporte."
+  },
+  {
+   "id": "e:salud",
+   "tipo": "análisis",
+   "titulo": "Dengue: 125 fallecidos y más de 100 mil casos hasta la semana 44",
+   "fuente": "PERÚ INFORMADO, con CDC-Minsa · alerta epidemiológica, Latin Times · segunda ola de dengue y El Niño, Expreso · Piura en emergencia",
+   "fecha": "2026-11-05",
+   "sector": "salud",
+   "url": "#/a/salud",
+   "texto": "Según el informe del CDC-Minsa, hasta la semana epidemiológica 44 de 2026 se notificaron 100 644 casos de dengue en el país y 125 defunciones (94 relacionadas a dengue y 31 en investigación). La Libertad (20 530 casos) y Piura (17 459) encabezan el ranking de casos. El CDC emitió la alerta epidemiológica N.° 008-2026, que advierte que El Niño 2026-2027 podría alimentar una segunda ola. Elimina agua estancada, usa repelente y acude al establecimiento de salud ante fiebre. Cifras en dge.gob.pe (se actualizan cada semana). El dengue se concentra en el norte y la selva, donde hay calor y lluvias, y los brotes se agravan cuando el Fenómeno El Niño aumenta el agua estancada donde se cría el mosquito. Las alertas epidemiológicas activan acciones de control del vector, vigilancia y refuerzo de la atención en hospitales y postas."
+  },
+  {
+   "id": "e:nino-peru",
+   "tipo": "análisis",
+   "titulo": "El Niño costero podría prolongarse hasta inicios del invierno de 2027",
+   "fuente": "PERÚ INFORMADO, con ENFEN · comunicado oficial N.° 20-2026 (PDF), RPP · pronóstico del 13 de noviembre, Andina · cobertura del 14 de noviembre",
+   "fecha": "2026-11-18",
+   "sector": "nino",
+   "url": "#/a/nino-peru",
+   "texto": "El comunicado N.° 20-2026 del ENFEN, del 13 de noviembre, mantiene la alerta y prevé magnitud extraordinaria hasta febrero de 2027. Después se espera una disminución gradual. RPP y Andina recogen la posibilidad de que el evento se extienda hasta inicios del invierno de 2027. Consulta los avisos del Senamhi para tu región y sigue las indicaciones de Indeci y de las autoridades locales ante lluvias o crecidas. El Niño costero se declara cuando el mar frente a Perú y Ecuador se calienta por encima de lo normal durante varios meses. El ENFEN revisa datos del mar y modelos climáticos y publica un comunicado oficial con el estado, la magnitud esperada y los plazos. Cuando el evento es fuerte, aumentan los riesgos de lluvias intensas, huaicos e inundaciones en la costa norte, además de efectos en la pesca, la agricultura y la salud."
+  },
+  {
+   "id": "e:nino-mundo",
+   "tipo": "análisis",
+   "titulo": "A escala global, El Niño se sigue fortaleciendo y podría ser fuerte a muy fuerte hasta inicios de 2027",
+   "fuente": "PERÚ INFORMADO, con NOAA CPC · diagnóstico ENSO, OMM · actualización ENSO (agosto 2026)",
+   "fecha": "2026-11-18",
+   "sector": "nino",
+   "url": "#/a/nino-mundo",
+   "texto": "En su diagnóstico del 12 de noviembre de 2026, el CPC de la NOAA mantiene el aviso de El Niño. Para el Pacífico ecuatorial, estima más de 79 % de probabilidad de que el evento sea fuerte a muy fuerte durante el trimestre enero-marzo de 2027. Un El Niño global altera lluvias y temperaturas en distintas regiones. Para el Perú importa sobre todo el comunicado del ENFEN, que mide el mar frente a la costa. El Niño se mide en el Pacífico central y oriental. Los centros internacionales (NOAA, OMM) usan índices distintos al del ENFEN, por eso pueden hablar de un evento global y a la vez de un Niño costero de magnitud diferente frente a Perú. Ambas lecturas son útiles y se complementan."
+  },
+  {
+   "id": "e:tecnologia",
+   "tipo": "análisis",
+   "titulo": "El Estado fija estrategias de IA y ciberseguridad mientras suben los ataques",
+   "fuente": "PERÚ INFORMADO, con El Peruano · ciberataques con IA, El Peruano · Ley 31814, Expreso · defensa digital",
+   "fecha": "2026-11-05",
+   "sector": "tecnologia",
+   "url": "#/a/tecnologia",
+   "texto": "El marco peruano de IA (Ley 31814, 2023) convive con la Estrategia Nacional de Ciberseguridad 2026-2028, y reportes citados por El Peruano indican que los ciberataques con IA y ransomware aumentan, con banca, telecomunicaciones, salud, comercio y gobierno entre los más expuestos. Activa la verificación en dos pasos, no reutilices contraseñas y verifica cualquier mensaje ‘urgente’ de tu banco por el canal oficial. La Ley 31814 (2023) fija principios para el uso ético y seguro de la inteligencia artificial. Mientras tanto, los ataques de phishing y ransomware aprovechan la IA para parecer más creíbles. Las organizaciones deben invertir en ciberseguridad y las personas en hábitos básicos, como la verificación en dos pasos."
+  },
+  {
+   "id": "e:ia-peru",
+   "tipo": "análisis",
+   "titulo": "Perú ya tiene reglas y estrategia de IA; ahora cada entidad pública debe tener un Oficial de IA",
+   "fuente": "PERÚ INFORMADO, con Garrigues · aprobación de la ENIA, El Peruano · rol del Oficial de IA, Andina · reglamento de la Ley 31814, Perú Retail · cómo se aplicará el reglamento",
+   "fecha": "2026-11-05",
+   "sector": "ia",
+   "url": "#/a/ia-peru",
+   "texto": "La Ley 31814 (2023) fue reglamentada con el Decreto Supremo 115-2025-PCM (9 de setiembre de 2025). Según un análisis jurídico, en mayo de 2026 se aprobó la Estrategia Nacional de Inteligencia Artificial 2026-2030 (Resolución Ministerial 152-2026-PCM), y el 19 de octubre de 2026 la SGTD aprobó la directiva que define el perfil y las responsabilidades del Oficial de IA. Esa estrategia ubica al Perú por debajo del promedio de la región en inversión privada y adopción de IA, según el Índice Latinoamericano de IA 2025. Si trabajas con el Estado o le vendes servicios de IA, revisa el reglamento y la directiva. Como ciudadano, pregunta cuándo una entidad usa IA en un trámite que te afecta. Confirma la estrategia en El Peruano: las fuentes no coinciden en todo. El Perú optó por un marco que promueve el uso de la IA con principios de ética, seguridad y transparencia, en lugar de prohibiciones. La Ley 31814 fija el rumbo, el reglamento detalla plazos y obligaciones, y la estrategia 2026-2030 ordena las prioridades. La PCM, mediante la SGTD, supervisa y cada entidad pública debe contar con un Oficial de IA que prepare su plan de acción."
+  },
+  {
+   "id": "e:ia-ue",
+   "tipo": "análisis",
+   "titulo": "La Unión Europea aplaza parte de su ley de IA: el etiquetado de contenido pasa a diciembre de 2026",
+   "fuente": "PERÚ INFORMADO, con IEB School · AI Act 2026, BHRRC · acuerdo del AI Omnibus, Comisión Europea · marco normativo de IA",
+   "fecha": "2026-11-05",
+   "sector": "ia",
+   "url": "#/a/ia-ue",
+   "texto": "Según reportes, el Parlamento Europeo y el Consejo alcanzaron en mayo de 2026 un acuerdo (el AI Omnibus) que simplifica el AI Act. Las obligaciones de transparencia sobre contenido generado por IA pasan del 2 de agosto al 2 de diciembre de 2026, algunas obligaciones de alto riesgo al 2 de diciembre de 2027 y los sistemas integrados en productos al 2 de agosto de 2028. El Parlamento aprobó los cambios el 16 de junio de 2026; la publicación final en el Diario Oficial de la UE no se pudo confirmar. Es una ley europea, pero afecta a las empresas que ofrecen IA en Europa y suele tomarse como referencia en el debate regulatorio. Confirma los plazos en la Comisión Europea. El AI Act clasifica los sistemas de IA por riesgo: más obligaciones para los de alto riesgo y reglas de transparencia, por ejemplo, para el contenido generado por IA. El acuerdo de 2026 ajusta los plazos para dar más tiempo a las empresas. Un plazo aplazado no elimina la obligación, solo cambia cuándo empieza a exigirse."
+  },
+  {
+   "id": "e:ia-infra",
+   "tipo": "análisis",
+   "titulo": "Chips y centros de datos: la IA presiona la red eléctrica",
+   "fuente": "PERÚ INFORMADO, con FourWeekMBA · resumen del 12 de octubre, Bloomberg Government · disputas tecnológicas 2026",
+   "fecha": "2026-11-05",
+   "sector": "ia",
+   "url": "#/a/ia-infra",
+   "texto": "Boletines de octubre de 2026 reportan que Microsoft, AMD, NVIDIA y Marvell presentaron nuevos diseños de chips y racks para centros de datos el 12 de octubre, y que el regulador eléctrico FERC de EE. UU. rechazó el 9 de octubre el núcleo del plan de PJM para limitar nuevas cargas grandes, como los centros de datos, que no aporten capacidad propia. Son fuentes secundarias: contrástalas con las primarias. La demanda de energía de la IA es un tema abierto en varios países. Revisa la orden de FERC y los comunicados de las empresas antes de sacar conclusiones. Entrenar y ejecutar modelos de IA exige chips especializados y centros de datos con gran consumo eléctrico. Por eso la disponibilidad de energía, la regulación de las redes eléctricas y el comercio de chips se volvieron parte del debate sobre IA."
+  },
+  {
+   "id": "e:mundo",
+   "tipo": "análisis",
+   "titulo": "EE. UU. aplica nuevos aranceles a decenas de países, incluida la región",
+   "fuente": "PERÚ INFORMADO, con WTOP/CNN · 18 países afectados, BNamericas · análisis",
+   "fecha": "2026-11-05",
+   "sector": "mundo",
+   "url": "#/a/mundo",
+   "texto": "En julio de 2026 se informó que Washington impuso nuevos aranceles de entre 10 % y 12,5 % a 18 países de América Latina y el Caribe (Brasil, entre los más afectados). Varios gobiernos dijeron que negociarán; otros buscan diversificar su comercio. Para el Perú pesan los efectos indirectos: demanda de metales, tipo de cambio y rutas comerciales. Revisa la evolución en fuentes económicas. Un arancel encarece los productos importados en el país que lo aplica. Para economías exportadoras como la peruana, los aranceles de grandes mercados pueden reducir la demanda, mover los precios de las materias primas y alterar el tipo de cambio, incluso cuando el producto peruano no es el directamente gravado."
+  },
+  {
+   "id": "e:deporte",
+   "tipo": "análisis",
+   "titulo": "Liga 1: Clausura con tabla apretada (corte 8 de octubre)",
+   "fuente": "PERÚ INFORMADO, con La República · tabla fecha 11, Infobae · acumulada",
+   "fecha": "2026-11-05",
+   "sector": "deporte",
+   "url": "#/a/deporte",
+   "texto": "Tras la fecha 11 del Clausura, Deportivo Garcilaso lideraba con 22 puntos, seguido de Universitario (20) y Sporting Cristal (19). En la tabla acumulada, varias notas ubican a Alianza Lima arriba, con Los Chankas como perseguidor. Es el último corte verificado: desde entonces se jugaron más fechas, así que consulta la tabla vigente antes de citarlo. La tabla cambia cada jornada: confirma la posición actual en la web oficial de la Liga o en medios deportivos. La Liga 1 divide la temporada en Apertura y Clausura y suma ambos torneos en la tabla acumulada. Una tabla apretada significa pocos puntos de diferencia entre los líderes, de modo que cada jornada puede cambiar el panorama. Las posiciones de este informe corresponden a la fecha 11 del Clausura."
+  },
+  {
+   "id": "e:investigacion",
+   "tipo": "análisis",
+   "titulo": "Investigar al poder tiene costos: el periodismo bajo presión",
+   "fuente": "PERÚ INFORMADO, con RSF · Perú, GIJN · periodistas de investigación, CPJ · caso OjoPúblico",
+   "fecha": "2026-11-05",
+   "sector": "investigacion",
+   "url": "#/a/investigacion",
+   "texto": "El periodismo de investigación peruano se sostiene sobre todo en medios sin fines de lucro (IDL-Reporteros, OjoPúblico, Convoca). RSF y CPJ han documentado investigaciones fiscales y pedidos judiciales contra periodistas por su trabajo (2018-2021), un contexto clave para leer cada nueva controversia. Cuando un caso enfrenta a periodistas con instituciones, lee las dos versiones, busca documentos y recuerda la presunción de inocencia. En el Perú buena parte del periodismo de investigación nace en medios sin fines de lucro que se financian en gran parte con donaciones y fondos de cooperación. Su trabajo suele partir de documentos, audios y datos públicos, y sus reportajes pueden activar investigaciones fiscales. Por eso importa distinguir entre una denuncia periodística, una investigación fiscal y una sentencia."
+  },
+  {
+   "id": "s:politica",
+   "tipo": "guía",
+   "titulo": "Política: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/s/politica",
+   "texto": "Quién decide, con qué votos y qué te cambia. El Poder Ejecutivo lo encabeza el presidente o presidenta, elegido por 5 años (periodo actual: 2026-2031). La reelección inmediata está prohibida. Desde julio de 2026 el Perú volvió a tener un Congreso bicameral: Senado (60) y Cámara de Diputados (130). Un Congreso fragmentado obliga a negociar alianzas para aprobar leyes. El sistema electoral es un trío: ONPE organiza y cuenta, JNE resuelve y proclama, RENIEC identifica a los votantes. La JNJ nombra y sanciona a jueces y fiscales; el Tribunal Constitucional revisa si las leyes respetan la Constitución."
+  },
+  {
+   "id": "s:economia",
+   "tipo": "guía",
+   "titulo": "Economía: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/s/economia",
+   "texto": "Precios, sueldos, crédito y crecimiento, sin jerga. El PBI mide cuánto produce el país. Si crece menos, suele haber menos empleo y menos ingresos fiscales. La inflación es la subida general de precios. El BCRP tiene una meta de 1 % a 3 % anual y usa la tasa de referencia para influir en ella. El IGV es 18 % (16 % de IGV + 2 % de IPM). La SUNAT recauda los impuestos; el MEF arma y ejecuta el presupuesto. El Fenómeno El Niño golpea pesca, agro y transporte: por eso aparece en las proyecciones económicas."
+  },
+  {
+   "id": "s:salud",
+   "tipo": "guía",
+   "titulo": "Salud: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/s/salud",
+   "texto": "Qué está pasando con tu salud pública y cómo cuidarte. Hay tres grandes sistemas: Minsa y DIRESA (servicios públicos), EsSalud (trabajadores formales) y el SIS (seguro público para quienes no tienen otro). El dengue se transmite por el mosquito Aedes aegypti, que se cría en agua estancada dentro y alrededor de las casas. El CDC-Minsa publica la situación semanal por semana epidemiológica y emite alertas epidemiológicas cuando hay riesgo. Ante fiebre alta, dolor intenso o malestar persistente, acude a un establecimiento de salud: no te automediques."
+  },
+  {
+   "id": "s:nino",
+   "tipo": "guía",
+   "titulo": "El Niño: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/s/nino",
+   "texto": "Qué es el Niño costero, cómo se vigila y qué puede pasar este verano. El Niño costero es un calentamiento anormal del mar frente a Perú y Ecuador (región Niño 1+2). Forma parte del ENOS: la fase cálida es El Niño y la fría es La Niña. El ENFEN emite comunicados oficiales con un estado (No activo, Vigilancia o Alerta), la magnitud esperada (débil, moderada, fuerte) y el pronóstico. El Senamhi informa sobre el clima e Indeci coordina la respuesta ante emergencias. Según comunicados recientes del ENFEN, el evento de 2026 se extendería hasta fines del otoño de 2027. La magnitud y las fechas cambian con cada comunicado: revisa siempre el más reciente. Puede afectar la costa con lluvias intensas, la pesca, la agricultura y la salud (por ejemplo, más agua estancada donde se cría el mosquito del dengue)."
+  },
+  {
+   "id": "s:tecnologia",
+   "tipo": "guía",
+   "titulo": "Tecnología: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/s/tecnologia",
+   "texto": "IA, ciberseguridad y datos: lo que ya te afecta. El Perú tiene una ley que promueve el uso de la inteligencia artificial (Ley 31814, de 2023), con principios de uso ético y seguro. Los ataques con ransomware y phishing crecen; los más expuestos son banca, telecomunicaciones, salud, comercio y Estado, según estudios citados en prensa. Tus datos personales están protegidos por la Ley 29733 y la Autoridad Nacional de Protección de Datos Personales. Protégete: contraseñas únicas, verificación en dos pasos y desconfía de enlaces urgentes. Los deepfakes también engañan: contrasta antes de compartir."
+  },
+  {
+   "id": "s:ia",
+   "tipo": "guía",
+   "titulo": "Inteligencia artificial: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/s/ia",
+   "texto": "Qué hace la IA, cómo se regula en el Perú y qué pasa en el mundo. La IA generativa crea texto, imágenes, audio y código. Funciona con modelos de lenguaje entrenados con enormes volúmenes de datos y alimenta asistentes como ChatGPT, Claude o Gemini. En el Perú rigen la Ley 31814 (2023), su reglamento (Decreto Supremo 115-2025-PCM, setiembre de 2025) y la Estrategia Nacional de IA 2026-2030. La SGTD de la PCM es la autoridad técnico-normativa. El enfoque es de fomento, con principios de uso ético. En el mundo, la Unión Europea regula con el AI Act según el nivel de riesgo y en 2026 acordó aplazar parte de sus plazos. Estados Unidos y China compiten por chips, modelos y centros de datos. Un modelo puede equivocarse con seguridad (alucinaciones) y repetir sesgos. Verifica los datos importantes y desconfía de imágenes o audios sospechosos (deepfakes)."
+  },
+  {
+   "id": "s:deporte",
+   "tipo": "guía",
+   "titulo": "Deporte: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "deporte",
+   "url": "#/s/deporte",
+   "texto": "Resultados, tablas y por qué importan. La Liga 1 se divide en Apertura y Clausura; además existe una tabla acumulada que suma los puntos de ambos torneos. La FPF (Federación Peruana de Fútbol) gobierna el fútbol nacional y la Selección. Las Eliminatorias sudamericanas definen quién va al Mundial; el rendimiento de la Selección suele marcar el humor deportivo del país. Revisa siempre la fecha de la tabla: cambia cada jornada."
+  },
+  {
+   "id": "s:investigacion",
+   "tipo": "guía",
+   "titulo": "Investigación: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/s/investigacion",
+   "texto": "Cómo se investiga el poder y cómo leer un caso sin caer en trampas. La Fiscalía dirige la investigación del delito; el Poder Judicial decide. Una denuncia no es una condena: rige la presunción de inocencia. La prisión preventiva, el impedimento de salida o un allanamiento son medidas del proceso, no sentencias. La colaboración eficaz es un acuerdo para aportar información a cambio de beneficios; debe ser corroborada. El periodismo de investigación en el Perú se sostiene en gran parte en medios sin fines de lucro; organizaciones como RSF y CPJ han documentado presiones contra periodistas."
+  },
+  {
+   "id": "s:coyuntura",
+   "tipo": "guía",
+   "titulo": "Coyuntura: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "coyuntura",
+   "url": "#/s/coyuntura",
+   "texto": "Lo que se mueve hoy en el país y por qué importa. El nuevo gobierno juró el 28 de julio de 2026 y priorizó seguridad ciudadana y medidas ante El Niño; además pidió facultades legislativas al Congreso. Un Congreso fragmentado significa que ningún partido tiene mayoría propia: las leyes dependen de acuerdos. La cuestión de confianza la plantea el Ejecutivo; si el Congreso la niega, el gabinete debe renunciar. Para entender un titular pregúntate: ¿quién gana?, ¿quién pierde?, ¿cuándo se aplica? y ¿qué dice la fuente primaria?"
+  },
+  {
+   "id": "s:mundo",
+   "tipo": "guía",
+   "titulo": "Mundo: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "mundo",
+   "url": "#/s/mundo",
+   "texto": "Lo que pasa afuera y cómo llega al Perú. El Perú es una economía abierta: exporta sobre todo minerales (cobre, oro), productos agrícolas y pesqueros, y su principal socio comercial es China. Un arancel es un impuesto a las importaciones. Si un país grande lo sube, cambian precios, rutas y empleo en otros países. Las decisiones de EE. UU., China y la región se sienten en el tipo de cambio, el precio de los metales y el comercio. Cruza información: compara cómo cuentan un mismo hecho medios de distintos países."
+  },
+  {
+   "id": "s:brujula",
+   "tipo": "guía",
+   "titulo": "Brújula: lo esencial",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "brujula",
+   "url": "#/ruta",
+   "texto": "Aprende a leer noticias antes de leer noticias. Una fuente independiente no es lo mismo que neutral: significa autonomía editorial frente a grupos políticos o empresariales. Todo medio tiene enfoque; por eso se contrasta. Antes de compartir: ¿quién lo dice?, ¿hay documentos o datos?, ¿qué fecha tiene?, ¿lo confirma otra fuente distinta? Opinión no es noticia. Una columna, un podcast o un programa de análisis interpretan; el dato duro está en la fuente primaria (JNE, BCRP, INEI, CDC-Minsa). Este sitio enlaza siempre a la fuente original. Si un dato te sorprende, ábrela y verifica."
+  },
+  {
+   "id": "g:poder-ejecutivo",
+   "tipo": "definición",
+   "titulo": "Poder Ejecutivo",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Presidente(a) de la República y Consejo de Ministros. Ejecuta las leyes y dirige la administración del Estado."
+  },
+  {
+   "id": "g:bicameralidad",
+   "tipo": "definición",
+   "titulo": "Bicameralidad",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Sistema de Congreso con dos cámaras. Desde julio de 2026: Senado (60) y Cámara de Diputados (130). Antes, desde la Constitución de 1993, el Congreso era unicameral."
+  },
+  {
+   "id": "g:congreso-fragmentado",
+   "tipo": "definición",
+   "titulo": "Congreso fragmentado",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "coyuntura",
+   "url": "#/glosario",
+   "texto": "Congreso donde ningún partido tiene mayoría propia, por lo que se necesitan alianzas para aprobar leyes."
+  },
+  {
+   "id": "g:vacancia",
+   "tipo": "definición",
+   "titulo": "Vacancia presidencial",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Mecanismo por el que el Congreso puede declarar vacante la Presidencia por causales previstas en la Constitución, como la ‘permanente incapacidad moral o física’."
+  },
+  {
+   "id": "g:cuestion-de-confianza",
+   "tipo": "definición",
+   "titulo": "Cuestión de confianza",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Pedido del Ejecutivo al Congreso para respaldar una política. Si el Congreso se la niega, el gabinete debe renunciar."
+  },
+  {
+   "id": "g:interpelacion",
+   "tipo": "definición",
+   "titulo": "Interpelación",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Citación a un ministro para que explique decisiones o hechos de su sector. Puede derivar en una censura."
+  },
+  {
+   "id": "g:censura",
+   "tipo": "definición",
+   "titulo": "Censura",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Sanción política: el Congreso retira el respaldo a un ministro, que debe dejar el cargo."
+  },
+  {
+   "id": "g:facultades-legislativas",
+   "tipo": "definición",
+   "titulo": "Facultades legislativas",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "coyuntura",
+   "url": "#/glosario",
+   "texto": "Delegación temporal del Congreso al Ejecutivo para dictar decretos legislativos en materias y plazos específicos."
+  },
+  {
+   "id": "g:decreto-de-urgencia",
+   "tipo": "definición",
+   "titulo": "Decreto de urgencia",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "coyuntura",
+   "url": "#/glosario",
+   "texto": "Norma con fuerza de ley que dicta el Ejecutivo en materia económica y financiera ante situaciones extraordinarias."
+  },
+  {
+   "id": "g:jne",
+   "tipo": "definición",
+   "titulo": "JNE",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Jurado Nacional de Elecciones. Administra justicia electoral, resuelve controversias y proclama los resultados."
+  },
+  {
+   "id": "g:onpe",
+   "tipo": "definición",
+   "titulo": "ONPE",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Oficina Nacional de Procesos Electorales. Organiza las elecciones y cuenta los votos (actas)."
+  },
+  {
+   "id": "g:reniec",
+   "tipo": "definición",
+   "titulo": "RENIEC",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Registro Nacional de Identificación y Estado Civil. Emite el DNI y mantiene el padrón de identidad."
+  },
+  {
+   "id": "g:junta-nacional-de-justicia",
+   "tipo": "definición",
+   "titulo": "JNJ",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Junta Nacional de Justicia. Nombra, evalúa, ratifica y sanciona a jueces y fiscales."
+  },
+  {
+   "id": "g:tribunal-constitucional",
+   "tipo": "definición",
+   "titulo": "Tribunal Constitucional",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Máximo intérprete de la Constitución: revisa leyes y protege derechos fundamentales."
+  },
+  {
+   "id": "g:defensoria",
+   "tipo": "definición",
+   "titulo": "Defensoría del Pueblo",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "politica",
+   "url": "#/glosario",
+   "texto": "Organismo autónomo que defiende derechos de las personas y supervisa a la administración estatal."
+  },
+  {
+   "id": "g:contraloria",
+   "tipo": "definición",
+   "titulo": "Contraloría",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "Entidad que controla el uso de recursos públicos y emite informes de control sobre posibles irregularidades."
+  },
+  {
+   "id": "g:fiscalia",
+   "tipo": "definición",
+   "titulo": "Fiscalía (Ministerio Público)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "Conduce la investigación del delito, reúne pruebas y, si corresponde, formula la acusación ante el juez."
+  },
+  {
+   "id": "g:presuncion-de-inocencia",
+   "tipo": "definición",
+   "titulo": "Presunción de inocencia",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "Derecho de toda persona a ser tratada como inocente hasta que exista una sentencia firme que diga lo contrario."
+  },
+  {
+   "id": "g:prision-preventiva",
+   "tipo": "definición",
+   "titulo": "Prisión preventiva",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "Medida cautelar que priva de libertad a un investigado mientras dura el proceso. No es una condena."
+  },
+  {
+   "id": "g:impedimento-de-salida",
+   "tipo": "definición",
+   "titulo": "Impedimento de salida",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "Medida que prohíbe a una persona salir del país mientras se desarrolla una investigación."
+  },
+  {
+   "id": "g:allanamiento",
+   "tipo": "definición",
+   "titulo": "Allanamiento",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "Ingreso de la autoridad a un inmueble, con orden judicial, para buscar pruebas o detener a alguien."
+  },
+  {
+   "id": "g:colaboracion-eficaz",
+   "tipo": "definición",
+   "titulo": "Colaboración eficaz",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "Acuerdo por el cual un investigado aporta información relevante a cambio de beneficios. La información debe ser corroborada."
+  },
+  {
+   "id": "g:reglaje",
+   "tipo": "definición",
+   "titulo": "Reglaje",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "investigacion",
+   "url": "#/glosario",
+   "texto": "En el uso peruano, seguimiento o vigilancia ilegal a una persona para conocer sus movimientos."
+  },
+  {
+   "id": "g:pbi",
+   "tipo": "definición",
+   "titulo": "PBI",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Producto Bruto Interno: valor de los bienes y servicios producidos en el país en un periodo. Su variación indica si la economía crece o se contrae."
+  },
+  {
+   "id": "g:inflacion",
+   "tipo": "definición",
+   "titulo": "Inflación",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Aumento generalizado y sostenido de los precios. El BCRP busca mantenerla entre 1 % y 3 % anual."
+  },
+  {
+   "id": "g:tasa-de-referencia",
+   "tipo": "definición",
+   "titulo": "Tasa de referencia",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Tasa de interés que fija el BCRP para operaciones interbancarias. Sirve de guía al costo del crédito en la economía."
+  },
+  {
+   "id": "g:bcrp",
+   "tipo": "definición",
+   "titulo": "BCRP",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Banco Central de Reserva del Perú. Entidad autónoma que cuida la estabilidad de precios y el valor de la moneda."
+  },
+  {
+   "id": "g:mef",
+   "tipo": "definición",
+   "titulo": "MEF",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Ministerio de Economía y Finanzas. Formula la política económica y fiscal y gestiona el presupuesto público."
+  },
+  {
+   "id": "g:sunat",
+   "tipo": "definición",
+   "titulo": "SUNAT",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Superintendencia Nacional de Aduanas y de Administración Tributaria: recauda impuestos y controla el comercio exterior."
+  },
+  {
+   "id": "g:igv",
+   "tipo": "definición",
+   "titulo": "IGV",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Impuesto General a las Ventas. La tasa total es 18 %: 16 % de IGV más 2 % de Impuesto de Promoción Municipal."
+  },
+  {
+   "id": "g:tipo-de-cambio",
+   "tipo": "definición",
+   "titulo": "Tipo de cambio",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Precio de una moneda extranjera (por ejemplo, el dólar) expresado en soles."
+  },
+  {
+   "id": "g:riesgo-pais",
+   "tipo": "definición",
+   "titulo": "Riesgo país",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Indicador (como el EMBI) que mide el sobreprecio que paga un país por endeudarse frente a EE. UU. Más alto, mayor percepción de riesgo."
+  },
+  {
+   "id": "g:informalidad",
+   "tipo": "definición",
+   "titulo": "Informalidad",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Trabajo o negocios sin registro ni derechos laborales plenos. En el Perú afecta a una gran mayoría de trabajadores."
+  },
+  {
+   "id": "g:canon-minero",
+   "tipo": "definición",
+   "titulo": "Canon minero",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Parte de la renta que pagan las empresas mineras que el Estado transfiere a las regiones y municipios de donde se extrae el recurso."
+  },
+  {
+   "id": "g:deficit-fiscal",
+   "tipo": "definición",
+   "titulo": "Déficit fiscal",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Situación en la que el Estado gasta más de lo que recauda en un periodo."
+  },
+  {
+   "id": "g:rmv",
+   "tipo": "definición",
+   "titulo": "Remuneración Mínima Vital",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Sueldo mínimo legal que debe pagar un empleador a un trabajador a tiempo completo."
+  },
+  {
+   "id": "g:el-nino-costero",
+   "tipo": "definición",
+   "titulo": "Fenómeno El Niño",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "economia",
+   "url": "#/glosario",
+   "texto": "Calentamiento anómalo del mar frente a la costa peruana. Puede causar lluvias intensas, huaicos, plagas, caída de pesca y más casos de dengue."
+  },
+  {
+   "id": "g:minsa",
+   "tipo": "definición",
+   "titulo": "Minsa",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Ministerio de Salud: rector del sector, define políticas y administra servicios públicos."
+  },
+  {
+   "id": "g:diresa",
+   "tipo": "definición",
+   "titulo": "DIRESA",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Dirección Regional de Salud: gestiona la salud pública a nivel de cada región."
+  },
+  {
+   "id": "g:essalud",
+   "tipo": "definición",
+   "titulo": "EsSalud",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Seguro Social de Salud: cubre a trabajadores formales y sus derechohabientes con aportes del empleador."
+  },
+  {
+   "id": "g:sis",
+   "tipo": "definición",
+   "titulo": "SIS",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Seguro Integral de Salud: seguro público para quienes no cuentan con otro seguro, con financiamiento del Estado."
+  },
+  {
+   "id": "g:dengue",
+   "tipo": "definición",
+   "titulo": "Dengue",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Enfermedad viral transmitida por mosquitos. Provoca fiebre alta, dolor de cabeza, de articulaciones y detrás de los ojos; puede agravarse y requerir atención urgente."
+  },
+  {
+   "id": "g:aedes",
+   "tipo": "definición",
+   "titulo": "Aedes aegypti",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Mosquito que transmite dengue, zika y chikungunya. Se cría en agua limpia estancada en recipientes, llantas o floreros."
+  },
+  {
+   "id": "g:alerta-epidemiologica",
+   "tipo": "definición",
+   "titulo": "Alerta epidemiológica",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Aviso oficial del CDC-Minsa sobre un riesgo de salud pública, con recomendaciones para equipos de salud y población."
+  },
+  {
+   "id": "g:semana-epidemiologica",
+   "tipo": "definición",
+   "titulo": "Semana epidemiológica (SE)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Periodo estándar de 7 días que se usa para reportar y comparar la vigilancia de enfermedades."
+  },
+  {
+   "id": "g:anemia",
+   "tipo": "definición",
+   "titulo": "Anemia infantil",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "salud",
+   "url": "#/glosario",
+   "texto": "Nivel bajo de hemoglobina en la sangre, frecuente en menores de 3 años. Afecta el desarrollo físico y cognitivo."
+  },
+  {
+   "id": "g:ia",
+   "tipo": "definición",
+   "titulo": "Inteligencia artificial (IA)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/glosario",
+   "texto": "Sistemas capaces de realizar tareas que normalmente requieren inteligencia humana, como reconocer imágenes o generar texto. En el Perú la regula la Ley 31814."
+  },
+  {
+   "id": "g:ciberseguridad",
+   "tipo": "definición",
+   "titulo": "Ciberseguridad",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/glosario",
+   "texto": "Conjunto de medidas para proteger sistemas, redes y datos frente a ataques o accesos no autorizados."
+  },
+  {
+   "id": "g:phishing",
+   "tipo": "definición",
+   "titulo": "Phishing",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/glosario",
+   "texto": "Engaño que suplanta a un banco o empresa para que entregues claves o datos personales."
+  },
+  {
+   "id": "g:ransomware",
+   "tipo": "definición",
+   "titulo": "Ransomware",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/glosario",
+   "texto": "Software malicioso que cifra los archivos de una organización y exige un pago para devolverlos."
+  },
+  {
+   "id": "g:datos-personales",
+   "tipo": "definición",
+   "titulo": "Datos personales",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/glosario",
+   "texto": "Información que identifica a una persona. En el Perú están protegidos por la Ley 29733 y una autoridad nacional de protección de datos."
+  },
+  {
+   "id": "g:deepfake",
+   "tipo": "definición",
+   "titulo": "Deepfake",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/glosario",
+   "texto": "Video, audio o imagen falsificados con IA que imitan a una persona real. Verifica la fuente antes de compartir."
+  },
+  {
+   "id": "g:gobierno-digital",
+   "tipo": "definición",
+   "titulo": "Gobierno digital (gob.pe)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "tecnologia",
+   "url": "#/glosario",
+   "texto": "Estrategia para ofrecer trámites y servicios del Estado en línea, centralizados en la plataforma gob.pe."
+  },
+  {
+   "id": "g:enfen",
+   "tipo": "definición",
+   "titulo": "ENFEN",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/glosario",
+   "texto": "Comisión Multisectorial del Estudio Nacional del Fenómeno El Niño. Emite comunicados oficiales con el estado (No activo, Vigilancia o Alerta), la magnitud esperada y el pronóstico."
+  },
+  {
+   "id": "g:enso",
+   "tipo": "definición",
+   "titulo": "ENOS (El Niño-Oscilación del Sur)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/glosario",
+   "texto": "Ciclo climático del Pacífico ecuatorial con una fase cálida (El Niño), una fría (La Niña) y una neutral. Influye en el clima de muchas regiones del mundo."
+  },
+  {
+   "id": "g:tsm",
+   "tipo": "definición",
+   "titulo": "Temperatura superficial del mar (TSM)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/glosario",
+   "texto": "Temperatura del agua en la superficie. Su diferencia respecto al promedio, llamada anomalía, se usa para detectar El Niño."
+  },
+  {
+   "id": "g:nino-1-2",
+   "tipo": "definición",
+   "titulo": "Región Niño 1+2",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/glosario",
+   "texto": "Zona del Pacífico frente a las costas de Ecuador y Perú que se vigila para El Niño costero."
+  },
+  {
+   "id": "g:la-nina",
+   "tipo": "definición",
+   "titulo": "La Niña",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/glosario",
+   "texto": "Fase fría del ENOS: el Pacífico ecuatorial está más frío de lo normal. Suele tener efectos opuestos a los de El Niño."
+  },
+  {
+   "id": "g:senamhi",
+   "tipo": "definición",
+   "titulo": "Senamhi",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/glosario",
+   "texto": "Servicio Nacional de Meteorología e Hidrología del Perú: publica pronósticos del clima y avisos meteorológicos."
+  },
+  {
+   "id": "g:indeci",
+   "tipo": "definición",
+   "titulo": "Indeci",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "nino",
+   "url": "#/glosario",
+   "texto": "Instituto Nacional de Defensa Civil: coordina la preparación y la respuesta ante emergencias y desastres."
+  },
+  {
+   "id": "g:ia-generativa",
+   "tipo": "definición",
+   "titulo": "IA generativa",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "IA que crea contenido nuevo (texto, imágenes, audio, código) a partir de instrucciones, tras entrenarse con grandes volúmenes de datos."
+  },
+  {
+   "id": "g:llm",
+   "tipo": "definición",
+   "titulo": "Modelo de lenguaje (LLM)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Sistema entrenado con enormes cantidades de texto que genera lenguaje. Es la base de asistentes como ChatGPT, Claude o Gemini."
+  },
+  {
+   "id": "g:agente-ia",
+   "tipo": "definición",
+   "titulo": "Agente de IA",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Sistema que no solo responde: ejecuta tareas de varios pasos usando herramientas (buscar, escribir, operar programas). Conviene supervisarlo."
+  },
+  {
+   "id": "g:alucinacion",
+   "tipo": "definición",
+   "titulo": "Alucinación (IA)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Respuesta falsa que un modelo presenta con apariencia convincente. Verifica datos importantes en fuentes confiables."
+  },
+  {
+   "id": "g:sesgo-algoritmico",
+   "tipo": "definición",
+   "titulo": "Sesgo algorítmico",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Resultados sistemáticamente injustos de un sistema porque sus datos o su diseño reflejan prejuicios."
+  },
+  {
+   "id": "g:enia",
+   "tipo": "definición",
+   "titulo": "ENIA",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Estrategia Nacional de Inteligencia Artificial del Perú 2026-2030, aprobada por la PCM (Resolución Ministerial 152-2026-PCM, según un análisis jurídico)."
+  },
+  {
+   "id": "g:sgtd",
+   "tipo": "definición",
+   "titulo": "SGTD",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Secretaría de Gobierno y Transformación Digital de la PCM: autoridad técnico-normativa para el uso y la promoción de la IA en el Perú."
+  },
+  {
+   "id": "g:oficial-ia",
+   "tipo": "definición",
+   "titulo": "Oficial de IA",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Funcionario de cada entidad pública que formula su plan de acción de IA. Su perfil y responsabilidades fueron fijados por una directiva de la SGTD en octubre de 2026."
+  },
+  {
+   "id": "g:ai-act",
+   "tipo": "definición",
+   "titulo": "AI Act (UE)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Reglamento de la Unión Europea que regula la IA según el nivel de riesgo. Se aplica por etapas y en 2026 se acordó aplazar parte de sus plazos."
+  },
+  {
+   "id": "g:gpu",
+   "tipo": "definición",
+   "titulo": "Chip de IA (GPU)",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Procesador especializado que acelera el entrenamiento y uso de modelos de IA. Su comercio es un tema geopolítico entre grandes potencias."
+  },
+  {
+   "id": "g:centro-de-datos",
+   "tipo": "definición",
+   "titulo": "Centro de datos",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "ia",
+   "url": "#/glosario",
+   "texto": "Instalación con miles de servidores donde se entrena y ejecuta la IA. Consume mucha electricidad y agua."
+  },
+  {
+   "id": "g:liga-1",
+   "tipo": "definición",
+   "titulo": "Liga 1",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "deporte",
+   "url": "#/glosario",
+   "texto": "Primera división del fútbol profesional peruano."
+  },
+  {
+   "id": "g:apertura-clausura",
+   "tipo": "definición",
+   "titulo": "Apertura y Clausura",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "deporte",
+   "url": "#/glosario",
+   "texto": "Los dos torneos cortos en que se divide la temporada de la Liga 1."
+  },
+  {
+   "id": "g:tabla-acumulada",
+   "tipo": "definición",
+   "titulo": "Tabla acumulada",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "deporte",
+   "url": "#/glosario",
+   "texto": "Tabla que suma los puntos de Apertura y Clausura durante el año."
+  },
+  {
+   "id": "g:fpf",
+   "tipo": "definición",
+   "titulo": "FPF",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "deporte",
+   "url": "#/glosario",
+   "texto": "Federación Peruana de Fútbol: entidad que organiza el fútbol nacional y la Selección."
+  },
+  {
+   "id": "g:eliminatorias",
+   "tipo": "definición",
+   "titulo": "Eliminatorias",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "deporte",
+   "url": "#/glosario",
+   "texto": "Torneo clasificatorio de CONMEBOL que define las selecciones sudamericanas que van al Mundial."
+  },
+  {
+   "id": "g:arancel",
+   "tipo": "definición",
+   "titulo": "Arancel",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "mundo",
+   "url": "#/glosario",
+   "texto": "Impuesto que un país cobra a los productos importados."
+  },
+  {
+   "id": "g:independiente",
+   "tipo": "definición",
+   "titulo": "Medio independiente",
+   "fuente": "Glosario de PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "coyuntura",
+   "url": "#/glosario",
+   "texto": "Medio con autonomía editorial frente a grupos políticos o empresariales. No significa neutral: puede tener enfoque, por eso se contrasta con otras fuentes."
+  },
+  {
+   "id": "p:sitio",
+   "tipo": "página",
+   "titulo": "Acerca de PERÚ INFORMADO: qué es, cómo se actualiza y qué fuentes o medios usa",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "",
+   "url": "#/fuentes",
+   "texto": "Proyecto educativo para entender la coyuntura peruana. No sustituye a las fuentes oficiales ni está afiliado a los medios citados. Las noticias se actualizan de forma automática varias veces al día. Medios e instituciones del directorio: IDL-Reporteros, OjoPúblico, Convoca, Hildebrandt en sus trece, La Encerrona, Curwen (Víctor Caballero), El Foco, Wayka, La Mula, Salud con Lupa, Mongabay Latam, Caretas, El Comercio, La República, Infobae Perú, RPP, Gestión, El Peruano, JNE, ONPE, BCRP, INEI, CDC-Minsa, ENFEN · comunicados oficiales, NOAA · Climate Prediction Center, SGTD · PCM (gob.pe), Comisión Europea · IA, BBC Mundo, DW Español, El País América, France 24 Español, ONU Noticias."
+  },
+  {
+   "id": "p:talleres",
+   "tipo": "página",
+   "titulo": "Talleres de inteligencia artificial y autor de la página",
+   "fuente": "PERÚ INFORMADO",
+   "fecha": "",
+   "sector": "",
+   "url": "#/talleres",
+   "texto": "Autor: Luis Wilfredo Gomez Herrera, Ing. Estadístico (UNI) · Candidato a Magíster en Inteligencia Artificial (UNMSM). Más de 12 años en analítica de datos y business intelligence. Dicta talleres prácticos de inteligencia artificial para instituciones y público general. Taller «IA generativa desde cero» (Público general · Virtual): Aprende a usar ChatGPT, Claude y Gemini para estudiar, trabajar y redactar mejor, sin saber programar. Taller «IA para la toma de decisiones» (Ejecutivos y equipos · Presencial o virtual): Usa la IA para analizar información, comparar opciones y preparar informes con criterio. Taller «Claude Code y automatización» (Nivel práctico · Con ejemplos reales): Crea páginas, reportes y automatizaciones con IA, paso a paso y con ejemplos que puedes replicar. Los precios y fechas se consultan por WhatsApp desde la página de talleres."
+  }
+ ]
+}

@@ -145,6 +145,7 @@
     }).filter(Boolean).sort(function (a, b) { return (Date.parse(b.fecha) || 0) - (Date.parse(a.fecha) || 0); });
   }
   var ITEMS = modelarNoticias(NOT);
+  window.cpNoticias = function () { return ITEMS.filter(conFoto); }; // notas visibles, para el asistente (assets/chat.js)
   var HILO = ED.hilo ? { kind: "hilo", sector: "coyuntura", id: "hilo", titulo: ED.hilo.titulo, resumen: ED.hilo.puntos.map(function (p) { return p.k + ": " + p.t; }).join(" · "), url: "#/a/hilo", badge: "Análisis" } : null;
   var INS = ED.insights.map(function (c) { return { kind: "insight", sector: c.sector, id: c.id || c.sector, titulo: c.titulo, resumen: c.resumen, url: "#/a/" + (c.id || c.sector), badge: "Análisis", nivel: c.nivel, raw: c }; });
   function porSector(id) { return ITEMS.filter(function (i) { return i.sector === id && conFoto(i); }); }

@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "peru-informado-chat",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "vars": {
+    "MODELO": "claude-haiku-5-5",
+    // Solo estas páginas pueden usar el servicio y solo de aquí se leen los datos.
+    "ORIGENES": ["https://willy4903.github.io"],
+    "SITIOS": [
+      "https://willy4903.github.io/Willy-Digital/demo-taller-ia/peru-en-claro/",
+      "https://willy4903.github.io/demo-taller-ia/peru-en-claro/"
+    ]
+  },
+  // Límites aproximados y por centro de datos de Cloudflare: frenan abusos, no son un tope de gasto.
+  "ratelimits": [
+    { "name": "LIMITE_IP", "namespace_id": "4903001", "simple": { "limit": 8, "period": 60 } },
+    { "name": "LIMITE_TOTAL", "namespace_id": "4903002", "simple": { "limit": 60, "period": 60 } }
+  ]
+}
