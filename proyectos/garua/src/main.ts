@@ -86,7 +86,7 @@ let medicion: { cancelada: boolean } | null = null, ultima = '';
 const reloj = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).padStart(2, '0')}`;
 type Boton = [id: string, nombre: string, f: () => void];
 function botones(...l: Boton[]) {
-  $('#m-botones').replaceChildren(...l.map(([id, n, f], i) => { const b = document.createElement('button'); b.id = id; b.textContent = n; if (!i) b.className = 'principal'; b.addEventListener('click', () => { sonido.activar(); sonido.toca(); if (ajustes.giro && entrada.modo === 'tactil') entrada.giro.encender(); f(); }); return b; })); if (entrada.modo === 'raton') $('#m-botones button').focus({ preventScroll: true });
+  $('#m-botones').replaceChildren(...l.map(([id, n, f], i) => { const b = document.createElement('button'); b.id = id; b.textContent = n; if (!i) b.className = 'principal'; b.addEventListener('click', () => { sonido.activar(); sonido.toca(); if (ajustes.giro && entrada.modo === 'tactil') entrada.giro.encender(); f(); }); return b; })); if (entrada.modo === 'raton' && document.hasFocus()) $('#m-botones button').focus({ preventScroll: true });
 }
 $('#m-dif').replaceChildren(...DIFICULTADES.map((d, i) => { const b = document.createElement('button'); b.setAttribute('role', 'radio'); b.textContent = d.nombre; b.addEventListener('click', () => { sonido.activar(); ajustes.dif = i; guardarAjustes(); verDif(); }); return b; }));
 const verDif = () => { document.querySelectorAll('#m-dif button').forEach((b, i) => b.setAttribute('aria-checked', String(i === ajustes.dif))); if (modo === 'menu') texto('#m-datos', DIFICULTADES[ajustes.dif].lema); };
