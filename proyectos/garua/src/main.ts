@@ -147,10 +147,10 @@ lienzo.addEventListener('webglcontextlost', e => { e.preventDefault(); perdida =
 
 // ---------- Pantalla ----------
 const blanco = new THREE.Vector3(), marcas = [...document.querySelectorAll<HTMLElement>('.marca')]; let listaHud = '';
-/** Marcador sujeto a los bordes de la pantalla. */
+/** Marcador sujeto a los bordes de la pantalla; a la derecha se queda por encima de los botones para que se lea. */
 function marca(e: HTMLElement, o: { x: number; y: number; z: number } | null, salida: boolean) {
   e.hidden = !o; if (!o) return; const j = juego!.jugador; blanco.set(o.x, o.y + .3, o.z).applyMatrix4(camara.matrixWorldInverse); const atras = blanco.z > 0; blanco.applyMatrix4(camara.projectionMatrix); let x = blanco.x, y = blanco.y; if (atras) { x = x > 0 ? -2 : 2; y = -.2; if (blanco.x === 0) x = 2; }
-  x = Math.max(-.8, Math.min(.8, x)); y = Math.max(Math.abs(x) > .79 ? -.05 : -.45, Math.min(.62, y)); e.style.transform = `translate(${((x + 1) / 2 * innerWidth).toFixed(1)}px,${((1 - y) / 2 * innerHeight).toFixed(1)}px)`; e.classList.toggle('salida', salida); const t = Math.round(Math.hypot(o.x - j.p.x, o.z - j.p.z)) + ' m', s = e.lastElementChild!; if (s.textContent !== t) s.textContent = t; e.style.opacity = Math.hypot(x, y) < .12 ? '.35' : '1';
+  x = Math.max(-.8, Math.min(.8, x)); y = Math.max(Math.abs(x) > .79 ? -.05 : -.45, Math.min(.62, y)); if (x > .5) y = Math.max(y, .36); e.style.transform = `translate(${((x + 1) / 2 * innerWidth).toFixed(1)}px,${((1 - y) / 2 * innerHeight).toFixed(1)}px)`; e.classList.toggle('salida', salida); const t = Math.round(Math.hypot(o.x - j.p.x, o.z - j.p.z)) + ' m', s = e.lastElementChild!; if (s.textContent !== t) s.textContent = t; e.style.opacity = Math.hypot(x, y) < .12 ? '.35' : '1';
 }
 function hud(dt: number) {
   const est = (s: string) => $(s).style, G = juego!, j = G.jugador, a = G.arma; G.tRadio -= dt; texto('#radio', G.radioTexto); est('#radio').opacity = G.tRadio > 0 ? '1' : '0'; texto('#aviso', G.aviso); { const [a, b = ''] = G.rotulo.split('|'); texto('#rotulo b', a); texto('#rotulo span', b); est('#rotulo').opacity = G.tRotulo > 0 ? '1' : '0'; } est('#aviso').opacity = G.tAviso > 0 ? '1' : '0';
