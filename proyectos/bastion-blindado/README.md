@@ -27,7 +27,7 @@ npm run dev
 | 2 jugadores, J1 | WASD | Espacio | Esc |
 | 2 jugadores, J2 | Flechas | Enter | Esc |
 | Mando | Cruceta o palanca | A, X o RT | Start |
-| Táctil | Joystick | Botón FUEGO | Botón Pausa |
+| Táctil | Mitad izquierda: el joystick aparece donde apoyas el pulgar | Mitad derecha | Botón Pausa |
 
 En táctil, el cooperativo divide la pantalla en dos juegos de controles; se recomienda tablet.
 
@@ -58,7 +58,7 @@ Para cambiar o añadir una fase se edita `src/levels/campaign.ts`; la leyenda es
 
 ## Limitaciones conocidas
 
-- No probado en iPhone, Android ni Safari o Firefox reales; las pruebas táctiles usan Chromium emulando un iPhone.
+- No probado en iPhone, Android ni Safari o Firefox reales; las pruebas táctiles usan Chromium con las medidas de un iPhone 14 Pro. En iPhone, la pantalla completa requiere agregar el juego a la pantalla de inicio.
 - Los 60 fps no están medidos en hardware real.
 - El equilibrio de dificultad de las 35 fases necesita partidas humanas.
 - Sin mandos físicos en el entorno de pruebas: el soporte de Gamepad API está sin verificar.

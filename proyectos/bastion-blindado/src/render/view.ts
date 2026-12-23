@@ -11,7 +11,6 @@ import {
 const U = 8;
 const BW = W * U;
 const BH = H * U;
-const FRAME = 6;
 
 interface Particle { x: number; y: number; vx: number; vy: number; life: number; max: number; color: string; size: number; spin: number }
 interface Smoke { x: number; y: number; vx: number; vy: number; life: number; max: number; size: number; shade: number }
@@ -29,9 +28,16 @@ export class View {
   readonly canvas: HTMLCanvasElement;
   /** Fracción de la altura reservada para el marcador superior. */
   topInset = 0.07;
+  /** En vertical el tablero va arriba y los controles quedan debajo. */
+  alignTop = false;
+  /** Grosor del marco; en teléfonos se reduce para agrandar el tablero. */
+  frame = 6;
 
   private g: CanvasRenderingContext2D;
+  private ground = document.createElement('canvas');
   private terrain = document.createElement('canvas');
+  /** Celdas ya dibujadas, para repintar solo las que cambian. */
+  private drawn = new Uint8Array(W * H);
   private bushes = document.createElement('canvas');
   private game: Game | null = null;
   private region = 0;
@@ -62,9 +68,9 @@ export class View {
     this.canvas.width = w;
     this.canvas.height = h;
     const top = Math.round(h * this.topInset);
-    const scale = Math.min(w / (BW + FRAME * 2), (h - top) / (BH + FRAME * 2));
+    const scale = Math.min(w / (BW + this.frame * 2), (h - top) / (BH + this.frame * 2));
     this.ox = Math.round((w - BW * scale) / 2);
-    this.oy = Math.round(top + (h - top - BH * scale) / 2);
+    this.oy = Math.round(this.alignTop ? top + this.frame * scale : top + (h - top - BH * scale) / 2);
     if (scale !== this.scale) {
       this.scale = scale;
       clearArt();
@@ -180,11 +186,11 @@ export class View {
   private buildLayers(game: Game): void {
     const s = this.scale;
     const region = REGIONS[this.region];
-    for (const c of [this.terrain, this.bushes]) {
+    for (const c of [this.ground, this.terrain, this.bushes]) {
       c.width = Math.ceil(BW * s);
       c.height = Math.ceil(BH * s);
     }
-    const low = this.terrain.getContext('2d')!;
+    const low = this.ground.getContext('2d')!;
     const high = this.bushes.getContext('2d')!;
     low.setTransform(s, 0, 0, s, 0, 0);
     high.setTransform(s, 0, 0, s, 0, 0);
@@ -219,11 +225,6 @@ export class View {
       low.drawImage(img, (x % 2) * h, (y % 2) * h, h, h, x * U, y * U, U + 0.1, U + 0.1);
     };
     each(Cell.Ice, (x, y) => quarter(iceArt(s), x, y));
-    // Sombra de los muros sobre el suelo.
-    low.fillStyle = 'rgba(0,0,0,0.42)';
-    for (const type of [Cell.Brick, Cell.Steel]) each(type, (x, y) => low.fillRect(x * U + 1.4, y * U + 1.8, U, U));
-    each(Cell.Brick, (x, y) => low.drawImage(brickArt(region.brick, (y % 2) + 2 * Math.floor(hash(y * W + x) * 3), s), x * U, y * U, U + 0.05, U + 0.05));
-    each(Cell.Steel, (x, y) => quarter(steelArt(s), x, y));
 
     high.shadowColor = 'rgba(0,0,0,0.5)';
     high.shadowBlur = 2 * s;
@@ -231,6 +232,60 @@ export class View {
     high.shadowOffsetY = 1.2 * s;
     each(Cell.Bush, (x, y) => high.drawImage(bushArt(region.leaf, Math.floor(hash(y * W + x + 3) * 4), s), x * U - 3, y * U - 3, 14, 14));
     high.shadowColor = 'transparent';
+    this.drawWalls(game, 0, 0, W, H);
+    this.drawn.set(game.cells);
+  }
+
+  /** Repinta suelo, sombras y muros dentro de un rectángulo de celdas. */
+  private drawWalls(game: Game, x0: number, y0: number, x1: number, y1: number): void {
+    const s = this.scale;
+    const g = this.terrain.getContext('2d')!;
+    // Recorte en píxeles enteros para no dejar costuras.
+    const px = Math.floor(x0 * U * s);
+    const py = Math.floor(y0 * U * s);
+    const pw = Math.min(this.terrain.width, Math.ceil(x1 * U * s)) - px;
+    const ph = Math.min(this.terrain.height, Math.ceil(y1 * U * s)) - py;
+    g.save();
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.beginPath();
+    g.rect(px, py, pw, ph);
+    g.clip();
+    g.drawImage(this.ground, px, py, pw, ph, px, py, pw, ph);
+    g.setTransform(s, 0, 0, s, 0, 0);
+    const each = (f: (x: number, y: number, c: Cell) => void) => {
+      for (let y = Math.max(0, y0 - 1); y < Math.min(H, y1 + 1); y++) {
+        for (let x = Math.max(0, x0 - 1); x < Math.min(W, x1 + 1); x++) {
+          const c = game.cells[y * W + x];
+          if (c === Cell.Brick || c === Cell.Steel) f(x, y, c);
+        }
+      }
+    };
+    g.fillStyle = 'rgba(0,0,0,0.42)';
+    each((x, y) => g.fillRect(x * U + 1.4, y * U + 1.8, U, U));
+    const steel = steelArt(s);
+    const h = steel.width / 2;
+    each((x, y, c) => {
+      if (c === Cell.Steel) g.drawImage(steel, (x % 2) * h, (y % 2) * h, h, h, x * U, y * U, U + 0.1, U + 0.1);
+      else g.drawImage(brickArt(REGIONS[this.region].brick, (y % 2) + 2 * Math.floor(hash(y * W + x) * 3), s), x * U, y * U, U + 0.05, U + 0.05);
+    });
+    g.restore();
+  }
+
+  /** Actualiza solo lo que cambió desde el último cuadro. */
+  private patchLayers(game: Game): void {
+    const wall = (c: number) => c === Cell.Empty || c === Cell.Brick || c === Cell.Steel;
+    const changed: number[] = [];
+    for (let i = 0; i < game.cells.length; i++) if (game.cells[i] !== this.drawn[i]) changed.push(i);
+    if (changed.some((i) => !wall(game.cells[i]) || !wall(this.drawn[i]))) {
+      this.buildLayers(game);
+      return;
+    }
+    for (const i of changed) {
+      const x = i % W;
+      const y = Math.floor(i / W);
+      this.drawWalls(game, x, y, Math.min(W, x + 2), Math.min(H, y + 2));
+      this.drawn[i] = game.cells[i];
+    }
   }
 
   private drawWater(game: Game): void {
@@ -469,16 +524,17 @@ export class View {
     const g = this.g;
     const { frame } = REGIONS[this.region];
     g.fillStyle = frame;
-    g.fillRect(-FRAME, -FRAME, BW + FRAME * 2, BH + FRAME * 2);
-    const k = g.createLinearGradient(0, -FRAME, 0, BH + FRAME);
+    g.fillRect(-this.frame, -this.frame, BW + this.frame * 2, BH + this.frame * 2);
+    const k = g.createLinearGradient(0, -this.frame, 0, BH + this.frame);
     k.addColorStop(0, 'rgba(255,255,255,0.22)');
     k.addColorStop(0.5, 'rgba(0,0,0,0.12)');
     k.addColorStop(1, 'rgba(0,0,0,0.4)');
     g.fillStyle = k;
-    g.fillRect(-FRAME, -FRAME, BW + FRAME * 2, BH + FRAME * 2);
+    g.fillRect(-this.frame, -this.frame, BW + this.frame * 2, BH + this.frame * 2);
     g.strokeStyle = 'rgba(0,0,0,0.6)';
     g.lineWidth = 1.2;
     g.strokeRect(-0.6, -0.6, BW + 1.2, BH + 1.2);
+    if (this.frame < 6) return;
     const bolt = (x: number, y: number) => {
       g.fillStyle = 'rgba(0,0,0,0.5)';
       g.beginPath();
@@ -499,8 +555,10 @@ export class View {
     if (!game) return;
     this.time += dt;
     if (game.gridVersion !== this.gridVersion) {
+      const fresh = this.gridVersion < 0;
       this.gridVersion = game.gridVersion;
-      this.buildLayers(game);
+      if (fresh) this.buildLayers(game);
+      else this.patchLayers(game);
     }
     const g = this.g;
     const s = this.scale;

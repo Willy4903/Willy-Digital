@@ -110,7 +110,7 @@ try {
   await context.close();
 
   // Móvil táctil horizontal
-  const movil = await open({ ...devices['iPhone 13 landscape'], defaultBrowserType: undefined });
+  const movil = await open({ ...devices['iPhone 14 Pro landscape'], defaultBrowserType: undefined });
   await movil.page.getByRole('button', { name: 'Seleccionar fase' }).tap();
   await movil.page.getByRole('button', { name: '1', exact: true }).tap();
   await waitPlay(movil.page);
@@ -134,6 +134,27 @@ try {
   await wait(3000);
   await movil.page.screenshot({ path: `${OUT}/movil.png` });
   await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await wait(100);
+  const lejos = { x: 250, y: 60, id: 1 };
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [lejos] });
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ ...lejos, x: 280 }] });
+  await wait(60);
+  const mira = () => movil.page.evaluate(() => window.__juego().game.tanks.find((t) => t.player === 0)?.dir);
+  const derecha = await mira();
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ ...lejos, x: 320 }] });
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ ...lejos, x: 280 }] });
+  await wait(100);
+  check('Móvil: el joystick sigue al pulgar e invierte la marcha', derecha === 1 && (await mira()) === 3);
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  await movil.page.setViewportSize({ width: 393, height: 660 });
+  await wait(500);
+  const cabe = await movil.page.evaluate(() => {
+    const hud = document.querySelector('#hud').getBoundingClientRect();
+    return hud.bottom < 110 && document.documentElement.scrollWidth <= innerWidth;
+  });
+  await movil.page.screenshot({ path: `${OUT}/vertical.png` });
+  await movil.page.getByRole('button', { name: 'Pausa' }).tap();
+  check('Móvil: al girar se reacomoda y la pausa responde', cabe && (await info(movil.page)).state === 'pause');
   await movil.context.close();
 } finally {
   await browser.close();

@@ -86,6 +86,19 @@ function setPlaying(on: boolean): void {
   document.body.classList.toggle('playing', on);
 }
 
+/** Teléfono en horizontal: el marcador va a los costados y el tablero usa todo el alto. */
+const sideHud = matchMedia('(pointer: coarse) and (orientation: landscape) and (max-height: 500px)');
+const portrait = matchMedia('(pointer: coarse) and (orientation: portrait)');
+
+/** Reparte la pantalla. Se repite al girar o cuando Safari muestra u oculta sus barras. */
+function layout(): void {
+  const playing = document.body.classList.contains('playing');
+  view.frame = sideHud.matches || portrait.matches ? 2 : 6;
+  view.alignTop = playing && portrait.matches;
+  view.topInset = playing && !sideHud.matches ? Math.min(0.25, (hudRoot.offsetHeight + 4) / Math.max(1, $('board').clientHeight)) : 0;
+  view.resize();
+}
+
 function startDemo(): void {
   const stage = Math.floor(Math.random() * CAMPAIGN.length);
   game = new Game({ level: CAMPAIGN[stage], stage, players: 1, lives: [99] });
@@ -100,8 +113,7 @@ function toMenu(): void {
   fromEditor = false;
   state = 'menu';
   setPlaying(false);
-  view.topInset = 0;
-  view.resize();
+  layout();
   if (needsDemo) startDemo();
   audio.motor(null);
   audio.setTrack('menu');
@@ -119,9 +131,13 @@ function toMenu(): void {
       button('Editor de mapas', openEditor),
       button('Configuración', settings, { class: 'full' }),
     ),
-    h('p', {}, input.isTouch ? 'Controles táctiles: joystick a la izquierda, fuego a la derecha.' : 'Mover: WASD o flechas. Disparar: Espacio. Pausa: Esc.'),
+    h('p', {}, input.isTouch ? touchHelp : 'Mover: WASD o flechas. Disparar: Espacio. Pausa: Esc.'),
   ));
 }
+
+const installed = matchMedia('(display-mode: standalone), (display-mode: fullscreen)').matches || (navigator as { standalone?: boolean }).standalone === true;
+const touchHelp = 'Mueve con el pulgar izquierdo y dispara tocando en cualquier parte del lado derecho.'
+  + (/iPhone|iPad/.test(navigator.userAgent) && !installed ? ' Para pantalla completa en iPhone: Compartir, Agregar a inicio.' : '');
 
 function stageSelect(players: 1 | 2): void {
   const grid = REGIONS.flatMap((region, r) => [
@@ -227,7 +243,7 @@ function openEditor(): void {
   fromEditor = false;
   setPlaying(false);
   audio.motor(null);
-  view.topInset = 0;
+  layout();
   screen.replaceChildren();
   editor.open();
 }
@@ -267,8 +283,7 @@ function begin(s: Session): void {
   hud.reset();
   input.build(s.players, input.isTouch);
   hud.update(game, s.title, !!s.mods.infinite);
-  view.topInset = Math.min(0.16, (hudRoot.offsetHeight + 4) / Math.max(1, $('board').clientHeight));
-  view.resize();
+  layout();
   view.load(game, s.level.region);
   state = 'intro';
   introLeft = 1.8;
@@ -471,7 +486,8 @@ addEventListener('keydown', (e) => {
   else return;
   e.preventDefault();
 });
-for (const type of ['pointerdown', 'keydown']) {
+// iOS solo habilita el audio al levantar el dedo.
+for (const type of ['pointerdown', 'touchend', 'click', 'keydown']) {
   addEventListener(type, () => {
     audio.unlock();
     if (state === 'menu') audio.setTrack('menu');
@@ -487,11 +503,12 @@ document.addEventListener('visibilitychange', () => {
   }
   last = performance.now();
 });
-addEventListener('resize', () => view.resize());
+new ResizeObserver(() => layout()).observe($('board'));
+addEventListener('orientationchange', () => setTimeout(layout, 300));
 addEventListener('contextmenu', (e) => e.preventDefault());
 
 applySettings();
-view.resize();
+layout();
 toMenu();
 requestAnimationFrame(frame);
 
