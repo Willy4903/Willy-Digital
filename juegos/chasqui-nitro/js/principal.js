@@ -109,9 +109,9 @@
 
   /* ---------- Partida ---------- */
   function jugar(o) {
-    repetir = o; fase = 'menu'; UI.hud(false); UI.cargando(o.def.nombre);
-    // Dos cuadros de espera para que la pantalla de carga alcance a pintarse.
-    const n = pend = {}; requestAnimationFrame(() => requestAnimationFrame(() => { if (pend === n) empezar(o); }));
+    repetir = o; fase = 'menu'; UI.hud(false); UI.cargando(o.def.nombre, CN.datos.piloto, o.solo);
+    // La presentación de pilotos se ve un momento; mientras tanto hay tiempo de armar la pista.
+    const n = pend = {}; setTimeout(() => { if (pend === n) empezar(o); }, 1900);
   }
   function empezar(o) {
     pend = null;

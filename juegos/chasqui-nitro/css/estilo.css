@@ -55,6 +55,10 @@ button { font: inherit; color: inherit; border: 0; background: none; cursor: poi
   clip-path: polygon(0 0, 100% 0, 100% 12%, 97% 12%, 97% 24%, 94% 24%, 94% 38%, 91% 38%, 91% 62%, 94% 62%, 94% 76%, 97% 76%, 97% 88%, 100% 88%, 100% 100%, 0 100%); padding-right: 11%; }
 #logo { width: min(100%, 58vh); height: auto; display: block; }
 .lema { max-width: 44ch; color: #ecdcf2; }
+.elenco { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; }
+.elenco img { width: 100%; object-fit: cover; object-position: 50% 15%; display: block; }
+.elenco.grande { align-self: end; height: 38vh; margin-left: -34px; border-top: 6px solid var(--mostaza); background: var(--mostaza); } .elenco.grande img { height: 100%; }
+.elenco.chico { display: none; grid-template-columns: repeat(3, minmax(0, 1fr)); } .elenco.chico img { height: auto; aspect-ratio: 5/4; }
 .modos { display: grid; gap: 10px; }
 .modo { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 12px; padding: clamp(7px, 1.35vh, 13px) 20px; color: var(--noche); background: var(--c); clip-path: var(--escalon); --e: 5px; transition: transform .12s; }
 .modo b { font-size: 23px; font-weight: 900; line-height: 1.1; }
@@ -132,7 +136,16 @@ td img { width: 40px; height: 40px; vertical-align: middle; margin-right: 10px; 
 .ventana { position: relative; background: var(--uva); padding: 30px 32px; width: min(480px, 100%); display: grid; gap: 14px; clip-path: var(--escalon); }
 .ventana .b { text-align: center; }
 .carga { min-height: 100%; display: grid; place-content: center; gap: 12px; text-align: center; background: var(--uva); }
-.carga i { display: block; height: 10px; width: 260px; background: var(--faja); }
+.carga i { display: block; height: 10px; width: 260px; max-width: 80%; margin-inline: auto; background: var(--faja); }
+.carga { padding: 16px; }
+.duelo { display: flex; gap: 14px; justify-content: center; align-items: stretch; width: min(1000px, 94vw); }
+.duelo figure { margin: 0; position: relative; }
+.duelo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 15%; display: block; }
+.duelo figcaption { position: absolute; left: 0; bottom: 0; background: var(--uva); padding: 3px 10px; font-weight: 900; font-size: 15px; }
+.duelo .yo { flex: 0 0 40%; aspect-ratio: 1; border: 5px solid var(--mostaza); } .duelo .yo figcaption { background: var(--mostaza); color: var(--noche); font-size: 20px; }
+.rivales { flex: 1; display: grid; grid-template-columns: repeat(6, 1fr); grid-template-rows: 1fr 1fr; gap: 8px; }
+.rivales figure { grid-column: span 2; overflow: hidden; } .rivales figure:nth-child(n+4) { grid-column: span 3; } .rivales img { position: absolute; inset: 0; }
+@media (max-width: 620px) { .duelo { flex-direction: column; align-items: center; } .duelo .yo { flex: none; width: 58%; } .rivales { flex: none; width: 100%; height: 56vw; } .duelo figcaption { font-size: 13px; padding: 2px 6px; } }
 
 /* ---------- HUD ---------- */
 #hud { position: fixed; inset: 0; pointer-events: none; font-weight: 800; }
@@ -170,7 +183,7 @@ td img { width: 40px; height: 40px; vertical-align: middle; margin-right: 10px; 
 #tactiles [data-t="fuego"] { background: rgba(240, 56, 107, .9); width: 88px; height: 88px; }
 #tactiles .on { background: var(--mostaza); color: var(--noche); }
 .tactil .h-estado { top: calc(92px + var(--st)); bottom: auto; width: 170px; padding-left: 0; }
-.tactil #h-cara { display: none; }
+.tactil .h-estado { padding-left: 62px; width: 232px; } .tactil #h-cara { top: 0; bottom: auto; width: 58px; height: 58px; }
 .tactil #h-efectos { position: static; }
 .tactil #h-tabla { display: none; }
 .tactil .h-dinero { top: calc(142px + var(--st)); bottom: auto; padding: 6px 12px; } .tactil .h-dinero b { font-size: 18px; }
@@ -186,16 +199,18 @@ td img { width: 40px; height: 40px; vertical-align: middle; margin-right: 10px; 
   .piloto, .taller, .res { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .portada { grid-template-columns: minmax(0, 1fr); }
   .portada .panel { clip-path: none; padding-right: max(3vw, 20px); background: rgba(42, 17, 64, .93); }
+  .elenco.grande { display: none; } .elenco.chico { display: grid; }
   .ficha { grid-template-rows: auto auto; }
 }
 @media (max-width: 620px) {
   #h-tabla { display: none; }
   #h-mapa { width: 120px; height: 80px; } #h-pausa { right: calc(18px + var(--sr)); top: calc(100px + var(--st)); }
+  
   .tactil .h-dinero { top: calc(152px + var(--st)); }
   .h-puesto { padding: 6px 14px 6px 10px; column-gap: 8px; font-size: 14px; } .h-puesto b { font-size: 36px; min-width: 44px; }
   .h-dinero span { display: none; }
   .cara { font-size: 14px; } th, td { padding-inline: 6px; } .ocultar { display: none; }
   .ficha .txt { padding-inline: 20px; }
 }
-@media (max-height: 520px) { .bandos { grid-template-columns: 1fr 1fr; } .tactil .h-dinero span { display: none; } .portada .panel { gap: 10px; justify-content: start; } #logo { max-width: 320px; } #tactiles button { width: 66px; height: 66px; } }
+@media (max-height: 520px) { .bandos { grid-template-columns: 1fr 1fr; } .elenco.chico { grid-template-columns: repeat(6, 1fr); } .duelo .yo { flex-basis: 30%; } .duelo { width: min(620px, 90vw); } .tactil .h-dinero span { display: none; } .portada .panel { gap: 10px; justify-content: start; } #logo { max-width: 320px; } #tactiles button { width: 66px; height: 66px; } }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }

@@ -68,17 +68,20 @@
     <dt><kbd>Mando</kbd></dt><dd>stick gira, A o RT acelera, B o LT frena, X o RB dispara</dd></dl>`;
 
   /* ---------- Pantallas ---------- */
+  /** Fila de retratos: grande en la portada de escritorio, chica en celular. */
+  const elenco = (t) => `<div class="elenco ${t}">${CN.PILOTOS.map((p) => `<img src="${CN.img(p.id)}" width="720" height="720" alt="${p.nombre}">`).join('')}</div>`;
   UI.portada = (acc) => {
     UI.mostrar(`<section class="portada"><div class="panel">
       <h1><canvas id="logo" role="img" aria-label="Chasqui Nitro" width="1040" height="370"></canvas></h1>
       <p class="lema">Año 2190. Tres mensajeros contra el Consorcio Herrumbre: gana quien llegue primero, o quien quede en pie.</p>
+      ${elenco('chico')}
       <div class="modos">
         <button class="modo" style="--c:var(--mostaza)" data-a="campeonato" data-foco><b>Campeonato</b><span>Cuatro carreras, tabla acumulada y premio final</span></button>
         <button class="modo" style="--c:#ff6f94" data-a="batalla"><b>Batalla</b><span>Arena cerrada: elimina a los otros cinco</span></button>
         <button class="modo" style="--c:#35cfc3" data-a="practica"><b>Práctica</b><span>Elige pista, vueltas y si hay rivales</span></button>
       </div>
       <div class="opciones"><button class="b chico" data-a="taller">Taller</button><button class="b chico" data-a="sonido">${sonido()}</button><button class="b chico" data-a="borrar">Borrar progreso</button><span class="billetera">${CN.soles(CN.datos.dinero)}</span></div>
-      ${UI.teclas()}</div></section>`, acc);
+      ${UI.teclas()}</div>${elenco('grande')}</section>`, acc);
     const c = $('#logo'), g = c.getContext('2d');
     CN.bloques(g, 'CHASQUI', 14, 110, 22, { prof: 6, inc: -0.1 }); CN.bloques(g, 'NITRO', 120, 252, 22, { prof: 6, inc: -0.1, colores: ['#fff1d6', '#fff1d6', '#ffc12e', '#ffc12e', '#ff8a1f'] });
   };
@@ -86,12 +89,12 @@
   UI.textoSonido = () => { for (const b of $$('[data-a="sonido"]', capa)) b.textContent = sonido(); };
 
   UI.pilotos = (titulo, sel, dif, acc) => {
-    const grupo = (b) => `<div><h3>${CN.BANDOS[b]}</h3><div class="caras">${CN.PILOTOS.filter((p) => p.bando === b).map((p) => `<button class="cara" data-a="elegir" data-alenfocar data-id="${p.id}" aria-pressed="${p.id === sel}"><img src="img/${p.id}.webp" width="720" height="720" alt="">${p.nombre}</button>`).join('')}</div></div>`;
+    const grupo = (b) => `<div><h3>${CN.BANDOS[b]}</h3><div class="caras">${CN.PILOTOS.filter((p) => p.bando === b).map((p) => `<button class="cara" data-a="elegir" data-alenfocar data-id="${p.id}" aria-pressed="${p.id === sel}"><img src="${CN.img(p.id)}" width="720" height="720" alt="">${p.nombre}</button>`).join('')}</div></div>`;
     const cambiar = (id) => {
       const p = CN.piloto(id), m = CN.mejorasDe(id);
       for (const b of $$('.cara', capa)) b.setAttribute('aria-pressed', b.dataset.id === id);
       $('#ficha-txt').innerHTML = `<div><h2>${p.nombre}</h2><b>${p.vehiculo}</b></div><p>${p.bio}</p>${barras(p, m)}${arma(p, m)}`;
-      $('#ficha-img').src = 'img/' + id + '.webp';
+      $('#ficha-img').src = CN.img(id);
       UI.vistaPrevia($('#giro'), id); acc.cambio(id);
     };
     UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>Elige piloto</h2><p>${titulo}</p></div><p id="dif-txt">${CN.DIFICULTAD[dif].texto}</p></div>
@@ -149,7 +152,7 @@
     UI.vistaPrevia($('#giro'), id);
   };
 
-  const quien = (id) => `<img src="img/${id}.webp" width="80" height="80" alt="">${CN.piloto(id).nombre}`;
+  const quien = (id) => `<img src="${CN.img(id)}" width="80" height="80" alt="">${CN.piloto(id).nombre}`;
   UI.resultados = (r, acc) => {
     const cab = r.batalla ? '<th>Piloto</th><th class="n">Bajas</th><th class="n">Estado</th>' : '<th>Piloto</th><th class="n">Tiempo</th><th class="n ocultar">Bajas</th>' + (r.puntos ? '<th class="n">Puntos</th>' : '');
     UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>${r.titulo}</h2><p>${r.sub}</p></div><span class="billetera">${CN.soles(CN.datos.dinero)}</span></div>
@@ -164,7 +167,8 @@
       <div class="pie">${r.botones}</div></section>`, acc);
   };
   UI.pausa = (acc) => UI.mostrar(`<section class="velo"><div class="ventana"><h2>Pausa</h2>${UI.teclas()}<button class="b fuerte" data-a="seguir" data-foco>Seguir</button><button class="b" data-a="reiniciar">Reiniciar</button><button class="b" data-a="sonido">${sonido()}</button><button class="b" data-a="salir">Salir al menú</button></div></section>`, acc);
-  UI.cargando = (n) => UI.mostrar(`<section class="carga"><h2>${n}</h2><i></i><p>Armando la pista</p></section>`);
+  /** Presentación previa a la partida: tu piloto contra los demás. */
+  UI.cargando = (n, yo, solo) => UI.mostrar(`<section class="carga"><h2>${n}</h2><div class="duelo"><figure class="yo"><img src="${CN.img(yo)}" width="720" height="720" alt=""><figcaption>${CN.piloto(yo).nombre}</figcaption></figure>${solo ? '' : `<div class="rivales">${CN.PILOTOS.filter((p) => p.id !== yo).map((p) => `<figure><img src="${CN.img(p.id)}" width="720" height="720" alt=""><figcaption>${p.nombre}</figcaption></figure>`).join('')}</div>`}</div><i></i></section>`);
 
   /* ---------- HUD ---------- */
   const el = {}; for (const k of ['pos', 'vuelta', 'reloj', 'tabla', 'mapa', 'vida', 'vidatxt', 'arma', 'cargas', 'efectos', 'dinero', 'mejoras', 'aviso']) el[k] = $('#h-' + k);
@@ -175,7 +179,7 @@
   UI.hud = (si) => { $('#hud').hidden = !si; $('#tactiles').hidden = !si || !CN.entrada.tactil; };
   UI.prepararHud = (s) => {
     for (const k in prev) delete prev[k];
-    const j = s.jugador, m = j.niveles; el.arma.textContent = j.arma.nombre; $('#h-cara').src = 'img/' + j.p.id + '.webp';
+    const j = s.jugador, m = j.niveles; el.arma.textContent = j.arma.nombre; $('#h-cara').src = CN.img(j.p.id);
     el.mejoras.textContent = `Motor ${m.motor}, neumáticos ${m.llantas}, armadura ${m.blindaje}, arma ${m.arma}`;
     const c = fondoMapa = CN.lienzo(300, 200), g = c.getContext('2d'), P = s.pista;
     g.translate(150, 100);
