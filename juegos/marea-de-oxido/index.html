@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es-PE">
+<head>
+<meta charset="utf-8">
+<title>Marea de Óxido</title>
+<meta name="claude:search" content="Juego de acción y plataformas en 2D, en español, con robots industriales blindados que el piloto puede abordar o abandonar. Tres mundos: salinas al atardecer, bosque de antenas de noche y un puerto fundición. Se juega con toque, teclado o mando. Robots industriales de metal desgastado, tono realista y sombrío. Run and gun, mechas, plataformas, jefes.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#121517">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Marea">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="iconos/icono-192.png">
+<link rel="apple-touch-icon" href="iconos/apple-touch-icon.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;900&family=Barlow:wght@500;600&display=swap">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+<canvas id="lienzo" aria-label="Pantalla del juego"></canvas>
+
+<div id="hud" hidden>
+  <div id="vida"><b id="nombre"></b><div id="barra"><i></i></div><div id="corazones"></div></div>
+  <div id="jefe" hidden><b></b><div><i></i></div></div>
+  <button id="mini" aria-label="Ampliar el mapa"><canvas></canvas></button>
+  <button id="pausa" aria-label="Pausar">II</button>
+</div>
+<p id="aviso" role="status"></p>
+
+<div id="mandos" hidden>
+  <div id="palanca"><i></i></div>
+  <button data-b="abordar" id="b-abordar">Bajar</button>
+  <button data-b="especial">Especial</button>
+  <button data-b="salto">Salto</button>
+  <button data-b="fuego" class="grande">Fuego</button>
+</div>
+
+<main id="portada">
+  <h1>Marea<br>de Óxido</h1>
+  <p>El mar se fue y dejó sus máquinas. Una señal roja las está despertando. Enciende los tres faros antes de que caminen tierra adentro.</p>
+  <div id="mundos"></div>
+  <div id="accesos"><button id="b-controles">Controles</button><button id="b-robots">Robots y consejos</button></div>
+</main>
+
+<div id="carga"><b>Cargando</b><i><i></i></i></div>
+
+<div id="dialogo" hidden><div><h2></h2><p></p><section data-desplaza></section><footer></footer></div></div>
+
+<script src="mapas.js"></script>
+<script src="dibujo.js"></script>
+<script src="sonido.js"></script>
+<script src="mapa.js"></script>
+<script src="juego.js"></script>
+</body>
+</html>

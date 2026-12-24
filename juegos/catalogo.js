@@ -22,7 +22,7 @@ window.JUEGOS = [
     texto: 'Carreras en 3D con seis autos en pista. Versión de prueba técnica: mide el rendimiento y el control táctil. Se instala en el iPhone desde Compartir.',
   },
   {
-    id: 'marea-de-oxido', nombre: 'Marea de Óxido', genero: 'Acción', url: 'https://willy4903.github.io/marea-de-oxido/',
+    id: 'marea-de-oxido', nombre: 'Marea de Óxido', genero: 'Acción', url: 'marea-de-oxido/',
     imagen: 'img/marea-de-oxido.webp', equipos: ['PC', 'Celular'], jugadores: '1',
     texto: 'Acción y plataformas con robots que abordas o abandonas a pie. Tres mundos, tres jefes y mini mapa.',
   },
