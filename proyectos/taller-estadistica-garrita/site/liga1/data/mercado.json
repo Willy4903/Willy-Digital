@@ -1,6 +1,6 @@
 {
  "season": 2027,
- "updated_at": "2026-12-23T23:19-05:00",
+ "updated_at": "2026-12-24T01:19-05:00",
  "window_days": 60,
  "status_note": "Liga 1 2027: 15 clubes conservaron la categoría por la tabla acumulada 2026; ascendieron Universidad San Martín (campeón de la Liga 2) y Carlos A. Mannucci (repechaje). UTC y FC Cajamarca descendieron. Sport Boys no obtuvo la licencia y apeló al TAS.",
  "status_sources": [
@@ -513,6 +513,12 @@
    ],
    "rumores": [
     {
+     "title": "¿No va más? Fernando Gaibor rompe su silencio sobre renovación con Alianza Lima: \"Ha valido la pena\"",
+     "outlet": "Diario Libero",
+     "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdDFNUzZORTBVNk1IWlJ5Z2Vnc0U4RU5uZWN0Q01RTlhFOHVUM0hBRlphRFpWd3kweEtHd29WWkE2RUhEMzJwWlM1NVB6LXloc3lHaVJPMFRiRzc0bmQ2NV9EcGFqMUdGRF9uR1ByRGpSSVcwWGtJWDZnYjdlZlZySVNDdlVxRndmOWhxUF9jUlNDREJ4bEZlUHQwMGF1QzRjVGRtNTI3d1Noc0x3bDZSc0dlWENhaDBZdzRlUno3N093TG5HV0RtWnEtNVhGM0dXdW1QRXJn0gHbAUFVX3lxTFBtVElFUXVIcXdDQ0s3b3dTOExEMG9kdmo2RTRsRG5QbXZfV0tWTnh1LUk5QmdQYVJwdWQ1QmhyMDVmWkhTbU1OY1RCOE4yMW00R0d0T0lQSjRoT3lrQVhlSFNqR2tIOUl4ZW5Pc1JhVWxhN3dXWUttdm1EbE5vZVhCNjEteVR0MkEwck1VM1JEZGdoT1pNS2tHeFNvNzdRUEk4QlBDa1ZJZUxrZDluUEJIYkdtRDJFd0JUa2JWQUZWS2VSaEllM1ptYlVER3RtcUprTDBhQjNzdUlBWQ?oc=5",
+     "date": "2026-12-23T22:23-05:00"
+    },
+    {
      "title": "Exitosa Noticias. . 🔴🔵 #ExitosaDeportes⚽⚽ | Alianza Lima va en búsqueda de un nuevo arquero y quien se perfila como mayor candidato es Pedro Gallese. Al respecto, el panel de Exitosa Deportes opinó que en esta ocasión sí se concretará la llegada del 'Pulpo' en el eventual caso que el club íntimo ejecute la cláusula de salida de Deportivo Cali.\n\n📻 95.5 FM\n📡 6.1 señal digital abierta\n📺 Movistar: 34 SD - 734 HD\n🌐 http://exitosanoticias.pe - Facebook",
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPdE5vQ1FaUFVfcFlRVTc5dUZjSEd5ODNkcE1QRzk1M0ZaSl9tWmRkLTU1dEd4YnZPUF9fQjZBa254MnlvbmNYUWRfaDd5cEpZWkdQQjlodlY3WlEwS2FGZlBENTQ3aTB0d3VlbHdlZlR3N2N6dnlqS3J5aU9SSWVSMzVzd1kyZWVFWnJGYTlJZ3k3MDRBTWFLd1JxSWJRV0xScEk0WUhfY05DbWdyTTk0QWlIblhoMFBYZGljMmcyamJCU0tGVnQwT0dXX1RicjY4UExwSHFVSHVEMnkxV1FZYnV2cjhrUQ?oc=5",
@@ -553,12 +559,6 @@
      "outlet": "Facebook",
      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPNTVEdnBPYmQydmNPR01SVWtUR0dfYWJDZ0tTd0xLNUZac0h2NHlwNG43MkxqZmJGbWhQbG93UHlpOFB3X3dXOGVkdXBLN1lHRmUwbllza1RScVUwSk9VbnBZZDRGVU9yNE1ObURfWlVNLUhlajRGbXZ5UUllLVlqRFJwM0dxby0zRzgyUW9QTUZZclRjWW1YWXYzMkY2NWlnOVpjekF3dGhMYVlsbHdFcTBCNUZ5d2NNeEN0U1ZJRlFvV0RVZVl6UVRXM1YzVG1LaUhBbDFCaXJCeGlLSngxcG1OWHFlNkF6bnc?oc=5",
      "date": "2026-12-22T13:13-05:00"
-    },
-    {
-     "title": "¿Llega Vilca, el ‘candado’ a Eryc Castillo y qué tan real es que lleguen Carrillo y Gallese? Alianza y las movidas de Navidad para Guede",
-     "outlet": "El Comercio Perú",
-     "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQcHV3anNwbXMwc3ZuSm5HeGxPRV9lR0pfYmJMVmh2MjJSVzhtN1BKd3BnR2trUEw0WWg4MjIwaFdDS0p0OTNCYnBNcHVhQ2NzRmhtSV90N3J4Wmp3TVh1Z3NIeURBeURsd01ZcG1sRVY1M3BSUTlWdjVTQmx3bF82SU4xcUpkU2tKYWZ1bWtaMnptUEVBNV8zT3BWdXhSNk1XRVc1UXBhaGRBNXJ5aEtZUzFzckM1a2tab3FjRnctWG5nR1JWNWxoZ2tYR3pvLUdWbWRjOWRCbXpmM29xRnhxZ0t3RWZJWlllMUI5Z3MwRlZPR3lKY0c4WV9YYms1VEhlaTJ4RXl4N3dBMlg0c1ppOTc3Z1p2YWlod21HSzB3SjdKdl8xenZDWS14akxLcXdkUXhUTlhjaGJQSTcxZDZScGNnNWdwWnFKbFJER09Zd9IB4wJBVV95cUxOMnNmZ3VOVlNMWDhLQl9oZ2YyZUNfdW5YaUd6dGxraWlpb2xlVzU1eElXR1VHQlIyV0FVekw0bXdRMjNRbEdsX0J0elBHcFkwU19lOHdhb2ZGU0g1TGd1NmdXNk9DTmprYVYtZmhfWGpONVFkTnE0aEMzY2QtNjJlNnNLLTgtUlg2YjVNVGpGT1dWMFlIN2pYbzB5TkJMVnhWN0hxSERERmFRSU1uSEFNalNVZXJRNG5JYVdDT3l0WldWZGMxeld5SGFYVTVVdTU5dWhXVjQzY1VkX1lzY29jMnZFU3dVUG1WZk9vSV9VbWI1MjVycTNEREV1SGdyeVp4c0pzbkotRWYwX1doUTBKc1hoLVItbEpyc1BaR09neG5PTEhEY1JOaTFRSzRvZ01iQ0NSWmJyZEFyLXhmbTJ6SEZwd0JSYUhyLUd0R0hEN0FBYzVZZXhSTzFhb0phYVhuS1BB?oc=5",
-     "date": "2026-12-21T07:40-05:00"
     }
    ]
   },
@@ -892,7 +892,7 @@
      "title": "¿Alianza Lima o Sporting Cristal? Wilder Cartagena anunció su salida de Orlando City",
      "outlet": "Diario Libero",
      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPYThBX3luVmxScTBDeEQ2OTlNWGFGLVJNRndRVEFmSTlUSTZsbUZ6b0J0NU10eFh4MUlFQXJSNHVkR3BYZW9iRTN6WGl4bUVpRU91OUpocmp3TGhZTUgwamwtYXA3blpFRm5oT0ZaeWk5RFh1aU9oak04enZvUlViWmdlZXdzQ19PZzJ1OHk2Mmt1OUZVOFhVNzBYemFhbXczd3VXQ24zdkhlakVJVUlaMW5Xa3lPT0NjMWpOOUVzcDFleUYzYjZPeUlacHdVTEpscHdXLURsTDZubWtFVzZKSG9PRExMV2Q0Y2FzZ1dKRWxsQdIB9wFBVV95cUxQM1JIbDNBaVdJOUVtYXFpMGlrVEw2NGFFVlNWWGJwT1FYY2dvWjNEVnN4TzlVVEdQd0xROWpvREg0cXlQTHRYTDhJd3FHalRndmFRRHMyekp6bUpxbkFEbFZfZHd3MHB6WklSdExsVTl0UUlRZ0NfaWdHMVJwSTFXRExUQzgtY3I2R09GcTBxS0kycHhKYjR0LWRTVFUzdjRrRHpUZl9hNEcyMGhWdUtfSkFsMVJ5RjNwZVUxa19WMnU5NVlMaWNTMVBzbGZySDczUFM3VnFBZWE3U1doMEw1aEFrTVRYdllQYjgtSFlaSW1Wei1xaVdN?oc=5",
-     "date": "2026-12-14T12:39-05:00"
+     "date": "2026-12-14T03:00-05:00"
     },
     {
      "title": "Sporting Cristal oficializó la llegada de Santiago Arias al Rímac: ¿Hasta cuándo firmó el uruguayo?",
@@ -1243,6 +1243,12 @@
      "date": "2026-12-14T03:00-05:00"
     },
     {
+     "title": "Melgar confirma salida de Matías Sarue por nueva oferta laboral: iría al Racing Club",
+     "outlet": "Exitosa Noticias",
+     "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcnZwUXpQZFFuc2RZTmdyWG96ZkxTZkJ5Z21ybjItZ2lrVlVONmFVVUpJbG9WYVlId0lQQ0tSNWFUdFhnZ01JNGFCNTZmTEJ2Y0JTakF5RV9EMjV3YVV2YTRZODJDVUJ5Tng5WUVzam9SQlRyX19tbTFaYjRNcVZHazh5LTNJUWNReGxuc3I0V1daZHJNbEtOd0xTOWhtaXZDZXAxVkJPZkQ5WEp5bXdFTXViSDVjNEs2T3g2eG13?oc=5",
+     "date": "2026-12-08T03:00-05:00"
+    },
+    {
      "title": "Piero Magallanes fichó por Melgar con un extenso contrato, pese a interés de Universitario y Alianza Lima para la Liga 1 2027",
      "outlet": "Infobae",
      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOQmRMcWtfblhTMXk1bzZrU294bVpGMUZ0aEMyeVZkRm1MeVZkMF92OTFGa1JDVHNnWmFjWWd4NmJ3cU9kTFNzb2RNU0w1QnNtaV9mcDUtTUZDZXNWT3BFc3R0NXFoVWdxd0JUS0RWcDdKSU82QWxsM3lMcmM4M1FPMTg4M0hqMno3UjZaZEw1NEZnMGtxR2JTS1l3RFZncURTQ1h2OXY2Mm1rbTA2ZXM2Y3N1TWpMYnZUU29yQUN6RlpzZmZsc25QUk1BRDNCcmZBYWFnUWJuN3JfS0NtX01HNXVvcTkxYjZMbEtNQWxXdTI1Z1ZVaHhBM0tiYi1iZFF3MTR3bNIBnwJBVV95cUxOcFhlNll1ZndiTWk0dlhxZHlibERNb3p6Zmk1d2RKZ2dzN3E5OUtZZFN2MUtialZZNjEzcDBLOUh6S2QwcVdnVEdOekZRVkpqS3B0OUVBb28zZTRtci1JSUxuN21EdTVhUmhIVTN2RGVLa05OUkxqS0ZyOEFuUWRiU3BvTlk0TnVKN2cwMWdhUVZSNENMRkJ5RkxScWRMR3lxZmhDOUJObkpZV2FEVWVRMnhUam8yMWVMakxlT2d0Z2F5aTRGejBXSmdPbGdVdkFjai01N3dqVF9PeEdDdTRlT09uR0picW1kcl9PcWFQa3gtajRRaXp3NEI3eHVtZFJUR0dqMlNEZ0tGNlhzMjVuNXZ6eHJJSVpWb0Q0N0VJOA?oc=5",
@@ -1277,12 +1283,6 @@
      "outlet": "América TV",
      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOZTMybll5eEgtaTFMd1VLUjE4TkFWWmZXZ0JKcmRqT0tfbm9hbWpkSXRDVWNnNzBrV3p6Tk5qSmFYX3RMX1RUUnYtU2tYUzFqWmt1UDQ5STZmM0VPUU45YzVKaFN2UGh1SDE4UHJhTWVEVEEwdkJtdmhFWndoS0hqbS15bU5TU0pNT0lySXpScUpOVHhmNWFvREtwamhnMkRqUFhKd3l1OFFzMmpoRkRjaEl3aEpRTTFLNjdVRnFvMVBtdVFVMnByR3IyOHFSeFBSUF9aeFZTZEVSOUlKcVpNNl9UaGJCRnItSzktbHZIRFRLTURadTNHVTR0TzJhSFRQVFJZd05B?oc=5",
      "date": "2026-11-20T03:00-05:00"
-    },
-    {
-     "title": "¿Bernardo Cuesta se va de Melgar? Revelan decisión sobre el futuro del ídolo rojinegro",
-     "outlet": "América TV",
-     "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNUU01N05peXdzZHdFSFU3bmRMeTNRQUxqUTZURWFMRDJBdlN6YnZ4WDhwMUJkZ1FTM3RXVEpVYkNra3dyUWM5TndwRm4wdEtPaVRwLVNMbWV6NURvNEFrbmg1VnQ4QzRZcldGb05WMzZTell1YURfS1NEVmttdFdJVUVMcFZFVUdzVk9rcHROYVFkRjJEMjdhN1BYc2JTbWswdk52RmVZRVlzcWFkRjZJazlJYklaVkdJQUxnWU8yN1JTUlNPR0lnT2VBVzdIYWd5dmNaNE9oYWNmNE9sOU5JVXBNeVhIWjZ1d2tEaFZqZw?oc=5",
-     "date": "2026-11-19T03:00-05:00"
     }
    ]
   },
@@ -1429,28 +1429,6 @@
       }
      ],
      "auto": false
-    },
-    {
-     "player": "Carlos Garcés",
-     "type": "renovacion",
-     "status": "prensa",
-     "detail": "",
-     "date": "2026-10-29",
-     "sources": [
-      {
-       "title": "¡Le pusieron candado! Garcés renovó con Cienciano por todo el 2027",
-       "outlet": "ovacion.pe",
-       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV1V5YjFZcmhJYnRXWWpwTkdYODFuX3J0RE9NRTg4czdKTTQtVlhVNjJtSHVOd1BFbmViM3dqQ2tQbHdxUHlFQnI5ODNwdTdTN01BdXBqcHFJa0xjbktvWnhFekpreGZqNmRBclpiTmpXRXc1c3k0ZWZyQ19zN29tT0NwWGpkMjJhdFhrMUhTNGZ1eldtQ3c?oc=5",
-       "date": "2026-10-29T02:00-05:00"
-      },
-      {
-       "title": "Carlos Garcés renueva con Cienciano tras anotar un triplete en la liga de Perú",
-       "outlet": "El Universo",
-       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQjFkZlQ5SXNLZEVHcUo2bThvcE9OMXY2cmxYMzc3UFktQXpUbHhDSjZDb3NMbEk3d0R6aEt5ZER4Q19aM3ZPSEFjWkZVbUJMbEJWMHRzeC1tc20zQWM0NFRWbktQdGF5aHVBYXZLVFdRT2hWdndLOHpST2pTcEpIMWFtdWJYY25oMWhSeHMxempZS0FndzFJZnNuTm1DNUFReEhISkthLUFzRFpjTkw3OURUbjlwSDJZRkhpYXJtMmUwTWctYVdr0gHbAUFVX3lxTE5JaWhWajhvRmZaN0NReThmT1lQUTZEazVULXAtbV81QmhmanFsdnViVkZTUDN6dlRuSkJPNnZkTWNpd1pIc1JMSTA5QmlENTNMUDB0Nl9nZk1GS1EtLWRzVy1uUGhmNXJoTy03dTBJT1lwaHhDZmk0aEFEcS1QNzFGcnJqb25XT19NMUo2S0tVYmRQNnhYaU1YZ0FOSEM4d2dRbDZFczZUTmhEb25rWktfMmxVVjRkNWk2WGdmU0o1OGlPVE5MRy1LS2hwOU9VVDBmenBEbGRuZUhJNA?oc=5",
-       "date": "2026-10-29T02:00-05:00"
-      }
-     ],
-     "auto": true
     }
    ],
    "rumores": [
@@ -1645,12 +1623,6 @@
      "outlet": "Futbolperuano.com",
      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORGpWOTZKcnpVcmhhSkNLVjdYY0Y5UHU3UEtBZHRlTmY4RFh4Q3pxaC05dXktMzAySnhBZXlLb3dpYXpZMFFtY2Exei0zbmdBUFc5SUpFZzEtel9lbjk2b2hXblg0VmppUzVsalNEc3E3OE1EV1BOZGhXQmktbkZSRnhFVzZPNURvZUhRdXFtQmhvQWFQTXJHdlhyLW9MX0dPYjFPQi0zMTBxX3ZCdEVUaHRtU3N0dl9neGlERGNnUjBJWWZhdHd3ZDlxcGJibnlNMHRn?oc=5",
      "date": "2026-11-24T03:00-05:00"
-    },
-    {
-     "title": "Universitario quiere arrebatarle su gran figura a Deportivo Garcilaso",
-     "outlet": "Futbolperuano.com",
-     "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQN3BxSTVER3pTa1Q0RVVBR3RhWlp6bTI0VkVqR2Jld3FweE1OcVdxTkhTUTBlZ2M0bEdYb1g4a25wdE1nbkF0LUxLY3pGQWQ2eVh1Z1g2QV9wUDVraFRmVUgwa09pSy1ndFJoS1hrRmRWamVnb1dWMXZpT3BLNzZELTlwTkpyenhEUVF6ekVsYmRmU0NFd2hHTjE4aUJpZFdZX2pleXdXMTV0aEtFaWFiRi02d2xJVjNwNGY0em1XVUJXalpwWTBYbGFhSVVSd3R4aklTcmlNNTA1SDFxZGs0?oc=5",
-     "date": "2026-10-28T02:00-05:00"
     }
    ]
   },
@@ -2758,92 +2730,92 @@
   "UNI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "ALI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "CRI": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "MEL": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "CIE": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "GAR": {
    "ok": true,
-   "items": 55,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "items": 54,
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "HUA": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "CUS": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "AAT": {
    "ok": true,
-   "items": 69,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "items": 68,
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "CHA": {
    "ok": true,
    "items": 71,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "JPI": {
    "ok": true,
-   "items": 56,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "items": 57,
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "COM": {
    "ok": true,
-   "items": 74,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "items": 73,
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "GRA": {
    "ok": true,
    "items": 69,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "MOQ": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "ADT": {
    "ok": true,
    "items": 47,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "USM": {
    "ok": true,
    "items": 72,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "MAN": {
    "ok": true,
    "items": 73,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   },
   "SBO": {
    "ok": true,
    "items": 100,
-   "retrieved_at": "2026-12-23T23:19-05:00"
+   "retrieved_at": "2026-12-24T01:19-05:00"
   }
  }
 }
