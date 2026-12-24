@@ -196,7 +196,7 @@
       if (tipo === 'turbo') a.ef.turbo = Math.max(a.ef.turbo, 2);
       else if (tipo === 'escudo') a.ef.escudo = 5;
       else if (tipo === 'vida') a.vida = Math.min(a.vidaMax, a.vida + a.vidaMax * 0.4);
-      else if (tipo === 'dinero') { const n = 50 + ((Math.random() * 6) | 0) * 20; a.ganado += n; txt = '+' + CN.soles(n); }
+      else if (tipo === 'dinero') { const n = 50 + ((Math.random() * 6) | 0) * 20; a.cobrar(n, 'cajas'); txt = '+' + CN.soles(n); }
       else if (tipo === 'rayo') for (const r of this.autos) if (r !== a && r.activo && !r.fin) {
         if (r.danar(12, a, { giro: 0.4 })) for (let i = 0; i < 7; i++) this.particula(r.x + CN.rand(-0.6, 0.6), r.y + CN.rand(-0.6, 0.6), 3 + Math.random() * 1.5, 0, 0, -9, 0.45, 0.1, '#d9f6ff', {});
       }
