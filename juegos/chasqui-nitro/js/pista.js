@@ -193,6 +193,15 @@
         g.lineCap = 'butt'; g.lineJoin = 'round';
         this.tema.suelo(this, g, v);
         this.marcas(g);
+        // Acabado: baja la saturación y ensucia todo, para que el suelo no parezca de juguete.
+        g.globalCompositeOperation = 'saturation'; g.fillStyle = 'rgba(128,128,128,.42)'; g.fillRect(v.x, v.y, v.w, v.h);
+        g.globalCompositeOperation = 'multiply'; g.fillStyle = this.tema.sombra; g.fillRect(v.x, v.y, v.w, v.h);
+        g.save(); CN.iso.suelo(g);
+        for (const [esc, modo, a] of [[1 / 21, 'overlay', 0.34], [1 / 68, 'overlay', 0.34]]) {
+          const pat = g.createPattern(CN.mugre(), 'repeat'); g.save(); g.scale(esc, esc); g.globalCompositeOperation = modo; g.globalAlpha = a; g.fillStyle = pat;
+          g.fillRect(-90 / esc, -90 / esc, 260 / esc, 260 / esc); g.restore();
+        }
+        g.restore(); g.globalCompositeOperation = 'source-over';
         M.push({ c, x: v.x, y: v.y, w: v.w, h: v.h });
       }
     }
@@ -272,7 +281,7 @@
   CN.TEMAS = {
     /* ---------- Ciudad nocturna ---------- */
     ciudad: {
-      fondo: '#2a1b3d', polvo: '#b9a6d6', baranda: ['#e9447e', '#3a2752', '#16bfb0'],
+      fondo: '#211a2a', sombra: '#b4a9b8', polvo: '#b9a6d6', baranda: ['#e9447e', '#3a2752', '#16bfb0'],
       suelo(P, g, v) {
         g.fillStyle = '#2a1b3d'; g.fillRect(v.x, v.y, v.w, v.h);
         g.save(); CN.iso.suelo(g);
@@ -306,7 +315,7 @@
 
     /* ---------- Lago con islas ---------- */
     islas: {
-      fondo: '#0f7f94', polvo: '#f3d58a', baranda: ['#e8c25a', '#b98a34', '#d94f3a'],
+      fondo: '#2b5a62', sombra: '#b3b3a8', polvo: '#f3d58a', baranda: ['#e8c25a', '#b98a34', '#d94f3a'],
       suelo(P, g, v) {
         g.fillStyle = '#0f7f94'; g.fillRect(v.x, v.y, v.w, v.h);
         g.save(); CN.iso.suelo(g);
@@ -350,7 +359,7 @@
 
     /* ---------- Circuito en el desierto ---------- */
     circuito: {
-      fondo: '#e0984a', polvo: '#f1bd78', baranda: ['#e03a4e', '#fff6e4', '#2c6fd1'],
+      fondo: '#a0764b', sombra: '#c9b8a4', polvo: '#f1bd78', baranda: ['#e03a4e', '#fff6e4', '#2c6fd1'],
       suelo(P, g, v) {
         g.fillStyle = '#e0984a'; g.fillRect(v.x, v.y, v.w, v.h);
         g.save(); CN.iso.suelo(g);
@@ -384,7 +393,7 @@
 
     /* ---------- Mina y fundición ---------- */
     socavon: {
-      fondo: '#c8431d', polvo: '#ff9a4a', baranda: ['#ffc12e', '#3a3140', '#ff7a2f'],
+      fondo: '#8c3d22', sombra: '#c4b0a6', polvo: '#ff9a4a', baranda: ['#ffc12e', '#3a3140', '#ff7a2f'],
       suelo(P, g, v) {
         g.fillStyle = P.arena ? '#2f2833' : '#c8431d'; g.fillRect(v.x, v.y, v.w, v.h);
         g.save(); CN.iso.suelo(g);

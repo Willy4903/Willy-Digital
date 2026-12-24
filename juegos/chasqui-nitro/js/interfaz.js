@@ -6,14 +6,13 @@
   const $ = (s, r) => (r || document).querySelector(s), $$ = (s, r) => [...(r || document).querySelectorAll(s)];
   const capa = $('#capa');
   const UI = CN.ui = {};
-  let giro = null;                             // vista previa giratoria activa
 
   /** Muestra una pantalla. acc: { nombreDeAccion: fn(boton) } según data-a. */
   UI.mostrar = (html, acc, foco) => {
-    giro = null; capa.innerHTML = html; capa.scrollTop = 0; UI.acc = acc || {};
+    capa.innerHTML = html; capa.scrollTop = 0; UI.acc = acc || {};
     const f = $(foco || '[data-foco]', capa); if (f) f.focus({ preventScroll: true });
   };
-  UI.ocultar = () => { giro = null; capa.innerHTML = ''; UI.acc = {}; if (document.activeElement) document.activeElement.blur(); };
+  UI.ocultar = () => { capa.innerHTML = ''; UI.acc = {}; if (document.activeElement) document.activeElement.blur(); };
   UI.visible = () => capa.firstElementChild !== null;
   capa.addEventListener('click', (e) => {
     const b = e.target.closest('[data-a]');
@@ -38,19 +37,7 @@
   };
 
   /* ---------- Vista previa del vehículo ---------- */
-  UI.vistaPrevia = (canvas, id) => { giro = { c: canvas, id }; };
-  UI.animar = (t) => {
-    if (!giro) return;
-    const c = giro.c, d = Math.min(2, devicePixelRatio || 1), w = c.clientWidth, h = c.clientHeight;
-    if (!w || !h) return;
-    if (c.width !== Math.round(w * d) || c.height !== Math.round(h * d)) { c.width = Math.round(w * d); c.height = Math.round(h * d); }
-    const g = c.getContext('2d'), p = CN.piloto(giro.id), e = Math.min(w / 130, h / 74);
-    g.setTransform(d, 0, 0, d, 0, 0); g.fillStyle = p.color; g.fillRect(0, 0, w, h);
-    g.save(); g.translate(w / 2, h * 0.7); g.scale(e, e);
-    g.save(); CN.iso.suelo(g); g.fillStyle = CN.tono(p.color, 0.8); for (const [a, b] of [[1, 3], [2, 2], [3, 1]]) g.fillRect(-a * 0.62, -b * 0.62, a * 1.24, b * 1.24);
-    g.rotate(t * 0.8); g.fillStyle = 'rgba(20,8,30,.35)'; g.beginPath(); g.ellipse(0, 0, 0.9, 0.54, 0, 0, 7); g.fill(); g.restore();
-    CN.dibujarSolidos(g, CN.piezas(p.id), 0, p.id === 'wayra' ? -4 + Math.sin(t * 5) : 0, t * 0.8); g.restore();
-  };
+  UI.vistaPrevia = (img, id) => { img.src = CN.imgAuto(id); img.alt = CN.piloto(id).vehiculo; };
 
   const barras = (p, m, m2) => {
     const s = CN.calcularStats(p, m), q = m2 ? CN.calcularStats(p, m2) : s;
@@ -99,7 +86,7 @@
     };
     UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>Elige piloto</h2><p>${titulo}</p></div><p id="dif-txt">${CN.DIFICULTAD[dif].texto}</p></div>
       <div class="piloto"><div class="bandos">${grupo('chasqui')}${grupo('herrumbre')}</div>
-      <div class="ficha"><div class="giro doble"><img id="ficha-img" width="720" height="720" alt=""><canvas id="giro"></canvas></div><div class="txt" id="ficha-txt"></div></div></div>
+      <div class="ficha"><div class="giro doble"><img id="ficha-img" width="720" height="720" alt=""><img id="giro" width="960" height="640" alt=""></div><div class="txt" id="ficha-txt"></div></div></div>
       <div class="pie"><button class="b" data-a="volver">Volver</button>${UI.dificultad(dif)}<i class="sep"></i><button class="b fuerte" data-a="seguir">Continuar</button></div></section>`,
     Object.assign({}, acc, {
       enfocar: (b) => cambiar(b.dataset.id),
@@ -143,7 +130,7 @@
     };
     const ficha = (sig) => { const m2 = sig ? Object.assign({}, m, { [sig]: Math.min(CN.NIVEL_MAX, m[sig] + 1) }) : null; $('#ficha-txt').innerHTML = `<div><h2>${p.nombre}</h2><b>${p.vehiculo}</b></div>${barras(p, m, m2)}${arma(p, m)}`; };
     UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>Taller</h2><p>Las piezas quedan instaladas en el vehículo de ${p.nombre} y valen desde la siguiente salida.</p></div><span class="billetera">${CN.soles(CN.datos.dinero)}</span></div>
-      <div class="taller"><div class="ficha"><div class="giro"><canvas id="giro"></canvas></div><div class="txt" id="ficha-txt"></div></div>
+      <div class="taller"><div class="ficha"><div class="giro"><img id="giro" width="960" height="640" alt=""></div><div class="txt" id="ficha-txt"></div></div>
       <div class="piezas">${CN.MEJORAS.map(pieza).join('')}</div></div>
       <div class="pie">${o.libre ? '<button class="b" data-a="volver">Volver</button><button class="b chico" data-a="otro">Cambiar de piloto</button>' : `<button class="b" data-a="salir">Dejar el campeonato</button><i class="sep"></i><button class="b fuerte" data-a="seguir">${o.siguiente}</button>`}</div></section>`,
     Object.assign({}, acc, { enfocar: (b) => ficha(b.dataset.v) }), o.foco ? `[data-v="${o.foco}"]:not([disabled])` : null);

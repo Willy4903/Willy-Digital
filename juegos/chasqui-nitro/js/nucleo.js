@@ -190,6 +190,29 @@ window.CN = {};
 
   CN.lienzo = (w, h) => { const c = document.createElement('canvas'); c.width = Math.max(1, Math.ceil(w)); c.height = Math.max(1, Math.ceil(h)); return c; };
 
+  /* ---------- Desgaste ----------
+   * Textura de ruido que se repite sin costuras: manchas, grano y grietas. */
+  let mugre = null;
+  CN.mugre = () => {
+    if (mugre) return mugre;
+    const N = 512, R = CN.rng(77), c = CN.lienzo(N, N), g = c.getContext('2d'), im = g.createImageData(N, N), acc = new Float32Array(N * N);
+    for (const [n, w] of [[4, 0.3], [9, 0.24], [21, 0.2], [64, 0.16], [170, 0.16]]) {
+      const v = Float32Array.from({ length: n * n }, R);
+      for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) {
+        const u = x / N * n, t = y / N * n, i = u | 0, j = t | 0; let a = u - i, b = t - j; a = a * a * (3 - 2 * a); b = b * b * (3 - 2 * b);
+        const i2 = (i + 1) % n, j2 = (j + 1) % n;
+        acc[y * N + x] += w * CN.lerp(CN.lerp(v[j * n + i], v[j * n + i2], a), CN.lerp(v[j2 * n + i], v[j2 * n + i2], a), b);
+      }
+    }
+    for (let i = 0; i < N * N; i++) { const q = CN.clamp((acc[i] / 1.06 - 0.5) * 2.7 + 0.5, 0, 1) * 255; im.data.set([q, q, q, 255], i * 4); }
+    g.putImageData(im, 0, 0);
+    for (let k = 0; k < 26; k++) { // grietas
+      let x = R() * N, y = R() * N, a = R() * 7; g.strokeStyle = 'rgba(0,0,0,' + (0.25 + R() * 0.4) + ')'; g.lineWidth = 0.8 + R();
+      g.beginPath(); g.moveTo(x, y); for (let i = 0; i < 9; i++) { a += (R() - 0.5) * 1.5; x += Math.cos(a) * 9; y += Math.sin(a) * 9; g.lineTo(x, y); } g.stroke();
+    }
+    return (mugre = c);
+  };
+
   /* ---------- Letras de bloques 5x5 ----------
    * Tipografía propia para el logo, el conteo y los puestos; no depende de
    * fuentes instaladas. Cada fila se pinta con un color, como una faja tejida. */
