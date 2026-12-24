@@ -1,6 +1,6 @@
 # Chasqui Nitro
 
-Carreras y combate en vista isométrica para el navegador. HTML, CSS y JavaScript puros, sin dependencias, y sin compilación. Todo el arte y el sonido se generan por código; los seis retratos se trazan con anticipación y se guardan en `img/`.
+Carreras y combate en vista isométrica para el navegador. HTML, CSS y JavaScript puros, sin dependencias, y sin compilación. Pistas, vehículos y sonido se generan por código; los seis retratos son imágenes de personajes originales, creadas con IA en Canva y guardadas en `img/`.
 
 Es un juego original del género de carreras isométricas con armas de los años 90. Nombre, personajes, arte, pistas y música son propios.
 
@@ -42,8 +42,7 @@ El dinero, las mejoras (por piloto) y los mejores tiempos se guardan en `localSt
 | `js/datos.js` | Pilotos, armas, precios, premios y pistas. Es el archivo para balancear o agregar contenido |
 | `js/nucleo.js` | Proyección 2:1, sólidos con caras ocultas y sombreado, letras de bloques |
 | `js/sprites.js` | Vehículos con su piloto y decorado |
-| `img/` | Retratos de los pilotos, producidos por `herramientas/` |
-| `herramientas/` | Escultor de retratos en WebGL (formas, pelaje, metal). El juego no lo carga; se usa con `node herramientas/generar-retratos.js` |
+| `img/` | Retratos de los pilotos (720 x 720, WebP). Para cambiar uno basta reemplazar el archivo con el mismo nombre |
 | `js/pista.js` | Trazado, superficies, suelo prerenderizado y temas |
 | `js/vehiculo.js` | Física, choques e IA |
 | `js/carrera.js` | Reglas, armas, ítems, efectos y dibujo de la escena |

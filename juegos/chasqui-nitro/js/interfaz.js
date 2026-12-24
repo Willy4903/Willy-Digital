@@ -86,7 +86,7 @@
   UI.textoSonido = () => { for (const b of $$('[data-a="sonido"]', capa)) b.textContent = sonido(); };
 
   UI.pilotos = (titulo, sel, dif, acc) => {
-    const grupo = (b) => `<div><h3>${CN.BANDOS[b]}</h3><div class="caras">${CN.PILOTOS.filter((p) => p.bando === b).map((p) => `<button class="cara" data-a="elegir" data-alenfocar data-id="${p.id}" aria-pressed="${p.id === sel}"><img src="img/${p.id}.webp" width="640" height="640" alt="">${p.nombre}</button>`).join('')}</div></div>`;
+    const grupo = (b) => `<div><h3>${CN.BANDOS[b]}</h3><div class="caras">${CN.PILOTOS.filter((p) => p.bando === b).map((p) => `<button class="cara" data-a="elegir" data-alenfocar data-id="${p.id}" aria-pressed="${p.id === sel}"><img src="img/${p.id}.webp" width="720" height="720" alt="">${p.nombre}</button>`).join('')}</div></div>`;
     const cambiar = (id) => {
       const p = CN.piloto(id), m = CN.mejorasDe(id);
       for (const b of $$('.cara', capa)) b.setAttribute('aria-pressed', b.dataset.id === id);
@@ -96,7 +96,7 @@
     };
     UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>Elige piloto</h2><p>${titulo}</p></div></div>
       <div class="piloto"><div class="bandos">${grupo('chasqui')}${grupo('herrumbre')}</div>
-      <div class="ficha"><div class="giro doble"><img id="ficha-img" width="640" height="640" alt=""><canvas id="giro"></canvas></div><div class="txt" id="ficha-txt"></div></div></div>
+      <div class="ficha"><div class="giro doble"><img id="ficha-img" width="720" height="720" alt=""><canvas id="giro"></canvas></div><div class="txt" id="ficha-txt"></div></div></div>
       <div class="pie"><button class="b" data-a="volver">Volver</button>${UI.dificultad(dif)}<i class="sep"></i><button class="b fuerte" data-a="seguir">Continuar</button></div></section>`,
     Object.assign({}, acc, {
       enfocar: (b) => cambiar(b.dataset.id),
@@ -174,7 +174,7 @@
   UI.hud = (si) => { $('#hud').hidden = !si; $('#tactiles').hidden = !si || !CN.entrada.tactil; };
   UI.prepararHud = (s) => {
     for (const k in prev) delete prev[k];
-    const j = s.jugador, m = j.niveles; el.arma.textContent = j.arma.nombre;
+    const j = s.jugador, m = j.niveles; el.arma.textContent = j.arma.nombre; $('#h-cara').src = 'img/' + j.p.id + '.webp';
     el.mejoras.textContent = `Motor ${m.motor}, neumáticos ${m.llantas}, armadura ${m.blindaje}, arma ${m.arma}`;
     const c = fondoMapa = CN.lienzo(300, 200), g = c.getContext('2d'), P = s.pista;
     g.translate(150, 100);

@@ -82,7 +82,7 @@ kbd { font: 800 13px/1 "Trebuchet MS", sans-serif; background: var(--crema); col
 .ficha .giro { position: relative; min-height: 150px; }
 .ficha .giro canvas { position: absolute; inset: 0; }
 .ficha .doble { min-height: 230px; background: #160c1e; }
-.ficha .doble img { position: absolute; left: 0; top: 0; height: 100%; width: 46%; object-fit: cover; object-position: 50% 30%; }
+.ficha .doble img { position: absolute; left: 0; top: 0; height: 100%; width: 46%; object-fit: cover; object-position: 50% 15%; }
 .ficha .doble canvas { left: 46%; width: 54%; }
 .ficha .txt { padding: 14px 24px 22px; display: grid; gap: 10px; }
 .ficha h2 { font-size: 32px; }
@@ -153,6 +153,8 @@ td img { width: 40px; height: 40px; vertical-align: middle; margin-right: 10px; 
 .h-vida em { position: absolute; inset: 0; font: 900 13px/24px "Trebuchet MS", sans-serif; text-align: center; text-shadow: 0 1px 0 var(--noche), 0 0 4px var(--noche); }
 .h-arma { background: var(--uva); padding: 5px 10px; display: flex; justify-content: space-between; gap: 8px; align-items: center; font-size: 15px; }
 #h-cargas { display: flex; gap: 4px; flex: none; } #h-cargas i { width: 11px; height: 18px; background: #6a4a86; } #h-cargas i.si { background: var(--mostaza); }
+#h-cara { position: absolute; left: 0; bottom: 0; width: 72px; height: 72px; object-fit: cover; object-position: 50% 10%; border: 3px solid var(--uva); }
+.h-estado { padding-left: 76px; }
 #h-efectos { display: flex; flex-wrap: wrap; gap: 5px; position: absolute; bottom: calc(100% + 6px); }
 #h-efectos span { background: var(--c); color: var(--noche); font-size: 13px; padding: 2px 8px; }
 .h-dinero { right: calc(18px + var(--sr)); bottom: calc(16px + var(--sb)); background: var(--uva); padding: 8px 16px; text-align: right; clip-path: var(--escalon); --e: 4px; }
@@ -167,7 +169,8 @@ td img { width: 40px; height: 40px; vertical-align: middle; margin-right: 10px; 
 #tactiles button { pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; width: 76px; height: 76px; background: rgba(42, 17, 64, .78); font-weight: 900; font-size: 16px; text-align: center; clip-path: var(--escalon); }
 #tactiles [data-t="fuego"] { background: rgba(240, 56, 107, .9); width: 88px; height: 88px; }
 #tactiles .on { background: var(--mostaza); color: var(--noche); }
-.tactil .h-estado { top: calc(92px + var(--st)); bottom: auto; width: 170px; }
+.tactil .h-estado { top: calc(92px + var(--st)); bottom: auto; width: 170px; padding-left: 0; }
+.tactil #h-cara { display: none; }
 .tactil #h-efectos { position: static; }
 .tactil #h-tabla { display: none; }
 .tactil .h-dinero { top: calc(142px + var(--st)); bottom: auto; padding: 6px 12px; } .tactil .h-dinero b { font-size: 18px; }
