@@ -41,7 +41,7 @@ void main() {
   float nv = clamp(dot(N, V), .03, 1.); vec3 f0 = mix(vec3(.04), alb, met); vec2 ab = brdf(rug, nv); float so = clamp(pow(nv + ao, exp2(-16. * rug - 1.)) - 1. + ao, 0., 1.);
   vec3 R = reflect(-V, N); R = mix(R, N, rug * rug * .5); vec3 col = alb * (1. - met) * E * .31830989 + reflejo(vP, R, rug) * (f0 * ab.x + ab.y) * so * (1. - .45 * tela);
   float a = max(rug * rug, .03), nh = max(dot(N, normalize(L + V)), 0.), k = nh * nh * (a * a - 1.) + 1.; col += K * nl * f0 * min(a * a / (3.14159 * k * k), 40.) * .25 * so;
-  col += tela * pow(1. - nv, 3.5) * E * alb * 1.2; if (uLin[0].w + uLin[1].w + uDes.w > 0.) col += moviles(vP, N, V, alb * (1. - met) * ao, f0 * ao, rug);
+  col += tela * pow(1. - nv, 3.5) * E * alb * 1.2; if (uLin[0].w + uLin[1].w + uDes.w + uMia.w > 0.) col += moviles(vP, N, V, alb * (1. - met) * ao, f0 * ao, rug);
   o = salida(col, vP);
 }`;
 const FRAG_ESPEJO = /* glsl */`
@@ -56,7 +56,7 @@ void main() {
   vec3 V = normalize(uOjo - vP), N = normalize(vN); if (!gl_FrontFacing) N = -N; float nv = clamp(dot(N, V), .03, 1.), rug = texture(tO, vU).g; vec3 s = texture(tC, vU).rgb; float F = .045 + .955 * pow(1. - nv, 5.);
   vec3 L = uClaveP.xyz - vP; float d2 = dot(L, L); L *= inversesqrt(d2); float nh = max(dot(N, normalize(L + V)), 0.), a = .06, k = nh * nh * (a * a - 1.) + 1.;
   vec3 col = reflejo(vP, reflect(-V, N), rug * .6) * F * 1.25 + s * sh(N, vP) * .25 + uClaveC * min(uClaveP.w / d2, 2.6) * max(dot(N, L), 0.) * .045 * min(a * a / (3.14159 * k * k), 40.) * .25;
-  if (uLin[0].w + uLin[1].w + uDes.w > 0.) col += min(moviles(vP, N, V, s * .4, vec3(.05), .12), vec3(.22));   // su propia linterna está a un palmo: sin tope, el canto del visor sería una línea blanca
+  if (uLin[0].w + uLin[1].w + uDes.w + uMia.w > 0.) col += min(moviles(vP, N, V, s * .4, vec3(.05), .12), vec3(.22));   // su propia linterna está a un palmo: sin tope, el canto del visor sería una línea blanca
   // La niebla que hay delante tapa el visor igual que al resto del casco
   float n = luma(niebla(vec3(0.), vP)) * uExpo, k2 = .06 / (.06 + n); o = vec4(tono(col * uExpo), .30 + F * .6 + s.r * .5) * k2;
 }`;

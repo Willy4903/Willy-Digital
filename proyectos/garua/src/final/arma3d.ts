@@ -106,7 +106,7 @@ export class Arma3D {
   get cuerpo() { return this.act.cuerpo; }
   get expulsa() { return POSTURA[this.act.id].expulsa; }
 
-  private material(def: Record<string, string>, t: Record<string, THREE.Texture>, n?: string) { return this.p.motor.propio({ vert: VERT, frag: 'uniform vec3 uFocoArma;\n' + FRAG, def, uni: { ...this.U, tTela: u(this.tramas.tela), tGam: u(this.tramas.gamuza), ...(n ? { tC: u(t.c), tN: u(t.n), tO: u(t.o) } : {}) } }); }
+  private material(def: Record<string, string>, t: Record<string, THREE.Texture>, n?: string) { return this.p.motor.propio({ vert: VERT, frag: 'uniform vec3 uFocoArma;\n' + FRAG, def: { ...def, SIN_MIA: '' }, uni: { ...this.U, tTela: u(this.tramas.tela), tGam: u(this.tramas.gamuza), ...(n ? { tC: u(t.c), tN: u(t.n), tO: u(t.o) } : {}) } }); }
   private async atlas(c: Lote, n: string) { const [a, b, o] = await Promise.all(['color', 'normal', 'orm'].map(k => c.textura(`arma/${n}_${k}.ktx2`, { aniso: 4 }))); return { c: a, n: b, o }; }
   private enCurso = new Map<IdArma, Promise<void>>();
   /** Si el arma ya se está cargando, devuelve la misma espera. */

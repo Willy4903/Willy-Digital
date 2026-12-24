@@ -34,10 +34,15 @@ vec3 reflejo(vec3 P, vec3 R, float r) {
 }
 uniform vec4 uLin[2], uLinD[2]; uniform vec4 uDes;                            // linternas: posición e intensidad, eje y coseno del borde; destello: posición e intensidad
 vec3 directa(vec3 l, vec3 E, vec3 N, vec3 V, vec3 dif, vec3 f0, float a) { float nl = max(dot(N, l), 0.), nh = max(dot(N, normalize(l + V)), 0.), k = nh * nh * (a * a - 1.) + 1.; return E * nl * (dif * .31830989 + f0 * min(a * a / (3.14159 * k * k), 30.) * .25); }
-/** Linternas de los guardias y destellos de disparo: las únicas luces dinámicas. */
+uniform vec4 uMia; uniform vec3 uMiaD;                                         // linterna del jugador: posición e intensidad, y eje
+/** Linternas de los guardias, la del jugador y destellos de disparo: las únicas luces dinámicas. */
 vec3 moviles(vec3 P, vec3 N, vec3 V, vec3 dif, vec3 f0, float rug) {
   vec3 s = vec3(0.); float a = max(rug * rug, .035);
   for (int i = 0; i < 2; i++) { if (uLin[i].w <= 0.) continue; vec3 l = uLin[i].xyz - P; float d2 = dot(l, l); l *= inversesqrt(d2); float c = dot(-l, uLinD[i].xyz); if (c < uLinD[i].w) continue; float k = smoothstep(uLinD[i].w, .97, c); k = k * k * .55 + smoothstep(.955, .997, c); s += directa(l, vec3(1., .96, .88) * uLin[i].w * k / max(d2, .09), N, V, dif, f0, a); }
+#ifndef SIN_MIA
+  // La del jugador cae más suave con la distancia: así no quema la pared que tiene al lado y alcanza el fondo de la sala
+  if (uMia.w > 0.) { vec3 l = uMia.xyz - P; float d2 = dot(l, l); l *= inversesqrt(d2); float c = dot(-l, uMiaD), k = smoothstep(.87, .985, c); k = k * k * .6 + smoothstep(.95, .998, c) * .7; if (k > 0.) s += directa(l, vec3(1., .97, .90) * uMia.w * k / (d2 + 20.), N, V, dif, f0, max(a, .08)); }
+#endif
   if (uDes.w > 0.) { vec3 l = uDes.xyz - P; float d2 = dot(l, l); s += directa(l * inversesqrt(d2), vec3(1., .66, .34) * uDes.w / (d2 + .35), N, V, dif, f0, max(a, .1)); }
   return s;
 }
@@ -162,7 +167,7 @@ void main() {
 #else
   vec3 R = reflect(-V, N); R = mix(R, N, rug * rug * .5); col += reflejo(vP, R, rug) * (f0 * ab.x + ab.y) * so;
 #endif
-  if (uLin[0].w + uLin[1].w + uDes.w > 0.) col += moviles(vP, N, V, alb * (1. - metal) * mix(ocl, 1., .25), f0, rug);
+  if (uLin[0].w + uLin[1].w + uDes.w + uMia.w > 0.) col += moviles(vP, N, V, alb * (1. - metal) * mix(ocl, 1., .25), f0, rug);
 #ifdef CALCO
   o = salida(col, vP); o.a = c.a;
 #else
@@ -233,7 +238,7 @@ void main() {
   if (c.a < .4) discard;
   #endif
 #endif
-  vec3 c0 = alb * E * .34; if (uLin[0].w + uLin[1].w + uDes.w > 0.) c0 += moviles(vP, normalize(vN), vec3(0., 1., 0.), alb, vec3(0.), 1.);
+  vec3 c0 = alb * E * .34; if (uLin[0].w + uLin[1].w + uDes.w + uMia.w > 0.) c0 += moviles(vP, normalize(vN), vec3(0., 1., 0.), alb, vec3(0.), 1.);
   o = vec4(cod(c0), clamp(vP.y / 3., 0., 1.));
 }`;
 

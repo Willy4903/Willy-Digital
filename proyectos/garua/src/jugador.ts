@@ -6,6 +6,8 @@ export class Jugador {
   /** Cuánto lo esconde la oscuridad, de 0 a 1. */
   sombra = 0;
   vel = 0; ojo = 1.62; pasos = 0; recorrido = 0;
+  /** Último sitio con piso debajo y sin nada encima: ahí vuelve si un choque lo saca del nivel. */
+  private firme = { x: 0, y: 0, z: 0 };
   private vx = 0; private vz = 0; private vy = 0; private sinDano = 99;
 
   get alto() { return this.agachado ? 1.15 : 1.75; }
@@ -19,9 +21,12 @@ export class Jugador {
     const x0 = this.p.x, z0 = this.p.z;
     this.p.x += this.vx * dt; this.p.z += this.vz * dt;
     mundo.separar(this.p, 0.32, this.alto, 0.36);
-    const y = mundo.suelo(this.p.x, this.p.z, this.p.y + 0.37, 0.2);
-    if (this.p.y - y > 0.4) { this.vy -= 14 * dt; this.p.y = Math.max(y, this.p.y + this.vy * dt); }
-    else { this.vy = 0; this.p.y += (y - this.p.y) * (1 - Math.exp(-18 * dt)); }
+    let y = mundo.suelo(this.p.x, this.p.z, this.p.y + 0.37, 0.2);
+    // Entre dos obstáculos muy juntos, como la bita y la baranda del dique, el empuje puede echarlo al otro lado de la baranda: ahí no hay piso
+    if (y === -Infinity) { Object.assign(this.p, this.firme); this.vx = this.vz = this.vy = 0; y = mundo.suelo(this.p.x, this.p.z, this.p.y + 0.37, 0.2); }
+    if (y > -Infinity && this.p.y - y > 0.4) { this.vy -= 14 * dt; this.p.y = Math.max(y, this.p.y + this.vy * dt); }
+    else if (y > -Infinity) { this.vy = 0; this.p.y += (y - this.p.y) * (1 - Math.exp(-18 * dt)); }
+    if (this.vy === 0 && y > -Infinity && mundo.holgado(this.p, 0.32, this.alto, 0.36)) { this.firme.x = this.p.x; this.firme.y = this.p.y; this.firme.z = this.p.z; }
     const d = Math.hypot(this.p.x - x0, this.p.z - z0);
     this.vel = d / dt; this.recorrido += d;
     this.ojo += ((this.agachado ? 1.0 : 1.62) - this.ojo) * (1 - Math.exp(-11 * dt));
@@ -32,7 +37,7 @@ export class Jugador {
     if (this.pasos > (this.agachado ? 1.0 : m.correr ? 2.0 : 1.55)) { this.pasos = 0; return true; }
     return false;
   }
-  colocar(x: number, y: number, z: number, yaw: number) { this.p.x = x; this.p.y = y; this.p.z = z; this.yaw = yaw; this.pitch = this.vx = this.vz = this.vy = this.vel = this.pasos = 0; this.agachado = false; this.ojo = 1.62; this.sinDano = 99; this.sombra = 0; }
+  colocar(x: number, y: number, z: number, yaw: number) { this.p.x = x; this.p.y = y; this.p.z = z; Object.assign(this.firme, this.p); this.yaw = yaw; this.pitch = this.vx = this.vz = this.vy = this.vel = this.pasos = 0; this.agachado = false; this.ojo = 1.62; this.sinDano = 99; this.sombra = 0; }
   alternarAgachado(mundo: Mundo) {
     if (this.agachado && !mundo.techoLibre(this.p.x, this.p.y, this.p.z, 0.3, 1.75)) return;
     this.agachado = !this.agachado;

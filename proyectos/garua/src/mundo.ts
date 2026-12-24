@@ -76,6 +76,12 @@ export class Mundo {
     return y;
   }
 
+  /** true si el cilindro no está metido en ninguna caja. */
+  holgado(p: { x: number; y: number; z: number }, radio: number, alto: number, paso: number): boolean {
+    const r2 = (radio - .002) ** 2;
+    return !this.cajas.some(c => { if (!c.activa || c.y1 <= p.y + paso || c.y0 >= p.y + alto) return false; const dx = p.x - Math.max(c.x0, Math.min(p.x, c.x1)), dz = p.z - Math.max(c.z0, Math.min(p.z, c.z1)); return dx * dx + dz * dz < r2; });
+  }
+
   techoLibre(x: number, y: number, z: number, radio: number, alto: number): boolean {
     return !this.cajas.some(c => c.activa && c.y1 > y + 0.4 && c.y0 < y + alto &&
       x > c.x0 - radio && x < c.x1 + radio && z > c.z0 - radio && z < c.z1 + radio);

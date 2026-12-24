@@ -21,6 +21,9 @@ export interface Cuadro { dt: number; t: number; cam: THREE.PerspectiveCamera; j
 interface Cuerpo3D { g: Guardia3D; e: EstadoGuardia; de: Guardia | null }
 const estado0 = (): EstadoGuardia => ({ p: { x: 0, y: -9, z: -7.5 }, dir: 0, vel: 0, estado: 'patrulla', alerta: false, agachado: 0, quieto: 0, tiros: 0, golpes: 0, golpeDir: 0, foco: null });
 
+/** Linterna del arma: potencia y sitio respecto del ojo (derecha, abajo). */
+const LINTERNA = { fuerza: 90, x: .10, y: -.09 };
+
 /** La estación con acabado final: une el nivel, los choques, las puertas, los personajes, el arma y los efectos. */
 export class Escena {
   readonly n: Nivel3D; readonly ext: Exterior; readonly mundo = new Mundo(); readonly nav: Nav; readonly puertas: Puerta[]; camaras: CamaraVig[] = []; paneles: Panel[] = []; guardias: Guardia[] = [];
@@ -101,6 +104,8 @@ export class Escena {
       if (g.linterna > 0) { g.alumbra(s); for (const p of s.pasos) if ((!p.puerta || n.abertura.get(p.puerta)! > .3) && p.c.distanceToSquared(g.lampara) < 16) g.alumbra(p.a === s ? p.b : p.a); }
       if (g.fuego > 0) for (const q of S) if (q.visible) q.U.uDes.value.set(g.boca.x, g.boca.y, g.boca.z, 6 * g.fuego);
     }
+    // Se enciende al apuntar con cualquier arma de fuego y se apaga al bajar la mira
+    { const m = conArma ? THREE.MathUtils.smoothstep(arma.mira, .1, .6) : 0, e = cam.matrixWorld.elements, { x, y, fuerza } = LINTERNA; U.uMia.value.set(o.x + e[0] * x + e[4] * y, o.y + e[1] * x + e[5] * y, o.z + e[2] * x + e[6] * y, fuerza * m); U.uMiaD.value.set(-e[8], -e[9], -e[10]); }
     const a = this.arma3d; a.grupo.visible = conArma; this.tFuego += d; if (conArma) { a.actualizar(d, cam, arma.pose); a.sombras(); const f = Math.max(0, 1 - this.tFuego / .045); if (f > 0) { const k = arma.actual === 'vencejo' ? 1.1 : arma.actual === 'cernicalo' ? 1.6 : 5; for (const q of S) if (q.visible && q.U.uDes.value.w <= 0) q.U.uDes.value.set(o.x - Math.sin(cam.rotation.y) * .75, o.y - .08, o.z - Math.cos(cam.rotation.y) * .75, k * f); } }
     // Los objetos sueltos usan la luz de la sala de la cámara: se copia otra vez, ya con linternas y destellos
     const q = n.actual.U; for (let i = 0; i < 2; i++) { M.sala.uLin.value[i].copy(q.uLin.value[i]); M.sala.uLinD.value[i].copy(q.uLinD.value[i]); } M.sala.uDes.value.copy(q.uDes.value);

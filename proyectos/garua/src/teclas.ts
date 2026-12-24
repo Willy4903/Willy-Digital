@@ -12,7 +12,7 @@ export const ACCIONES: FichaAccion[] = [
   { id: 'correr', grupo: 'Moverse', nombre: 'Correr', uso: 'Más rápido, pero los pasos se oyen a 13 metros. Con el visor puesto, contiene la respiración y la mira deja de moverse.', teclas: ['ShiftLeft', ''] },
   { id: 'agachar', grupo: 'Moverse', nombre: 'Agacharse', uso: 'Casi no haces ruido, tardan el doble en verte y apuntas mejor.', teclas: ['KeyC', ''] },
   { id: 'fuego', grupo: 'Combate', nombre: 'Disparar o atacar', uso: 'Dispara el arma que llevas. Con el cuchillo o la hachuela, da el tajo.', teclas: ['Mouse0', ''] },
-  { id: 'apuntar', grupo: 'Combate', nombre: 'Apuntar', uso: 'Usa la mira y mejora la precisión. Con el Cernícalo 7 abre el visor de francotirador.', teclas: ['Mouse2', ''] },
+  { id: 'apuntar', grupo: 'Combate', nombre: 'Apuntar', uso: 'Usa la mira, enciende la linterna y mejora la precisión. Con el Cernícalo 7 abre el visor de francotirador.', teclas: ['Mouse2', ''] },
   { id: 'recargar', grupo: 'Combate', nombre: 'Recargar', uso: 'Cambia el cargador. Hazlo a cubierto: tarda unos dos segundos.', teclas: ['KeyR', ''] },
   { id: 'golpe', grupo: 'Combate', nombre: 'Cuchillada rápida', uso: 'Un tajo con el Colibrí sin soltar el arma. Por la espalda derriba de un golpe y en silencio.', teclas: ['KeyV', 'Mouse1'] },
   { id: 'siguiente', grupo: 'Cambiar de arma', nombre: 'Arma siguiente', uso: 'Pasa a la siguiente arma que llevas. Con el visor puesto, acerca la imagen.', teclas: ['WheelDown', ''] },

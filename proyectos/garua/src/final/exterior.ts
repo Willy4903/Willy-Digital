@@ -38,7 +38,7 @@ export class Exterior {
         vec3 c = rf * F * 1.25 + vec3(.0035, .0088, .0100) * (.6 + .6 * max(n.x + n.y, 0.));
         // Brillo de la luna roto por las olas
         vec3 l = vec3(${LUNA.toArray().map(x => x.toFixed(4)).join(', ')}); float nh = max(dot(normalize(vec3(-n.x * 1.6, 1., -n.y * 1.6)), normalize(l + V)), 0.); c += vec3(.42, .56, .74) * (pow(nh, 420.) * 1.6 + pow(nh, 60.) * .05) * mix(1., .5, lejos);
-        if (uLin[0].w + uLin[1].w + uDes.w > 0.) c += moviles(vP, N, V, vec3(.004), vec3(.03), .22); o = salida(c, vP);
+        if (uLin[0].w + uLin[1].w + uDes.w + uMia.w > 0.) c += moviles(vP, N, V, vec3(.004), vec3(.03), .22); o = salida(c, vP);
       }` })), 38);
 
     // Garúa: hilos finos en una caja que sigue a la cámara; brillan cerca de los focos

@@ -35,7 +35,7 @@ export class Motor {
   /** Uniformes globales, más los de sala que usan los objetos sueltos (efectos): siguen a la sala de la cámara. */
   readonly sala = uniSala();
   readonly U = {
-    uVP: u(new THREE.Matrix4()), uT: u(0), uExpo: u(1.65), uOjo: u(new THREE.Vector3()), uFoco: u([0, 1, 2, 3].map(() => new THREE.Vector4(0, 99, 0, 1))), uFocoC: u([0, 1, 2, 3].map(() => new THREE.Vector3())),
+    uVP: u(new THREE.Matrix4()), uT: u(0), uExpo: u(1.65), uOjo: u(new THREE.Vector3()), uMia: u(new THREE.Vector4()), uMiaD: u(new THREE.Vector3(0, 0, -1)), uFoco: u([0, 1, 2, 3].map(() => new THREE.Vector4(0, 99, 0, 1))), uFocoC: u([0, 1, 2, 3].map(() => new THREE.Vector3())),
     uNiebla: u(new THREE.Vector4(.026, .0036, .7, .062)), uAire: u(new THREE.Vector3(.030, .036, .034)), uReja: u(new THREE.Vector4(1e4, 1e4, 1e4, 1e4)),
     uRes: u(new THREE.Vector4()), tPl0: u(null as THREE.Texture | null), tPl1: u(null as THREE.Texture | null), tPl2: u(null as THREE.Texture | null), uBulto: u(Array.from({ length: 10 }, () => new THREE.Vector4())), uNBulto: u(0),
   };
