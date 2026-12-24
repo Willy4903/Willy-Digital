@@ -1,5 +1,5 @@
 /* =====================================================================
- * sprites.js · Arte procedural: vehículos, decorado, retratos e íconos
+ * sprites.js · Arte procedural: vehículos con su piloto, decorado y obstáculos
  * No hay ningún archivo de imagen: todo sale de estas funciones.
  * ===================================================================== */
 'use strict';
@@ -19,11 +19,13 @@
       S.caja(-0.42, 0, 0.32, 0.28, 0.3, 0.12, '#c94f16', { capa: 1 }),
       S.caja(-0.6, 0, 0.34, 0.2, 0.06, 0.42, '#fff1d6', { tx: 0.4, dx: -0.16, capa: 2 }),
       S.caja(-0.74, 0, 0.72, 0.16, 0.62, 0.06, '#ff7a2f', { capa: 3 }),
-      S.caja(-0.12, 0, 0.3, 0.24, 0.28, 0.24, '#3c2f6b', { ty: 0.8, capa: 2 }),
-      S.bola(-0.1, 0, 0.68, 0.19, '#f08a3c', { capa: 3 }),
-      S.caja(0.08, 0, 0.58, 0.2, 0.15, 0.13, '#fff1d6', { tx: 0.5, ty: 0.5, dx: 0.05, capa: 3 }),
-      S.caja(-0.14, -0.12, 0.8, 0.09, 0.12, 0.22, '#d9641c', { tx: 0, ty: 0, dy: -0.03, capa: 3 }),
-      S.caja(-0.14, 0.12, 0.8, 0.09, 0.12, 0.22, '#d9641c', { tx: 0, ty: 0, dy: 0.03, capa: 3 }),
+      S.caja(-0.14, 0, 0.3, 0.24, 0.32, 0.3, '#33285f', { ty: 1.3, capa: 2 }), S.caja(0.06, -0.19, 0.44, 0.32, 0.08, 0.09, '#4a3b88', { capa: 2 }), S.caja(0.06, 0.19, 0.44, 0.32, 0.08, 0.09, '#4a3b88', { capa: 2 }),
+      S.caja(-0.14, 0, 0.6, 0.2, 0.3, 0.07, '#ffc12e', { capa: 3 }),
+      S.caja(-0.12, 0, 0.67, 0.3, 0.28, 0.22, '#ef7422', { tx: 0.75, ty: 0.75, capa: 3 }),
+      S.caja(0.12, 0, 0.67, 0.26, 0.15, 0.12, '#fff1d6', { tx: 0.6, ty: 0.5, dx: 0.05, capa: 3 }),
+      S.caja(-0.16, -0.12, 0.86, 0.1, 0.12, 0.28, '#d9641c', { tx: 0, ty: 0, dy: -0.05, dx: -0.06, capa: 4 }),
+      S.caja(-0.16, 0.12, 0.86, 0.1, 0.12, 0.28, '#d9641c', { tx: 0, ty: 0, dy: 0.05, dx: -0.06, capa: 4 }),
+      S.caja(-0.38, 0, 0.62, 0.28, 0.09, 0.09, '#8f3d14', { capa: 3 }),
     ],
     // Camión de seis ruedas con bloques de piedra apilados.
     rumi: () => [
@@ -34,10 +36,12 @@
       S.caja(-0.46, 0.02, 0.64, 0.36, 0.42, 0.18, '#a89d8c', { tx: 0.85, ty: 0.85, capa: 3 }),
       S.caja(-0.44, -0.02, 0.82, 0.2, 0.24, 0.14, '#c2b7a3', { tx: 0.8, ty: 0.8, capa: 4 }),
       S.caja(0.46, 0, 0.38, 0.4, 0.56, 0.12, '#63b04e', { tx: 0.8, ty: 0.9, dx: -0.03, capa: 2 }),
-      S.caja(0.04, 0, 0.38, 0.32, 0.42, 0.26, '#d0393f', { ty: 0.85, capa: 2 }),
-      S.bola(0.06, 0, 0.82, 0.25, '#4a3730', { capa: 3 }),
-      S.bola(0.0, -0.2, 1.0, 0.085, '#4a3730', { capa: 3 }), S.bola(0.0, 0.2, 1.0, 0.085, '#4a3730', { capa: 3 }),
-      S.bola(0.25, 0, 0.77, 0.115, '#ecd8ae', { capa: 3 }),
+      S.caja(0.02, 0, 0.38, 0.34, 0.5, 0.32, '#a3262f', { ty: 1.25, capa: 3 }), S.caja(0.02, 0, 0.5, 0.36, 0.6, 0.06, '#ffc12e', { capa: 4 }),
+      S.caja(0.26, -0.26, 0.5, 0.34, 0.13, 0.13, '#4a3128', { capa: 4 }), S.caja(0.26, 0.26, 0.5, 0.34, 0.13, 0.13, '#4a3128', { capa: 4 }),
+      S.caja(0.06, 0, 0.7, 0.36, 0.38, 0.28, '#4a3128', { tx: 0.8, ty: 0.8, capa: 5 }),
+      S.caja(0.27, 0, 0.71, 0.2, 0.22, 0.14, '#ecd8ae', { tx: 0.75, ty: 0.75, capa: 5 }),
+      S.caja(0.22, -0.1, 0.86, 0.06, 0.12, 0.07, '#e8cf9c', { capa: 6 }), S.caja(0.22, 0.1, 0.86, 0.06, 0.12, 0.07, '#e8cf9c', { capa: 6 }),
+      S.caja(0.0, -0.17, 0.95, 0.09, 0.1, 0.1, '#35231d', { capa: 6 }), S.caja(0.0, 0.17, 0.95, 0.09, 0.1, 0.1, '#35231d', { capa: 6 }),
     ],
     // Deslizador flotante: sin ruedas, alas y cola en abanico.
     wayra: () => [
@@ -49,10 +53,10 @@
       S.caja(-0.22, 0.72, 0.3, 0.3, 0.07, 0.2, '#ff4f9a', { tx: 0.4, dx: -0.1, capa: 1 }),
       S.caja(-0.66, 0, 0.32, 0.34, 0.12, 0.06, '#7a3fd0', { capa: 1 }),
       S.caja(-0.78, -0.13, 0.34, 0.3, 0.1, 0.05, '#ff4f9a', { capa: 1 }), S.caja(-0.78, 0.13, 0.34, 0.3, 0.1, 0.05, '#ff4f9a', { capa: 1 }),
-      S.caja(-0.06, 0, 0.36, 0.2, 0.22, 0.18, '#ffffff', { ty: 0.8, capa: 2 }),
-      S.bola(-0.04, 0, 0.66, 0.165, '#1fae7a', { capa: 3 }),
-      S.bola(0.03, 0, 0.6, 0.1, '#ff4f9a', { capa: 3 }),
-      S.caja(0.3, 0, 0.62, 0.42, 0.045, 0.045, '#2a2233', { tx: 0.7, capa: 3 }),
+      S.caja(-0.08, 0, 0.36, 0.2, 0.22, 0.24, '#3b3048', { ty: 1.3, capa: 2 }), S.caja(0.08, 0, 0.42, 0.1, 0.14, 0.16, '#ff3f8f', { capa: 2 }),
+      S.caja(-0.02, 0, 0.6, 0.28, 0.22, 0.2, '#128a63', { tx: 0.7, ty: 0.7, capa: 3 }),
+      S.caja(0.3, 0, 0.67, 0.44, 0.045, 0.045, '#2b2233', { tx: 0.7, capa: 3 }),
+      S.caja(-0.24, 0, 0.74, 0.32, 0.05, 0.08, '#ff4f9a', { tx: 0.3, dx: -0.16, capa: 4 }), S.caja(-0.22, -0.08, 0.7, 0.28, 0.05, 0.07, '#7a3fd0', { tx: 0.3, dx: -0.14, dy: -0.06, capa: 4 }), S.caja(-0.22, 0.08, 0.7, 0.28, 0.05, 0.07, '#7a3fd0', { tx: 0.3, dx: -0.14, dy: 0.06, capa: 4 }),
     ],
     // Furgón blindado con orugas, jaula y sirena.
     grillete: () => [
@@ -64,12 +68,12 @@
       ...[-0.52, -0.3, -0.08].flatMap((x) => [S.caja(x, -0.29, 0.4, 0.05, 0.05, 0.38, '#b9c4cf', { capa: 3 }), S.caja(x, 0.29, 0.4, 0.05, 0.05, 0.38, '#b9c4cf', { capa: 3 })]),
       S.caja(-0.3, 0, 0.78, 0.64, 0.66, 0.07, '#8d9aa8', { capa: 4 }),
       S.bola(-0.3, 0, 0.92, 0.09, '#ff3b4e', { capa: 5, brillo: 0.6 }),
-      S.caja(0.3, 0, 0.34, 0.3, 0.44, 0.2, '#4b5663', { capa: 3 }),
-      S.caja(0.3, 0, 0.54, 0.3, 0.36, 0.3, '#a6b3c0', { tx: 0.9, ty: 0.9, capa: 5 }),
-      S.caja(0.45, 0, 0.67, 0.04, 0.26, 0.08, '#ff3b4e', { brillo: 0.6, capa: 5 }),
-      S.cil(0.3, 0, 0.84, 0.03, 0.16, '#4b5663', { n: 5, capa: 6 }),
+      S.caja(0.28, 0, 0.34, 0.3, 0.46, 0.26, '#3c4652', { capa: 3 }),
+      S.caja(0.28, -0.29, 0.48, 0.28, 0.2, 0.18, '#7d8a97', { tx: 0.7, ty: 0.7, capa: 4 }), S.caja(0.28, 0.29, 0.48, 0.28, 0.2, 0.18, '#7d8a97', { tx: 0.7, ty: 0.7, capa: 4 }),
+      S.caja(0.3, 0, 0.6, 0.28, 0.3, 0.2, '#95a3b0', { capa: 5 }), S.caja(0.3, 0, 0.8, 0.28, 0.3, 0.14, '#95a3b0', { tx: 0.5, ty: 0.5, capa: 6 }),
+      S.caja(0.45, -0.03, 0.72, 0.03, 0.2, 0.06, '#ff3b4e', { brillo: 0.6, capa: 5 }), S.caja(0.3, 0, 0.92, 0.26, 0.05, 0.1, '#64717e', { tx: 0.5, capa: 7 }),
     ],
-    // Caldera sobre ruedas dentadas; la cabeza es el propio humo.
+    // Caldera sobre ruedas dentadas; el piloto es otra caldera.
     fumarola: () => [
       S.rueda(0.4, -0.38, 0.24, 0.12, '#7d3b1e'), S.rueda(0.4, 0.38, 0.24, 0.12, '#7d3b1e'), S.rueda(-0.42, -0.4, 0.29, 0.14, '#7d3b1e'), S.rueda(-0.42, 0.4, 0.29, 0.14, '#7d3b1e'),
       S.caja(0, 0, 0.18, 1.14, 0.52, 0.12, '#4b3440', { capa: 1 }),
@@ -77,10 +81,8 @@
       S.cil(0.08, 0, 0.64, 0.4, 0.06, '#f0a05a', { n: 10, capa: 2 }),
       S.caja(0.56, 0, 0.26, 0.22, 0.34, 0.2, '#ffb02e', { brillo: 0.4, tx: 0.7, capa: 2 }),
       S.cil(-0.46, -0.16, 0.3, 0.08, 0.66, '#5b4652', { n: 7, capa: 2 }), S.cil(-0.46, 0.16, 0.3, 0.08, 0.5, '#5b4652', { n: 7, capa: 2 }),
-      S.bola(0.0, -0.17, 0.84, 0.17, '#6b6377', { capa: 3, borde: false }), S.bola(0.0, 0.17, 0.84, 0.17, '#6b6377', { capa: 3, borde: false }),
-      S.bola(0.06, 0, 0.98, 0.23, '#857c93', { capa: 4 }),
-      S.bola(-0.06, 0.05, 1.2, 0.12, '#a49bb2', { capa: 5, borde: false }),
-      S.bola(0.25, -0.08, 1.0, 0.045, '#ffd23f', { brillo: 0.6, capa: 5 }), S.bola(0.25, 0.08, 1.0, 0.045, '#ffd23f', { brillo: 0.6, capa: 5 }),
+      S.cil(0.08, 0, 0.7, 0.24, 0.34, '#b8622f', { n: 12, capa: 4 }), S.cil(0.08, 0, 1.04, 0.26, 0.05, '#7d4a30', { n: 12, t: 0.8, capa: 5 }), S.cil(0.04, 0, 1.09, 0.07, 0.2, '#6b4636', { n: 8, capa: 6 }),
+      S.caja(0.31, -0.09, 0.92, 0.04, 0.11, 0.05, '#ffd23f', { brillo: 0.6, capa: 5 }), S.caja(0.31, 0.09, 0.92, 0.04, 0.11, 0.05, '#ffd23f', { brillo: 0.6, capa: 5 }), S.caja(0.31, 0, 0.75, 0.04, 0.24, 0.1, '#ff7a1f', { brillo: 0.5, capa: 5 }),
     ],
     // Limusina larga con dos bobinas eléctricas.
     ohm: () => [
@@ -90,10 +92,9 @@
       S.caja(-0.12, 0, 0.34, 0.72, 0.46, 0.16, '#a7e8ff', { tx: 0.8, ty: 0.84, capa: 2 }),
       S.caja(-0.12, 0, 0.5, 0.56, 0.38, 0.04, '#8c4fd6', { capa: 2 }),
       ...[-0.17, 0.17].flatMap((y) => [S.cil(-0.62, y, 0.34, 0.09, 0.1, '#ffd76a', { n: 8, capa: 2 }), S.cil(-0.62, y, 0.44, 0.05, 0.22, '#c98a3a', { n: 6, capa: 3 }), S.bola(-0.62, y, 0.74, 0.1, '#bdf3ff', { brillo: 0.5, capa: 4 })]),
-      S.caja(0.1, 0, 0.5, 0.2, 0.28, 0.16, '#2b1840', { ty: 0.7, capa: 3 }),
-      S.bola(0.1, 0, 0.8, 0.165, '#f2d3c4', { capa: 4 }),
-      S.cil(0.05, 0, 0.88, 0.15, 0.34, '#f7f2ff', { n: 8, t: 0.72, capa: 5 }),
-      S.cil(0.05, 0, 1.0, 0.155, 0.05, '#ffd76a', { n: 8, capa: 6 }),
+      S.caja(0.08, 0, 0.5, 0.2, 0.3, 0.2, '#3a1a66', { ty: 1.2, capa: 3 }), S.caja(0.0, 0, 0.66, 0.06, 0.34, 0.26, '#6a35ad', { ty: 1.4, capa: 4 }),
+      S.caja(0.11, 0, 0.7, 0.18, 0.2, 0.24, '#f1e9e2', { tx: 0.95, ty: 1.1, capa: 5 }), S.caja(0.205, 0.05, 0.82, 0.03, 0.08, 0.07, '#5fe6ff', { brillo: 0.6, capa: 6 }),
+      S.cil(0.08, 0, 0.93, 0.15, 0.07, '#d9a441', { n: 10, capa: 6 }), ...[-0.11, 0, 0.11].flatMap((y) => [S.cil(0.04, y, 1.0, 0.03, 0.16, '#b07a3a', { n: 6, capa: 7 }), S.bola(0.04, y, 1.2, 0.05, '#bdf3ff', { brillo: 0.5, capa: 8 })]),
     ],
   };
   const armados = {};
@@ -243,92 +244,4 @@
   };
   CN.CAJA_ITEM = [S.caja(0, 0, 0, 0.62, 0.62, 0.62, '#ffc12e')];
   CN.CEPO = [S.cil(0, 0, 0, 0.36, 0.07, '#5b6673', { n: 10 }), ...[0, 1, 2, 3, 4, 5].map((i) => S.cil(Math.cos(i * 1.047) * 0.28, Math.sin(i * 1.047) * 0.28, 0.07, 0.07, 0.24, '#d8e0e8', { n: 4, t: 0, capa: 1 })), S.bola(0, 0, 0.12, 0.09, '#ff3b4e', { brillo: 0.5, capa: 2 })];
-
-  /* ---------- Retratos (240 x 240) ---------- */
-  const T = '#1d0f26';
-  const f = (g, c, fn, w) => { g.beginPath(); fn(); g.closePath(); g.fillStyle = c; g.fill(); if (w !== 0) { g.strokeStyle = T; g.lineWidth = w || 4; g.lineJoin = 'round'; g.stroke(); } };
-  const el = (g, c, x, y, a, b, r, w) => f(g, c, () => g.ellipse(x, y, a, b, r || 0, 0, CN.TAU), w);
-  const pol = (g, c, p, w) => f(g, c, () => p.forEach(([x, y], i) => (i ? g.lineTo(x, y) : g.moveTo(x, y))), w);
-  const ojo = (g, x, y, r, iris, mx) => { el(g, '#fffaf0', x, y, r, r * 1.1, 0, 3); el(g, iris, x + (mx || 0), y + 1, r * 0.6, r * 0.68, 0, 0); el(g, T, x + (mx || 0) * 1.2, y + 1, r * 0.32, r * 0.4, 0, 0); el(g, '#fff', x - r * 0.2, y - r * 0.3, r * 0.2, r * 0.2, 0, 0); };
-  /** Bufanda o faja de colores que une a los chasquis. */
-  const faja = (g, y, c) => c.forEach((k, i) => f(g, k, () => { g.moveTo(52, y + i * 11); g.quadraticCurveTo(120, y + 30 + i * 11, 188, y + i * 11); g.lineTo(188, y + 11 + i * 11); g.quadraticCurveTo(120, y + 41 + i * 11, 52, y + 11 + i * 11); }, 2));
-
-  const RET = {
-    killa(g) {
-      pol(g, '#3c2f6b', [[34, 240], [58, 184], [182, 184], [206, 240]]);
-      pol(g, '#d9641c', [[60, 104], [50, 18], [112, 66]]); pol(g, '#d9641c', [[180, 104], [190, 18], [128, 66]]);
-      pol(g, '#3a1a22', [[68, 88], [62, 42], [96, 70]], 0); pol(g, '#3a1a22', [[172, 88], [178, 42], [144, 70]], 0);
-      f(g, '#ff8a3c', () => { g.moveTo(120, 54); g.bezierCurveTo(190, 54, 206, 104, 190, 134); g.quadraticCurveTo(160, 184, 120, 196); g.quadraticCurveTo(80, 184, 50, 134); g.bezierCurveTo(34, 104, 50, 54, 120, 54); });
-      f(g, '#fff1d6', () => { g.moveTo(120, 126); g.quadraticCurveTo(152, 116, 188, 136); g.quadraticCurveTo(160, 184, 120, 196); g.quadraticCurveTo(80, 184, 52, 136); g.quadraticCurveTo(88, 116, 120, 126); }, 0);
-      ojo(g, 88, 116, 17, '#e0a020', 2); ojo(g, 152, 116, 17, '#e0a020', -2);
-      g.strokeStyle = T; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.moveTo(66, 100); g.lineTo(104, 106); g.moveTo(174, 100); g.lineTo(136, 106); g.stroke();
-      el(g, T, 120, 160, 13, 9, 0, 0); g.lineWidth = 4; g.beginPath(); g.moveTo(120, 168); g.quadraticCurveTo(136, 184, 150, 170); g.stroke();
-      f(g, '#ffe08a', () => { g.arc(120, 80, 13, 0.6, 4.6); g.quadraticCurveTo(108, 84, 130.7, 87); }, 2);
-      faja(g, 192, ['#e9447e', '#ffc12e', '#16bfb0']);
-    },
-    rumi(g) {
-      pol(g, '#4c8a3b', [[8, 240], [42, 182], [198, 182], [232, 240]]);
-      el(g, '#3a2a26', 56, 58, 27, 27); el(g, '#3a2a26', 184, 58, 27, 27); el(g, '#7a5a4c', 56, 60, 13, 13, 0, 0); el(g, '#7a5a4c', 184, 60, 13, 13, 0, 0);
-      el(g, '#4a3730', 120, 118, 86, 80);
-      el(g, '#ecd8ae', 84, 106, 31, 34, 0.35, 0); el(g, '#ecd8ae', 156, 106, 31, 34, -0.35, 0); el(g, '#4a3730', 87, 110, 21, 22, 0, 0); el(g, '#4a3730', 153, 110, 21, 22, 0, 0);
-      ojo(g, 88, 110, 13, '#7a4a20', 1); ojo(g, 152, 110, 13, '#7a4a20', -1);
-      el(g, '#f4e6c6', 120, 154, 42, 32); el(g, T, 120, 140, 17, 11, 0, 0);
-      g.strokeStyle = T; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(120, 150); g.lineTo(120, 162); g.moveTo(100, 164); g.quadraticCurveTo(120, 178, 140, 164); g.stroke();
-      pol(g, '#d0393f', [[46, 66], [68, 16], [172, 16], [194, 66]]); f(g, '#ffc12e', () => { g.moveTo(42, 60); g.quadraticCurveTo(120, 42, 198, 60); g.lineTo(198, 74); g.quadraticCurveTo(120, 56, 42, 74); }); el(g, '#fff1d6', 120, 16, 14, 14);
-      faja(g, 200, ['#d0393f', '#fff1d6', '#ffc12e']);
-    },
-    wayra(g) {
-      f(g, '#0f8fa8', () => { g.moveTo(40, 240); g.quadraticCurveTo(50, 176, 104, 172); g.quadraticCurveTo(168, 176, 182, 240); });
-      for (const [a, c] of [[-0.5, '#7a3fd0'], [-0.2, '#ff4f9a'], [0.1, '#17b8c9']]) { g.save(); g.translate(76, 66); g.rotate(a - 0.5); el(g, c, 0, -34, 10, 34); g.restore(); }
-      el(g, '#1fae7a', 104, 110, 68, 66);
-      f(g, '#ff4f9a', () => { g.moveTo(56, 150); g.quadraticCurveTo(110, 124, 164, 142); g.quadraticCurveTo(156, 200, 108, 204); g.quadraticCurveTo(64, 200, 56, 150); });
-      for (let i = 0; i < 9; i++) el(g, '#ff86ba', 76 + (i % 3) * 30, 158 + ((i / 3) | 0) * 14, 8, 5, 0, 0);
-      pol(g, '#2a2233', [[162, 98], [236, 118], [164, 122]]);
-      f(g, '#ffc12e', () => { g.moveTo(40, 92); g.quadraticCurveTo(100, 62, 170, 88); g.lineTo(170, 100); g.quadraticCurveTo(100, 76, 40, 106); });
-      el(g, '#9ff6ff', 124, 100, 32, 28); ojo(g, 128, 102, 17, '#0f6f8a', 4);
-      g.strokeStyle = '#fff'; g.lineWidth = 5; g.beginPath(); g.arc(124, 100, 23, 3.5, 4.5); g.stroke();
-    },
-    grillete(g) {
-      pol(g, '#4b5663', [[20, 240], [46, 190], [194, 190], [220, 240]]); g.fillStyle = '#ffc12e'; for (let i = 0; i < 5; i++) { g.beginPath(); g.moveTo(40 + i * 36, 240); g.lineTo(58 + i * 36, 214); g.lineTo(76 + i * 36, 214); g.lineTo(58 + i * 36, 240); g.fill(); }
-      g.strokeStyle = T; g.lineWidth = 9; g.beginPath(); g.moveTo(120, 44); g.lineTo(120, 16); g.stroke(); el(g, '#ff3b4e', 120, 16, 11, 11);
-      pol(g, '#a6b3c0', [[54, 46], [186, 46], [200, 66], [196, 178], [176, 196], [64, 196], [44, 178], [40, 66]]);
-      pol(g, '#c8d3dd', [[62, 54], [178, 54], [188, 68], [52, 68]], 0);
-      pol(g, '#251d2e', [[50, 84], [190, 84], [184, 122], [56, 122]]);
-      el(g, '#ff3b4e', 144, 103, 15, 15, 0, 0); el(g, '#ffc4c9', 140, 99, 5, 5, 0, 0); g.fillStyle = 'rgba(255,59,78,.35)'; g.fillRect(60, 99, 118, 8);
-      pol(g, '#6d7986', [[66, 138], [174, 138], [168, 182], [72, 182]]); for (let i = 0; i < 5; i++) pol(g, '#251d2e', [[78 + i * 18, 144], [88 + i * 18, 144], [88 + i * 18, 176], [78 + i * 18, 176]], 2);
-      for (const [x, y] of [[56, 76], [184, 76], [56, 184], [184, 184]]) el(g, '#6d7986', x, y, 5, 5, 0, 2);
-      el(g, '#8d9aa8', 34, 116, 13, 24); el(g, '#8d9aa8', 206, 116, 13, 24);
-    },
-    fumarola(g) {
-      const h = g.createLinearGradient(0, 30, 0, 190); h.addColorStop(0, '#b9b0c6'); h.addColorStop(1, '#5e5670');
-      const nube = () => { g.moveTo(58, 190); g.bezierCurveTo(10, 180, 14, 122, 48, 118); g.bezierCurveTo(24, 74, 74, 44, 98, 60); g.bezierCurveTo(100, 14, 164, 8, 160, 54); g.bezierCurveTo(204, 48, 218, 98, 192, 116); g.bezierCurveTo(230, 126, 226, 184, 182, 190); };
-      g.beginPath(); nube(); g.fillStyle = h; g.fill(); g.strokeStyle = T; g.lineWidth = 4; g.stroke();
-      g.strokeStyle = 'rgba(255,255,255,.35)'; g.lineWidth = 6; g.lineCap = 'round'; g.beginPath(); g.arc(84, 86, 20, 3.2, 4.8); g.moveTo(118, 46); g.arc(134, 46, 16, 3.3, 4.8); g.stroke();
-      pol(g, '#ffd23f', [[66, 112], [106, 128], [100, 144], [74, 138]]); pol(g, '#ffd23f', [[174, 112], [134, 128], [140, 144], [166, 138]]); el(g, '#e03a1e', 90, 133, 5, 7, 0, 0); el(g, '#e03a1e', 150, 133, 5, 7, 0, 0);
-      f(g, '#3a1a22', () => { g.moveTo(80, 164); g.quadraticCurveTo(120, 146, 160, 164); g.quadraticCurveTo(120, 184, 80, 164); }); pol(g, '#ff8a1f', [[92, 163], [104, 158], [102, 170]], 0); pol(g, '#ff8a1f', [[146, 163], [134, 158], [136, 170]], 0); pol(g, '#ff8a1f', [[114, 156], [126, 156], [120, 168]], 0);
-      pol(g, '#c8643a', [[30, 240], [40, 200], [200, 200], [210, 240]]); pol(g, '#f0a05a', [[26, 186], [214, 186], [210, 206], [30, 206]]); for (let i = 0; i < 6; i++) el(g, '#7d3b1e', 48 + i * 29, 196, 4, 4, 0, 0);
-    },
-    ohm(g) {
-      pol(g, '#4a2480', [[22, 240], [70, 190], [170, 190], [218, 240]]);
-      f(g, '#f7f2ff', () => { g.moveTo(66, 112); g.bezierCurveTo(40, 60, 62, 8, 120, 6); g.bezierCurveTo(178, 8, 200, 60, 174, 112); });
-      for (const y of [30, 54, 78]) f(g, '#ffd76a', () => { g.moveTo(62 - (y > 60 ? 4 : 0), y); g.quadraticCurveTo(120, y + 16, 178 + (y > 60 ? 4 : 0), y); g.lineTo(180, y + 9); g.quadraticCurveTo(120, y + 25, 60, y + 9); }, 2);
-      f(g, '#f2d3c4', () => { g.moveTo(70, 100); g.quadraticCurveTo(120, 74, 170, 100); g.quadraticCurveTo(172, 156, 120, 190); g.quadraticCurveTo(68, 156, 70, 100); });
-      el(g, '#fffaf0', 96, 124, 14, 9, 0.12, 3); el(g, '#7a3fd0', 98, 124, 6, 7, 0, 0);
-      g.strokeStyle = '#ffd76a'; g.lineWidth = 6; g.beginPath(); g.arc(146, 124, 19, 0, 7); g.stroke(); el(g, '#7df0ff', 146, 124, 16, 16, 0, 2); el(g, '#7a3fd0', 145, 124, 7, 8, 0, 0); g.strokeStyle = '#ffd76a'; g.lineWidth = 2.5; g.beginPath(); g.moveTo(164, 128); g.quadraticCurveTo(184, 160, 176, 196); g.stroke();
-      g.strokeStyle = T; g.lineWidth = 5; g.lineCap = 'round'; g.beginPath(); g.moveTo(80, 108); g.quadraticCurveTo(94, 98, 110, 108); g.moveTo(130, 100); g.quadraticCurveTo(148, 90, 164, 100); g.stroke();
-      f(g, '#c2185b', () => { g.moveTo(102, 160); g.quadraticCurveTo(114, 152, 120, 157); g.quadraticCurveTo(128, 151, 142, 156); g.quadraticCurveTo(124, 174, 102, 160); }, 2);
-      for (const x of [68, 172]) { el(g, '#bdf3ff', x, 158, 8, 8, 0, 3); }
-      pol(g, '#8c4fd6', [[70, 240], [92, 184], [120, 206], [148, 184], [170, 240]]); el(g, '#ffd76a', 120, 208, 9, 9, 0, 3);
-      g.strokeStyle = '#7df0ff'; g.lineWidth = 4; g.beginPath(); g.moveTo(34, 30); g.lineTo(46, 46); g.lineTo(36, 54); g.lineTo(52, 74); g.moveTo(206, 26); g.lineTo(194, 44); g.lineTo(206, 52); g.lineTo(190, 72); g.stroke();
-    },
-  };
-  /** Dibuja el retrato en un canvas cuadrado, con fondo del color del piloto. */
-  CN.retrato = (canvas, id) => {
-    const g = canvas.getContext('2d'), p = CN.piloto(id), e = canvas.width / 240;
-    g.setTransform(e, 0, 0, e, 0, 0);
-    g.fillStyle = CN.tono(p.color, 0.5); g.fillRect(0, 0, 240, 240);
-    g.fillStyle = CN.tono(p.color, 0.72);
-    for (let i = 0; i < 12; i++) { const a = i * 0.5236; g.beginPath(); g.moveTo(120, 130); g.arc(120, 130, 240, a, a + 0.26); g.fill(); }
-    RET[id](g);
-  };
 })(window.CN);

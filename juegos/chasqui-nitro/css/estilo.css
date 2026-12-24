@@ -73,7 +73,7 @@ kbd { font: 800 13px/1 "Trebuchet MS", sans-serif; background: var(--crema); col
 .bandos h3 { margin-bottom: 8px; }
 .caras { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .cara { display: block; background: var(--uva2); padding: 5px 5px 7px; clip-path: var(--escalon); --e: 5px; text-align: center; font-weight: 800; font-size: 15px; line-height: 1.2; }
-.cara canvas { width: 100%; height: auto; display: block; margin-bottom: 6px; clip-path: var(--escalon); }
+.cara img { width: 100%; height: auto; display: block; margin-bottom: 6px; clip-path: var(--escalon); }
 .cara:hover { background: #5a2f80; }
 .cara[aria-pressed="true"] { background: var(--mostaza); color: var(--noche); }
 .cara:focus-visible { background: var(--crema); color: var(--noche); }
@@ -81,6 +81,9 @@ kbd { font: 800 13px/1 "Trebuchet MS", sans-serif; background: var(--crema); col
 .ficha canvas { width: 100%; height: 100%; display: block; }
 .ficha .giro { position: relative; min-height: 150px; }
 .ficha .giro canvas { position: absolute; inset: 0; }
+.ficha .doble { min-height: 230px; background: #160c1e; }
+.ficha .doble img { position: absolute; left: 0; top: 0; height: 100%; width: 46%; object-fit: cover; object-position: 50% 30%; }
+.ficha .doble canvas { left: 46%; width: 54%; }
 .ficha .txt { padding: 14px 24px 22px; display: grid; gap: 10px; }
 .ficha h2 { font-size: 32px; }
 .barras { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; gap: 6px 12px; align-items: center; font-weight: 700; font-size: 15px; }
@@ -119,7 +122,7 @@ td { padding: 9px 10px; border-top: 2px solid var(--uva2); font-weight: 700; }
 td:first-child { font-size: 21px; font-weight: 900; width: 54px; }
 .n { text-align: right; white-space: nowrap; }
 tr.yo td { background: var(--mostaza); color: var(--noche); border-color: var(--mostaza); }
-td canvas { width: 40px; height: 40px; vertical-align: middle; margin-right: 10px; }
+td img { width: 40px; height: 40px; vertical-align: middle; margin-right: 10px; }
 .cobro { background: var(--crema); color: var(--noche); clip-path: var(--escalon); padding: 22px 26px; display: grid; gap: 8px; }
 .cobro div { display: flex; justify-content: space-between; gap: 12px; }
 .cobro .tot { border-top: 3px solid var(--noche); padding-top: 8px; font-size: 24px; font-weight: 900; }
@@ -169,10 +172,10 @@ td canvas { width: 40px; height: 40px; vertical-align: middle; margin-right: 10p
 .tactil #h-tabla { display: none; }
 .tactil .h-dinero { top: calc(142px + var(--st)); bottom: auto; padding: 6px 12px; } .tactil .h-dinero b { font-size: 18px; }
 
-@media (hover: none) and (pointer: coarse), (max-width: 860px) {
-  .pantalla { padding-bottom: 0; }
-  .pie { position: sticky; bottom: 0; background: var(--uva); padding-block: 10px calc(12px + var(--sb)); gap: 8px; }
-}
+/* Barra de botones siempre a la vista */
+.pantalla { padding-bottom: 0; }
+.pie { position: sticky; bottom: 0; background: var(--uva); padding-block: 10px calc(14px + var(--sb)); }
+@media (max-width: 860px) { .pie { gap: 8px; } }
 @media (max-width: 520px) { .pie .opciones { order: -1; width: 100%; } .tactil #h-aviso { top: 31%; padding: 8px 18px; } .h-arma { font-size: 13px; } }
 
 /* ---------- Pantallas angostas ---------- */
@@ -180,7 +183,7 @@ td canvas { width: 40px; height: 40px; vertical-align: middle; margin-right: 10p
   .piloto, .taller, .res { grid-template-columns: minmax(0, 1fr); gap: 18px; }
   .portada { grid-template-columns: minmax(0, 1fr); }
   .portada .panel { clip-path: none; padding-right: max(3vw, 20px); background: rgba(42, 17, 64, .93); }
-  .ficha { grid-template-rows: 150px auto; }
+  .ficha { grid-template-rows: auto auto; }
 }
 @media (max-width: 620px) {
   #h-tabla { display: none; }

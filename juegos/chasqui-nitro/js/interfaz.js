@@ -11,7 +11,6 @@
   /** Muestra una pantalla. acc: { nombreDeAccion: fn(boton) } según data-a. */
   UI.mostrar = (html, acc, foco) => {
     giro = null; capa.innerHTML = html; capa.scrollTop = 0; UI.acc = acc || {};
-    for (const c of $$('canvas[data-ret]', capa)) CN.retrato(c, c.dataset.ret);
     const f = $(foco || '[data-foco]', capa); if (f) f.focus({ preventScroll: true });
   };
   UI.ocultar = () => { giro = null; capa.innerHTML = ''; UI.acc = {}; if (document.activeElement) document.activeElement.blur(); };
@@ -87,16 +86,17 @@
   UI.textoSonido = () => { for (const b of $$('[data-a="sonido"]', capa)) b.textContent = sonido(); };
 
   UI.pilotos = (titulo, sel, dif, acc) => {
-    const grupo = (b) => `<div><h3>${CN.BANDOS[b]}</h3><div class="caras">${CN.PILOTOS.filter((p) => p.bando === b).map((p) => `<button class="cara" data-a="elegir" data-alenfocar data-id="${p.id}" aria-pressed="${p.id === sel}"><canvas width="240" height="240" data-ret="${p.id}"></canvas>${p.nombre}</button>`).join('')}</div></div>`;
+    const grupo = (b) => `<div><h3>${CN.BANDOS[b]}</h3><div class="caras">${CN.PILOTOS.filter((p) => p.bando === b).map((p) => `<button class="cara" data-a="elegir" data-alenfocar data-id="${p.id}" aria-pressed="${p.id === sel}"><img src="img/${p.id}.webp" width="640" height="640" alt="">${p.nombre}</button>`).join('')}</div></div>`;
     const cambiar = (id) => {
       const p = CN.piloto(id), m = CN.mejorasDe(id);
       for (const b of $$('.cara', capa)) b.setAttribute('aria-pressed', b.dataset.id === id);
       $('#ficha-txt').innerHTML = `<div><h2>${p.nombre}</h2><b>${p.vehiculo}</b></div><p>${p.bio}</p>${barras(p, m)}${arma(p, m)}`;
+      $('#ficha-img').src = 'img/' + id + '.webp';
       UI.vistaPrevia($('#giro'), id); acc.cambio(id);
     };
     UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>Elige piloto</h2><p>${titulo}</p></div></div>
       <div class="piloto"><div class="bandos">${grupo('chasqui')}${grupo('herrumbre')}</div>
-      <div class="ficha"><div class="giro"><canvas id="giro"></canvas></div><div class="txt" id="ficha-txt"></div></div></div>
+      <div class="ficha"><div class="giro doble"><img id="ficha-img" width="640" height="640" alt=""><canvas id="giro"></canvas></div><div class="txt" id="ficha-txt"></div></div></div>
       <div class="pie"><button class="b" data-a="volver">Volver</button>${UI.dificultad(dif)}<i class="sep"></i><button class="b fuerte" data-a="seguir">Continuar</button></div></section>`,
     Object.assign({}, acc, {
       enfocar: (b) => cambiar(b.dataset.id),
@@ -148,7 +148,7 @@
     UI.vistaPrevia($('#giro'), id);
   };
 
-  const quien = (id) => `<canvas width="80" height="80" data-ret="${id}"></canvas>${CN.piloto(id).nombre}`;
+  const quien = (id) => `<img src="img/${id}.webp" width="80" height="80" alt="">${CN.piloto(id).nombre}`;
   UI.resultados = (r, acc) => {
     const cab = r.batalla ? '<th>Piloto</th><th class="n">Bajas</th><th class="n">Estado</th>' : '<th>Piloto</th><th class="n">Tiempo</th><th class="n ocultar">Bajas</th>' + (r.puntos ? '<th class="n">Puntos</th>' : '');
     UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>${r.titulo}</h2><p>${r.sub}</p></div><span class="billetera">${CN.soles(CN.datos.dinero)}</span></div>

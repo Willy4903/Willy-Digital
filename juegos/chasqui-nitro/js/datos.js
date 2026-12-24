@@ -11,7 +11,7 @@
       bio: 'Zorra andina y mensajera nocturna. Entrega antes del amanecer o devuelve el flete.' },
     { id: 'rumi', nombre: 'Rumi', bando: 'chasqui', color: '#5fae4b', vehiculo: 'Seis Ruedas Apacheta',
       vel: 7, ace: 6, man: 6, arm: 9, masa: 1.7, arma: 'sismo',
-      bio: 'Oso de anteojos, arriero de carga pesada. Frena poco y pide disculpas después.' },
+      bio: 'Oso de anteojos y arriero de carga pesada. Nadie le ha cerrado el paso dos veces.' },
     { id: 'wayra', nombre: 'Wayra', bando: 'chasqui', color: '#17b8c9', vehiculo: 'Deslizador Q’enti',
       vel: 10, ace: 8, man: 4, arm: 4, masa: 0.75, arma: 'escarcha',
       bio: 'Colibrí acróbata. Flota a un palmo del suelo y derrapa en todas las curvas.' },
@@ -20,10 +20,10 @@
       bio: 'Alcaide autómata del Consorcio. Cobra peaje hasta en los atajos.' },
     { id: 'fumarola', nombre: 'Fumarola', bando: 'herrumbre', color: '#c8643a', vehiculo: 'Caldera Rodante',
       vel: 7, ace: 8, man: 6, arm: 6, masa: 1.2, arma: 'hollin',
-      bio: 'Humo con mal carácter que vive dentro de una caldera. Nadie lo ha visto de buen humor.' },
+      bio: 'Una caldera que aprendió a odiar. Trabaja para el Consorcio porque le dejan quemar cosas.' },
     { id: 'ohm', nombre: 'Baronesa Ohm', bando: 'herrumbre', color: '#8c4fd6', vehiculo: 'Limusina Tesla-3000V',
       vel: 9, ace: 6, man: 6, arm: 5, masa: 1.25, arma: 'arco',
-      bio: 'Dueña del Consorcio Herrumbre y de casi todos los enchufes de la costa.' },
+      bio: 'Autómata de porcelana, dueña del Consorcio Herrumbre y de casi todos los enchufes de la costa.' },
   ];
   CN.piloto = (id) => CN.PILOTOS.find((p) => p.id === id);
   CN.BANDOS = { chasqui: 'Los Chasquis', herrumbre: 'Consorcio Herrumbre' };
