@@ -94,7 +94,7 @@
       $('#ficha-img').src = 'img/' + id + '.webp';
       UI.vistaPrevia($('#giro'), id); acc.cambio(id);
     };
-    UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>Elige piloto</h2><p>${titulo}</p></div></div>
+    UI.mostrar(`<section class="pantalla"><div class="cab"><div><h2>Elige piloto</h2><p>${titulo}</p></div><p id="dif-txt">${CN.DIFICULTAD[dif].texto}</p></div>
       <div class="piloto"><div class="bandos">${grupo('chasqui')}${grupo('herrumbre')}</div>
       <div class="ficha"><div class="giro doble"><img id="ficha-img" width="720" height="720" alt=""><canvas id="giro"></canvas></div><div class="txt" id="ficha-txt"></div></div></div>
       <div class="pie"><button class="b" data-a="volver">Volver</button>${UI.dificultad(dif)}<i class="sep"></i><button class="b fuerte" data-a="seguir">Continuar</button></div></section>`,
@@ -105,7 +105,8 @@
     }), `.cara[data-id="${sel}"]`);
     cambiar(sel);
   };
-  UI.dificultad = (dif) => `<div class="opciones" role="group" aria-label="Dificultad"><span>Rivales</span>${Object.keys(CN.DIFICULTAD).map((k) => `<button class="b chico" data-a="dif" data-v="${k}" aria-pressed="${k === dif}">${CN.DIFICULTAD[k].nombre}</button>`).join('')}</div>`;
+  UI.dificultad = (dif) => `<div class="opciones" role="group" aria-label="Dificultad"><span>Dificultad</span>${Object.keys(CN.DIFICULTAD).map((k) => `<button class="b chico" data-a="dif" data-v="${k}" aria-pressed="${k === dif}">${CN.DIFICULTAD[k].nombre}</button>`).join('')}</div>`;
+  UI.textoDif = (k) => { const e = $('#dif-txt'); if (e) e.textContent = CN.DIFICULTAD[k].texto; };
   UI.marcar = (a, v) => { for (const b of $$(`[data-a="${a}"]`, capa)) b.setAttribute('aria-pressed', b.dataset.v === String(v)); };
 
   UI.pistas = (defs, titulo, extra, acc) => {

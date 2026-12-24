@@ -50,7 +50,7 @@
     });
   }
   function alternarSonido() { CN.datos.sonido = CN.audio.alternar(); guardar(); UI.textoSonido(); }
-  const cambiarDif = (b) => { CN.datos.dif = b.dataset.v; UI.marcar('dif', b.dataset.v); guardar(); };
+  const cambiarDif = (b) => { CN.datos.dif = b.dataset.v; UI.textoDif(b.dataset.v); UI.marcar('dif', b.dataset.v); guardar(); };
 
   function elegirPiloto(modo) {
     const t = { campeonato: 'Campeonato: cuatro carreras con el mismo vehículo.', batalla: 'Batalla: un solo intento, sin reapariciones.', practica: 'Práctica: pista libre.' }[modo];
@@ -84,7 +84,7 @@
   }
 
   /* ---------- Campeonato ---------- */
-  function iniciarCampeonato() { camp = { i: 0, det: {} }; for (const p of CN.PILOTOS) camp.det[p.id] = []; carreraCampeonato(); }
+  function iniciarCampeonato() { camp = { i: 0, det: {}, dif: CN.datos.dif }; for (const p of CN.PILOTOS) camp.det[p.id] = []; carreraCampeonato(); }
   function carreraCampeonato() {
     // Los rivales también mejoran sus vehículos a medida que avanza el torneo.
     jugar({ modo: 'campeonato', def: CN.PISTAS[camp.i], vueltas: CN.PISTAS[camp.i].vueltas, nivelIA: camp.i * 0.4 });
@@ -95,7 +95,7 @@
     const n = CN.PISTAS.length, fin = camp.i >= n, pos = filas.findIndex((f) => f.yo);
     let sub = `Después de ${camp.i} de ${n} carreras. Sigue ${fin ? '' : CN.PISTAS[camp.i].nombre}.`;
     if (fin) {
-      const pr = CN.PREMIO_FINAL[pos]; if (!camp.pagado) { camp.pagado = true; CN.datos.dinero += pr; guardar(); }
+      const pr = Math.round(CN.PREMIO_FINAL[pos] * CN.DIFICULTAD[camp.dif].pago); if (!camp.pagado) { camp.pagado = true; CN.datos.dinero += pr; guardar(); }
       sub = pr ? `Terminas ${pos + 1}º y cobras ${CN.soles(pr)} de premio final.` : `Terminas ${pos + 1}º. El premio final es para los tres primeros.`;
     }
     UI.tabla({ titulo: fin ? (pos === 0 ? 'Campeonato ganado' : 'Fin del campeonato') : 'Tabla del campeonato', sub, pistas: CN.PISTAS.map((p) => p.tipo), filas,
@@ -118,7 +118,7 @@
     const D = CN.datos, dif = CN.DIFICULTAD[D.dif], niv = Object.assign({}, CN.mejorasDe(D.piloto));
     // Fuera del campeonato, los rivales se ajustan a la mitad de tu nivel medio.
     const base = o.nivelIA !== undefined ? o.nivelIA : suma(Object.values(niv)) / 4 * 0.7;
-    ses = new CN.Sesion({ modo: o.modo, pista: pista(o.def), vueltas: o.vueltas, piloto: D.piloto, niveles: niv, dif: D.dif, nivelIA: Math.min(3, base * dif.nivel / 0.6), solo: o.solo });
+    ses = new CN.Sesion({ modo: o.modo, pista: pista(o.def), vueltas: o.vueltas, piloto: D.piloto, niveles: niv, dif: D.dif, nivelIA: Math.min(3, base * dif.nivel + dif.extra), solo: o.solo });
     UI.ocultar(); UI.prepararHud(ses); UI.hud(true); fase = 'juego'; CN.audio.enCarrera = true; acum = 0;
   }
   function pausar() {
@@ -132,7 +132,7 @@
   function terminar() {
     const s = ses, j = s.jugador, D = CN.datos, modo = s.o.modo; fase = 'menu'; CN.audio.enCarrera = false; CN.audio.motor(0, false); UI.hud(false);
     s.cerrar();
-    const factor = CN.FACTOR_MODO[modo], premio = s.o.solo ? 0 : Math.round(CN.PREMIO[j.puesto - 1] * factor / 10) * 10, total = premio + j.ganado;
+    const factor = CN.FACTOR_MODO[modo] * s.dif.pago, premio = s.o.solo ? 0 : Math.round(CN.PREMIO[j.puesto - 1] * factor / 10) * 10, total = premio + j.ganado;
     D.dinero += total;
     let marca = '';
     if (!s.batalla && j.tiempo && s.vueltas === 3) { const id = s.pista.def.id; if (!D.marcas[id] || j.tiempo < D.marcas[id]) { marca = 'Mejor tiempo personal en esta pista.'; D.marcas[id] = j.tiempo; } }
@@ -140,9 +140,9 @@
     guardar();
     const lugar = s.o.solo ? 'Vuelta completada' : j.puesto === 1 ? 'Primer lugar' : `Llegaste ${j.puesto}º`;
     UI.resultados({
-      titulo: s.batalla ? (j.muerto ? `Eliminado en el puesto ${j.puesto}` : 'Último en pie') : lugar, sub: s.pista.def.nombre, batalla: s.batalla, puntos: modo === 'campeonato', marca, total,
+      titulo: s.batalla ? (j.muerto ? `Eliminado en el puesto ${j.puesto}` : 'Último en pie') : lugar, sub: s.pista.def.nombre + ', dificultad ' + s.dif.nombre.toLowerCase(), batalla: s.batalla, puntos: modo === 'campeonato', marca, total,
       filas: s.tabla.map((a) => ({ id: a.p.id, yo: a.humano, tiempo: a.tiempo, bajas: a.bajas, vivo: !a.muerto })),
-      cobro: [['Premio por posición', premio], ['Impactos, bajas y cajas', j.ganado]],
+      cobro: [[s.o.solo ? 'Premio (pista vacía no paga)' : `Premio por llegar ${j.puesto}º`, premio], [`Rivales eliminados (${j.bajas})`, j.pagos.bajas], ['Impactos', j.pagos.impactos], ['Cajas de dinero', j.pagos.cajas]],
       botones: modo === 'campeonato' ? '<i class="sep"></i><button class="b fuerte" data-a="tabla" data-foco>Ver tabla del campeonato</button>'
         : '<button class="b" data-a="menu">Menú</button><button class="b" data-a="taller">Taller</button><i class="sep"></i><button class="b fuerte" data-a="repetir" data-foco>Jugar de nuevo</button>',
     }, { menu, tabla: tablaCampeonato, taller: () => tallerLibre(D.piloto), repetir: () => jugar(repetir) });

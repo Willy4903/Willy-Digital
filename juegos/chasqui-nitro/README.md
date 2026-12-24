@@ -33,6 +33,18 @@ Los menús también se recorren con flechas y Enter, o con el mando.
 - Batalla: arena cerrada, sin reapariciones. A los 90 s todos empiezan a perder vida.
 - Práctica: pista, vueltas (1, 3 o 5) y rivales a elección. Paga el 40% del premio.
 
+## Dinero y dificultad
+
+Se gana dinero por puesto (S/ 1,200 al primero y S/ 100 al sexto), por eliminar rivales (S/ 100 cada uno), por impactos (S/ 5) y en las cajas. Con eso se compra motor, neumáticos, armadura y arma en el taller.
+
+| Dificultad | Rivales | Premios |
+|---|---|---|
+| Básico | Lentos, sin mejoras, con poca puntería y 60% de daño | 80% |
+| Medio | Parejos, mejoran contigo | 100% |
+| Difícil | Más rápidos, empiezan con mejoras, disparan más y hacen 125% de daño | 140% |
+
+La batalla paga el 80% del premio por puesto y la práctica el 40%.
+
 El dinero, las mejoras (por piloto) y los mejores tiempos se guardan en `localStorage`.
 
 ## Archivos

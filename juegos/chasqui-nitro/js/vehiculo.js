@@ -18,12 +18,14 @@
       this.vuelta = 0; this.vueltaMax = 0; this.idx = o.idx; this.prog = 0; this.lat = 0;
       this.ef = { turbo: 0, escudo: 0, lento: 0, hielo: 0, cepo: 0, giro: 0, inmune: 0, golpe: 0 };
       this.fuera = 0; this.caido = false; this.muerto = false; this.fin = false; this.tiempo = 0; this.puesto = 1; this.orden = 0;
-      this.bajas = 0; this.ganado = 0; this.vMult = 1; this.superficie = 'pista'; this.enTurbo = false; this.derrape = 0;
+      this.bajas = 0; this.ganado = 0; this.pagos = { bajas: 0, impactos: 0, cajas: 0 }; this.vMult = 1; this.superficie = 'pista'; this.enTurbo = false; this.derrape = 0;
       this.mando = { giro: 0, gas: 0, freno: 0, disparo: false };
       this.ia = { carril: CN.rand(-1.1, 1.1), carrilObj: 0, reac: CN.rand(1, 3), quieto: 0, reversa: 0, obj: null, cambio: 0, bache: CN.rand(0, 9) };
       this._c = { i: 0, o: 0, f: 0 };
     }
     get vel() { return Math.hypot(this.vx, this.vy); }
+    /** Suma dinero ganado en pista y lo separa por concepto para la pantalla de resultados. */
+    cobrar(n, concepto) { this.ganado += n; this.pagos[concepto] += n; }
     get activo() { return !this.fuera && !this.muerto; }
 
     actualizar(dt) {
@@ -125,13 +127,14 @@
     /** Devuelve true si el golpe entró. ef: { hielo, cepo, lento, giro } en segundos. */
     danar(d, autor, ef) {
       if (!this.activo || this.ef.escudo > 0 || (this.fin && !this.ses.batalla)) return false;
+      if (this.humano && autor && autor !== this) d *= this.ses.dif.golpe;   // la dificultad regula el daño que recibes
       this.vida -= d; this.ef.golpe = 0.16;
       if (ef && this.ef.inmune <= 0) { // tras un estado hay inmunidad breve: evita bloqueos en cadena
         for (const k in ef) this.ef[k] = Math.max(this.ef[k], ef[k]);
         if (ef.hielo || ef.cepo || ef.giro) this.ef.inmune = (ef.hielo || ef.cepo || ef.giro) + 1.6;
       }
       if (d >= 4) this.ses.texto(this.x, this.y, 1.2, '-' + Math.round(d), this.humano ? '#ff8fa3' : '#fff1d6');
-      if (autor && autor !== this) autor.ganado += autor.humano ? 5 : 0;
+      if (autor && autor !== this) autor.cobrar(CN.PAGO_IMPACTO, 'impactos');
       if (this.humano && d > 6) this.ses.temblor = Math.max(this.ses.temblor, Math.min(1, d / 26));
       if (this.vida <= 0) this.explotar(autor);
       return true;
@@ -139,7 +142,7 @@
     explotar(autor) {
       const s = this.ses;
       this.vida = 0; s.explosion(this.x, this.y); s.sonar('explosion', this);
-      if (autor && autor !== this) { autor.bajas++; if (autor.humano) { autor.ganado += 50; s.texto(this.x, this.y, 1.8, '+S/ 50', '#7be04b'); } }
+      if (autor && autor !== this) { autor.bajas++; const n = Math.round(CN.PAGO_BAJA * s.dif.pago); autor.cobrar(n, 'bajas'); if (autor.humano) { s.texto(this.x, this.y, 1.8, '+' + CN.soles(n), '#7be04b'); s.sonar('dinero'); } }
       if (s.batalla) { this.muerto = true; this.orden = ++s.eliminados; s.aviso(this.p.nombre + (this.humano ? ' cayó. Quedas fuera' : ' queda fuera'), 1.6); }
       else { this.fuera = 2.1; this.caido = false; }
       this.vx = this.vy = 0;

@@ -69,12 +69,16 @@
   /* ---------- Economía y puntaje ---------- */
   CN.PREMIO = [1200, 800, 550, 350, 200, 100];
   CN.PUNTOS = [10, 7, 5, 3, 2, 1];
+  CN.PAGO_BAJA = 100;                       // por eliminar a un rival
+  CN.PAGO_IMPACTO = 5;                      // por cada impacto que entra
   CN.PREMIO_FINAL = [3000, 1800, 1000, 0, 0, 0];
   CN.FACTOR_MODO = { campeonato: 1, batalla: 0.8, practica: 0.4 };
   CN.DIFICULTAD = {
-    facil: { nombre: 'Fácil', vel: 0.9, nivel: 0, punteria: 0.55 },
-    normal: { nombre: 'Normal', vel: 0.965, nivel: 0.6, punteria: 0.8 },
-    dificil: { nombre: 'Difícil', vel: 1.02, nivel: 1.1, punteria: 1 },
+    // vel y punteria: ritmo y frecuencia de disparo de los rivales. nivel: cuánto siguen tus mejoras.
+    // extra: mejoras con las que ya empiezan. golpe: daño que te hacen. pago: multiplica premios por puesto y por eliminación.
+    facil: { nombre: 'Básico', vel: 0.88, nivel: 0, extra: 0, punteria: 0.5, golpe: 0.6, pago: 0.8, texto: 'Rivales lentos y sin mejoras. Premios al 80%.' },
+    normal: { nombre: 'Medio', vel: 0.965, nivel: 1, extra: 0, punteria: 0.8, golpe: 1, pago: 1, texto: 'Rivales parejos que mejoran contigo. Premios completos.' },
+    dificil: { nombre: 'Difícil', vel: 1.03, nivel: 1.4, extra: 0.6, punteria: 1, golpe: 1.25, pago: 1.4, texto: 'Rivales rápidos, con mejoras y buena puntería. Premios al 140%.' },
   };
 
   /* ---------- Ítems de las cajas "?" ---------- */
