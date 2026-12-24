@@ -165,13 +165,13 @@
   /* ---------- Bucle principal ----------
    * Simulación a paso fijo (60 Hz) y dibujo interpolado: el juego avanza a la
    * misma velocidad en pantallas de 60, 120 o 144 Hz. */
-  let acum = 0, ant = 0, W = 0, H = 0, escala = 1, lento = 0, cuadros = 0;
+  let acum = 0, ant = 0, W = 0, H = 0, escala = 1, lento = 0, cuadros = 0, remedir = false;
   function medir() {
     W = innerWidth; H = innerHeight;
     const d = Math.min(devicePixelRatio || 1, 2, Math.sqrt(3.2e6 / (W * H))) * escala;   // tope de ~3.2 Mpx
     lienzo.width = Math.max(1, Math.round(W * d)); lienzo.height = Math.max(1, Math.round(H * d)); lienzo.d = d;
   }
-  addEventListener('resize', medir); medir();
+  addEventListener('resize', () => { remedir = true; }); medir();
 
   function cuadro(ms) {
     requestAnimationFrame(cuadro);
@@ -180,6 +180,7 @@
     if (ses && (fase === 'juego' || (ses.demo && fase === 'menu'))) {
       acum = Math.min(acum + dt, PASO * 6);
       while (acum >= PASO) { ses.actualizar(PASO); acum -= PASO; }
+      if (remedir) { remedir = false; medir(); }     // cambiar el tamaño borra el lienzo: se hace justo antes de dibujar
       ctx.setTransform(lienzo.d, 0, 0, lienzo.d, 0, 0);
       ses.dibujar(ctx, W, H, acum / PASO, dt);
       if (fase === 'juego') {
@@ -190,9 +191,9 @@
       }
       // Si el equipo no llega a ~45 cuadros por segundo, baja la resolución por pasos.
       lento += dt > 0.024 ? 1 : -0.5; lento = Math.max(0, lento);
-      if (lento > 80 && escala > 0.5) { escala -= 0.17; lento = 0; medir(); }
+      if (lento > 80 && escala > 0.5) { escala -= 0.17; lento = 0; remedir = true; }
     }
-    cuadros++; UI.animar(ms / 1000);
+    cuadros++;
   }
   menu();
   requestAnimationFrame(cuadro);

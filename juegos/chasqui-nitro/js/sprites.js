@@ -1,6 +1,6 @@
 /* =====================================================================
- * sprites.js · Arte procedural: vehículos con su piloto, decorado y obstáculos
- * No hay ningún archivo de imagen: todo sale de estas funciones.
+ * sprites.js · Decorado, obstáculos y vehículos simples de reserva
+ * Los vehículos definitivos son las hojas img/v-*.webp (ver CN.HOJAS en datos.js).
  * ===================================================================== */
 'use strict';
 (function (CN) {
@@ -111,11 +111,18 @@
     const [w, h, base, fn] = DECO[clave], H = typeof h === 'function' ? h(a) : h, c = CN.lienzo(w * E, H * E), g = c.getContext('2d');
     g.scale(E, E); g.translate(w / 2, H - base);
     fn(g, a);
+    // Mismo acabado que el suelo; después se recorta con la silueta original.
+    const sil = CN.lienzo(c.width, c.height); sil.getContext('2d').drawImage(c, 0, 0);
+    g.setTransform(1, 0, 0, 1, 0, 0);
+    g.globalCompositeOperation = 'saturation'; g.fillStyle = 'rgba(128,128,128,.42)'; g.fillRect(0, 0, c.width, c.height);
+    g.globalCompositeOperation = 'multiply'; g.fillStyle = '#c2b8b4'; g.fillRect(0, 0, c.width, c.height);
+    g.globalCompositeOperation = 'overlay'; g.globalAlpha = 0.36; g.fillStyle = g.createPattern(CN.mugre(), 'repeat'); g.fillRect(0, 0, c.width, c.height);
+    g.globalAlpha = 1; g.globalCompositeOperation = 'destination-in'; g.drawImage(sil, 0, 0); g.globalCompositeOperation = 'source-over';
     s = { c, w, h: H, ax: w / 2, ay: H - base };
     guardados.set(k, s);
     return s;
   };
-  const sol = (g, piezas, rumbo) => CN.dibujarSolidos(g, piezas, 0, 0, rumbo || 0);
+  const sol = (g, piezas, rumbo) => CN.dibujarSolidos(g, piezas, 0, 0, rumbo || 0, { tinta: 'rgba(12,8,16,.28)' });
   const sombra = (g, r, dx) => { g.fillStyle = 'rgba(20,8,30,.3)'; g.beginPath(); g.ellipse(dx || 0, 0, r * 45, r * 22, 0, 0, 7); g.fill(); };
 
   /** Pinta sobre una de las dos caras visibles de una caja de semilado m. */

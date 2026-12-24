@@ -332,8 +332,8 @@
       switch (d.t) {
         case 0: ctx.drawImage(o.spr.c, X(o.x, o.y) - o.spr.ax, Y(o.x, o.y) - o.spr.ay, o.spr.w, o.spr.h); break;
         case 1: this.pintarBaranda(ctx, o); break;
-        case 2: CN.dibujarSolidos(ctx, CN.obstaculo(o), X(o.x, o.y), Y(o.x, o.y), 0); break;
-        case 3: { const p = this.pista.pts[o.i], a = Math.atan2(p.tx, -p.ty) + (o.dir < 0 ? Math.PI : 0); CN.dibujarSolidos(ctx, CN.MOVILES[this.pista.tema.movil], X(o.cx, o.cy), Y(o.cx, o.cy, Math.abs(Math.sin(this.t * 7)) * 0.08), a); break; }
+        case 2: CN.dibujarSolidos(ctx, CN.obstaculo(o), X(o.x, o.y), Y(o.x, o.y), 0, SECO); break;
+        case 3: { const p = this.pista.pts[o.i], a = Math.atan2(p.tx, -p.ty) + (o.dir < 0 ? Math.PI : 0); CN.dibujarSolidos(ctx, CN.MOVILES[this.pista.tema.movil], X(o.cx, o.cy), Y(o.cx, o.cy, Math.abs(Math.sin(this.t * 7)) * 0.08), a, SECO); break; }
         case 4: {
           const x = X(o.x, o.y), y = Y(o.x, o.y, 0.22 + Math.sin(this.t * 3 + o.x) * 0.08);
           CN.dibujarSolidos(ctx, CN.CAJA_ITEM, x, y, this.t * 1.6 + o.y);
@@ -355,15 +355,17 @@
 
     pintarBaranda(ctx, b) {
       const [c1, c2, c3] = this.pista.tema.baranda, h = 0.34 * 39, ax = X(b.ax, b.ay), ay = Y(b.ax, b.ay), bx = X(b.bx, b.by), by = Y(b.bx, b.by);
-      ctx.fillStyle = b.i % 2 ? c1 : c2; ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.lineTo(bx, by - h); ctx.lineTo(ax, ay - h); ctx.fill();
-      ctx.strokeStyle = c3; ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(ax, ay - h); ctx.lineTo(bx, by - h); ctx.stroke();
+      ctx.fillStyle = b.i % 2 ? CN.tono(c1, 0.72) : CN.tono(c2, 0.72); ctx.beginPath(); ctx.moveTo(ax, ay); ctx.lineTo(bx, by); ctx.lineTo(bx, by - h); ctx.lineTo(ax, ay - h); ctx.fill();
+      ctx.strokeStyle = CN.tono(c3, 0.8); ctx.lineWidth = 4; ctx.beginPath(); ctx.moveTo(ax, ay - h); ctx.lineTo(bx, by - h); ctx.stroke();
     }
 
     pintarAuto(ctx, a, x, y, al) {
       const z = CN.lerp(a.pz, a.z, al) + (a.p.id === 'wayra' ? 0.1 + Math.sin(this.t * 6) * 0.03 : 0), sx = X(x, y), sy = Y(x, y, z), e = a.ef;
       let r = a.pa + CN.angDiff(a.pa, a.a) * al; if (e.giro > 0) r += Math.sin(e.giro * 14) * 0.9;
       const vib = a.vel > 1 ? Math.sin(this.t * 60 + a.p.vel) * 0.35 : 0;
-      CN.dibujarSolidos(ctx, CN.piezas(a.p.id), sx, sy + vib, r, { cabeceo: a.z > 0.05 ? CN.clamp(a.vz * 0.05, -0.25, 0.25) : 0, blanco: e.golpe > 0 ? 0.7 : 0 });
+      const hoja = CN.HOJAS[a.p.id];
+      if (hoja) pintarHoja(ctx, hoja, sx, sy + vib, r, a.z > 0.05 ? CN.clamp(a.vz * 0.02, -0.1, 0.1) : 0, e.golpe > 0);
+      else CN.dibujarSolidos(ctx, CN.piezas(a.p.id), sx, sy + vib, r, { cabeceo: a.z > 0.05 ? CN.clamp(a.vz * 0.05, -0.25, 0.25) : 0, blanco: e.golpe > 0 ? 0.7 : 0 });
       if (a.p.id === 'fumarola' && Math.random() < 0.22) this.humo(x - Math.cos(a.a) * 0.46, y - Math.sin(a.a) * 0.46, z + 1, '#6b6377');
       if (e.escudo > 0) {
         const vis = e.escudo > 1.2 || Math.sin(this.t * 26) > 0;
@@ -388,7 +390,7 @@
       }
       ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
       if (!this.demo) for (const a of this.autos) if (a.activo && !a.humano) {
-        const x = X(CN.lerp(a.px, a.x, al), CN.lerp(a.py, a.y, al)), y = Y(CN.lerp(a.px, a.x, al), CN.lerp(a.py, a.y, al), a.z) - 62, f = CN.clamp(a.vida / a.vidaMax, 0, 1);
+        const x = X(CN.lerp(a.px, a.x, al), CN.lerp(a.py, a.y, al)), y = Y(CN.lerp(a.px, a.x, al), CN.lerp(a.py, a.y, al), a.z) - 74, f = CN.clamp(a.vida / a.vidaMax, 0, 1);
         const cara = CN.CARAS[a.p.id]; if (cara) ctx.drawImage(cara, x - 23, y - 48, 46, 46);
         ctx.fillStyle = 'rgba(24,12,30,.8)'; ctx.fillRect(x - 24, y, 48, 7); ctx.fillStyle = f > 0.5 ? '#7be04b' : f > 0.25 ? '#ffc12e' : '#ff4f5e'; ctx.fillRect(x - 22.5, y + 1.5, 45 * f, 4);
       }
@@ -403,6 +405,16 @@
       CN.bloques(ctx, txt, W / 2 - w / 2, H * (CN.entrada.tactil ? 0.28 : 0.07) + w * 0.07, t, {});
     }
   }
+  /** Dibuja el cuadro de la hoja más cercano al rumbo; el resto del giro se completa rotando apenas la imagen. */
+  function pintarHoja(ctx, im, x, y, rumbo, cab, golpe) {
+    const H = CN.HOJA, u = ((rumbo / CN.TAU) % 1 + 1) % 1 * H.ang, k = Math.round(u) % H.ang, L = H.lado, t = H.px;
+    ctx.save(); ctx.translate(x, y); if (cab) ctx.rotate(Math.cos(rumbo) - Math.sin(rumbo) > 0 ? -cab : cab);
+    const dx = -t / 2, dy = -t / 2 - H.base * CN.iso.ZH;
+    ctx.drawImage(im, (k % H.cols) * L, ((k / H.cols) | 0) * L, L, L, dx, dy, t, t);
+    if (golpe) { ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = 0.4; ctx.drawImage(im, (k % H.cols) * L, ((k / H.cols) | 0) * L, L, L, dx, dy, t, t); }
+    ctx.restore();
+  }
+  const SECO = { tinta: 'rgba(12,8,16,.3)' };
   const HIELO = [S.caja(0, 0, 0, 1.5, 1.05, 1.05, '#a8efff', { tx: 0.88, ty: 0.86 })];
 
   function filtrar(a, fn) { let j = 0; for (let i = 0; i < a.length; i++) if (fn(a[i])) a[j++] = a[i]; a.length = j; }

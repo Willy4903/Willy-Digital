@@ -26,7 +26,7 @@
       bio: 'Autómata de porcelana, dueña del Consorcio Herrumbre y de casi todos los enchufes de la costa.' },
   ];
   /* Retratos: `cara` es el centro del rostro y el radio del recorte, en fracciones de la imagen. */
-  CN.VERSION = 5;
+  CN.VERSION = 6;
   CN.img = (id) => 'img/' + id + '.webp?v=' + CN.VERSION;
   const CARA = { killa: [0.62, 0.36, 0.3], rumi: [0.41, 0.36, 0.31], wayra: [0.42, 0.31, 0.32], grillete: [0.57, 0.24, 0.24], fumarola: [0.44, 0.37, 0.32], ohm: [0.58, 0.54, 0.28] };
   CN.CARAS = {};                                // recortes redondos listos para dibujar en pista
@@ -39,6 +39,12 @@
     };
     im.src = CN.img(p.id);
   }
+  /* Vehículos: hojas de 48 ángulos renderizadas en 3D (8 x 6 cuadros de 192 px, 3 casillas por cuadro).
+   * Mientras una hoja no ha cargado, la pista usa el modelo simple de sprites.js. */
+  CN.HOJAS = {};
+  CN.HOJA = { ang: 48, cols: 8, lado: 192, px: 3 * 64 / Math.SQRT2 * 1.2, base: 0.6 };
+  for (const p of CN.PILOTOS) { const im = new Image(); im.onload = () => { CN.HOJAS[p.id] = im; }; im.src = 'img/v-' + p.id + '.webp?v=' + CN.VERSION; }
+  CN.imgAuto = (id) => 'img/g-' + id + '.webp?v=' + CN.VERSION;
   CN.piloto = (id) => CN.PILOTOS.find((p) => p.id === id);
   CN.BANDOS = { chasqui: 'Los Chasquis', herrumbre: 'Consorcio Herrumbre' };
 
