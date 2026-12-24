@@ -19,7 +19,7 @@ window.JUEGOS = [
   {
     id: 'curva-brava', nombre: 'Curva Brava', genero: 'Carreras', url: 'https://willy4903.github.io/curva-brava/',
     imagen: 'img/curva-brava.webp', equipos: ['PC', 'Celular'], jugadores: '1',
-    texto: 'Carreras en 3D con seis autos en pista. Versión de prueba técnica: mide el rendimiento y el control táctil. Se instala en el iPhone desde Compartir.',
+    texto: 'Carreras en 3D contra nueve rivales en Perú, Brasil, Italia, Islandia, Japón y Namibia. Tres autos, turbo, recarga de combustible y campeonato. Se instala en el celular y funciona sin internet.',
   },
   {
     id: 'marea-de-oxido', nombre: 'Marea de Óxido', genero: 'Acción', url: 'marea-de-oxido/',
