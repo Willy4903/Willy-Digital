@@ -58,8 +58,8 @@ export class Nivel3D {
   /** Cuántas piezas tiene una zona, para el avance de la carga. */
   private piezasDe(z: Zona) { const t = new Set(BLOQUES[z].flatMap(b => TEXTURAS[b])); let n = BLOQUES[z].length * 5; for (const x of t) if (!this.mats.has(x)) n += SOLO_COLOR.has(x) ? 1 : 3; return n; }
   private enCurso = new Map<Zona, Promise<void>>();
-  /** Si la zona ya se está cargando, devuelve la misma espera. */
-  cargarZona(z: Zona, avance: (f: number) => void = () => {}): Promise<void> { const v = this.enCurso.get(z); if (v) return v; const p = this.cargarZona1(z, avance).finally(() => this.enCurso.delete(z)); this.enCurso.set(z, p); return p; }
+  /** Si la zona ya se está cargando, devuelve la misma espera. Si se soltó a medio cargar, espera a que termine y la carga de nuevo. */
+  cargarZona(z: Zona, avance: (f: number) => void = () => {}): Promise<void> { const v = this.enCurso.get(z); if (v) return this.zonas.has(z) ? v : v.catch(() => {}).then(() => this.cargarZona(z, avance)); const p = this.cargarZona1(z, avance).finally(() => this.enCurso.delete(z)); this.enCurso.set(z, p); return p; }
   private async cargarZona1(z: Zona, avance: (f: number) => void) {
     if (this.zonas.has(z)) return; this.zonas.add(z); const total = this.piezasDe(z), lotes: Lote[] = []; let max = 0; const ver = () => { max = Math.max(max, Math.min(1, lotes.reduce((s, l) => s + l.hechos, 0) / total)); avance(max); };
     this.pend++; try { await Promise.all(BLOQUES[z].map(async id => { const b = await this.cargarBloque(id, l => { lotes.push(l); l.avance = ver; }); if (!this.zonas.has(z)) this.soltarBloque(b); })); } catch (e) { this.soltarZona(z); throw e; } finally { this.pend--; } this.enlazar(); avance(1);

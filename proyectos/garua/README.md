@@ -93,7 +93,7 @@ Las letras de los carteles salen de `arte/node_modules` (`npm install` dentro de
 
 ## Pruebas (después de `npm run build`)
 
-- `node tests/jugar-pc.mjs raton|armas|filos|teclas|ayuda|rutas|piso|linterna`: ratón y teclado reales en Chromium: captura del puntero (también tras una carga lenta), visor, cambio de armas, cuchilladas, reasignar teclas, manual, mapa, rutas a todos los objetivos, bordes del dique sin caídas y linterna al apuntar.
+- `node tests/jugar-pc.mjs raton|armas|filos|teclas|ayuda|rutas|piso|linterna|carga`: ratón y teclado reales en Chromium: captura del puntero (también tras una carga lenta), visor, cambio de armas, cuchilladas, reasignar teclas, manual, mapa, rutas a todos los objetivos, bordes del dique sin caídas, linterna al apuntar y cambio de partida con una carga a medias.
 - `node tests/jugar-webkit.mjs mision 0|1|2 [combate|sigilo|filo]`: WebKitGTK por WebDriver a 852 × 393. Un jugador automático termina la misión con la interfaz táctil y el reloj adelantado; exige cero errores en consola y nunca más de dos zonas en memoria. Requiere el paquete `webkit2gtk-driver`.
 - `node tests/jugar-webkit.mjs vistas muelle|base|servidores|hangar`: capturas a doble resolución de cada sala. Otros modos: `menus`, `bajo` (alto de Safari con sus barras), `guardar`, `memoria`, `medir`. Las imágenes quedan en `capturas/webkit/`.
 - `node tests/jugar-chromium.mjs controles|interfaz|menus|giro|descarga`: toques simultáneos, mantener para usar, alarma, escalera, caída y giro; barra de armas, visor, mapa, manual y mover botones; ajustes, licencias, medición y pérdida del contexto gráfico; giroscopio con lecturas simuladas; peso de la descarga inicial y de cada zona.

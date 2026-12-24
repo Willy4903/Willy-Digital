@@ -20,10 +20,13 @@ window.fetch = (r, o) => typeof r === 'string' && r.startsWith(WASM) ? Promise.r
 
 /** Decodificadores compartidos. Mientras se juega (`suave`), lo que llega sube a la GPU de a una pieza por cuadro para no provocar tirones. */
 export class Recursos {
-  private k?: KTX2Loader; private g?: GLTFLoader; private cola: (() => void)[] = []; private activos = 0; suave = false;
+  private k?: KTX2Loader; private g?: GLTFLoader; private cola: (() => void)[] = []; private activos = 0; private despacio = false;
   constructor(readonly render: THREE.WebGLRenderer) {}
   get ktx() { return this.k ??= new KTX2Loader().setTranscoderPath(B + 'basis/').setWorkerLimit(3).detectSupport(this.render); }
   get gltf() { return this.g ??= new GLTFLoader().setMeshoptDecoder(MeshoptDecoder); }
+  get suave() { return this.despacio; }
+  /** Al dejar de repartir el trabajo se atiende lo que estaba en espera: durante una pantalla de carga nadie llama a `cuadro` y se quedaría ahí para siempre. */
+  set suave(s: boolean) { this.despacio = s; if (!s) for (const f of this.cola.splice(0)) f(); }
   /** Espera el turno para un trabajo que ocupa el hilo principal. */
   turno() { return this.suave ? new Promise<void>(r => this.cola.push(r)) : Promise.resolve(); }
   /** Se llama una vez por cuadro: atiende lo que quepa en unos 3 ms, y siempre al menos un trabajo. */
