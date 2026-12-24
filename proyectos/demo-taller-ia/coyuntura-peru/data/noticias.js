@@ -1,16 +1,16 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-12-24T14:46:16Z",
+ "generado": "2026-12-24T14:48:35Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 9,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "OjoPúblico": {
    "ok": true,
@@ -18,10 +18,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:ojo-publico.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 1,
    "ultima_nota": "2026-12-18T17:40:47Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Convoca": {
    "ok": true,
@@ -29,91 +29,93 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 3,
    "ultima_nota": "2026-12-23T15:14:04Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Hildebrandt en sus trece": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "HTTPError: HTTP Error 404: Not Found",
-   "error_respaldo": "HTTPError: HTTP Error 429: Too Many Requests",
-   "comprobado": "2026-12-24T14:46:16Z",
-   "ultimo_ok": "2026-12-24T14:41:19Z",
-   "ultima_nota": "2026-12-21T21:16:13Z"
+   "ok": true,
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
+   "error_directo": "HTTPError: HTTP Error 404: Not Found",
+   "comprobado": "2026-12-24T14:48:35Z",
+   "n": 15,
+   "ultima_nota": "2026-12-21T21:16:13Z",
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 5,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T07:14:00Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T04:00:00Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T14:38:17Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T14:35:21Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T13:31:46Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T14:41:00Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "La República": {
    "ok": true,
@@ -121,28 +123,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T08:10:00Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-26T13:51:56Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
-   "ultima_nota": "2026-12-24T14:40:17Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultima_nota": "2026-12-24T14:45:50Z",
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Expreso": {
    "ok": true,
@@ -150,121 +152,276 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T13:57:12Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
-   "ultima_nota": "2026-12-24T14:28:51Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultima_nota": "2026-12-24T14:47:21Z",
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T13:06:52Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T14:38:00Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T14:26:38Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T14:32:38Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-23T12:00:00Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T09:00:04Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T12:13:31Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T11:00:00Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T14:00:07Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-21T16:24:32Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-24T14:46:16Z",
+   "comprobado": "2026-12-24T14:48:35Z",
    "n": 15,
    "ultima_nota": "2026-12-24T03:31:02Z",
-   "ultimo_ok": "2026-12-24T14:46:16Z"
+   "ultimo_ok": "2026-12-24T14:48:35Z"
   }
  },
  "items": [
+  {
+   "id": "27153c0115",
+   "sector": "coyuntura",
+   "titulo": "Paraguay decreta catástrofe climática por fuertes lluvias que ya dejan una veintena de fallecidos",
+   "resumen": "El presidente de Paraguay, Pedro Alliana, decretó el estado de catástrofe climática en todo el país ante las tormentas incesantes que ya dejan una veintena de fallecidos y más de 200,000 personas afectadas. La medida permitirá movilizar rápidamente a las Fuerzas Armadas y crear…",
+   "fuente": "El Búho",
+   "url": "https://elbuho.pe/2026/12/paraguay-decreta-catastrofe-climatica-por-fuertes-lluvias-que-ya-dejan-una-veintena-de-fallecidos/",
+   "fecha": "2026-12-24T14:47:21Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elbuho.pe/wp-content/uploads/2026/12/AP26350692792369.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El presidente Pedro Alliana declaró el estado de catástrofe climática en Paraguay. Las tormentas dejan una veintena de fallecidos y 200,000 afectados.",
+   "puntos": [
+    "El presidente Pedro Alliana declaró el estado de catástrofe climática en Paraguay.",
+    "Las tormentas dejan una veintena de fallecidos y 200,000 afectados.",
+    "La medida permitirá movilizar rápidamente a las Fuerzas Armadas y crear un centro de comando para evacuar a miles de familias ribereñas amenazadas por la crecida récord del río Paraguay."
+   ],
+   "datos": [
+    {
+     "v": "200,000 personas",
+     "t": "cantidad",
+     "c": "…que ya dejan una veintena de fallecidos y más de 200,000 personas afectadas."
+    },
+    {
+     "v": "200 000 personas",
+     "t": "cantidad",
+     "c": "…que ya dejan al menos una veintena de fallecidos y más de 200 000 personas afectadas .."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elbuho.pe/2026/12/paraguay-decreta-catastrofe-climatica-por-fuertes-lluvias-que-ya-dejan-una-veintena-de-fallecidos/"
+  },
+  {
+   "id": "c4dcb65e27",
+   "sector": "investigacion",
+   "titulo": "Primas de diputado de Renovación Popular serán investigadas en libertad tras ser acusadas de extorsión",
+   "resumen": "El Ministerio Público evitó pedir prisión preventiva contra Fiorella y Génesis Lancho Mora, parientes del congresista Leo de Paz Lancho, investigadas por presuntas extorsiones a cevicherías limeñas, según informó Latina Noticias",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/24/primas-de-diputado-de-renovacion-popular-seran-investigadas-en-libertad-tras-ser-acusadas-de-extorsion/",
+   "fecha": "2026-12-24T14:45:50Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/WER7J6OMPRFJLNTZMGBFAEHGW4.jpg?auth=bf3bee62317f88bcf5d0279961aab26bf0afd1edc1ee9ab83e1b517b308d5ec0&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/24/primas-de-diputado-de-renovacion-popular-seran-investigadas-en-libertad-tras-ser-acusadas-de-extorsion/",
+   "sintesis": "El Ministerio Público evitó pedir prisión preventiva contra Fiorella y Génesis Lancho Mora, parientes del congresista Leo de Paz Lancho, investigadas por presuntas extorsiones a cevicherías limeñas, según informó Latina Noticias El parlamentario de Renovación Popular aseguró que desconocía por completo las indagaciones policiales sobre cobros ilícitos a restaurantes, pese a que dos parientes suyas resultaron arrestadas recientemente en una vivienda de Surquillo. (Latina Noticias) 24 Dic, 2026 09:34 a. m.",
+   "puntos": [
+    "El Ministerio Público evitó pedir prisión preventiva contra Fiorella y Génesis Lancho Mora, parientes del congresista Leo de Paz Lancho, investigadas por presuntas extorsiones a cevicherías limeñas, según informó Latina Noticias",
+    "El parlamentario de Renovación Popular aseguró que desconocía por completo las indagaciones policiales sobre cobros ilícitos a restaurantes, pese a que dos parientes suyas resultaron arrestadas recientemente en una vivienda de Surquillo. (Latina Noticias) 24 Dic, 2026 09:34 a. m.",
+    "EST Guardar Las hermanas Fiorella y Génesis Lancho Mora , primas del diputado de Renovación Popular , Leo de Paz Lancho , quedaron en libertad luego de que el Ministerio Público no solicitara prisión preventiva en su contra, pese a que habían sido detenidas de forma preliminar durante 15 días en una investigación por el presunto delito de extorsión."
+   ],
+   "datos": [
+    {
+     "v": "15 días",
+     "t": "cantidad",
+     "c": "…a que habían sido detenidas de forma preliminar durante 15 días en una investigación por el presunto delito de extorsión.."
+    },
+    {
+     "v": "2 de diciembre",
+     "t": "fecha",
+     "c": "Según informó Latina Noticias, ambas fueron intervenidas el 2 de diciembre por agentes de la División de Investigación de Extorsiones…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "913d3b9979",
+   "sector": "deporte",
+   "titulo": "Cienciano recibió dura sanción por FIFA: no podrá reforzarse hasta el 2028",
+   "resumen": "El ‘papá’ aparece en la Lista de Prohibición de Registro de la FIFA y frena su planificación de cara a la próxima temporada en Liga 1 y Copa Sudamericana. Entérate de los detalles",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/12/24/cienciano-recibio-dura-sancion-por-fifa-no-podra-reforzarse-hasta-el-2028/",
+   "fecha": "2026-12-24T14:45:30Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/JVWAQ5OF3RCD7LEJBYGRSJEDDE.jpg?auth=9e1e8537fff25863a9a949d0b560a62c52f0a14c3511f132c001a254e12650cb&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/24/cienciano-recibio-dura-sancion-por-fifa-no-podra-reforzarse-hasta-el-2028/",
+   "sintesis": "El ‘papá’ aparece en la Lista de Prohibición de Registro de la FIFA y frena su planificación de cara a la próxima temporada en Liga 1 y Copa Sudamericana. Entérate de los detalles Por Grace Nole Alcántara",
+   "puntos": [
+    "El ‘papá’ aparece en la Lista de Prohibición de Registro de la FIFA y frena su planificación de cara a la próxima temporada en Liga 1 y Copa Sudamericana.",
+    "Entérate de los detalles Por Grace Nole Alcántara",
+    "Cienciano recibió dura sanción por FIFA 24 Dic, 2026 09:18 a. m."
+   ],
+   "datos": [
+    {
+     "v": "22 de diciembre",
+     "t": "fecha",
+     "c": "La restricción figura en la Lista de Prohibición de Registro del organismo y comenzó el 22 de diciembre.."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "7c1bc8170b",
+   "sector": "economia",
+   "titulo": "¿Hasta qué hora atienden los bancos HOY 24 de diciembre? Horarios del BCP, BBVA, Scotiabank, Interbank y otras entidades",
+   "resumen": "Las entidades financieras modificarán sus horarios de atención presencial durante la víspera de Navidad. Conoce qué bancos abrirán sus agencias este jueves 24 de diciembre, hasta qué hora recibirán al público y qué alternativas tendrán los usuarios para realizar transferencias,…",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/24/hasta-que-hora-atienden-los-bancos-hoy-24-de-diciembre-horarios-del-bcp-bbva-scotiabank-interbank-y-otras-entidades/",
+   "fecha": "2026-12-24T14:42:04Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/D2SNMZ2QWBHLVJ45DR2UQ2BHVM.jpg?auth=b133c70ebf6c73d70f0b1eb78f5bf245aa1227097995cda2b12a223ad57ee713&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Las entidades financieras modificarán sus horarios de atención presencial durante la víspera de Navidad. Conoce qué bancos abrirán sus agencias este jueves 24 de diciembre, hasta qué hora recibirán al público y qué alternativas tendrán los usuarios para realizar transferencias, pagos y otras operaciones durante las fiestas",
+   "puntos": [
+    "Las entidades financieras modificarán sus horarios de atención presencial durante la víspera de Navidad.",
+    "Conoce qué bancos abrirán sus agencias este jueves 24 de diciembre, hasta qué hora recibirán al público y qué alternativas tendrán los usuarios para realizar transferencias, pagos y otras operaciones durante las fiestas",
+    "Agregar a favoritos ¿Hasta qué hora atienden los bancos HOY 24 de diciembre?"
+   ],
+   "datos": [
+    {
+     "v": "24 de diciembre",
+     "t": "fecha",
+     "c": "¿Hasta qué hora atienden los bancos HOY 24 de diciembre?"
+    },
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "Este 25 de diciembre se celebrará la Navidad en el Perú y en otros países del…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/12/24/hasta-que-hora-atienden-los-bancos-hoy-24-de-diciembre-horarios-del-bcp-bbva-scotiabank-interbank-y-otras-entidades/"
+  },
   {
    "id": "9498b73cf9",
    "sector": "economia",
@@ -284,6 +441,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/20-tarjetas-de-feliz-navidad-2026-para-descargar-e-imprimir-gratis-imagenes-bonitas-con-frases-y-mensajes-especiales-para-dedicar-whatsapp-canva-nnda-nnrt-noticia/",
    "sintesis": "Descubre 20 tarjetas de Feliz Navidad para imprimir gratis y 60 frases bonitas con mensajes y dedicatorias para compartir este 25 de diciembre. La Navidad es una de las celebraciones más esperadas del año.",
    "puntos": [
     "Descubre 20 tarjetas de Feliz Navidad para imprimir gratis y 60 frases bonitas con mensajes y dedicatorias para compartir este 25 de diciembre.",
@@ -302,8 +460,7 @@ window.NOTICIAS = {
      "c": "…bonitas con mensajes y dedicatorias para compartir este 25 de diciembre.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/20-tarjetas-de-feliz-navidad-2026-para-descargar-e-imprimir-gratis-imagenes-bonitas-con-frases-y-mensajes-especiales-para-dedicar-whatsapp-canva-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "04ba0ab92c",
@@ -324,6 +481,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/24/preparase-antes-de-salir-este-es-el-pronostico-del-clima-en-arequipa-este-jueves-24-de-diciembre/",
    "sintesis": "El clima en Perú resulta alterado por las condiciones geográficas: sus costas, montañas y selva Cuál será la temperatura máxima en la ciudad (Wikimedia Commons) 24 Dic, 2026 05:31 a. m.",
    "puntos": [
     "El clima en Perú resulta alterado por las condiciones geográficas: sus costas, montañas y selva",
@@ -357,8 +515,7 @@ window.NOTICIAS = {
      "c": "…24 de diciembre se prevén temperaturas superiores a los 23 °C, probabilidad de lluvias y un índice de radiación…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/24/preparase-antes-de-salir-este-es-el-pronostico-del-clima-en-arequipa-este-jueves-24-de-diciembre/"
+   "acceso": "abierto"
   },
   {
    "id": "f434eed821",
@@ -379,6 +536,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/325-frases-divertidas-de-feliz-navidad-2026-con-el-grinch-mensajes-graciosos-e-imagenes-para-enviar-por-whatsapp-durante-la-nochebuena-tarjetas-nnda-nnrt-noticia/",
    "sintesis": "Saca tu lado más divertido esta Navidad con frases sarcásticas, bromas del Grinch y mensajes ingeniosos para compartir con tus seres queridos en redes sociales. Entre los protagonistas de estas celebraciones destaca el Grinch , el personaje que representa el lado más gruñón, irónico y sarcástico de la Navidad.",
    "puntos": [
     "Saca tu lado más divertido esta Navidad con frases sarcásticas, bromas del Grinch y mensajes ingeniosos para compartir con tus seres queridos en redes sociales.",
@@ -392,8 +550,7 @@ window.NOTICIAS = {
      "c": "Tiene 12 años de experiencia en investigación, análisis y coberturas en…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/325-frases-divertidas-de-feliz-navidad-2026-con-el-grinch-mensajes-graciosos-e-imagenes-para-enviar-por-whatsapp-durante-la-nochebuena-tarjetas-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "c8074f091b",
@@ -476,14 +633,14 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/tv/streaming/top-10-de-las-mejores-peliculas-de-navidad-noticia-1523568",
    "sintesis": "Desde comedias románticas hasta clásicos como Mi pobre angelito y El Grinch, esta selección reúne diez películas para disfrutar durante las fiestas navideñas en familia. La Navidad es una buena oportunidad para reunirse en casa y disfrutar de una película.",
    "puntos": [
     "Desde comedias románticas hasta clásicos como Mi pobre angelito y El Grinch, esta selección reúne diez películas para disfrutar durante las fiestas navideñas en familia.",
     "La Navidad es una buena oportunidad para reunirse en casa y disfrutar de una película.",
     "Entre las historias sobre Papá Noel , las comedias románticas y las aventuras que transcurren durante Nochebuena , el cine ofrece distintas alternativas para acompañar las celebraciones de diciembre."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/tv/streaming/top-10-de-las-mejores-peliculas-de-navidad-noticia-1523568"
+   "acceso": "abierto"
   },
   {
    "id": "7fbc040f78",
@@ -594,6 +751,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-cual-es-cotizacion-del-dolar-hoy-jueves-24-diciembre-del-2026-1104958.aspx",
    "sintesis": "El precio del dólar inició bajando frente al sol en la sesión cambiaria de hoy en un contexto de volatilidad de la moneda en el mercado regional.",
    "puntos": [
     "El precio del dólar inició bajando frente al sol en la sesión cambiaria de hoy en un contexto de volatilidad de la moneda en el mercado regional."
@@ -605,8 +763,7 @@ window.NOTICIAS = {
      "c": "¿Cuál es la cotización del dólar hoy jueves 24 de diciembre del 2026?."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-cual-es-cotizacion-del-dolar-hoy-jueves-24-diciembre-del-2026-1104958.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "0eb6632113",
@@ -664,46 +821,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "c4dcb65e27",
-   "sector": "investigacion",
-   "titulo": "Primas de diputado de Renovación Popular serán investigadas en libertad tras ser acusadas de extorsión",
-   "resumen": "El Ministerio Público evitó pedir prisión preventiva contra Fiorella y Génesis Lancho Mora, parientes del congresista Leo de Paz Lancho, investigadas por presuntas extorsiones a cevicherías limeñas, según informó Latina Noticias",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/24/primas-de-diputado-de-renovacion-popular-seran-investigadas-en-libertad-tras-ser-acusadas-de-extorsion/",
-   "fecha": "2026-12-24T14:34:41Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/WER7J6OMPRFJLNTZMGBFAEHGW4.jpg?auth=bf3bee62317f88bcf5d0279961aab26bf0afd1edc1ee9ab83e1b517b308d5ec0&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/24/primas-de-diputado-de-renovacion-popular-seran-investigadas-en-libertad-tras-ser-acusadas-de-extorsion/",
-   "sintesis": "El Ministerio Público evitó pedir prisión preventiva contra Fiorella y Génesis Lancho Mora, parientes del congresista Leo de Paz Lancho, investigadas por presuntas extorsiones a cevicherías limeñas, según informó Latina Noticias El parlamentario de Renovación Popular aseguró que desconocía por completo las indagaciones policiales sobre cobros ilícitos a restaurantes, pese a que dos parientes suyas resultaron arrestadas recientemente en una vivienda de Surquillo. (Latina Noticias) 24 Dic, 2026 09:34 a. m.",
-   "puntos": [
-    "El Ministerio Público evitó pedir prisión preventiva contra Fiorella y Génesis Lancho Mora, parientes del congresista Leo de Paz Lancho, investigadas por presuntas extorsiones a cevicherías limeñas, según informó Latina Noticias",
-    "El parlamentario de Renovación Popular aseguró que desconocía por completo las indagaciones policiales sobre cobros ilícitos a restaurantes, pese a que dos parientes suyas resultaron arrestadas recientemente en una vivienda de Surquillo. (Latina Noticias) 24 Dic, 2026 09:34 a. m.",
-    "EST Guardar Las hermanas Fiorella y Génesis Lancho Mora , primas del diputado de Renovación Popular , Leo de Paz Lancho , quedaron en libertad luego de que el Ministerio Público no solicitara prisión preventiva en su contra, pese a que habían sido detenidas de forma preliminar durante 15 días en una investigación por el presunto delito de extorsión."
-   ],
-   "datos": [
-    {
-     "v": "15 días",
-     "t": "cantidad",
-     "c": "…a que habían sido detenidas de forma preliminar durante 15 días en una investigación por el presunto delito de extorsión.."
-    },
-    {
-     "v": "2 de diciembre",
-     "t": "fecha",
-     "c": "Según informó Latina Noticias, ambas fueron intervenidas el 2 de diciembre por agentes de la División de Investigación de Extorsiones…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "5b781f6922",
    "sector": "coyuntura",
    "titulo": "El futuro profesional está en la conexión de saberes",
@@ -749,14 +866,14 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261224-ia-y-hackeos-fuera-de-control-o-estrategia-calculada",
    "sintesis": "2026 estuvo marcado por alertas sobre modelos de inteligencia artificial capaces de detectar y explotar fallos de seguridad a gran escala. ¿Se está saliendo de control la IA o hay un negocio detrás de…",
    "puntos": [
     "2026 estuvo marcado por alertas sobre modelos de inteligencia artificial capaces de detectar y explotar fallos de seguridad a gran escala.",
     "¿Se está saliendo de control la IA o hay un negocio detrás de…",
     "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261224-ia-y-hackeos-fuera-de-control-o-estrategia-calculada"
+   "acceso": "abierto"
   },
   {
    "id": "0995bf92ca",
@@ -777,6 +894,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-piura-ministra-del-midis-visita-a-familiares-ninas-fallecidas-lluvias-extremas-1104955.aspx",
    "sintesis": "La titular del Ministerio de Desarrollo e Inclusión Social (Midis), Martha Moyano, llegó el miércoles 23 de diciembre al distrito de La Unión, en la región Piura, para expresar sus condolencias y acompañar a la familia de las dos niñas de 1 y 3 años que perdieron la vida tras…",
    "puntos": [
     "La titular del Ministerio de Desarrollo e Inclusión Social (Midis), Martha Moyano, llegó el miércoles 23 de diciembre al distrito de La Unión, en la región Piura, para expresar sus condolencias y acompañar a la familia de las dos niñas de 1 y 3 años que perdieron la vida tras…"
@@ -793,8 +911,7 @@ window.NOTICIAS = {
      "c": "…Social (Midis), Martha Moyano, llegó el miércoles 23 de diciembre al distrito de La Unión, en la región Piura, para expresar…"
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-piura-ministra-del-midis-visita-a-familiares-ninas-fallecidas-lluvias-extremas-1104955.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "56a2c64995",
@@ -905,12 +1022,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-evelyn-inga-volvio-a-lima-tras-triunfar-irlanda-y-clasificar-al-mundial-atletismo-1104956.aspx",
    "sintesis": "Entre aplausos sonoros, muestras de cariño y mucho orgullo, el Instituto Peruano del Deporte (IPD) recibió en el Aeropuerto Internacional Jorge Chávez a la marchista nacional Evelyn Inga, quien regresó al país con una medalla de plata conseguida en el World Athletics Race…",
    "puntos": [
     "Entre aplausos sonoros, muestras de cariño y mucho orgullo, el Instituto Peruano del Deporte (IPD) recibió en el Aeropuerto Internacional Jorge Chávez a la marchista nacional Evelyn Inga, quien regresó al país con una medalla de plata conseguida en el World Athletics Race…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-evelyn-inga-volvio-a-lima-tras-triunfar-irlanda-y-clasificar-al-mundial-atletismo-1104956.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "848a6c0b3d",
@@ -931,12 +1048,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-gala-navidad-150-artistas-escena-presentaron-los-tres-elencos-nacionales-1104953.aspx",
    "sintesis": "Más de 150 artistas en escena ofrecieron un espectáculo que reunió música sinfónica, canto coral y danza en el Gran Teatro Nacional y el Teatro Manuel Ascencio Segura.",
    "puntos": [
     "Más de 150 artistas en escena ofrecieron un espectáculo que reunió música sinfónica, canto coral y danza en el Gran Teatro Nacional y el Teatro Manuel Ascencio Segura."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-gala-navidad-150-artistas-escena-presentaron-los-tres-elencos-nacionales-1104953.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "d4c84cacb3",
@@ -1019,14 +1136,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html",
    "sintesis": "Uno de los trabajadores de la mina se ahogó al intentar salir. Las lluvias torrenciales en el norte de La Paz han causado siete muertos",
    "puntos": [
     "Uno de los trabajadores de la mina se ahogó al intentar salir.",
     "Las lluvias torrenciales en el norte de La Paz han causado siete muertos",
     "Con lágrimas y aplausos de familiares, militares y autoridades fueron recibidos los 26 mineros que fueron rescatados de una mina de oro en Bolivia en la que quedaron atrapados durante casi dos días, a 60 metros bajo tierra, a causa de una riada que inundó la única vía de entrada y salida que tenían."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html"
+   "acceso": "abierto"
   },
   {
    "id": "900e767e7e",
@@ -1079,41 +1196,6 @@ window.NOTICIAS = {
      "v": "24 de diciembre de 2026",
      "t": "fecha",
      "c": "La Ordenanza N.° 2885, publicada el 24 de diciembre de 2026, establece cuándo deberán pagarse esas obligaciones, pero…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "913d3b9979",
-   "sector": "deporte",
-   "titulo": "Cienciano recibió dura sanción por FIFA: no podrá reforzarse hasta el 2028",
-   "resumen": "El ‘papá’ aparece en la Lista de Prohibición de Registro de la FIFA y frena su planificación de cara a la próxima temporada en Liga 1 y Copa Sudamericana. Entérate de los detalles",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/24/cienciano-recibio-dura-sancion-por-fifa-no-podra-reforzarse-hasta-el-2028/",
-   "fecha": "2026-12-24T14:18:59Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/JVWAQ5OF3RCD7LEJBYGRSJEDDE.jpg?auth=9e1e8537fff25863a9a949d0b560a62c52f0a14c3511f132c001a254e12650cb&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/24/cienciano-recibio-dura-sancion-por-fifa-no-podra-reforzarse-hasta-el-2028/",
-   "sintesis": "El ‘papá’ aparece en la Lista de Prohibición de Registro de la FIFA y frena su planificación de cara a la próxima temporada en Liga 1 y Copa Sudamericana. Entérate de los detalles Por Grace Nole Alcántara",
-   "puntos": [
-    "El ‘papá’ aparece en la Lista de Prohibición de Registro de la FIFA y frena su planificación de cara a la próxima temporada en Liga 1 y Copa Sudamericana.",
-    "Entérate de los detalles Por Grace Nole Alcántara",
-    "Cienciano recibió dura sanción por FIFA 24 Dic, 2026 09:18 a. m."
-   ],
-   "datos": [
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "La restricción figura en la Lista de Prohibición de Registro del organismo y comenzó el 22 de diciembre.."
     }
    ],
    "acceso": "abierto"
@@ -1394,12 +1476,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-un-estadio-futbol-berlin-se-transforma-coro-gigante-navidad-1104954.aspx",
    "sintesis": "Las graduadas están llenas y ondean las bufandas rojas y blancas, pero no se trata de un partido de fútbol del FC Unión Berlín, sino de una reunión gigante de aficionados para cantar villancicos.",
    "puntos": [
     "Las graduadas están llenas y ondean las bufandas rojas y blancas, pero no se trata de un partido de fútbol del FC Unión Berlín, sino de una reunión gigante de aficionados para cantar villancicos."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-un-estadio-futbol-berlin-se-transforma-coro-gigante-navidad-1104954.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "f0ca033ecf",
@@ -1511,12 +1593,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-janet-tello-que-navidad-renueve-fuerzas-para-consolidar-un-pj-cercano-a-poblacion-1104946.aspx",
    "sintesis": "La titular del Poder Judicial, Janet Tello, expresó su deseo de que la Navidad reafirme en las juezas y jueces, como en los servidores jurisdiccionales y administrativos, su compromiso con el país, el fortalecimiento de la institución y la defensa de los derechos fundamentales.",
    "puntos": [
     "La titular del Poder Judicial, Janet Tello, expresó su deseo de que la Navidad reafirme en las juezas y jueces, como en los servidores jurisdiccionales y administrativos, su compromiso con el país, el fortalecimiento de la institución y la defensa de los derechos fundamentales."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-janet-tello-que-navidad-renueve-fuerzas-para-consolidar-un-pj-cercano-a-poblacion-1104946.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "e563fd25a1",
@@ -1537,12 +1619,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-tragedia-san-gaban-personal-y-asistencia-medica-regional-atiende-a-damnificados-1104948.aspx",
    "sintesis": "Personal médico y asistencial de salud adscrito al gobierno regional de Puno fue enviado a la zona de Tiuni, del distrito de San Gabán, en la provincia de Carabaya, donde esta semana se produjo un huaico que, hasta el momento, ha cobrado la vida de más de medio centenar de…",
    "puntos": [
     "Personal médico y asistencial de salud adscrito al gobierno regional de Puno fue enviado a la zona de Tiuni, del distrito de San Gabán, en la provincia de Carabaya, donde esta semana se produjo un huaico que, hasta el momento, ha cobrado la vida de más de medio centenar de…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-tragedia-san-gaban-personal-y-asistencia-medica-regional-atiende-a-damnificados-1104948.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "9a3f173df4",
@@ -1681,6 +1763,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-definen-a-seleccion-peruana-tenis-mesa-competira-el-sudamericano-1104950.aspx",
    "sintesis": "La Federación Deportiva Peruana de Tenis de Mesa definió a los seleccionados nacionales de damas y varones que competirán en el Campeonato Sudamericano de Mayores, que se realizará del 17 al 23 de abril en Sao Paulo (Brasil).",
    "puntos": [
     "La Federación Deportiva Peruana de Tenis de Mesa definió a los seleccionados nacionales de damas y varones que competirán en el Campeonato Sudamericano de Mayores, que se realizará del 17 al 23 de abril en Sao Paulo (Brasil)."
@@ -1692,8 +1775,7 @@ window.NOTICIAS = {
      "c": "…Sudamericano de Mayores, que se realizará del 17 al 23 de abril en Sao Paulo (Brasil)."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-definen-a-seleccion-peruana-tenis-mesa-competira-el-sudamericano-1104950.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "ac198c90c8",
@@ -1759,6 +1841,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html",
    "sintesis": "La mina Los Bronces, de la inglesa Anglo American, vierte sustancias tóxicas en el Mapocho, que abastece la capital. La desconfianza hacia las autoridades, que han actuado con lentitud, alimenta las protestas",
    "puntos": [
     "La mina Los Bronces, de la inglesa Anglo American, vierte sustancias tóxicas en el Mapocho, que abastece la capital.",
@@ -1772,8 +1855,7 @@ window.NOTICIAS = {
      "c": "La crisis arrancó el 25 de noviembre de madrugada."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/chile/2026-12-24/el-mayor-desastre-ambiental-de-chile-en-el-rio-que-atraviesa-santiago-desata-la-alarma-por-el-consumo-de-agua-y-hortalizas.html"
+   "acceso": "abierto"
   },
   {
    "id": "e49f1340cf",
@@ -1925,12 +2007,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-banco-central-reserva-aprueba-medidas-austeridad-para-2027-1104949.aspx",
    "sintesis": "El Banco Central de Reserva (BCR) aprobó las medidas de austeridad que serán de aplicación obligatoria desde el 1 enero del 2027.",
    "puntos": [
     "El Banco Central de Reserva (BCR) aprobó las medidas de austeridad que serán de aplicación obligatoria desde el 1 enero del 2027."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-banco-central-reserva-aprueba-medidas-austeridad-para-2027-1104949.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "cc62d28259",
@@ -2007,61 +2089,6 @@ window.NOTICIAS = {
     "La Navidad es una de las fechas más especiales del año, una oportunidad para reencontrarse con los seres queridos, expresar cariño y agradecer por los momentos compartidos.",
     "Aquí te damos frases emotivas y muy cercanas para compartir con los más cercanos",
     "EST Guardar Un mensaje navideño puede convertirse en un bonito detalle, incluso cuando la distancia impide compartir la cena o dar un abrazo."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "7e1bbb51e0",
-   "sector": "economia",
-   "titulo": "Techo Propio lanza en Navidad 2.689 bonos de vivienda para construir en terreno propio: montos podrían superar los S/38.610",
-   "resumen": "El Fondo Mivivienda gestionará subsidios no reembolsables equivalentes a seis UIT, con montos adicionales de hasta 17% en ocho departamentos del país. ¿Cuándo comienzan las inscripciones?",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/24/techo-propio-lanza-en-navidad-2689-bonos-de-vivienda-para-construir-en-terreno-propio-montos-podrian-superar-los-s38610/",
-   "fecha": "2026-12-24T13:47:09Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/FY5PHMWMKJFXRCL5MMOKHGM7WM.png?auth=e0a5154decdd1ee6c9a779b3cdbc8eb7ed70a218a2080b471fe141cb2acaacf3&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/24/techo-propio-lanza-en-navidad-2689-bonos-de-vivienda-para-construir-en-terreno-propio-montos-podrian-superar-los-s38610/",
-   "sintesis": "El Fondo Mivivienda gestionará subsidios no reembolsables equivalentes a seis UIT, con montos adicionales de hasta 17% en ocho departamentos del país. El Fondo Mivivienda estableció un tope de 3.496 grupos familiares registrados antes de publicar la lista final de elegibles.",
-   "puntos": [
-    "El Fondo Mivivienda gestionará subsidios no reembolsables equivalentes a seis UIT, con montos adicionales de hasta 17% en ocho departamentos del país.",
-    "El Fondo Mivivienda estableció un tope de 3.496 grupos familiares registrados antes de publicar la lista final de elegibles.",
-    "EST Guardar El Ministerio de Vivienda, Construcción y Saneamiento (MVCS) aprobó la segunda convocatoria nacional del programa Techo Propio para otorgar hasta 2.689 Bonos Familiares Habitacionales (BFH) destinados a familias que construirán una vivienda en un terreno propio."
-   ],
-   "datos": [
-    {
-     "v": "S/38.610",
-     "t": "monto",
-     "c": "Techo Propio lanza en Navidad 2.689 bonos de vivienda para construir en terreno propio: montos podrían superar los S/38.610."
-    },
-    {
-     "v": "S/ 5.500",
-     "t": "monto",
-     "c": "Con una UIT de S/ 5.500 en 2026, el bono regular para 2027 debería superar los…"
-    },
-    {
-     "v": "S/33.000",
-     "t": "monto",
-     "c": "…en 2026, el bono regular para 2027 debería superar los S/33.000 , mientras que el monto máximo para Madre de Dios sería…"
-    },
-    {
-     "v": "S/ 38.610",
-     "t": "monto",
-     "c": "…que el monto máximo para Madre de Dios sería mayor a S/ 38.610 ."
-    },
-    {
-     "v": "17%",
-     "t": "porcentaje",
-     "c": "…equivalentes a seis UIT, con montos adicionales de hasta 17% en ocho departamentos del país."
-    }
    ],
    "acceso": "abierto"
   },
@@ -2187,12 +2214,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-jee-cajamarca-entrega-credencial-a-gobernador-electo-y-exhorta-a-evitar-malas-practicas-1104941.aspx",
    "sintesis": "El Jurado Electoral Especial (JEE) de Cajamarca entregó este miércoles 23 las credenciales a las autoridades electas del Gobierno Regional de Cajamarca para el periodo 2027-2030, encabezado por el gobernador regional Edison Carrasco Olivera y la vicegobernadora Amparo Ramírez…",
    "puntos": [
     "El Jurado Electoral Especial (JEE) de Cajamarca entregó este miércoles 23 las credenciales a las autoridades electas del Gobierno Regional de Cajamarca para el periodo 2027-2030, encabezado por el gobernador regional Edison Carrasco Olivera y la vicegobernadora Amparo Ramírez…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-jee-cajamarca-entrega-credencial-a-gobernador-electo-y-exhorta-a-evitar-malas-practicas-1104941.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "3f8dd2d191",
@@ -2354,6 +2381,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-arbol-navidad-el-espacio-nasa-revela-historia-viral-fotografia-cosmica-1056869.aspx",
    "sintesis": "El Observatorio Chandra nos regaló esta vista de un cúmulo de estrellas hace unos años. Se trata de un árbol de Navidad cósmico, ubicado en nuestra galaxia, la Vía Láctea, a unos 2.500 años luz de la Tierra.",
    "puntos": [
     "El Observatorio Chandra nos regaló esta vista de un cúmulo de estrellas hace unos años.",
@@ -2366,8 +2394,7 @@ window.NOTICIAS = {
      "c": "Se trata de un árbol de Navidad cósmico, ubicado en nuestra galaxia, la Vía Láctea, a unos 2.500 años luz de la Tierra."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-arbol-navidad-el-espacio-nasa-revela-historia-viral-fotografia-cosmica-1056869.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "0bb051e6a6",
@@ -2533,12 +2560,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-embajada-del-peru-francia-clausura-festival-cest-le-perou-paris-1104942.aspx",
    "sintesis": "La Embajada del Perú en Francia clausuró con una singular programación el festival C’est le Pérou en el Théâtre de la Fondation des Alliances Françaises de París.",
    "puntos": [
     "La Embajada del Perú en Francia clausuró con una singular programación el festival C’est le Pérou en el Théâtre de la Fondation des Alliances Françaises de París."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-embajada-del-peru-francia-clausura-festival-cest-le-perou-paris-1104942.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "644fb63d1c",
@@ -2650,34 +2677,6 @@ window.NOTICIAS = {
    "acceso": "restringido"
   },
   {
-   "id": "c97e3aee11",
-   "sector": "coyuntura",
-   "titulo": "Recorrido de Papá Noel EN VIVO HOY: sigue aquí los pasos de Santa Claus desde Google Maps",
-   "resumen": "Recorrido de Papá Noel EN VIVO HOY DESDE Google Maps.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/lima/recorrido-de-papa-noel-en-vivo-hoy-sigue-aqui-los-pasos-de-santa-claus-desde-google-maps-en-directo-lbposting-noticia/",
-   "fecha": "2026-12-24T13:29:34Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/BOEQXHVR6BEFHDNBFFKTJSYWSQ.jpg?auth=972248c1caf7fc9c3f011625c82f951b04467d9ce03126f46aba2ce52b116f82&smart=true&width=1200&height=643",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/lima/recorrido-de-papa-noel-en-vivo-hoy-sigue-aqui-los-pasos-de-santa-claus-desde-google-maps-en-directo-lbposting-noticia/",
-   "sintesis": "Recorrido de Papá Noel EN VIVO HOY DESDE Google Maps. ¡ Papá Noel ya inició su recorrido por Navidad !",
-   "puntos": [
-    "Recorrido de Papá Noel EN VIVO HOY DESDE Google Maps.",
-    "¡ Papá Noel ya inició su recorrido por Navidad !",
-    "Santa Claus sigue su viaje por todo el mundo."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "f4f4dc5cc2",
    "sector": "investigacion",
    "titulo": "Caso Susana Villarán: Fiscalía pide más de 10 años de prisión para Jorge Nieto por lavado de activos en caso OAS",
@@ -2758,13 +2757,13 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-fenomeno-nino-tipo-peligros-naturales-provoca-las-regiones-peru-1096967.aspx",
    "sintesis": "La ocurrencia simultánea de los Fenómenos El Niño Costero y El Niño global en el Perú ocasionan diversos tipos de peligros naturales que afectan la calidad de vida de la población en las diversas regiones. ¿Cuáles son estas amenazas en la costa, sierra y selva?, ¿Qué…",
    "puntos": [
     "La ocurrencia simultánea de los Fenómenos El Niño Costero y El Niño global en el Perú ocasionan diversos tipos de peligros naturales que afectan la calidad de vida de la población en las diversas regiones.",
     "¿Cuáles son estas amenazas en la costa, sierra y selva?, ¿Qué…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-fenomeno-nino-tipo-peligros-naturales-provoca-las-regiones-peru-1096967.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "9679d4f2ba",
@@ -2785,12 +2784,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-alianza-lima-puede-aportar-wilder-cartagena-tras-ser-anunciado-como-fichaje-1104943.aspx",
    "sintesis": "Alianza Lima hizo el anuncio oficial de su primer fichaje para la temporada 2027 se trata del mediocampista Wilder Cartagena, quien regresa al equipo íntimo tras seis años, y cumplirá su tercera etapa en la institución blanquiazul.",
    "puntos": [
     "Alianza Lima hizo el anuncio oficial de su primer fichaje para la temporada 2027 se trata del mediocampista Wilder Cartagena, quien regresa al equipo íntimo tras seis años, y cumplirá su tercera etapa en la institución blanquiazul."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-alianza-lima-puede-aportar-wilder-cartagena-tras-ser-anunciado-como-fichaje-1104943.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "a2a38b84f3",
@@ -3854,43 +3853,6 @@ window.NOTICIAS = {
    "acceso": "restringido"
   },
   {
-   "id": "4c6cdd245a",
-   "sector": "mundo",
-   "titulo": "Caricatura diaria: jueves 24 de diciembre",
-   "resumen": "Un dibujo que habla de las últimas noticias y acontecimientos.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
-   "fecha": "2026-12-24T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/cartoons/6b28456949cf957b9dbaa19a/master/pass/A62466.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "Daily Cartoon: Thursday, December 24th",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
-   "sintesis": "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens. Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
-   "puntos": [
-    "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens.",
-    "Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
-    "Enter the Cartoon Caption Contest for a chance to appear in the magazine."
-   ],
-   "datos": [
-    {
-     "v": "24 de diciembre",
-     "t": "fecha",
-     "c": "Caricatura diaria: jueves 24 de diciembre."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "e146ef857c",
    "sector": "mundo",
    "titulo": "Notas de un año de escucha obsesiva",
@@ -3947,6 +3909,43 @@ window.NOTICIAS = {
     "Johnathan Appel and Madeline Goetz jokingly imagine other characters in the Nativity scene, with illustrations by Emily Flake.",
     "A freaked-out innkeeper who would have given them an actual room if he’d known this was gonna happen",
     "Little Drummer Boy who’s seeing a real live birth for the first time and is having trouble focussing on the tempo"
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "4c6cdd245a",
+   "sector": "mundo",
+   "titulo": "Caricatura diaria: jueves 24 de diciembre",
+   "resumen": "Un dibujo que habla de las últimas noticias y acontecimientos.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
+   "fecha": "2026-12-24T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/cartoons/6b28456949cf957b9dbaa19a/master/pass/A62466.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Daily Cartoon: Thursday, December 24th",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
+   "sintesis": "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens. Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
+   "puntos": [
+    "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens.",
+    "Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
+    "Enter the Cartoon Caption Contest for a chance to appear in the magazine."
+   ],
+   "datos": [
+    {
+     "v": "24 de diciembre",
+     "t": "fecha",
+     "c": "Caricatura diaria: jueves 24 de diciembre."
+    }
    ],
    "acceso": "abierto"
   },
@@ -4263,12 +4262,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/america-colombia/2026-12-24/de-la-espriella-se-mira-en-el-espejo-de-la-baja-popularidad-de-la-nueva-derecha-en-sudamerica.html",
    "sintesis": "El presidente de Colombia recibe una rechifla en el estadio de Barranquilla, mientras que el chileno Kast y la peruana Fujimori atraviesan crisis de aprobación",
    "puntos": [
     "El presidente de Colombia recibe una rechifla en el estadio de Barranquilla, mientras que el chileno Kast y la peruana Fujimori atraviesan crisis de aprobación"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://elpais.com/america-colombia/2026-12-24/de-la-espriella-se-mira-en-el-espejo-de-la-baja-popularidad-de-la-nueva-derecha-en-sudamerica.html"
+   "acceso": "restringido"
   },
   {
    "id": "a71fbda16e",
@@ -4289,6 +4288,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html",
    "sintesis": "El proceso contra el escritor mexicano por apología del delito ha quedado sobreseído tras la ola de indignación que generó su imputación por haber escrito una novela de vampiros que supuestamente inspiró a un feminicida Tras cinco días de incertidumbre, el escritor Sergio-Jesús Rodríguez es, desde este miércoles, un hombre “feliz y libre”: es el día en que la Fiscalía de Jalisco ha decidido rectificar y solicitar el sobreseimiento del proceso contra él, quien había sido acusado de apología del delito.",
    "puntos": [
     "El proceso contra el escritor mexicano por apología del delito ha quedado sobreseído tras la ola de indignación que generó su imputación por haber escrito una novela de vampiros que supuestamente inspiró a un feminicida",
@@ -4307,8 +4307,7 @@ window.NOTICIAS = {
      "c": "Sergio-Jesús Rodríguez, tapatío de 59 años, se gana la vida vendiendo sus libros por apenas unos…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/mexico/2026-12-24/sergio-jesus-rodriguez-tanto-la-jueza-como-los-jovenes-que-me-detuvieron-estaban-desconcertados.html"
+   "acceso": "abierto"
   },
   {
    "id": "81efe7d9b2",
@@ -4357,6 +4356,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/us/2026-12-24/la-mala-racha-de-huang-trump-lutnick-y-otros-amos-del-universo.html",
    "sintesis": "La era Trump trajo la revancha del hombre fuerte, pero algo parece estar cambiando. Quizás estos hombres no hayan perdido todavía el poder, pero han empezado a perder la impunidad",
    "puntos": [
     "La era Trump trajo la revancha del hombre fuerte, pero algo parece estar cambiando.",
@@ -4375,8 +4375,7 @@ window.NOTICIAS = {
      "c": "En el Senado, el resultado fue 98-1.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2026-12-24/la-mala-racha-de-huang-trump-lutnick-y-otros-amos-del-universo.html"
+   "acceso": "abierto"
   },
   {
    "id": "42da474c5e",
@@ -4468,7 +4467,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/cambios-vejez-salud-mental.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "sintesis": "Estos son los cambios que trae la vejez a la salud mental The New York Times",
    "puntos": [
     "Estos son los cambios que trae la vejez a la salud mental The New York Times"
@@ -4807,6 +4806,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/icon-design/arquitectura/2026-12-24/el-ejercito-de-estados-unidos-vigilando-a-papa-noel-historia-de-un-error-convertido-en-tradicion.html",
    "sintesis": "¿Qué hacen los satélites de seguridad estadounidenses monitorizando el camino de un ser mitológico y unos renos voladores? Seguir la corriente a un equívoco de hace más de 70 años",
    "puntos": [
     "¿Qué hacen los satélites de seguridad estadounidenses monitorizando el camino de un ser mitológico y unos renos voladores?",
@@ -4825,8 +4825,7 @@ window.NOTICIAS = {
      "c": "…destacamento bajo su mando se dedicaría, al menos hasta el 24 de diciembre, a contestar en nombre de Papá Noel, tarea bastante menos…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/icon-design/arquitectura/2026-12-24/el-ejercito-de-estados-unidos-vigilando-a-papa-noel-historia-de-un-error-convertido-en-tradicion.html"
+   "acceso": "abierto"
   },
   {
    "id": "6b692ec4ba",
@@ -4847,14 +4846,14 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/smoda/feminismo/2026-12-24/de-villana-a-icono-por-que-ahora-todos-le-dan-la-razon-a-britney-spears.html",
    "sintesis": "La negativa de Justin Timberlake a pedir perdón en su documental ha reavivado el apoyo de la gente a la cantante, a la que antes repudió Cualquier historia necesita la presencia de la figura del héroe y del villano; por descontado, en la cultura pop, generadora experta de relatos de toda índole, las cosas no son diferentes.",
    "puntos": [
     "La negativa de Justin Timberlake a pedir perdón en su documental ha reavivado el apoyo de la gente a la cantante, a la que antes repudió",
     "Cualquier historia necesita la presencia de la figura del héroe y del villano; por descontado, en la cultura pop, generadora experta de relatos de toda índole, las cosas no son diferentes.",
     "Por eso, cuando se resquebrajó la mediática pareja formada por Britney Spears y Justin Timberlake, los medios se apresuraron a otorgar a cada uno un papel predeterminado en un relato de desamor que se convirtió en materia de debate internacional."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/smoda/feminismo/2026-12-24/de-villana-a-icono-por-que-ahora-todos-le-dan-la-razon-a-britney-spears.html"
+   "acceso": "abierto"
   },
   {
    "id": "4f878745e7",
@@ -4875,6 +4874,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/icon/2026-12-24/la-gordofobia-va-a-por-los-hombres-la-igualdad-no-era-someterlos-a-ellos-al-mismo-escrutinio-que-a-ellas.html",
    "sintesis": "El físico de Zohran Mamdani, Lucas Bravo o Jason Momoa ha sido en los últimos meses objeto de crítica en medios de comunicación y redes sociales con una crueldad que iguala la que se ha usado históricamente contra las mujeres El caso de Mamdani y las críticas que ha recibido tras ganar unos kilos de peso ha sido objeto de conversación estas últimas semanas.",
    "puntos": [
     "El físico de Zohran Mamdani, Lucas Bravo o Jason Momoa ha sido en los últimos meses objeto de crítica en medios de comunicación y redes sociales con una crueldad que iguala la que se ha usado históricamente contra las mujeres",
@@ -4888,8 +4888,7 @@ window.NOTICIAS = {
      "c": "…qué, cuándo y por quién) dictamina que aproximadamente el 40% de los hombres que participaron en la muestra declararon…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/icon/2026-12-24/la-gordofobia-va-a-por-los-hombres-la-igualdad-no-era-someterlos-a-ellos-al-mismo-escrutinio-que-a-ellas.html"
+   "acceso": "abierto"
   },
   {
    "id": "17aa78f8ac",
@@ -4910,6 +4909,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/gente/2026-12-24/asi-ha-cambiado-el-exito-de-emily-in-paris-la-vida-de-sus-protagonistas.html",
    "sintesis": "Más o menos conocidos, los actores principales de la serie de Netflix, que acaba de estrenar su sexta y última temporada, han visto despegar sus carreras internacionalmente. De primeros papeles en el cine a roles en puestos de producción, y algunos también se han convertido en protagonistas de titulares por su vida privada",
    "puntos": [
     "Más o menos conocidos, los actores principales de la serie de Netflix, que acaba de estrenar su sexta y última temporada, han visto despegar sus carreras internacionalmente.",
@@ -4943,8 +4943,7 @@ window.NOTICIAS = {
      "c": "Este 24 de diciembre se estrena la sexta y última entrega de una serie sobre la…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/gente/2026-12-24/asi-ha-cambiado-el-exito-de-emily-in-paris-la-vida-de-sus-protagonistas.html"
+   "acceso": "abierto"
   },
   {
    "id": "2477e3b765",
@@ -4991,14 +4990,14 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/estilo-de-vida/2026-12-24/el-espejismo-de-la-multitarea-por-que-nos-empenamos-en-hacer-varias-cosas-a-la-vez.html",
    "sintesis": "¿Es posible prestar atención a una serie mientras consultamos el móvil continuamente? ¿Necesitamos estar entretenidos incluso cuando realizamos tareas cotidianas?",
    "puntos": [
     "¿Es posible prestar atención a una serie mientras consultamos el móvil continuamente?",
     "¿Necesitamos estar entretenidos incluso cuando realizamos tareas cotidianas?",
     "Mil cosas , la última novela de Juan Tallón, es un tobogán por el que el lector desciende horrorizado."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/estilo-de-vida/2026-12-24/el-espejismo-de-la-multitarea-por-que-nos-empenamos-en-hacer-varias-cosas-a-la-vez.html"
+   "acceso": "abierto"
   },
   {
    "id": "3fe0ad2893",
@@ -5295,6 +5294,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/argentina/2026-12-24/milei-entra-en-modo-reeleccion-si-no-hay-fraude-les-ganamos.html",
    "sintesis": "El presidente argentino minimiza la recesión que atraviesa el país, se contradice sobre $Libra y arremete contra el kirchnerismo: “Son una banda de forajidos” Javier Milei minimizó este miércoles la recesión que atraviesa Argentina y se mostró convencido de sus posibilidades para ser reelegido en las elecciones presidenciales de 2027.",
    "puntos": [
     "El presidente argentino minimiza la recesión que atraviesa el país, se contradice sobre $Libra y arremete contra el kirchnerismo: “Son una banda de forajidos”",
@@ -5313,8 +5313,7 @@ window.NOTICIAS = {
      "c": "La entrevista, difundida por el canal de streaming Gelatina, fue vista en vivo por más de 700.000 personas.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/argentina/2026-12-24/milei-entra-en-modo-reeleccion-si-no-hay-fraude-les-ganamos.html"
+   "acceso": "abierto"
   },
   {
    "id": "f231fd0037",
@@ -6144,14 +6143,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278",
    "sintesis": "El mandatario hizo el anuncio una semana después de reunirse con su par Xi Jinping, y mientras decide si promulgará nuevas restricciones a las exportaciones de chips a China. \"Estados Unidos acaba de acordar una prórroga de seis meses de nuestro acuerdo comercial .",
    "puntos": [
     "El mandatario hizo el anuncio una semana después de reunirse con su par Xi Jinping, y mientras decide si promulgará nuevas restricciones a las exportaciones de chips a China.",
     "\"Estados Unidos acaba de acordar una prórroga de seis meses de nuestro acuerdo comercial .",
     "Había preocupación al respecto, pero se ha acordado esta extensión de seis meses; además, vamos a implementar algunos avances que permitirán a ambas partes evitar una mayor escalada."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/estados-unidos-y-china-extienden-su-tregua-arancelaria-por-seis-meses/a-80290278"
+   "acceso": "abierto"
   },
   {
    "id": "18cb06f931",
@@ -6665,7 +6664,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/23/espanol/estados-unidos/venezuela-trump-rodriguez-machado.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "sintesis": "UU. ejerce el control sobre Venezuela The New York Times",
    "puntos": [
     "UU. ejerce el control sobre Venezuela The New York Times"
@@ -8163,16 +8162,16 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "6e4df7f066",
+   "id": "fc92639d33",
    "sector": "mundo",
-   "titulo": "Elizabeth Metzger lee Jean Valentine",
-   "resumen": "La poeta se une a Kevin Young para leer y discutir “The Cricket”, de Jean Valentine, y su propio poema “As We Made Him”.",
+   "titulo": "La Navidad ha muerto",
+   "resumen": "En la era de las redes sociales y la A.I. no hay magia ni misterio. Ya no hay milagros navideños.",
    "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/podcast/poetry/elizabeth-metzger-reads-jean-valentine",
+   "url": "https://www.newyorker.com/humor/shouts-murmurs/christmas-is-dead",
    "fecha": "2026-12-23T11:00:00Z",
    "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b2978b73fa37ea8b5b7dbb2/master/pass/Metzger_Yvette_Roman(2).jpeg",
+   "imagen": "https://media.newyorker.com/photos/6b258f418694c53fc2986bb1/master/pass/Shouts---Christmas-Is-Dead---GettyImages-172168638.jpg",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -8181,16 +8180,16 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
-   "titulo_original": "Elizabeth Metzger Reads Jean Valentine",
+   "titulo_original": "Christmas Is Dead",
    "traducido": true,
-   "url_medio": "https://www.newyorker.com/podcast/poetry/elizabeth-metzger-reads-jean-valentine",
-   "sintesis": "On The New Yorker’s Poetry Podcast, the poet Elizabeth Metzger joins Kevin Young to read and discuss “The Cricket,” by Jean Valentine, and her own poem “As We Made Him.” Search Search Open Navigation Menu Menu The New Yorker Poetry Podcast Elizabeth Metzger Reads Jean Valentine With Kevin Young December 23, 2026 Save this story Save this story Save this story Save this story Listen and subscribe: Apple | Spotify | Wherever You Listen",
+   "sintesis": "Shouts & Murmurs by Christopher Gangemi: In the age of social media and A.I. there’s no magic, no mystery. RAG is a mysterious supplement—a purported aphrodisiac and life extender that’s been trending on the dark web.",
    "puntos": [
-    "On The New Yorker’s Poetry Podcast, the poet Elizabeth Metzger joins Kevin Young to read and discuss “The Cricket,” by Jean Valentine, and her own poem “As We Made Him.”",
-    "Search Search Open Navigation Menu Menu The New Yorker Poetry Podcast Elizabeth Metzger Reads Jean Valentine With Kevin Young December 23, 2026 Save this story Save this story Save this story Save this story Listen and subscribe: Apple | Spotify | Wherever You Listen",
-    "Elizabeth Metzger joins Kevin Young to read and discuss “ The Cricket ,” by Jean Valentine, and her own poem “ As We Made Him .” Metzger is the author of the collections “ The Going Is Forever ,” “ Lying In ,” and “ The Spirit Papers ,” which won the Juniper Prize for Poetry."
+    "Shouts & Murmurs by Christopher Gangemi: In the age of social media and A.I. there’s no magic, no mystery.",
+    "RAG is a mysterious supplement—a purported aphrodisiac and life extender that’s been trending on the dark web.",
+    "A week later, a three-year-old YouTuber known for unboxing dinosaur toys was lost in the Arctic Ocean after using A.I. navigation software on a much ballyhooed journey to Santa’s workshop."
    ],
-   "acceso": "abierto"
+   "acceso": "abierto",
+   "url_medio": "https://www.newyorker.com/humor/shouts-murmurs/christmas-is-dead"
   },
   {
    "id": "1f27d952d5",
@@ -8457,7 +8456,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/23/espanol/estados-unidos/deportados-avion-ecuador.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -9482,7 +9481,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-/1796766378075408/",
+   "url_medio": "https://www.facebook.com/reel/1796766378075408/",
    "acceso": "sin_verificar"
   },
   {
@@ -9582,7 +9581,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-advirti/30180744098217407/",
+   "url_medio": "https://www.facebook.com/reel/30180744098217407/",
    "acceso": "sin_verificar"
   },
   {
@@ -9769,6 +9768,30 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2026/12/21/pamela-lopez-saca-a-su-fandom-del-concurso-y-samuel-suarez-le-responde-nadie-le-pidio-que-participen/"
+  },
+  {
+   "id": "251d3a8955",
+   "sector": "nino",
+   "titulo": "El Niño entre nosotros, por Rosa María Palacios",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNnJDcFEtVjhSb3lqUTlaSWxKaGFkaXFlZTJKM000dy1iaWVsT3JsaVRWUjBEa2h4ODE4dXYwWG1JNndubnZXclhLemVXQ1NxdXlxckdjXzZUbm16WFFSSVJPaUI4cFczMHJocUh1MTZRSTkwbnN4U2FtNTNCYmh4bjZvSFJfWkFZVFI1VWFEcTdTM19KNEpQNWJmamrSAaIBQVVfeXFMTVh6WHYyenpzX2tHdXUxZkxuOVhuNzlzTW1XbFJGS3hBeUR1MjF3aVV0OWw3YnRGS2gwUmZTV2Y0YTJpY3liVmpLVG4xbjJmRGd1ZzFPZHN4MmhFMTBsZi1zWi1nZ0R2a1NGVDVoSllhSTdlZHZRNmhYc3RSLWc0NWF6TklscF9lNjFlMHJHZDlZUERlNmRJUVNrSURYRXJNS29n?oc=5",
+   "fecha": "2026-12-20T19:47:42Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "imagen_intentos": 1,
+   "url_medio": "https://larepublica.pe/opinion/2026/12/20/el-nino-entre-nosotros-por-rosa-maria-palacios-1882180",
+   "acceso": "sin_verificar"
   },
   {
    "id": "d119b477ea",
@@ -10039,7 +10062,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "imagen_intentos": 1,
+   "imagen_intentos": 2,
    "url_medio": "https://peru21.pe/tecnologia/escolar-peruano-de-10-anos-gana-premio-mundial-con-robot-de-inteligencia-artificial/",
    "datos": [
     {
@@ -10561,7 +10584,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://peru21.pe/peru/enfen-el-nino-costero-sin-precedentes-podria-extenderse-video/",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -11006,61 +11029,6 @@ window.NOTICIAS = {
      "v": "9 de diciembre",
      "t": "fecha",
      "c": "…y Cambio Climático para América Latina , presentado este 9 de diciembre, mientras varios países de la región afrontan las…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "2a23cf6889",
-   "sector": "nino",
-   "titulo": "Iquitos, una de las ciudades donde el calor cobra más vidas en el Perú, afronta El Niño sin estar preparada",
-   "resumen": "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta marzo de 2027. Una investigación internacional estimó que el 16,8 % de las muertes en la capital de Loreto entre 2002 y 2015…",
-   "fuente": "Salud con Lupa",
-   "url": "https://saludconlupa.com/noticias/iquitos-una-de-las-ciudades-donde-el-calor-cobra-mas-vidas-en-el-peru-afronta-el-nino-sin-estar-preparada/",
-   "fecha": "2026-12-08T20:00:00Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://saludconlupa.com/media/images/scl_portada_vista_aerea_iquitos.2e16d0ba.fill-1800x945.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://saludconlupa.com/noticias/iquitos-una-de-las-ciudades-donde-el-calor-cobra-mas-vidas-en-el-peru-afronta-el-nino-sin-estar-preparada/",
-   "sintesis": "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta… 908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?",
-   "puntos": [
-    "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta…",
-    "908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?",
-    "Una investigación internacional estimó que el 16,8 % de las muertes en la capital de Loreto entre 2002 y 2015 fueron atribuibles al calor, la mayor proporción entre las 23 ciudades peruanas estudiadas."
-   ],
-   "datos": [
-    {
-     "v": "16,8 %",
-     "t": "porcentaje",
-     "c": "Una investigación internacional estimó que el 16,8 % de las muertes en la capital de Loreto entre 2002 y 2015…"
-    },
-    {
-     "v": "11,3 %",
-     "t": "porcentaje",
-     "c": "Le siguen Pucallpa (11,3 %) y, a considerable distancia, Chincha Alta (3,1 %)."
-    },
-    {
-     "v": "3,1 %",
-     "t": "porcentaje",
-     "c": "Le siguen Pucallpa (11,3 %) y, a considerable distancia, Chincha Alta (3,1 %)."
-    },
-    {
-     "v": "0,5 %",
-     "t": "porcentaje",
-     "c": "En Lima, la proporción fue del 0,5 %, mientras que en el conjunto de las ciudades latinoamericanas estudiadas fue de alrededor del 0,67 %."
-    },
-    {
-     "v": "0,67 %",
-     "t": "porcentaje",
-     "c": "En Lima, la proporción fue del 0,5 %, mientras que en el conjunto de las ciudades latinoamericanas estudiadas fue de alrededor del 0,67 %."
     }
    ],
    "acceso": "abierto"
@@ -12180,26 +12148,10 @@ window.NOTICIAS = {
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-24T14:46:57Z",
+  "comprobado": "2026-12-24T14:49:24Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-17T21:11:12Z",
-   "fuentes_ok": 28,
-   "fuentes": 28,
-   "nuevas": 381,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": []
-  },
   {
    "t": "2026-12-18T00:30:44Z",
    "fuentes_ok": 25,
@@ -12701,6 +12653,24 @@ window.NOTICIAS = {
    "sin_datos": [
     "Hildebrandt en sus trece"
    ]
+  },
+  {
+   "t": "2026-12-24T14:48:35Z",
+   "fuentes_ok": 28,
+   "fuentes": 28,
+   "nuevas": 378,
+   "notas": 321,
+   "descartes": {
+    "fecha en el futuro": 1
+   },
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": []
   }
  ]
 };
