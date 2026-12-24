@@ -389,6 +389,7 @@
       ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
       if (!this.demo) for (const a of this.autos) if (a.activo && !a.humano) {
         const x = X(CN.lerp(a.px, a.x, al), CN.lerp(a.py, a.y, al)), y = Y(CN.lerp(a.px, a.x, al), CN.lerp(a.py, a.y, al), a.z) - 62, f = CN.clamp(a.vida / a.vidaMax, 0, 1);
+        const cara = CN.CARAS[a.p.id]; if (cara) ctx.drawImage(cara, x - 23, y - 48, 46, 46);
         ctx.fillStyle = 'rgba(24,12,30,.8)'; ctx.fillRect(x - 24, y, 48, 7); ctx.fillStyle = f > 0.5 ? '#7be04b' : f > 0.25 ? '#ffc12e' : '#ff4f5e'; ctx.fillRect(x - 22.5, y + 1.5, 45 * f, 4);
       }
       ctx.font = '800 19px "Arial Black", Arial, sans-serif'; ctx.lineWidth = 5; ctx.lineJoin = 'round'; ctx.strokeStyle = 'rgba(24,12,30,.9)';

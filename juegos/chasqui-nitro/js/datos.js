@@ -25,6 +25,20 @@
       vel: 9, ace: 6, man: 6, arm: 5, masa: 1.25, arma: 'arco',
       bio: 'Autómata de porcelana, dueña del Consorcio Herrumbre y de casi todos los enchufes de la costa.' },
   ];
+  /* Retratos: `cara` es el centro del rostro y el radio del recorte, en fracciones de la imagen. */
+  CN.VERSION = 5;
+  CN.img = (id) => 'img/' + id + '.webp?v=' + CN.VERSION;
+  const CARA = { killa: [0.62, 0.36, 0.3], rumi: [0.41, 0.36, 0.31], wayra: [0.42, 0.31, 0.32], grillete: [0.57, 0.24, 0.24], fumarola: [0.44, 0.37, 0.32], ohm: [0.58, 0.54, 0.28] };
+  CN.CARAS = {};                                // recortes redondos listos para dibujar en pista
+  for (const p of CN.PILOTOS) {
+    const im = new Image();
+    im.onload = () => {
+      const c = document.createElement('canvas'), g = c.getContext('2d'), [x, y, r] = CARA[p.id], n = im.naturalWidth; c.width = c.height = 128;
+      g.beginPath(); g.arc(64, 64, 58, 0, 7); g.save(); g.clip(); g.drawImage(im, (x - r) * n, (y - r) * n, 2 * r * n, 2 * r * n, 4, 4, 120, 120); g.restore();
+      g.lineWidth = 9; g.strokeStyle = '#1a0a29'; g.stroke(); g.lineWidth = 5; g.strokeStyle = p.color; g.stroke(); CN.CARAS[p.id] = c;
+    };
+    im.src = CN.img(p.id);
+  }
   CN.piloto = (id) => CN.PILOTOS.find((p) => p.id === id);
   CN.BANDOS = { chasqui: 'Los Chasquis', herrumbre: 'Consorcio Herrumbre' };
 
