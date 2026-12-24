@@ -27,6 +27,11 @@ window.JUEGOS = [
     texto: 'Acción y plataformas con robots que abordas o abandonas a pie. Tres mundos, tres jefes y mini mapa.',
   },
   {
+    id: 'chasqui-nitro', nombre: 'Chasqui Nitro', genero: 'Carreras', url: 'chasqui-nitro/',
+    imagen: 'img/chasqui-nitro.webp', equipos: ['PC', 'Celular'], jugadores: '1',
+    texto: 'Carreras y combate en vista isométrica: seis pilotos armados, cuatro pistas, batalla, taller de mejoras y tres dificultades.',
+  },
+  {
     id: 'memoria', nombre: 'Juego de Memoria', genero: 'Memoria', url: 'memoria/',
     imagen: 'img/memoria.webp', equipos: ['PC', 'Celular'], jugadores: '1',
     texto: 'Encuentra las parejas de cartas.',
