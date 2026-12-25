@@ -1,0 +1,155 @@
+# nombre|media|pos|cm|tono|pelo|color|barba (bigote,menton,mejilla)|extras|festejo
+Lionel Messi|89|FW|170|.26|corto4|#4b3120|.75,.95,.8|bc=#6e4325;ed=.55;tD=1;ce=3;f=.2;narizAncho=.35;narizAlto=.25;narizPunta=-.2;mandibula=.35;cara_oval=.4;ojoTam=-.25;mejillaInt=.2;bocaAncho=-.1|cielo
+Cristiano Ronaldo|87|FW|187|.38|corto1|#1a1310|.08,.08,.08|ed=.5;f=.7;ce=1;oj=1;mandibula=.7;cara_square=.35;grasa=-.6;pomulo=.5;mentonAncho=.35;narizAlto=.15;ojoAlto=-.2;hoyuelo=.3;an=1.04|salta180
+Neymar|86|FW|175|.44|corto4|#17110e|.7,.8,.35|f=.8;tI=1;tD=1;ce=0;cara_triangular=-.2;narizAncho=.25;bocaAncho=.25;pomulo=.3;labioInf=.3;ojoSep=.1|salsa
+Kylian Mbappé|92|FW|178|.74||#120d0b|.12,.15,.05|afr=.8;f=.55;ce=5;cara_oval=.4;narizAncho=.3;labioInf=.3;labioSup=.2;frenteAlto=.35;mentonAlto=.2;mejilla=.2|brazosCruzados
+Erling Haaland|92|FW|195|.06|cola|#dcc081|0,0,0|ceF=.35;cc=#b99b62;oj=2;cara_rectangular=.6;mandibula=.55;mentonAlto=.35;prognato=.3;ojoTam=-.35;cejaZ=.4;labioSup=-.4;labioInf=-.1;narizPuente=.3;an=1.08;craneo=.45|dormir
+Lamine Yamal|92|FW|180|.53|afro|#1c1411|.22,.05,0|afr=.3;ce=2;pel=.9,.8,.9;mentonAncho=-.35;cara_oval=.4;narizAncho=.3;labioInf=.35;labioSup=.2;ojoTam=.2;grasa=-.4;altoCab=.15|puno
+Vinícius Júnior|90|FW|176|.85||#0f0b0a|.3,.25,.05|afr=1;f=.7;ce=5;narizAncho=.45;bocaAncho=.4;labioInf=.3;frenteAlto=.3;cara_oval=.3;pomulo=.3|salsa
+Jude Bellingham|89|MF|186|.64|corto2|#1b1310|.35,.4,.25|afr=.5;f=.75;pel=.96,.75,.92;ce=2;cara_rectangular=.3;narizAncho=.2;labioInf=.25;mandibula=.25|abiertos
+Harry Kane|90|FW|188|.16|corto1|#6d4c33|.5,.6,.5|bc=#7b5638;f=.35;ce=0;mentonAncho=.45;prognato=.4;cara_rectangular=.35;narizAlto=.2;ojoTam=-.2;edad=.2|puno
+Mohamed Salah|86|FW|175|.5|afro|#1a1310|.9,1,.95|ce=2;pel=1,.8,1;narizAlto=.3;narizAncho=.2;cara_oval=.3;pomulo=.3;edad=.25|cielo
+Kevin De Bruyne|85|MF|181|.05|corto1|#c78b55|.2,.25,.15|cc=#b27a48;bc=#c08048;oj=2;mejilla=.35;cara_oval=.25;edad=.25;narizPunta=.2;ceF=.6;f=.2|cielo
+Thibaut Courtois|89|GK|200|.16|corto1|#4a3423|.45,.5,.4|cara_rectangular=.6;narizAlto=.45;narizGiba=.3;mentonAlto=.3;ojoSep=-.2;grasa=-.3|puno
+Luka Modrić|83|MF|172|.14|largo|#8a6844|.25,.3,.2|ed=.6;pel=.93,.96,.9;v=#ffffff;narizAlto=.6;narizGiba=.45;narizPunta=-.3;cara_triangular=.35;mentonAncho=-.4;grasa=-.6;ojoTam=-.2;an=.94|corazon
+Robert Lewandowski|84|FW|185|.16|corto1|#2f2118|.1,.12,.1|oj=2;cara_square=.35;mandibula=.45;edad=.3;narizAlto=.2;pomulo=.4;f=.4|brazosCruzados
+Antoine Griezmann|84|FW|176|.15|medio|#a07a4c|.35,.4,.25|oj=2;pel=.92,.86,.92;narizAlto=.2;mentonAncho=-.2;cara_oval=.3;edad=.2|corazon
+Vitinha|90|MF|172|.24|corto1|#2a1d15|.55,.6,.5|cara_round=.25;narizAlto=.2;ce=0;f=.4|corazon
+Ousmane Dembélé|90|FW|178|.78|corto4|#130e0c|.35,.4,.1|afr=.85;f=.7;pel=.95,.8,.95;narizAncho=.2;grasa=-.5;cara_triangular=.3;ojoTam=.25;labioInf=.3|saltos
+Achraf Hakimi|89|DF|181|.48||#17110e|.7,.75,.5|afr=.25;f=.6;ce=2;narizAncho=.2;cara_oval=.3;labioInf=.2|baile
+Pedri|90|MF|174|.26|corto2|#2b1d15|.15,.15,.08|pel=.95,.88,.95;narizAlto=.3;mentonAncho=-.2;cara_oval=.3;mejillaInt=.3;ce=2|abiertos
+Rodri|89|MF|191|.2|corto1|#2f2118|.12,.12,.1|cara_rectangular=.4;mentonAlto=.25;narizAlto=.25;f=.3|puno
+Raphinha|88|FW|176|.44|corto2|#18110e|.6,.65,.3|f=.7;pel=.94,.76,.94;tI=1;grasa=-.4;narizAncho=.15;cara_triangular=.25;pomulo=.4|puno
+Jamal Musiala|88|MF|184|.6|afro|#1b1310|.1,.1,.03|afr=.45;pel=.9,.8,.9;f=.3;cara_oval=.4;grasa=-.5;labioInf=.2|cielo
+Florian Wirtz|87|MF|177|.12|corto2|#7a5b3e|.08,.08,.05|oj=2;pel=.94,.86,.94;cara_oval=.3;narizPunta=.2;ceF=.7|puno
+Martin Ødegaard|87|MF|178|.09|corto1|#8f6c48|.05,.05,.03|oj=2;cara_triangular=.3;ojoTam=.2;ceF=.7;narizPunta=.2;mentonAncho=-.2|saluda
+Bukayo Saka|88|FW|178|.78|corto4|#120d0b|.25,.3,.05|afr=.9;f=.75;pel=.95,.72,.95;narizAncho=.4;mejilla=.35;cara_round=.25;labioInf=.3|calma
+Declan Rice|89|MF|188|.18|corto2|#4a3423|.3,.35,.25|pel=.95,.82,.95;f=.5;cara_rectangular=.3;mandibula=.3;narizAlto=.15|puno
+Cole Palmer|87|MF|189|.17|corto4|#5b4330|.03,.03,0|f=.8;oj=1;cara_oval=.45;ojoTam=-.15;parpado=.3;ceF=.7;grasa=-.3|brazosCruzados
+Phil Foden|85|MF|171|.13|corto4|#5e4530|.05,.05,.02|f=.85;pel=.95,.8,.95;oj=2;ceF=.7;cara_oval=.3;mentonAncho=-.2|abiertos
+Federico Valverde|89|MF|182|.2|corto1|#3f2c1f|.2,.25,.2|f=.4;mandibula=.45;cara_rectangular=.35;narizAlto=.2;ojoTam=-.2|puno
+Darwin Núñez|82|FW|187|.36|mono|#1b1310|.6,.7,.5|craneo=.9;cara_rectangular=.4;narizAncho=.15;pomulo=.4;grasa=-.4|senala
+Luis Díaz|88|FW|180|.6|corto4|#120d0b|.35,.35,.05|afr=.4;f=.6;grasa=-.8;pomulo=.6;mejillaInt=-.3;narizAncho=.25;bocaAncho=.3;ed=.25;cara_triangular=.3|salsa
+James Rodríguez|82|MF|180|.34|corto1|#1d1512|.45,.5,.35|f=.5;mandibula=.3;cara_square=.25;ce=2;tI=.7|salsa
+Paolo Guerrero|76|FW|185|.46|corto4|#15100e|.35,.4,.2|ed=.65;f=.8;pomulo=.6;grasa=-.5;narizAncho=.2;mandibula=.45;cara_rectangular=.4;ojoTam=-.25;ce=2;tI=.8|puno
+Gianluca Lapadula|77|FW|178|.2|corto4|#2a1d16|.8,.95,.9|ed=.3;f=.7;cara_oval=.3;narizAlto=.3;ce=2;tD=.8|rodillas
+Pedro Gallese|77|GK|189|.42|corto4|#17110e|.3,.35,.15|f=.7;cara_square=.3;narizAncho=.25;mejilla=.2;edad=.2;ce=2|cielo
+Renato Tapia|77|MF|185|.6|corto4|#120d0b|.5,.6,.4|afr=.5;f=.8;pel=.95,.7,.95;cara_square=.25;narizAncho=.3|cielo
+Luis Advíncula|75|DF|178|.82||#0f0b0a|.35,.4,.15|afr=.9;f=.5;ed=.3;narizAncho=.4;pomulo=.4;grasa=-.4|saltos
+André Carrillo|77|MF|180|.72|corto4|#100c0a|.5,.6,.3|afr=.7;f=.7;pel=.95,.68,.95;ed=.25;narizAncho=.3;grasa=-.4|calma
+Edison Flores|75|FW|170|.52|corto2|#16100d|.2,.2,.05|asi=.25;f=.5;pel=.95,.8,.95;narizAncho=.3;cara_round=.3;orejaSep=.3|corazon
+Yoshimar Yotún|75|MF|172|.5|corto1|#15100d|.3,.35,.1|asi=.3;ed=.35;f=.5;narizAncho=.3;cara_round=.25|senala
+Piero Quispe|75|MF|166|.52|corto2|#14100d|.05,.05,0|asi=.35;f=.4;pel=.95,.86,.95;cara_round=.3;narizAncho=.2|corazon
+Alex Valera|75|FW|181|.58|corto4|#120d0b|.3,.35,.1|afr=.25;f=.7;narizAncho=.35;pomulo=.3|rodillas
+Bryan Reyna|74|FW|172|.56|corto4|#14100d|.25,.25,.05|asi=.2;f=.8;narizAncho=.3;grasa=-.4|salsa
+Andy Polo|74|FW|175|.76|corto4|#100c0a|.35,.4,.15|afr=.75;f=.75;pel=.95,.7,.95;narizAncho=.35|saltos
+Marcos López|76|DF|176|.55|corto4|#15100d|.15,.15,.05|asi=.2;f=.7;narizAncho=.25|puno
+Miguel Araujo|74|DF|185|.74||#100c0a|.4,.5,.25|afr=.7;f=.5;narizAncho=.35;mandibula=.3|cielo
+Oliver Sonne|76|DF|184|.24|corto2|#5a4029|.3,.35,.25|oj=1;pel=.95,.88,.95;cara_oval=.3|puno
+Kevin Quevedo|73|FW|180|.62|corto4|#110d0b|.25,.3,.1|afr=.45;f=.8;narizAncho=.3|baile
+Joao Grimaldo|75|FW|180|.6|corto4|#120d0b|.15,.15,.02|afr=.45;f=.7;narizAncho=.3;grasa=-.4|puno
+Kenji Cabrera|73|FW|173|.42|corto2|#15100d|.05,.05,0|asi=.7;f=.3;cara_oval=.3|saluda
+Hernán Barcos|74|FW|189|.24|largo|#2a1d16|.5,.6,.5|ed=.6;pel=.9,.9,.88;narizAlto=.4;cara_rectangular=.4;v=#111111|avion
+Lautaro Martínez|89|FW|174|.32|corto4|#1a1310|.7,.85,.7|f=.8;cara_square=.4;mandibula=.4;mejilla=.2;ce=2;tD=.6;narizAncho=.2|puno
+Julián Alvarez|88|FW|170|.26|corto1|#2a1d15|.12,.12,.08|cara_round=.3;ce=0;f=.3;mejillaInt=.2;narizAncho=.1|corazon
+Emiliano Martínez|87|GK|195|.27|corto4|#1f1612|.75,.9,.85|f=.7;cara_rectangular=.4;mandibula=.5;narizAlto=.2;tI=1;ce=2|calma
+Enzo Fernández|87|MF|178|.25|corto4|#2a1d15|.35,.4,.3|f=.85;cara_oval=.3;tI=1;tD=1;ce=2|puno
+Alexis Mac Allister|87|MF|176|.14|corto1|#7a4e30|.7,.85,.75|bc=#8f5734;cc=#6d4429;cara_oval=.3;narizAlto=.15;oj=1|puno
+Rodrigo De Paul|82|MF|180|.27|corto4|#1f1612|.5,.6,.45|f=.8;tI=1;tD=1;pomulo=.4;grasa=-.3;ed=.2|puno
+Cristian Romero|86|DF|185|.32|corto4|#1a1310|.75,.9,.8|f=.85;tI=1;tD=1;mandibula=.35;ce=2|puno
+Alisson|87|GK|193|.2|corto1|#4a3423|.9,1,1|cara_rectangular=.35;narizAlto=.2;oj=1;tI=.5|cielo
+Alisson Becker|87|GK|193|.2|corto1|#4a3423|.9,1,1|cara_rectangular=.35;narizAlto=.2;oj=1;tI=.5|cielo
+Ederson Moraes|85|GK|188|.3||#1a1310|.45,.5,.4|craneo=.55;tI=1;tD=1;cara_round=.3;ce=2|puno
+Marquinhos|86|DF|183|.52|corto4|#14100d|.35,.4,.2|f=.7;grasa=-.4;narizAncho=.2;ed=.2;afr=.2|puno
+Bruno Guimarães|87|MF|182|.42|corto1|#18110e|.6,.7,.5|f=.6;narizAncho=.25;cara_round=.2;tI=.8|puno
+Casemiro|83|MF|185|.48|corto4|#14100d|.35,.4,.25|f=.7;ed=.4;cara_square=.35;mandibula=.45;narizAncho=.25|puno
+Endrick|84|FW|173|.72|corto4|#100c0a|.08,.08,0|afr=.75;f=.7;cara_square=.4;mejilla=.35;narizAncho=.4;mandibula=.3|puno
+Rodrygo|85|FW|174|.62|corto4|#120d0b|.12,.12,.02|afr=.5;f=.75;cara_oval=.4;grasa=-.3;labioInf=.3|cielo
+Virgil van Dijk|86|DF|195|.58|mono|#1b1310|.7,.85,.75|afr=.45;asi=.15;craneo=.95;cara_rectangular=.45;mandibula=.4;pomulo=.4;ed=.2;an=1.05|calma
+Frenkie de Jong|86|MF|181|.12|corto2|#b48c58|.12,.12,.06|oj=2;pel=.95,.86,.95;cc=#8a6a42;cara_oval=.4;mentonAlto=.3|cielo
+Cody Gakpo|84|FW|193|.6|corto4|#14100d|.1,.12,.03|afr=.5;f=.7;cara_oval=.35|rodillas
+Memphis Depay|81|FW|178|.6|corto4|#c9a24e|.6,.7,.4|bc=#14100d;cc=#14100d;afr=.5;f=.8;tI=1;tD=1;v=#ffffff|brazosCruzados
+Heung-min Son|83|FW|184|.24|corto2|#14100d|.03,.03,0|asi=1;pel=.96,.92,.96;cara_oval=.3;edad=.1|corazon
+Son Heung-min|83|FW|184|.24|corto2|#14100d|.03,.03,0|asi=1;pel=.96,.92,.96;cara_oval=.3;edad=.1|corazon
+Kim Min-jae|85|DF|190|.3|corto1|#14100d|.03,.03,0|asi=1;cara_square=.35;mandibula=.35;an=1.05|puno
+Lee Kang-in|84|MF|174|.24|corto2|#14100d|0,0,0|asi=1;cara_oval=.3|puno
+Takefusa Kubo|84|FW|173|.26|corto3|#14100d|0,0,0|asi=1;pel=.93,.9,.9;cara_oval=.3|puno
+Kaoru Mitoma|84|FW|178|.28|corto2|#14100d|.05,.05,0|asi=1;cara_rectangular=.3|puno
+Sadio Mané|82|FW|174|.93|corto4|#0c0908|.35,.45,.1|afr=1;f=.7;ed=.25;narizAncho=.4;pel=.95,.68,.95|cielo
+Riyad Mahrez|80|FW|179|.42|corto1|#17110e|.45,.5,.3|f=.6;grasa=-.7;pomulo=.5;narizAlto=.35;ed=.3;cara_triangular=.35|cielo
+Victor Osimhen|88|FW|185|.88|corto4|#c9a24e|.2,.25,.03|bc=#100c0a;cc=#100c0a;afr=1;f=.6;grasa=-.6;pomulo=.5;narizAncho=.4;v=#111111|rodillas
+Ademola Lookman|85|FW|174|.84|corto4|#100c0a|.4,.5,.15|afr=.95;f=.7;narizAncho=.35|calma
+Rafael Leão|86|FW|188|.8||#0f0b0a|.35,.4,.05|afr=.9;tz=7;cara_oval=.4;narizAncho=.3;labioInf=.3;bocaAncho=.3|moonwalk
+Bruno Fernandes|87|MF|179|.25|corto1|#2a1d15|.6,.7,.6|f=.4;narizAlto=.3;cara_oval=.3;grasa=-.4;ed=.15|senala
+Bernardo Silva|86|MF|173|.24|corto1|#2a1d15|.55,.6,.5|f=.3;cara_triangular=.35;narizAlto=.3;mentonAncho=-.2|puno
+Rúben Dias|87|DF|187|.28|corto1|#1f1612|.55,.65,.55|f=.5;mandibula=.5;cara_square=.35|puno
+João Neves|88|MF|174|.2|corto2|#2f2118|.1,.1,.06|cara_oval=.3;pel=.95,.9,.95|puno
+Nuno Mendes|89|DF|180|.74|corto4|#100c0a|.25,.3,.08|afr=.75;f=.7;narizAncho=.3|puno
+Diogo Costa|86|GK|188|.25|corto1|#2a1d15|.3,.35,.3|cara_oval=.3|puno
+Pau Cubarsí|87|DF|184|.2|corto2|#4a3423|.03,.03,0|cara_oval=.4;pel=.95,.9,.95|puno
+Gavi|85|MF|173|.2|corto2|#4a3423|.05,.05,.03|cara_oval=.3;narizPunta=.2;pel=.95,.9,.95|puno
+Dani Olmo|86|MF|179|.24|corto1|#2a1d15|.5,.6,.5|cara_oval=.3|puno
+Nico Williams|87|FW|181|.78||#0f0b0a|.1,.1,0|afr=.85;tz=8;cara_oval=.4;narizAncho=.3;labioInf=.3|baile
+Mikel Oyarzabal|86|FW|181|.18|corto1|#3f2c1f|.35,.4,.35|cara_oval=.3|puno
+Ferran Torres|84|FW|184|.24|corto1|#2a1d15|.3,.35,.3|f=.4;mandibula=.3|puno
+Unai Simón|86|GK|190|.18|corto1|#4a3423|.4,.5,.45|cara_rectangular=.4|puno
+Álvaro Morata|80|FW|190|.24|corto1|#1f1612|.35,.4,.35|cara_rectangular=.4;narizAlto=.3|corazon
+Aurélien Tchouaméni|86|MF|187|.84|corto4|#0f0b0a|.35,.45,.2|afr=.9;f=.7;cara_rectangular=.3|puno
+Eduardo Camavinga|84|MF|182|.86||#0f0b0a|.1,.1,0|afr=.95;tz=9;cara_oval=.4|puno
+William Saliba|89|DF|192|.86|corto4|#0f0b0a|.3,.4,.15|afr=.95;f=.7;cara_rectangular=.3|puno
+Dayot Upamecano|87|DF|186|.86|corto4|#0f0b0a|.3,.35,.1|afr=.95;f=.7;cara_square=.35;an=1.05|puno
+Michael Olise|90|FW|184|.6|afro|#1b1310|.2,.25,.05|afr=.45;pel=.88,.82,.88;cara_oval=.4;grasa=-.3|brazosCruzados
+Désiré Doué|88|FW|181|.72|corto4|#100c0a|.15,.15,.02|afr=.75;f=.6;pel=.95,.78,.95;cara_oval=.3|abiertos
+Mike Maignan|87|GK|191|.86||#0f0b0a|.7,.8,.6|afr=.95;tz=8;cara_square=.35|cielo
+Antonio Rüdiger|85|DF|190|.88||#0f0b0a|.35,.45,.2|afr=1;craneo=.8;cara_rectangular=.45;pomulo=.4;ed=.2|saltos
+Joshua Kimmich|88|MF|177|.12|corto1|#6d4c33|.25,.3,.25|oj=2;cara_oval=.3;mentonAncho=-.1|puno
+Manuel Neuer|82|GK|193|.12|corto1|#b48c58|.1,.1,.08|cc=#8a6a42;oj=2;ed=.6;cara_rectangular=.4;mentonAncho=.3|puno
+Kai Havertz|84|FW|193|.12|corto2|#5b4330|.08,.08,.05|cara_oval=.4;pel=.95,.88,.95;oj=3|puno
+Nick Woltemade|84|FW|198|.1|corto2|#8f6c48|.2,.2,.12|oj=2;cara_oval=.4|puno
+Leroy Sané|82|FW|183|.6|corto4|#14100d|.15,.15,.03|afr=.4;f=.8;grasa=-.4;tI=.8|puno
+Gianluigi Donnarumma|89|GK|196|.2|corto1|#2a1d15|.6,.7,.65|cara_oval=.4;ce=2;narizAlto=.2;an=1.05|puno
+Nicolò Barella|87|MF|172|.22|corto1|#3f2c1f|.4,.45,.4|cara_round=.2;oj=1|puno
+Alessandro Bastoni|87|DF|190|.18|corto1|#3f2c1f|.35,.4,.35|cara_rectangular=.35|puno
+Moise Kean|84|FW|182|.86|corto4|#0f0b0a|.35,.45,.15|afr=.95;f=.75;tI=1|baile
+Granit Xhaka|85|MF|186|.2|corto1|#2a1d15|.35,.4,.35|ed=.25;cara_oval=.3;narizAlto=.2|puno
+Hakan Çalhanoğlu|86|MF|178|.28|corto1|#1f1612|.45,.5,.4|f=.6;ce=2|corazon
+Arda Güler|87|MF|176|.2|corto2|#2f2118|.03,.03,0|cara_oval=.4;pel=.95,.92,.95;mentonAncho=-.2|corazon
+Kenan Yıldız|87|FW|185|.2|corto2|#3f2c1f|.05,.05,.02|cara_rectangular=.35;pel=.95,.9,.95|puno
+Alexander Isak|87|FW|192|.74|corto4|#100c0a|.12,.12,.02|afr=.7;f=.7;grasa=-.6;cara_oval=.4|calma
+Viktor Gyökeres|87|FW|189|.18|corto1|#4a3423|.55,.65,.6|cara_square=.35;mandibula=.5;an=1.05|tapaCara
+Christian Pulisic|85|FW|178|.18|corto1|#4a3423|.3,.35,.3|cara_oval=.3|puno
+Alphonso Davies|86|DF|183|.86||#0f0b0a|.12,.12,0|afr=.95;tz=7;cara_oval=.3|baile
+Jonathan David|85|FW|178|.84|corto4|#0f0b0a|.3,.35,.05|afr=.95;f=.7|puno
+Raúl Jiménez|82|FW|190|.4|corto1|#17110e|.25,.3,.15|v=#111111;ed=.3;cara_rectangular=.35;narizAncho=.15|cielo
+Santiago Giménez|82|FW|183|.28|corto2|#4a3423|.3,.35,.25|cara_oval=.3|rodillas
+Edson Álvarez|81|MF|187|.42|corto4|#17110e|.2,.25,.1|f=.7;cara_oval=.3|puno
+Moisés Caicedo|88|MF|178|.88|corto4|#0f0b0a|.15,.18,0|afr=1;f=.7;narizAncho=.35;cara_oval=.3|puno
+Willian Pacho|88|DF|187|.86|corto4|#0f0b0a|.12,.15,0|afr=1;f=.7;cara_rectangular=.3|puno
+Piero Hincapié|85|DF|184|.55|corto4|#14100d|.2,.25,.08|f=.7;cara_oval=.3;afr=.25|puno
+Enner Valencia|78|FW|177|.84|corto4|#0f0b0a|.35,.45,.15|afr=.95;f=.6;ed=.35|cielo
+Ronald Araújo|84|DF|188|.6|corto4|#14100d|.35,.4,.2|afr=.4;f=.7;cara_square=.35;mandibula=.4|cielo
+Luis Suárez|80|FW|182|.26|corto1|#1f1612|.35,.4,.35|ed=.6;cara_oval=.3;bocaAncho=.25;labioSup=.3;prognato=.3|beso
+Edinson Cavani|78|FW|184|.32|largo|#1f1612|.45,.5,.4|ed=.5;pel=.88,.92,.86;v=#ffffff;grasa=-.6;pomulo=.6;cara_rectangular=.45|cielo
+Alexis Sánchez|79|FW|169|.38|corto4|#17110e|.4,.45,.3|ed=.45;f=.8;cara_square=.3;an=1.03|puno
+Arturo Vidal|76|MF|180|.44|mohicano|#14100d|.35,.45,.25|ed=.55;f=1;tI=1;tD=1;cara_square=.35|puno
+Salomón Rondón|76|FW|186|.72|corto4|#0f0b0a|.5,.6,.35|afr=.65;f=.7;ed=.4|cielo
+Miguel Almirón|79|FW|174|.38|corto1|#17110e|.25,.3,.12|grasa=-.5;cara_oval=.3|corazon
+Julio Enciso|82|FW|168|.36|corto2|#17110e|.05,.05,0|cara_oval=.3;f=.5|puno
+Khvicha Kvaratskhelia|89|FW|183|.2|corto2|#2f2118|.6,.7,.6|pel=.95,.92,.95;narizAlto=.4;cara_oval=.3;f=.3|puno
+Marcus Thuram|86|FW|192|.84|corto4|#0f0b0a|.35,.4,.1|afr=.95;f=.6;cara_rectangular=.35|puno
+Marcus Rashford|84|FW|185|.76|corto4|#0f0b0a|.2,.25,.05|afr=.8;f=.75;cara_oval=.35|senala
+Jan Oblak|86|GK|188|.16|corto1|#4a3423|.6,.7,.65|oj=2;cara_rectangular=.4|puno
+Fabián Ruiz|86|MF|189|.22|corto1|#2a1d15|.55,.65,.55|narizAlto=.35;cara_rectangular=.35|puno
+Jules Koundé|85|DF|180|.76|corto4|#120d0b|.3,.35,.05|afr=.7;pel=.93,.95,.93;cara_oval=.3|puno
+Scott McTominay|86|MF|193|.12|corto1|#6d4c33|.25,.3,.25|oj=2;cara_rectangular=.45;mandibula=.4|puno
+Andrew Robertson|81|DF|178|.1|corto1|#6d4c33|.45,.5,.45|oj=2;cara_oval=.3|puno
+Jordan Pickford|85|GK|185|.1|corto1|#b48c58|.12,.12,.1|cc=#8a6a42;oj=2;cara_oval=.3;mejilla=.2|puno
+Jérémy Doku|86|FW|173|.86||#0f0b0a|.15,.18,0|afr=.95;tz=8;an=1.04;cara_square=.25|puno
+Romelu Lukaku|83|FW|191|.86||#0f0b0a|.45,.55,.3|afr=1;craneo=.7;ed=.25;cara_square=.35;an=1.09|cielo
+Agustín Canobbio|78|FW|175|.2|corto1|#4a3423|.3,.35,.3||puno
+Giorgian de Arrascaeta|83|MF|172|.24|corto2|#4a3423|.35,.4,.3|cara_oval=.3;ed=.2|corazon
+Pedro|83|FW|185|.36|corto1|#1f1612|.35,.4,.3|cara_rectangular=.3|corazon
+Hulk|78|FW|180|.44|corto4|#17110e|.6,.75,.6|ed=.5;f=.7;cara_square=.45;mandibula=.5;an=1.14|puno
+Gabriel Barbosa|78|FW|178|.4|corto4|#c9a24e|.6,.7,.5|bc=#1f1612;cc=#1f1612;f=.8;tI=1;tD=1|puno
+Ángel Di María|80|FW|180|.24|corto1|#1f1612|.25,.3,.2|ed=.5;grasa=-.9;pomulo=.5;orejaSep=.5;narizAlto=.3;cara_triangular=.4;an=.93|corazon
+Leandro Paredes|80|MF|180|.27|corto1|#1f1612|.55,.65,.55|f=.5;ed=.2;tI=1;tD=1;ce=2|puno

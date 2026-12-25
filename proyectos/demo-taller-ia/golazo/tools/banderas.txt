@@ -1,0 +1,62 @@
+ARG h #75aadb,#ffffff,#75aadb o#f6b40e
+BRA h #009c3b r#ffdf00 o#002776
+URU h #ffffff,#0038a8,#ffffff,#0038a8,#ffffff,#0038a8,#ffffff q#ffffff p#fcd116
+COL h #fcd116,#fcd116,#003893,#ce1126
+ECU h #ffdd00,#ffdd00,#034ea2,#ed1c24 o#8a6a2c
+PAR h #d52b1e,#ffffff,#0038a8 o#e8c65a
+PER v #d91023,#ffffff,#d91023
+CHI h #ffffff,#d52b1e q#0039a6 s#ffffff
+VEN h #ffcc00,#00247d,#cf142b o#ffffff
+BOL h #d52b1e,#f9e300,#007934
+MEX v #006847,#ffffff,#ce1126 o#8a6a2c
+USA h #b22234,#ffffff,#b22234,#ffffff,#b22234,#ffffff,#b22234 q#3c3b6e s#ffffff
+CAN v #d80621,#ffffff,#ffffff,#d80621 o#d80621
+PAN v #ffffff,#d21034 t#ffffff p#005293
+CUW h #002b7f,#002b7f,#002b7f,#f9e814,#002b7f p#ffffff
+HAI h #00209f,#d21034 o#ffffff
+CRC h #002b7f,#ffffff,#ce1126,#ce1126,#ffffff,#002b7f
+JAM h #009b3a x2#fed100
+ESP h #aa151b,#f1bf00,#f1bf00,#aa151b
+FRA v #0055a4,#ffffff,#ef4135
+ENG h #ffffff x#ce1124
+POR v #006600,#ff0000,#ff0000 o#ffcc00
+GER h #111111,#dd0000,#ffce00
+NED h #ae1c28,#ffffff,#21468b
+BEL v #111111,#fae042,#ed2939
+CRO h #ff0000,#ffffff,#171796 o#ff0000
+SUI h #d52b1e x#ffffff
+AUT h #ed2939,#ffffff,#ed2939
+NOR h #ba0c2f n#ffffff,#00205b
+SCO h #005eb8 x2#ffffff
+SWE h #006aa7 n#fecc00,#fecc00
+TUR h #e30a17 l#ffffff
+CZE h #ffffff,#d7141a t#11457e
+BIH h #002395 t#fecb00
+ITA v #009246,#ffffff,#ce2b37
+DEN h #c60c30 n#ffffff,#ffffff
+POL h #ffffff,#dc143c
+UKR h #0057b7,#ffd700
+SRB h #c6363c,#0c4076,#ffffff
+HUN h #cd2a3e,#ffffff,#436f4d
+MAR h #c1272d s2#006233
+SEN v #00853f,#fdef42,#e31b23 s2#00853f
+EGY h #ce1126,#ffffff,#111111 o#c09300
+ALG v #006633,#ffffff l#d21034
+TUN h #e70013 o#ffffff l#e70013
+CIV v #f77f00,#ffffff,#009e60
+GHA h #ce1126,#fcd116,#006b3f s2#111111
+RSA h #e03c31,#ffffff,#007749,#ffffff,#001489 t#111111
+CPV h #003893,#003893,#ffffff,#cf2027,#ffffff,#003893 p#f7d116
+COD h #007fff x3#ce1021 p#f7d618
+NGA v #008751,#ffffff,#008751
+CMR v #007a5e,#ce1126,#fcd116 s2#fcd116
+JPN h #ffffff o2#bc002d
+KOR h #ffffff o#cd2e3a
+IRN h #239f40,#ffffff,#da0000 o#da0000
+AUS h #00247d q#c8102e s3#ffffff
+KSA h #006c35 o#ffffff
+QAT v #ffffff,#8a1538,#8a1538
+UZB h #0099b5,#ffffff,#1eb53a l#ffffff
+JOR h #111111,#ffffff,#007a3d t#ce1126
+IRQ h #ce1126,#ffffff,#111111 o#007a3d
+NZL h #00247d q#c8102e s3#cc142b

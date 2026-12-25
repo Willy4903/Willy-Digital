@@ -1,0 +1,126 @@
+# liga: clave|nombre|pais
+# pagina | nombre en el juego (ficticio) | sigla | fuerza | patron,c1,c2,short,medias,numero,vivo | patrocinador ficticio
+@PER|Liga Peruana|Perú
+Universitario de Deportes|Crema Lima|CRL|74|liso,#f3e7c3,#8c1d2f,#f3e7c3,#111111,#8c1d2f,#8c1d2f|ANDES
+Club Alianza Lima|Íntimos La Victoria|ILV|74|rayas,#ffffff,#12285e,#12285e,#12285e,#ffffff,#12285e|PACÍFICO
+Sporting Cristal|Celeste Rímac|CRI|73|liso,#5cc3ea,#ffffff,#ffffff,#5cc3ea,#ffffff,#ffffff|LÚPULO
+FBC Melgar|Arequipa Rojinegro|ARE|71|mitades,#c4122f,#111111,#111111,#111111,#ffffff,#ffffff|MISTI
+Cienciano|Cusco Imperial|CUI|70|liso,#d0112b,#ffffff,#d0112b,#d0112b,#ffffff,#ffffff|QORI
+Cusco FC|Cusco Dorado|CUD|70|liso,#c69a3a,#111111,#111111,#111111,#111111,#111111|INTI
+Deportivo Garcilaso|Garcilaso Celeste|GAC|68|liso,#66bbe8,#ffffff,#ffffff,#66bbe8,#12285e,#12285e|SILLAR
+Sport Huancayo|Huancayo Rojo|HYO|68|liso,#d3202f,#ffffff,#ffffff,#d3202f,#ffffff,#ffffff|WANKA
+Atlético Grau|Piura Albirrojo|PIU|67|franja,#ffffff,#d3202f,#ffffff,#ffffff,#1a1a1a,#d3202f|ALGARROBO
+Alianza Atlético|Sullana Azul|SUL|67|franja,#ffffff,#1c4fa1,#ffffff,#ffffff,#1c4fa1,#1c4fa1|CHIRA
+Sport Boys|Callao Rosado|CAL|67|liso,#f48fb4,#111111,#111111,#f48fb4,#111111,#111111|CHALACA
+Asociación Deportiva Tarma|Tarma Celeste|TAR|67|liso,#4aa3df,#ffffff,#ffffff,#4aa3df,#ffffff,#ffffff|FLOR
+Club Deportivo Los Chankas|Andahuaylas Guerrero|AND|68|rayas,#b01c2e,#0f2f6b,#0f2f6b,#0f2f6b,#ffffff,#ffffff|SONDOR
+Comerciantes Unidos|Cutervo Unido|CUT|65|liso,#7a1530,#e8c65a,#7a1530,#7a1530,#ffffff,#e8c65a|ILUCÁN
+Universidad Técnica de Cajamarca|Cajamarca Técnico|CJT|66|liso,#b3122a,#e8c65a,#ffffff,#b3122a,#ffffff,#e8c65a|CUMBE
+FC Cajamarca|Cajamarca Gavilán|CJG|66|liso,#1d8f4e,#ffffff,#ffffff,#1d8f4e,#ffffff,#ffffff|KUNTUR
+ADC Juan Pablo II College|Chongoyape Blanco|CHO|65|liso,#ffffff,#1c4fa1,#ffffff,#ffffff,#1c4fa1,#f2c500|TAYMI
+Club Deportivo Moquegua|Moquegua Granate|MOQ|65|liso,#7b1e3a,#ffffff,#7b1e3a,#7b1e3a,#ffffff,#ffffff|TUMILACA
+@ENG|Liga Inglesa|Inglaterra
+Arsenal F.C.|Norte de Londres|NLO|88|liso,#db0007,#ffffff,#ffffff,#db0007,#ffffff,#ffffff|VECTRA|mangas=#ffffff
+Manchester City F.C.|Mánchester Celeste|MCE|88|liso,#6caddf,#ffffff,#ffffff,#6caddf,#1c2c5b,#1c2c5b|AEROLUX
+Liverpool F.C.|Merseyside Rojo|MER|87|liso,#c8102e,#ffffff,#c8102e,#c8102e,#ffffff,#f6eb61|PUERTO
+Chelsea F.C.|Londres Azul|LAZ|86|liso,#034694,#ffffff,#034694,#ffffff,#ffffff,#ffffff|NIMBO
+Manchester United F.C.|Mánchester Rojo|MRO|85|liso,#da291c,#ffffff,#ffffff,#111111,#ffffff,#fbe122|FORJA
+Tottenham Hotspur F.C.|Londres Lirio|LLI|83|liso,#ffffff,#132257,#132257,#ffffff,#132257,#132257|ALBA
+Newcastle United F.C.|Tyneside|TYN|83|rayas,#ffffff,#111111,#111111,#111111,#ffffff,#111111|HULLA
+Aston Villa F.C.|Birmingham Vino|BVI|83|liso,#7a003c,#95bfe5,#ffffff,#95bfe5,#ffffff,#95bfe5|LEÓN|mangas=#95bfe5
+Nottingham Forest F.C.|Nottingham Bosque|NBO|80|liso,#dd0000,#ffffff,#ffffff,#dd0000,#ffffff,#ffffff|ROBLE
+West Ham United F.C.|Londres Herrero|LHE|78|liso,#7a263a,#1bb1e7,#ffffff,#7a263a,#ffffff,#1bb1e7|YUNQUE|mangas=#1bb1e7
+@ESP|Liga Española|España
+Real Madrid CF|Madrid Blanco|MBL|89|liso,#ffffff,#caa64a,#ffffff,#ffffff,#1a1f45,#caa64a|CÉFIRO
+FC Barcelona|Cataluña Azulgrana|CAT|90|rayas,#1f3f94,#a5133f,#1f3f94,#1f3f94,#f4c430,#f4c430|MARINA|n=7
+Atlético Madrid|Madrid Rojiblanco|MRB|85|rayas,#ffffff,#cb3524,#1d3b80,#cb3524,#1d3b80,#1d3b80|NEPTUNO
+Athletic Bilbao|Bilbao León|BIL|82|rayas,#ffffff,#ee2523,#111111,#111111,#111111,#111111|NERVIÓN
+Villarreal CF|Castellón Amarillo|CAS|81|liso,#ffe135,#1c4fa1,#ffe135,#ffe135,#1c4fa1,#1c4fa1|AZAHAR
+Real Betis|Sevilla Verde|SEV|81|rayas,#ffffff,#0bb363,#ffffff,#0bb363,#111111,#0bb363|TRIANA
+Real Sociedad|Donostia|DON|80|rayas,#ffffff,#0067b1,#ffffff,#ffffff,#111111,#0067b1|CONCHA
+Sevilla FC|Sevilla Rojo|SVR|78|liso,#ffffff,#d6122e,#ffffff,#111111,#d6122e,#d6122e|GIRALDA
+Valencia CF|Valencia Murciélago|VAL|77|liso,#ffffff,#111111,#111111,#ffffff,#111111,#f28e1c|TURIA
+RC Celta de Vigo|Vigo Celeste|VIG|78|liso,#8ac3ee,#ffffff,#ffffff,#8ac3ee,#e5254e,#e5254e|RÍAS
+@ITA|Liga Italiana|Italia
+Inter Milan|Milán Nerazzurro|MNA|87|rayas,#0b57a4,#111111,#111111,#111111,#ffffff,#ffffff|SERPE
+SSC Napoli|Nápoles Celeste|NAP|85|liso,#12a0d7,#ffffff,#ffffff,#12a0d7,#ffffff,#ffffff|VESUBIO
+Juventus FC|Turín Blanquinegro|TUR|84|rayas,#ffffff,#111111,#ffffff,#ffffff,#d9b44a,#111111|MOLE
+AC Milan|Milán Rossonero|MRN|85|rayas,#c8102e,#111111,#ffffff,#111111,#ffffff,#ffffff|DUOMO
+AS Roma|Roma Granate|ROM|83|liso,#8e1f2f,#f0bc42,#ffffff,#111111,#f0bc42,#f0bc42|TÍBER
+Atalanta BC|Bérgamo|BER|82|rayas,#1e71b8,#111111,#111111,#111111,#ffffff,#ffffff|OROBIA
+SS Lazio|Roma Celeste|RCE|80|liso,#87d8f7,#ffffff,#ffffff,#ffffff,#15366f,#15366f|ÁGUILA
+ACF Fiorentina|Florencia Viola|FLO|80|liso,#592c82,#ffffff,#592c82,#592c82,#ffffff,#d6122e|ARNO
+Bologna FC 1909|Bolonia|BOL|80|rayas,#a21c26,#1a2f48,#ffffff,#1a2f48,#ffffff,#ffffff|TORRES|n=5
+Como 1907|Como Lago|COM|81|liso,#1c4ea3,#ffffff,#1c4ea3,#1c4ea3,#ffffff,#ffffff|LARIO
+@GER|Liga Alemana|Alemania
+FC Bayern Munich|Múnich Rojo|MUN|90|liso,#dc052d,#ffffff,#dc052d,#dc052d,#ffffff,#ffffff|ISAR
+Borussia Dortmund|Dortmund Amarillo|DOR|84|liso,#fde100,#111111,#111111,#fde100,#111111,#111111|ACERO
+Bayer 04 Leverkusen|Leverkusen|LEV|84|liso,#e32221,#111111,#111111,#111111,#ffffff,#111111|WUPPER
+RB Leipzig|Leipzig|LEI|82|liso,#ffffff,#dd0741,#dd0741,#ffffff,#dd0741,#dd0741|PLEISSE
+VfB Stuttgart|Stuttgart|STU|82|pecho,#ffffff,#e32219,#ffffff,#ffffff,#111111,#e32219|NÉCKAR
+Eintracht Frankfurt|Fráncfort|FRA|80|liso,#111111,#e1000f,#111111,#111111,#ffffff,#ffffff|MENO
+SC Freiburg|Friburgo|FRI|79|liso,#d6122e,#111111,#111111,#d6122e,#ffffff,#ffffff|SELVA
+TSG 1899 Hoffenheim|Hoffenheim|HOF|79|liso,#1c63b7,#ffffff,#1c63b7,#1c63b7,#ffffff,#ffffff|KRAICH
+Borussia Mönchengladbach|Gladbach|GLA|77|liso,#ffffff,#111111,#ffffff,#ffffff,#111111,#00a45a|POTRO
+Hamburger SV|Hamburgo|HAM|77|liso,#ffffff,#0a3f86,#d6122e,#0a3f86,#0a3f86,#0a3f86|ELBA
+@FRA|Liga Francesa|Francia
+Paris Saint-Germain FC|París Azul|PAR|90|franja,#0a2140,#da291c,#0a2140,#0a2140,#ffffff,#ffffff|LUMIÈRE
+Olympique de Marseille|Marsella|MAR|82|liso,#ffffff,#2faee0,#ffffff,#ffffff,#2faee0,#2faee0|CALANQUE
+AS Monaco FC|Mónaco|MON|81|banda,#ffffff,#e51b22,#e51b22,#ffffff,#111111,#e51b22|ROCA
+Lille OSC|Lille|LIL|80|liso,#e01e13,#20325f,#20325f,#e01e13,#ffffff,#ffffff|FLANDES
+Olympique Lyonnais|Lyon|LYO|81|liso,#ffffff,#14387f,#ffffff,#ffffff,#14387f,#da001a|RÓDANO
+RC Lens|Lens|LEN|80|rayas,#e30b17,#ffd300,#111111,#e30b17,#ffffff,#111111|MINA|n=7
+RC Strasbourg Alsace|Estrasburgo|EST|80|liso,#0097e0,#ffffff,#ffffff,#0097e0,#ffffff,#ffffff|CIGÜEÑA
+Stade Rennais FC|Rennes|REN|79|liso,#e2001a,#111111,#111111,#111111,#ffffff,#ffffff|ARMIÑO
+OGC Nice|Niza|NIZ|77|rayas,#d6122e,#111111,#111111,#111111,#ffffff,#ffffff|RIVIERA
+Paris FC|París Marino|PMA|77|liso,#12284c,#5fb3e6,#12284c,#12284c,#ffffff,#5fb3e6|SENA
+@BRA|Liga Brasileña|Brasil
+CR Flamengo|Río Rojinegro|RRN|82|aros,#c3281e,#111111,#ffffff,#c3281e,#ffffff,#ffffff|GÁVEA
+SE Palmeiras|São Paulo Verde|SPV|82|liso,#006437,#ffffff,#ffffff,#006437,#ffffff,#ffffff|PALMA
+Botafogo FR|Río Estrella|RES|78|rayas,#ffffff,#111111,#111111,#111111,#ffffff,#111111|GLORIA
+Fluminense FC|Río Tricolor|RTR|79|rayas,#8a1538,#00613c,#ffffff,#ffffff,#ffffff,#ffffff|LARANJA
+Cruzeiro EC|Belo Horizonte Azul|BHA|80|liso,#003a94,#ffffff,#ffffff,#ffffff,#ffffff,#ffffff|CRUZ
+Clube Atlético Mineiro|Belo Horizonte Gallo|BHG|78|rayas,#ffffff,#111111,#111111,#ffffff,#ffffff,#111111|GALO
+São Paulo FC|São Paulo Tricolor|SPT|78|pecho,#ffffff,#d6122e,#ffffff,#ffffff,#111111,#111111|MORUMBI
+SC Corinthians Paulista|São Paulo Timón|STI|78|liso,#ffffff,#111111,#111111,#ffffff,#111111,#111111|ANCLA
+Grêmio FBPA|Porto Alegre Tricolor|PAT|77|rayas,#0d80bf,#111111,#111111,#ffffff,#ffffff,#ffffff|PAMPA|n=7
+Santos FC|Santos Marino|SAN|77|liso,#ffffff,#111111,#ffffff,#ffffff,#111111,#111111|VILA
+@ARG|Liga Argentina|Argentina
+Club Atlético River Plate|Núñez Millonario|NUM|80|banda,#ffffff,#e2001a,#111111,#ffffff,#111111,#e2001a|PLATA
+Boca Juniors|La Ribera Xeneize|RIB|80|pecho,#0b2f7e,#f4b400,#0b2f7e,#0b2f7e,#ffffff,#f4b400|RIACHUELO
+Racing Club de Avellaneda|Avellaneda Celeste|AVC|79|rayas,#ffffff,#6cb6e8,#111111,#111111,#111111,#6cb6e8|ACADEMIA
+Club Atlético Independiente|Avellaneda Rojo|AVR|76|liso,#d4001a,#ffffff,#1c2c5b,#d4001a,#ffffff,#ffffff|DIABLO
+San Lorenzo de Almagro|Boedo Cuervo|BOE|75|rayas,#1b2a5b,#b5122b,#ffffff,#1b2a5b,#ffffff,#ffffff|CUERVO|n=7
+Estudiantes de La Plata|La Plata Pincha|LPP|77|rayas,#ffffff,#d6122e,#111111,#ffffff,#111111,#d6122e|TILOS
+Club Atlético Vélez Sarsfield|Liniers Fortín|LIN|76|uve,#ffffff,#0a4ea2,#ffffff,#ffffff,#0a4ea2,#0a4ea2|FORTÍN
+Rosario Central|Rosario Canalla|ROC|77|rayas,#1c3f94,#ffd400,#1c3f94,#ffd400,#ffffff,#ffffff|PARANÁ|n=7
+Club Atlético Lanús|Lanús Granate|LAN|76|liso,#6d1a36,#ffffff,#6d1a36,#6d1a36,#ffffff,#ffffff|GRANATE
+Talleres de Córdoba|Córdoba Tallarín|COR|76|rayas,#ffffff,#14275a,#14275a,#14275a,#c8102e,#14275a|SUQUÍA
+@SUD|Resto de Sudamérica|Sudamérica
+Peñarol|Montevideo Aurinegro|MOA|75|rayas,#f7d417,#111111,#111111,#111111,#ffffff,#111111|CARBÓN
+Club Nacional de Football|Montevideo Bolso|MOB|75|liso,#ffffff,#0a3a86,#0a3a86,#ffffff,#0a3a86,#d6122e|PRADO
+Atlético Nacional|Medellín Verde|MEV|76|liso,#009a44,#ffffff,#ffffff,#009a44,#ffffff,#ffffff|NUTIBARA
+Millonarios F.C.|Bogotá Azul|BOG|75|liso,#0a4a9f,#ffffff,#ffffff,#0a4a9f,#ffffff,#ffffff|SABANA
+Atlético Junior|Barranquilla Tiburón|BAR|75|rayas,#ffffff,#d6122e,#1c3f94,#1c3f94,#111111,#d6122e|CARIBE
+LDU Quito|Quito Blanco|QUB|76|liso,#ffffff,#1b2a5b,#ffffff,#ffffff,#1b2a5b,#d6122e|PICHINCHA
+C.S.D. Independiente del Valle|Sangolquí Negriazul|SNA|76|mitades,#0a3f86,#111111,#111111,#111111,#ffffff,#ffffff|RUMIÑAHUI
+Barcelona S.C.|Guayaquil Amarillo|GUA|75|liso,#fbd30b,#111111,#111111,#fbd30b,#111111,#111111|GUAYAS
+Colo-Colo|Santiago Blanco|SAB|75|liso,#ffffff,#111111,#111111,#ffffff,#111111,#111111|MACUL
+Club Universidad de Chile|Santiago Azul|SAA|75|liso,#0a2f7e,#d6122e,#0a2f7e,#0a2f7e,#ffffff,#d6122e|MAPOCHO
+Club Olimpia|Asunción Franjeado|ASF|74|pecho,#ffffff,#111111,#ffffff,#ffffff,#111111,#111111|LAPACHO
+Cerro Porteño|Asunción Ciclón|ASC|74|mitades,#1c3f94,#c8102e,#1c3f94,#1c3f94,#ffffff,#ffffff|BARRIO
+Club Bolívar|La Paz Celeste|LPC|73|liso,#7fc4ec,#ffffff,#7fc4ec,#7fc4ec,#ffffff,#ffffff|ILLIMANI
+The Strongest|La Paz Tigre|LPT|72|rayas,#ffd400,#111111,#111111,#111111,#ffffff,#111111|TIGRE
+Caracas F.C.|Caracas Rojo|CAR|71|liso,#c8102e,#ffffff,#c8102e,#c8102e,#ffffff,#ffffff|ÁVILA
+América de Cali|Cali Escarlata|CEE|74|liso,#d4001a,#ffffff,#d4001a,#d4001a,#ffffff,#ffffff|PACÍFICO
+@EUR|Resto de Europa y el mundo|Europa
+S.L. Benfica|Lisboa Águila|LIA|82|liso,#e30613,#ffffff,#ffffff,#e30613,#ffffff,#ffffff|TAJO
+Sporting CP|Lisboa León|LIL|82|aros,#ffffff,#00805a,#111111,#00805a,#111111,#00805a|ALVALADE
+FC Porto|Oporto Dragón|OPO|82|rayas,#ffffff,#00428c,#00428c,#ffffff,#00428c,#00428c|DUERO|n=7
+AFC Ajax|Ámsterdam|AMS|79|franja,#ffffff,#d2122e,#ffffff,#ffffff,#111111,#d2122e|CANAL
+PSV Eindhoven|Eindhoven|EIN|80|rayas,#ed1c24,#ffffff,#111111,#ffffff,#111111,#111111|LÁMPARA|n=7
+Galatasaray S.K. (football)|Estambul León|ESL|82|mitades,#a90432,#fdb912,#fdb912,#a90432,#ffffff,#ffffff|BÓSFORO
+Celtic F.C.|Glasgow Trébol|GLT|77|aros,#ffffff,#018749,#ffffff,#ffffff,#111111,#018749|CLYDE
+Inter Miami CF|Miami Rosa|MIA|80|liso,#f4b5cd,#111111,#f4b5cd,#f4b5cd,#111111,#111111|FLAMENCO
+Al Nassr FC|Riad Amarillo|RIA|79|liso,#fde100,#1c3f94,#fde100,#fde100,#1c3f94,#1c3f94|OASIS
+Al Hilal SFC|Riad Azul|RIZ|80|liso,#0a4a9f,#ffffff,#0a4a9f,#0a4a9f,#ffffff,#ffffff|LUNA

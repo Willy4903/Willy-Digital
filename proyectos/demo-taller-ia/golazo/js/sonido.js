@@ -1,0 +1,38 @@
+// Sonido sintetizado con Web Audio: hinchada, silbato, golpes, red, bombos. Relato con la voz del sistema.
+let C = null, M, amb, ambF, coro, vol = 1, voz = null, relato = true, act = true
+const ruido = (s) => { const b = C.createBuffer(1, C.sampleRate * s, C.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b }
+let bR
+export function iniciar() {
+  if (C) { if (C.state !== 'running') C.resume(); return } const K = window.AudioContext || window.webkitAudioContext; if (!K) return; try { C = new K() } catch { return }
+  M = C.createGain(); M.gain.value = act ? .8 : 0; const cp = C.createDynamicsCompressor(); M.connect(cp); cp.connect(C.destination); bR = ruido(3)
+  // murmullo: varias bandas de ruido con modulacion lenta
+  amb = C.createGain(); amb.gain.value = 0; amb.connect(M); for (const [f, q, g, r] of [[320, .7, .5, .11], [620, .9, .34, .17], [1150, 1.1, .16, .23], [2300, .8, .05, .31]]) { const s = C.createBufferSource(); s.buffer = bR; s.loop = true; s.playbackRate.value = .8 + r; const b = C.createBiquadFilter(); b.type = 'bandpass'; b.frequency.value = f; b.Q.value = q; const v = C.createGain(); v.gain.value = g; const l = C.createOscillator(), lg = C.createGain(); l.frequency.value = r; lg.gain.value = g * .35; l.connect(lg); lg.connect(v.gain); l.start(); s.connect(b); b.connect(v); v.connect(amb); s.start(0, r * 5) }
+  coro = C.createGain(); coro.gain.value = 0; coro.connect(M); if (window.speechSynthesis) { try { const u = new SpeechSynthesisUtterance(' '); u.volume = 0; speechSynthesis.speak(u) } catch { } const e = () => { const v = speechSynthesis.getVoices().filter(x => /^es/i.test(x.lang)); voz = v.find(x => /PE|419|MX|CO|AR/i.test(x.lang)) || v[0] || null }; e(); speechSynthesis.onvoiceschanged = e }
+}
+export const ajusta = o => { act = o.sonido !== false; relato = o.relato !== false; if (M) M.gain.setTargetAtTime(act ? .8 : 0, C.currentTime, .05); if (!relato || !act) window.speechSynthesis?.cancel() }
+export const pausa = p => { if (C) p ? C.suspend() : C.resume(); if (p) window.speechSynthesis?.cancel() }
+export const ambiente = (v, t = .8) => { if (C) amb.gain.setTargetAtTime(v * .34, C.currentTime, t) }
+const env = (g, a, p, d) => { const t = C.currentTime; g.gain.cancelScheduledValues(t); g.gain.setValueAtTime(.0001, t); g.gain.exponentialRampToValueAtTime(p, t + a); g.gain.exponentialRampToValueAtTime(.0001, t + a + d) }
+function rug(f, q, a, p, d, tipo = 'bandpass', rate = 1, dest = M) { if (!C) return; const s = C.createBufferSource(), b = C.createBiquadFilter(), g = C.createGain(); s.buffer = bR; s.playbackRate.value = rate; b.type = tipo; b.frequency.value = f; b.Q.value = q; s.connect(b); b.connect(g); g.connect(dest); env(g, a, p, d); s.start(0, Math.random() * 2); s.stop(C.currentTime + a + d + .1); return b }
+const tono = (f0, f1, d, p, tipo = 'sine') => { if (!C) return; const o = C.createOscillator(), g = C.createGain(); o.type = tipo; o.frequency.setValueAtTime(f0, C.currentTime); o.frequency.exponentialRampToValueAtTime(f1, C.currentTime + d); o.connect(g); g.connect(M); env(g, .004, p, d); o.start(); o.stop(C.currentTime + d + .05) }
+export const golpe = (f = .5) => { tono(170, 55, .11, .35 + f * .5); rug(1700, .8, .002, .1 + f * .22, .05) }
+export const bote = v => { if (v > 2) tono(120, 60, .08, Math.min(.25, v * .03)) }
+export const palo = () => { for (const [f, p] of [[640, .4], [1510, .22], [2480, .12]]) tono(f, f * .985, .55, p, 'triangle'); ooh() }
+export const red = () => rug(3800, .6, .01, .35, .35, 'highpass')
+export const ooh = () => { for (const f of [430, 560, 710]) { const b = rug(f, 5, .12, .55, 1.1); b?.frequency.linearRampToValueAtTime(f * .72, C.currentTime + 1.2) } }
+export const rugido = (s = 5) => { for (const [f, p] of [[420, 1], [780, .9], [1300, .55], [2400, .22]]) { const b = rug(f, .9, .16, p, s, 'bandpass', .9 + Math.random() * .3); b?.frequency.linearRampToValueAtTime(f * 1.18, C.currentTime + .6) } }
+export function silbato(n = 1) { if (!C) return; for (let i = 0; i < n; i++) { const t = C.currentTime + i * .42, d = i === n - 1 ? .6 : .26, g = C.createGain(); g.connect(M); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(.16, t + .02); g.gain.setValueAtTime(.16, t + d - .04); g.gain.linearRampToValueAtTime(0, t + d); for (const f of [2870, 3020]) { const o = C.createOscillator(), l = C.createOscillator(), lg = C.createGain(); o.type = 'square'; o.frequency.value = f; l.frequency.value = 38; lg.gain.value = 130; l.connect(lg); lg.connect(o.frequency); const b = C.createBiquadFilter(); b.type = 'bandpass'; b.frequency.value = 2950; b.Q.value = 3; o.connect(b); b.connect(g); o.start(t); l.start(t); o.stop(t + d); l.stop(t + d) } } }
+let bom = null; const RIT = [[1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 0, 0], [1, 0, 1, 1, 0, 0, 1, 0, 1, 0, 1, 1, 0, 0, 1, 0], [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0, 1, 0, 1, 0]]
+export function bombos(on) { clearInterval(bom); bom = null; if (!on || !C) return; let i = 0, r = RIT[0]; bom = setInterval(() => { if (!C || C.state !== 'running') return; if (i % 64 === 0) r = Math.random() < .3 ? null : RIT[Math.random() * 3 | 0]; if (r && r[i % 16]) { tono(92, 48, .2, .1); rug(230, 1, .004, .05, .09) } if (r && i % 16 === 12) rug(1400, .8, .01, .05, .12); i++ }, 135) }
+export const clic = () => { if (C) tono(520, 780, .05, .05, 'triangle') }
+// ---------- relato ----------
+let ult = 0
+export function di(t, prio = 0) { if (!relato || !act || !window.speechSynthesis) return; const n = performance.now(), S = speechSynthesis; if (prio < 1 && (S.speaking || n - ult < 2600)) return; if (prio >= 2) S.cancel(); else if (S.speaking && prio < 2) return; ult = n; const u = new SpeechSynthesisUtterance(t); if (voz) u.voice = voz; u.lang = voz?.lang || 'es-MX'; u.rate = prio >= 2 ? 1.12 : 1.18; u.pitch = prio >= 2 ? 1.15 : 1; u.volume = .95; S.speak(u) }
+const al = a => a[Math.random() * a.length | 0]
+export const F = {
+  inicio: (a, b) => al([`Rueda el balón. ${a} contra ${b}.`, `Arranca el partido entre ${a} y ${b}.`, `Se pone en marcha el encuentro. ${a} y ${b} frente a frente.`]),
+  gol: (n, e) => al([`¡Gooool! ¡Gol de ${n}! ¡Gol de ${e}!`, `¡Goooolazo de ${n}! ¡Qué definición!`, `¡Gol, gol, gol! ¡La mandó a guardar ${n}!`, `¡Adentro! ¡${n} hace delirar a la hinchada de ${e}!`]),
+  enc: n => `¡Gol en contra! Mala fortuna para ${n}.`, ataja: n => al([`¡Atajadón de ${n}!`, `¡Qué manos las de ${n}!`, `¡Lo evitó ${n}!`, `Controla ${n}.`]), palo: () => al(['¡Al palo! ¡Se salvó!', '¡El poste dice que no!']), tiro: n => al([`Prueba ${n}...`, `¡Remata ${n}!`, `Le pega ${n}...`]), desvio: n => al([`Se va desviado el remate de ${n}.`, `¡Uy, por poco! Casi lo hace ${n}.`, `Afuera el disparo de ${n}.`]),
+  pase: n => al([`La tiene ${n}.`, `Toca para ${n}.`, `${n}.`, `Ahí va ${n}.`, `Recibe ${n}.`]), quite: n => al([`Recupera ${n}.`, `¡Gran quite de ${n}!`, `Se la robó ${n}.`]), falta: n => al([`Falta de ${n}.`, `El árbitro cobra la infracción de ${n}.`]), am: n => `Tarjeta amarilla para ${n}.`, ro: n => `¡Tarjeta roja! ¡Expulsado ${n}!`, penal: () => al(['¡Penal! ¡Penal! El árbitro no lo duda.', '¡Señala el punto penal!']), corner: () => al(['Tiro de esquina.', 'Hay córner.']), offside: () => al(['Posición adelantada.', 'Estaba en fuera de juego.']), regate: n => al([`¡Qué gambeta de ${n}!`, `¡Se lo sacó de encima ${n}!`]), centro: () => al(['Viene el centro...', 'Pelota al área...']),
+  medio: (a, b, x, y) => `Final del primer tiempo. ${a} ${x}, ${b} ${y}.`, fin: (a, b, x, y) => `¡Final del partido! ${a} ${x}, ${b} ${y}.`, tanda: () => 'Esto se define desde el punto penal.', campeon: e => `¡Campeón! ¡${e} es campeón!`,
+}

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Golazo 27</title>
+<meta name="claude:search" content="Golazo 27, juego de fútbol 3D para celular y navegador, del estilo de los simuladores de consola. Se juegan partidos 11 contra 11 con controles táctiles, cinco dificultades, celebraciones, repeticiones, penales, Copa del Mundo, Copa América, Copa Libertadores, Sudamericana y ligas de ocho países, incluida la peruana. Menú rojo con jugadores en 3D dentro de un estadio.">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="theme-color" content="#1a1210">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Golazo 27">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="icon" href="./icono-192.png">
+<link rel="apple-touch-icon" href="./icono-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;0,700;1,700;1,800&family=Oswald:wght@600;700&display=swap">
+<link rel="stylesheet" href="./estilo.css">
+</head>
+<body>
+<div id="app">
+  <canvas id="lienzo" aria-label="Campo de juego"></canvas>
+  <div id="hud" hidden>
+    <div id="marcador"><canvas id="es0" width="64" height="64"></canvas><b id="s0"></b><span id="g0">0</span><i id="reloj">00:00</i><span id="g1">0</span><b id="s1"></b><canvas id="es1" width="64" height="64"></canvas></div>
+    <div id="tandaCaja" hidden></div>
+    <button id="bPausa" aria-label="Pausa"></button>
+    <canvas id="radar" width="360" height="232"></canvas>
+    <div id="ficha"><b id="fNom"></b><div><i id="fEne"></i></div></div>
+    <div id="potencia"><i></i></div>
+    <div id="aviso"></div>
+    <div id="cartel"></div>
+    <div id="ayuda"></div>
+    <div id="zonaJoy"><div id="joy"><i></i></div></div>
+    <div id="botones"></div>
+    <div id="omitir" hidden>Toca para continuar</div>
+  </div>
+  <div id="pantalla"></div>
+  <div id="carga"><h1>Golazo <em>27</em></h1><div class="barra"><i id="cBarra"></i></div><p id="cTxt">Preparando la cancha</p></div>
+  <div id="gira" hidden>Gira el teléfono para jugar en horizontal</div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>

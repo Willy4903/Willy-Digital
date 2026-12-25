@@ -1,0 +1,63 @@
+# pagina o clave en Wikipedia | nombre | sigla | fuerza | patron,c1,c2,short,medias,numero,vivo | confederacion
+Argentina|Argentina|ARG|88|rayas,#ffffff,#75aadb,#ffffff,#ffffff,#1b1b1b,#1b1b1b|S
+Brazil|Brasil|BRA|86|liso,#ffdc02,#19b04b,#193375,#ffffff,#19804b,#19804b|S
+Uruguay|Uruguay|URU|81|liso,#5cbfeb,#111111,#111111,#111111,#111111,#ffffff|S
+Colombia|Colombia|COL|83|liso,#fcd116,#003893,#003893,#ce1126,#003893,#ce1126|S
+Ecuador|Ecuador|ECU|80|liso,#ffdd00,#034ea2,#034ea2,#ed1c24,#034ea2,#ed1c24|S
+Paraguay|Paraguay|PAR|78|rayas,#ffffff,#d52b1e,#0038a8,#0038a8,#0038a8,#0038a8|S
+Peru|Perú|PER|75|banda,#f5f5f3,#d5122a,#f5f5f3,#f5f5f3,#1a1a1a,#d5122a|S
+Chile|Chile|CHI|74|liso,#d52b1e,#0039a6,#0039a6,#ffffff,#ffffff,#ffffff|S
+Venezuela|Venezuela|VEN|74|liso,#7b1e3a,#e8c65a,#7b1e3a,#7b1e3a,#ffffff,#e8c65a|S
+Bolivia|Bolivia|BOL|70|liso,#007934,#ffffff,#ffffff,#007934,#ffffff,#f9e300|S
+Mexico|México|MEX|79|liso,#006847,#ce1126,#ffffff,#ce1126,#ffffff,#ce1126|N
+United States|Estados Unidos|USA|78|aros,#ffffff,#d22f3f,#1f2742,#1f2742,#1f2742,#1f2742|N
+Canada|Canadá|CAN|77|liso,#d80621,#111111,#d80621,#d80621,#ffffff,#111111|N
+Panama|Panamá|PAN|72|liso,#da121a,#072357,#da121a,#da121a,#ffffff,#ffffff|N
+Curaçao|Curazao|CUW|67|liso,#002b7f,#f9e814,#002b7f,#002b7f,#ffffff,#f9e814|N
+Haiti|Haití|HAI|67|liso,#00209f,#d21034,#d21034,#00209f,#ffffff,#d21034|N
+Costa Rica|Costa Rica|CRC|70|liso,#d5001c,#002b7f,#002b7f,#ffffff,#ffffff,#ffffff|N
+Jamaica|Jamaica|JAM|69|liso,#ffb81c,#009b3a,#111111,#ffb81c,#111111,#009b3a|N
+Spain|España|ESP|91|liso,#c60b1e,#ffc400,#0f2a5c,#0f2a5c,#ffc400,#ffc400|E
+France|Francia|FRA|90|liso,#1b2f6b,#ffffff,#ffffff,#d6122e,#ffffff,#d6122e|E
+England|Inglaterra|ENG|88|liso,#ffffff,#11224d,#11224d,#ffffff,#11224d,#c8102e|E
+Portugal|Portugal|POR|87|liso,#b8132c,#046a38,#046a38,#b8132c,#ffffff,#046a38|E
+Germany|Alemania|GER|85|uve,#ffffff,#1a1a1a,#1a1a1a,#ffffff,#1a1a1a,#d9a400|E
+Netherlands|Países Bajos|NED|85|liso,#f36c21,#1b3a6b,#ffffff,#f36c21,#111111,#111111|E
+Belgium|Bélgica|BEL|83|liso,#a5122a,#111111,#a5122a,#a5122a,#f2c500,#f2c500|E
+Croatia|Croacia|CRO|82|cuadros,#ffffff,#e0232e,#ffffff,#17479e,#17479e,#17479e|E
+Switzerland|Suiza|SUI|80|liso,#d52b1e,#ffffff,#ffffff,#d52b1e,#ffffff,#ffffff|E
+Austria|Austria|AUT|80|liso,#d2122e,#ffffff,#ffffff,#d2122e,#ffffff,#ffffff|E
+Norway|Noruega|NOR|83|liso,#c8102e,#00205b,#ffffff,#00205b,#ffffff,#00205b|E
+Scotland|Escocia|SCO|76|liso,#0b1f45,#ffffff,#ffffff,#0b1f45,#ffffff,#d9b44a|E
+Sweden|Suecia|SWE|80|liso,#ffcd00,#005293,#005293,#ffcd00,#005293,#005293|E
+Turkey|Turquía|TUR|81|pecho,#ffffff,#e30a17,#ffffff,#ffffff,#1a1a1a,#e30a17|E
+Czech Republic|Chequia|CZE|77|liso,#d7141a,#11457e,#ffffff,#11457e,#ffffff,#11457e|E
+Bosnia and Herzegovina|Bosnia|BIH|75|liso,#0b2f8a,#fecb00,#0b2f8a,#0b2f8a,#ffffff,#fecb00|E
+Italy|Italia|ITA|84|liso,#0a57b5,#ffffff,#ffffff,#0a57b5,#ffffff,#d9b44a|E
+Denmark|Dinamarca|DEN|81|liso,#c60c30,#ffffff,#ffffff,#c60c30,#ffffff,#ffffff|E
+Poland|Polonia|POL|78|liso,#ffffff,#dc143c,#dc143c,#ffffff,#dc143c,#dc143c|E
+Ukraine|Ucrania|UKR|78|liso,#ffd500,#005bbb,#005bbb,#ffd500,#005bbb,#005bbb|E
+Serbia|Serbia|SRB|78|liso,#c6363c,#0c4076,#0c4076,#ffffff,#ffffff,#ffffff|E
+Hungary|Hungría|HUN|77|liso,#cd2a3e,#436f4d,#ffffff,#436f4d,#ffffff,#ffffff|E
+Morocco|Marruecos|MAR|85|liso,#c1272d,#006233,#006233,#c1272d,#ffffff,#006233|A
+Senegal|Senegal|SEN|82|liso,#ffffff,#00853f,#ffffff,#ffffff,#00853f,#fdef42|A
+Egypt|Egipto|EGY|79|liso,#ce1126,#111111,#ffffff,#111111,#ffffff,#111111|A
+Algeria|Argelia|ALG|79|liso,#ffffff,#006633,#ffffff,#ffffff,#006633,#006633|A
+Tunisia|Túnez|TUN|75|liso,#e70013,#ffffff,#ffffff,#e70013,#ffffff,#ffffff|A
+Ivory Coast|Costa de Marfil|CIV|80|liso,#f77f00,#009e60,#ffffff,#009e60,#ffffff,#009e60|A
+Ghana|Ghana|GHA|77|liso,#ffffff,#111111,#ffffff,#ffffff,#111111,#fcd116|A
+South Africa|Sudáfrica|RSA|74|liso,#ffb612,#007a4d,#007a4d,#ffb612,#007a4d,#007a4d|A
+Cape Verde|Cabo Verde|CPV|73|liso,#003893,#ffffff,#003893,#003893,#ffffff,#cf2027|A
+DR Congo|RD del Congo|COD|76|liso,#007fff,#ce1021,#007fff,#ce1021,#f7d618,#f7d618|A
+Nigeria|Nigeria|NGA|80|rayas,#0a8f4f,#0b7a44,#ffffff,#0a8f4f,#ffffff,#ffffff|A
+Cameroon|Camerún|CMR|77|liso,#007a5e,#ce1126,#ce1126,#fcd116,#fcd116,#fcd116|A
+Japan|Japón|JPN|82|liso,#11265e,#ffffff,#ffffff,#11265e,#ffffff,#e0232e|O
+South Korea|Corea del Sur|KOR|79|liso,#e4002b,#111111,#111111,#e4002b,#ffffff,#111111|O
+Iran|Irán|IRN|77|liso,#ffffff,#da0000,#ffffff,#ffffff,#239f40,#239f40|O
+Australia|Australia|AUS|76|liso,#ffcd00,#00843d,#00843d,#ffffff,#00843d,#00843d|O
+Saudi Arabia|Arabia Saudita|KSA|73|liso,#006c35,#ffffff,#ffffff,#006c35,#ffffff,#ffffff|O
+Qatar|Catar|QAT|72|liso,#8a1538,#ffffff,#ffffff,#8a1538,#ffffff,#ffffff|O
+Uzbekistan|Uzbekistán|UZB|74|liso,#ffffff,#0099b5,#0099b5,#ffffff,#0099b5,#1eb53a|O
+Jordan|Jordania|JOR|72|liso,#ffffff,#ce1126,#ffffff,#ffffff,#111111,#007a3d|O
+Iraq|Irak|IRQ|73|liso,#007a3d,#ffffff,#ffffff,#007a3d,#ffffff,#ffffff|O
+New Zealand|Nueva Zelanda|NZL|70|liso,#ffffff,#111111,#ffffff,#ffffff,#111111,#111111|O
