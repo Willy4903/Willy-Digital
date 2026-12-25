@@ -29,6 +29,7 @@ def fk(L, root):
         else: G[:, i] = qmul(G[:, p], L[:, i]); P[:, i] = P[:, p]+qrot(G[:, p], np.tile(J[i]-J[p], (len(L), 1)))
     return G, P
 GROUND = min(T[b('toeL')][1], J[b('toeL')][1])
+PISO = float(np.frombuffer(base64.b64decode(C['kit']['pos']), '<i2')[1::3].min())/16000   # suela con tacos
 HIP = J[b('pelvis')][1]; LEG = J[b('thighL')][1]-J[b('footL')][1]
 def retarget(name, t0=None, t1=None, fps=30):
     m = load(name); t = m['t']; t0 = t0 or 0; t1 = t1 or t[-1]; ts = np.arange(t0, t1+1e-6, 1/fps); ii = np.clip(np.searchsorted(t, ts), 0, len(t)-1)
@@ -99,14 +100,14 @@ def keyed(name, keys, loop=False, ground=True, fps=30, **info):
     n = int(round(keys[-1][0]*fps))+1; Gs = np.stack([k[1][0] for k in keys]); L = local(Gs); R = np.stack([k[1][1] for k in keys])+[0, HIP, 0]
     if ground:
         for i, k in enumerate(keys):
-            if len(k) > 2: R[i, 1] += GROUND+.0-min(lowest(L[i:i+1], R[i:i+1])) if k[2] == 'suelo' else 0
+            if len(k) > 2: R[i, 1] += PISO-min(lowest(L[i:i+1], R[i:i+1])) if k[2] == 'suelo' else 0
     out, rt = np.zeros((n, NB, 4)), np.zeros((n, 3)); tk = [k[0] for k in keys]
     for f in range(n):
         t = f/fps; i = min(max(np.searchsorted(tk, t, 'right')-1, 0), len(tk)-2); u = np.clip((t-tk[i])/(tk[i+1]-tk[i]), 0, 1); u = u*u*(3-2*u)
         q = L[i+1]*np.where((L[i]*L[i+1]).sum(-1, keepdims=True) < 0, -1, 1); out[f] = nrm(L[i]*(1-u)+q*u); rt[f] = R[i]*(1-u)+R[i+1]*u
     clips[name] = dict(L=cont(out), root=rt-np.array([0, HIP, 0]), fps=fps, loop=loop, speed=0, **info)
 def lowest(L, root):
-    G, P = fk(L, root); q = [P[:, b(n), 1]-r for n, r in [('toeL', .02), ('toeR', .02), ('footL', .08), ('footR', .08), ('calfL', .06), ('calfR', .06), ('pelvis', .13), ('spine2', .13), ('handL', .04), ('handR', .04), ('larmL', .05), ('larmR', .05), ('head', .08)]]
+    G, P = fk(L, root); q = [P[:, b(n), 1]-r for n, r in [('toeL', .036), ('toeR', .036), ('footL', .085), ('footR', .085), ('calfL', .055), ('calfR', .055), ('pelvis', .115), ('spine2', .115), ('handL', .03), ('handR', .03), ('larmL', .045), ('larmR', .045), ('head', .08)]]
     return np.min(q, 0)
 if __name__ == '__main__':
     exec(open('clips.py').read())

@@ -1,6 +1,8 @@
 // Arranque, menus y torneos.
 import { Vista } from './vista.js'
-import { cargarCuerpo, PELOS, escudo } from './personaje.js'
+import { cargarCuerpo, cuerpo, PELOS, escudo } from './personaje.js'
+import { cargarMov } from './mov.js'
+import { bytes } from './recursos.js'
 import { cargarAnim } from './anim.js'
 import { usaDatos, usaEdicion, aspecto, apellido, FESTEJOS } from './aspecto.js'
 import { once, FORMAS, NIVELES } from './partido.js'
@@ -126,7 +128,7 @@ let base = null
 function aplicaEd() { base ??= D.equipos.map(e => e.j.map(j => [...j])); D.equipos.forEach((e, i) => { e.j = base[i].map(j => { const x = edic.jug[e.id + '|' + j[0]]; if (!x) return [...j]; const n = [...j]; for (const k in x) n[k] = x[k]; if (x[0]) n[7] = j[0]; return n }) }) }
 // ---------- ajustes ----------
 function ajustes() {
-  pon(`<div class="hoja">${cab('Ajustes')}<div class="ops rol">${fila('Calidad gráfica', 'calidad', 'calidad')}${fila('Cámara', 'camara', 'camara')}${fila('Correr automático', 'auto', 'sn')}${fila('Controles zurdos', 'zurdo', 'sn')}${fila('Ayudas en pantalla', 'ayudas', 'sn')}${fila('Sonido', 'sonido', 'sn')}${fila('Relato por voz', 'relato', 'sn')}<p style="padding:14px 0;font-weight:500;line-height:1.35;max-width:62ch">Correr automático: el jugador corre cuando llevas el joystick a fondo. Los planteles provienen de Wikipedia, con corte al ${D.corte}; los clubes usan nombres, escudos y patrocinadores inventados. Cajamarca Gavilán y Chongoyape Blanco tienen jugadores inventados porque la fuente no publica sus planteles. Las medias y muchos rasgos físicos son estimaciones. Cuerpos y piel: MakeHuman (CC0). Movimiento: base de captura de la Universidad Carnegie Mellon, financiada por NSF EIA-0196217. Motor 3D: Three.js.</p></div></div>`, { atras: () => portada(), op: (k, v) => { const ca = cfg.calidad; cambiaOp(ajustes)(k, v); if (cfg.calidad !== ca) { V.q = null; V.calidad(cfg.calidad); tam() } } })
+  pon(`<div class="hoja">${cab('Ajustes')}<div class="ops rol">${fila('Calidad gráfica', 'calidad', 'calidad')}${fila('Cámara', 'camara', 'camara')}${fila('Correr automático', 'auto', 'sn')}${fila('Controles zurdos', 'zurdo', 'sn')}${fila('Ayudas en pantalla', 'ayudas', 'sn')}${fila('Sonido', 'sonido', 'sn')}${fila('Relato por voz', 'relato', 'sn')}<p style="padding:14px 0;font-weight:500;line-height:1.35;max-width:62ch">Correr automático: el jugador corre cuando llevas el joystick a fondo. Los planteles provienen de Wikipedia, con corte al ${D.corte}; los clubes usan nombres, escudos y patrocinadores inventados. Cajamarca Gavilán y Chongoyape Blanco tienen jugadores inventados porque la fuente no publica sus planteles. Las medias y muchos rasgos físicos son estimaciones. Cuerpos y piel: MakeHuman (CC0). Movimiento: base de captura de la Universidad Carnegie Mellon, financiada por NSF EIA-0196217, y 100STYLE de Ian Mason (CC BY 4.0, reorientado y recortado). Césped: ambientCG (CC0). Motor 3D: Three.js.</p></div></div>`, { atras: () => portada(), op: (k, v) => { const ca = cfg.calidad; cambiaOp(ajustes)(k, v); if (cfg.calidad !== ca) { V.q = null; V.calidad(cfg.calidad); tam() } } })
 }
 // ---------- arranque ----------
 let ta = 0, suma = 0, nq = 0, previo = 0, fijo = false
@@ -138,7 +140,7 @@ function rinde(dt) {
 function bucle(t) { requestAnimationFrame(bucle); if (window.__manual) return; const dt = Math.min(.1, (t - ta) / 1000 || .016); ta = t; if (V.cer) { V.cuadroCer(dt); return } if (J.on) { cuadro(dt); if (!J.pausa && !document.hidden && window.__sinAjuste === undefined) { rinde(dt) } } else if (menuListo || V.vm === 'editor') V.menu(dt) }
 async function arranca() {
   try {
-    document.fonts?.load('700 40px Oswald').catch(() => { }); let a = 0, b = 0; const c = () => carga(.1 + a * .6 + b * .15); const [d] = await Promise.all([fetch('./assets/equipos.json').then(r => r.json()), cargarCuerpo(x => { a = x; c() }), cargarAnim().then(() => { b = 1; c() })]); D = d; usaDatos(D); aplicaEd(); usaEdicion(edic.asp); await Promise.race([document.fonts?.ready, espera(1500)])
+    document.fonts?.load('700 40px Oswald').catch(() => { }); let a = 0, b = 0; const c = () => carga(.1 + a * .6 + b * .15); const mv = fetch('./assets/mov.json').then(r => r.json()).then(t => bytes(t).buffer), [d] = await Promise.all([fetch('./assets/equipos.json').then(r => r.json()), cargarCuerpo(x => { a = x; c() }), cargarAnim().then(() => { b = 1; c() })]); cargarMov(cuerpo, await mv); D = d; usaDatos(D); aplicaEd(); usaEdicion(edic.asp); await Promise.race([document.fonts?.ready, espera(1500)])
     V = new Vista($('lienzo'), cfg.calidad); tam(); opciones(cfg); So.ajusta(cfg); iniCtl({ pausa: () => J.pausa ? 0 : menuPausa(), toque }); $('bPausa').onclick = () => { So.iniciar(); menuPausa() }; $('hud').addEventListener('pointerdown', () => { So.iniciar(); toque() }); addEventListener('pointerdown', () => So.iniciar(), { once: true }); carga(.92); await espera(30); await portada(true); requestAnimationFrame(bucle); window.G = { V, J, cuadro, cfg, E, D, lanza, portada, tor, centro, elegir, To, alinea, editor, resumen, campeon }
   } catch (e) { console.error(e); $('cTxt').textContent = 'No se pudo iniciar: ' + (e.message || e) + '. Recarga la página o prueba con otro navegador.' }
 }

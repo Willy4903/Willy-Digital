@@ -30,19 +30,32 @@ Mantener un botón carga la fuerza. Tiro mientras viene un centro remata de cabe
 
 ```
 index.html, estilo.css   Página, HUD y menús
-js/partido.js            Motor: física, IA, reglas (sin dependencias gráficas)
+js/partido.js            Motor: física, inercia, toques, IA, reglas (sin dependencias gráficas)
 js/torneo.js             Copas y ligas (JSON serializable)
-js/personaje.js          Malla, rostro, cabello, uniforme y esqueleto
+js/mov.js                Animador: motion matching, pies fijos al piso, contacto con el balón, mirada y gestos
+js/anim.js               Lector de los clips de acción (remates, atajadas, festejos)
+js/personaje.js          Malla, rasgos, esqueleto y ensamblado de cada figura
+js/materiales.js         Piel, ojos, tela, botines y cabello; compone cada rostro en la GPU
+js/uniforme.js           Dibujo de camisetas, escudos y dorsales sobre el patrón de costura
 js/aspecto.js            Rasgos de cada jugador: estrellas a mano, el resto generado por nombre
-js/anim.js               Mezcla de animaciones
 js/vista.js              Cámaras, repeticiones, vitrina, ceremonia
-js/estadio.js            Campo, arcos, tribunas, luces
+js/estadio.js            Césped, arcos, tribunas, público, luces y sombras
 js/partida.js, main.js   Flujo del partido, menús, editor
 js/controles.js, sonido.js
 assets/                  Modelos, animaciones, texturas y planteles generados por tools/
 tools/                   Scripts de Python que generan assets/
 tests/                   golazo.test.mjs (motor y torneos), humo.cjs (navegador), sim_*.mjs (balance)
 ```
+
+### Cómo se generan los modelos y el movimiento
+
+Los scripts de `tools/` se corren en este orden (necesitan numpy, scipy, opencv, trimesh, embreex, numba y los paquetes descargados en `tools/_trabajo`):
+
+1. `prendas.py short` y `prendas.py camiseta`: simulan la caída de la tela sobre el cuerpo.
+2. `gen_kit.py`: aplana los paneles como patrones de costura y hornea pliegues, oclusión y costuras.
+3. `gen_cuerpo.py`: exporta cuerpo, manos, expresiones, cabellos y uniforme (`cuerpo.json`).
+4. `gen_texturas.py`: piel, barba, cejas, tatuajes, tejido. `gen_entorno.py`: césped y público.
+5. `gen_anim.py`: clips de acción (`anim.json`). `gen_mm.py`: base de motion matching (`mov.json`).
 
 Para corregir un plantel, el rostro o la media de alguien: `tools/estrellas.txt`, `tools/selecciones.txt`, `tools/clubes.txt` y `python3 construir.py` dentro de `tools/`. También se puede desde el juego, en Editar jugadores (solo afecta a ese navegador).
 
@@ -57,7 +70,8 @@ node golazo/tests/sim_usuario.mjs     # usuario automático contra cada dificult
 ## Fuentes y licencias
 
 - Cuerpo, piel, cabello y ropa base: MakeHuman, CC0.
-- Movimiento: base de captura de la Universidad Carnegie Mellon (mocap.cs.cmu.edu), creada con financiamiento NSF EIA-0196217. Arqueros, barridas y varios festejos son poses propias.
+- Movimiento: base de captura de la Universidad Carnegie Mellon (mocap.cs.cmu.edu), creada con financiamiento NSF EIA-0196217, y 100STYLE de Ian Mason (Zenodo 8127870, CC BY 4.0; se recortó y se reorientó al esqueleto del juego). Arqueros, barridas y varios festejos son poses propias.
+- Césped: Grass005 de ambientCG, CC0.
 - Planteles: Wikipedia en inglés (CC BY-SA), consultada el 25/12/2026.
 - Three.js r187, MIT.
 

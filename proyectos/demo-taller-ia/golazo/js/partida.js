@@ -76,7 +76,7 @@ export function cuadro(dt) {
   const atras = V.modo === 'fondo' || ['penal', 'corner'].includes(P.fase.tipo) || P.fase.directo; if (atras) { const x = V.mira.x - V.pos.x, z = V.mira.z - V.pos.z, l = hypot(x, z) || 1; cam0[0] = x / l; cam0[1] = z / l; if (P.fase.tipo === 'penal' || P.fase.directo) { cam0[0] = Math.sign(cam0[0]); cam0[1] = 0 } } else { cam0[0] = 0; cam0[1] = -1 }
   const inp = lee(cam0); if (!V.rep && !V.esp) { ac += min(dt, .1); let n = 0; while (ac >= 1 / 60 && n++ < 5) { P.paso(1 / 60, inp); ac -= 1 / 60 } if (n >= 5) ac = 0 } else inp.ev.length = 0
   if (P.fase.tipo === 'festejo') { if (P.fase.t > .75 && !J.copiado) { J.copiado = true; V.guardaGol() } if (P.fase.t > 6.3 && !J.enRep) repetir() }
-  ponCine(!!V.rep || !!V.esp || P.fase.tipo === 'festejo' || P.fin); V.pasoEmo(dt); V.dibuja(dt, 1); hud(dt)
+  $('hud').classList.toggle('parado', ['penal', 'corner', 'libre', 'lateral'].includes(P.fase.tipo) && !V.rep); ponCine(!!V.rep || !!V.esp || P.fase.tipo === 'festejo' || P.fin); V.pasoEmo(dt); V.dibuja(dt, 1); hud(dt)
 }
 function hud(dt) {
   const P = J.P, b = P.b, s = max(0, P.usuario), m = P.reloj / 60, lim = [0, 45, 90, 105, 120][P.tiempo]; const t = m > lim ? `${lim}+${Math.ceil(m - lim)}` : `${String(m | 0).padStart(2, '0')}:${String(P.reloj % 60 | 0).padStart(2, '0')}`; if (t !== tN) { $('reloj').textContent = P.tanda ? 'PEN' : t; tN = t }

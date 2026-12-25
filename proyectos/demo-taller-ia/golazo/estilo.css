@@ -92,4 +92,5 @@ table{border-collapse:collapse;width:100%;font-size:16px;background:#fff}th{font
 #app.zurdo #zonaJoy{left:auto;right:0}#app.zurdo #joy{left:auto;right:calc(var(--sr) + 28px)}#app.zurdo #botones{right:auto;left:calc(var(--sl) + 12px)}
 #app.nt #zonaJoy,#app.nt #botones{display:none}
 @media(prefers-reduced-motion:reduce){#cartel.si{animation:none}}
+.parado #radar{display:none}
 .cine #zonaJoy,.cine #botones,.cine #radar,.cine #ficha,.cine #ayuda,.cine #potencia{display:none}

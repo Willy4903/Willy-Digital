@@ -50,7 +50,7 @@ export class Partido {
   }
   jugador(d, s, i, k) {
     const q = i ? FORMAS[this.equipos[s].forma][i - 1] : [0, 0, 'PO'], a = atributos(d[0], i ? d[1] : 'PO', d[3])
-    return { id: s * 11 + i, k, d, n: d[0], dor: d[2], eq: s, i, gk: i === 0, sx: q[0], sz: q[1], a, vm: 6.5 + a.vel / 99 * 2.75, x: 0, z: 0, vx: 0, vz: 0, f: 0, ene: 1, acc: null, bl: 0, tx: 0, tz: 0, sp: 0, dec: rnd(.3), cor: 0, corT: 0, am: 0, exp: false, reg: 0, inm: 0, pie: random() < .77 ? 1 : -1, qt: 0 }
+    return { id: s * 11 + i, k, d, n: d[0], dor: d[2], eq: s, i, gk: i === 0, sx: q[0], sz: q[1], a, vm: 6.5 + a.vel / 99 * 2.75, x: 0, z: 0, vx: 0, vz: 0, f: 0, ene: 1, acc: null, bl: 0, tx: 0, tz: 0, sp: 0, dec: rnd(.3), cor: 0, corT: 0, am: 0, exp: false, reg: 0, inm: 0, pie: random() < .77 ? 1 : -1, qt: 0, w: 0, fd: 0, dvx: 0, dvz: 0, toq: 0, ges: null, fin: null }
   }
   riv(s) { return this.p.slice((1 - s) * 11, (1 - s) * 11 + 11).filter(q => !q.exp) }
   mios(s) { return this.p.slice(s * 11, s * 11 + 11).filter(q => !q.exp) }
@@ -59,8 +59,8 @@ export class Partido {
   fac(q) { return this.usuario < 0 || q.eq === this.usuario ? 1 : this.N.vel }
 
   // ---------- pelota parada ----------
-  colocar(q, x, z, f) { q.x = x; q.z = z; q.vx = q.vz = 0; q.acc = null; q.bl = 0; q.plan = null; if (f !== undefined) q.f = f }
-  limpia() { const b = this.b; b.due = null; b.dentro = false; b.vx = b.vy = b.vz = b.ef = 0; b.y = RB; this.pasePara = null; this.fuera = null; this.orden = null; this.tray = []; for (const q of this.p) { q.acc = null; q.bl = 0; q.plan = null; q.reg = q.inm = 0; q.cor = 0 } }
+  colocar(q, x, z, f) { q.x = x; q.z = z; q.vx = q.vz = q.dvx = q.dvz = q.w = 0; q.acc = null; q.ges = null; q.fin = null; q.bl = 0; q.plan = null; if (f !== undefined) q.f = q.fd = f }
+  limpia() { const b = this.b; b.due = null; b.dentro = false; b.vx = b.vy = b.vz = b.ef = 0; b.y = RB; this.pasePara = null; this.fuera = null; this.orden = null; this.tray = []; for (const q of this.p) { q.acc = null; q.ges = null; q.fin = null; q.bl = 0; q.plan = null; q.reg = q.inm = 0; q.cor = 0 } }
   saque(s, ini) {
     this.limpia(); this.b.x = this.b.z = 0
     for (const q of this.p) { if (q.exp) continue; const d = this.dir[q.eq]; if (q.gk) { this.colocar(q, -d * 50, 0, atan2(0, d)); continue } const x = min(-1.5, -38 + q.sx * 36), z = q.sz * 27; let X = x * d; if (hypot(X, z) < 9.6 && q.eq !== s) X = -d * 10; this.colocar(q, X, z, d > 0 ? PI / 2 : -PI / 2) }
@@ -101,7 +101,7 @@ export class Partido {
     const b = this.b
     if (!this.tanda) { this.reloj += dt / this.dur * 45 * 60; const lim_ = [0, 45, 90, 105, 120][this.tiempo] * 60 + (this.extra ??= Math.floor(rnd(1, 4))) * 60; if (this.reloj >= lim_ && this.fase.tipo === 'juego' && abs(b.x) < 34) { this.finTiempo(); return } }
     if (b.due) { this.stat[b.due.eq].pos += dt; this.ultPos = b.due.eq }
-    this.tTray -= dt; if (this.tTray <= 0) { this.predice(); this.tTray = .1 }
+    this.tTray -= dt; if (this.tTray <= 0) { this.predice(); this.anticipa(); this.tTray = .1 }
     this.elige(); this.usuarioControla(dt); this.ia(dt); this.mover(dt); this.fisica(dt); this.contacto(dt); this.arqueros(dt); this.limites()
   }
   finTiempo() {
@@ -130,30 +130,42 @@ export class Partido {
       if (hypot(I.mx, I.mz) > .25) { const a = atan2(I.mx, I.mz); if (F.tipo === 'penal' || F.directo) { this.ap.z = lim(this.ap.z + I.mz * dt * 5.5, F.tipo === 'penal' ? -3.25 : -4.3, F.tipo === 'penal' ? 3.25 : 4.3); this.ap.ang = atan2(d * LX - b.x, this.ap.z - b.z) } else this.ap.ang += angd(this.ap.ang, a) * min(1, dt * 9) }
       if (F.tipo !== 'lateral' && F.tipo !== 'penal') q.f = this.ap.ang; else if (F.tipo === 'lateral') q.f += angd(q.f, this.ap.ang) * min(1, dt * 6)
     } else if (this.usuario === 1 - F.eq && F.tipo === 'penal') { if (abs(I.mz) > .3) this.gkU = sign(I.mz) * min(1, abs(I.mz) * 1.2); }
+    if (['penal', 'corner', 'meta', 'libre'].includes(F.tipo)) { if (!u && F.aA === undefined) { const cor = F.tipo === 'meta' && random() < .7 ? this.mios(F.eq).filter(o => o !== q && hypot(o.x - b.x, o.z - b.z) < 30 && this.libre(o) > 6 && this.linea(q, o) > .9).sort((x, y) => this.libre(y) - this.libre(x))[0] : null, o = cor || (F.tipo === 'libre' && !F.directo ? this.buscaPase(q, this.ap.ang, 1.6, 40) : null); F.corto = !!cor; F.aA = o ? atan2(o.x - b.x, o.z - b.z) : this.ap.ang; F.ob = o; this.ap.ang = F.aA } const [c, e] = this.carrera(F); this.ubica(q, c, e, this.ap.ang) }
     const ev = u ? I.ev.shift() : null, espera = { saque: 1.2, lateral: 1.1, corner: 1.6, meta: 1.4, libre: 1.8, penal: 2.2 }[F.tipo]; I.ev.length = 0
     if (u ? !ev && F.t < (F.tipo === 'saque' ? 2.6 : 14) : F.t < espera) return
-    const cual = ev?.b || (F.directo || F.tipo === 'penal' ? 'tiro' : F.tipo === 'corner' || F.tipo === 'meta' ? 'centro' : 'pase'), pot = ev?.q ?? rnd(.45, .8), ang = this.ap.ang; this.gkU ??= 0
-    F.pateo = true
-    const arranca = (clip, del, fn, des = 0) => this.accion(q, clip, del, () => { this.fase = { tipo: 'juego', t: 0 }; b.ult = q; b.antes = null; fn(); this.ev('pateo', { q, tipo: F.tipo, pot }) }, des)
-    if (F.tipo === 'saque') arranca('pase', .12, () => this.pasa(q, F.rec, .3))
+    const cual = ev?.b || (F.directo || F.tipo === 'penal' ? 'tiro' : F.corto ? 'pase' : F.tipo === 'corner' || F.tipo === 'meta' ? 'centro' : 'pase'), pot = ev?.q ?? rnd(.45, .8), ang = this.ap.ang; this.gkU ??= 0
+    F.pateo = true; const [CL, CD] = this.carrera(F), K = this.ubica(q, CL, CD, ang)
+    const arranca = (clip, del, fn, des = 0) => this.accion(...(K ? [q, CL, K.t] : [q, clip, del]), () => { this.fase = { tipo: 'juego', t: 0 }; b.ult = q; b.antes = null; fn(); this.ev('pateo', { q, tipo: F.tipo, pot }) }, K ? CD : des, K ? { raiz: true } : {})
+    if (F.tipo === 'saque') this.golpea(q, atan2(F.rec.x - b.x, F.rec.z - b.z), .22, () => { this.fase = { tipo: 'juego', t: 0 }; b.ult = q; b.antes = null; this.pasa(q, F.rec, .3); this.ev('pateo', { q, tipo: F.tipo, pot }) }, 11)
     else if (F.tipo === 'lateral') { q.acc = null; const t = this.buscaPase(q, ang, u ? 1 : .4, 26) || F.rec; arranca('lateral', .5, () => { b.due = null; const dx = (t ? t.x + t.vx * .5 : q.x + sin(ang) * 10) - q.x, dz = (t ? t.z + t.vz * .5 : q.z + cos(ang) * 10) - q.z, D = min(24, hypot(dx, dz)), a = atan2(dx, dz), T = .35 + D / 17; b.x = q.x + sin(q.f) * .3; b.z = sign(q.z) * (LZ - .05); b.y = 2.1; b.vx = sin(a) * D / T; b.vz = cos(a) * D / T; b.vy = (G * T * T / 2 - 1.5) / T; this.pasePara = t; q.inm = 0; q.bl = .3 }) }
     else if (F.tipo === 'penal') { const z = u ? this.ap.z : (random() < .5 ? -1 : 1) * rnd(1.6, 3.4), y = u ? lim(.25 + (pot - .25) * 3, .2, 3.2) : rnd(.2, 1.9), er = (105 - q.a.tir) / 100 * (u ? .55 : .9); arranca('remate', .42, () => { this.tiroA(q, lim(z, -4.6, 4.6) + gau() * er, max(.15, y + gau() * er * .6), 21 + pot * 8, 0); this.camPen = { s: d, h: this.t + 1.3 }; this.gkPenal(F.eq) }, .45) }
     else if (F.directo && cual === 'tiro') { const zt = u ? this.ap.z : (random() < .5 ? -1 : 1) * rnd(1.8, 3.3), er = (108 - q.a.tir) / 100 * (u ? 1 : 1.5); arranca('colocado', .42, () => this.tiroA(q, zt + gau() * er * 1.6, lim(.9 + pot * 2 + gau() * er, .2, 5), 20 + pot * 7, -sign(zt || 1) * rnd(3, 7), true), .3) }
     else if (F.tipo === 'corner' && cual !== 'pase') { const D = u ? 22 + pot * 22 : rnd(28, 39), tx = u ? b.x + sin(ang) * D : d * (LX - rnd(5, 11)), tz = u ? b.z + cos(ang) * D : rnd(-4, 4); arranca('colocado', .42, () => this.globo(tx, tz, 1.25, -sign(b.z) * d * 5), .3) }
-    else if (cual === 'centro' || F.tipo === 'meta') { const D = 24 + pot * 34, t = u ? null : this.mios(F.eq).filter(o => o !== q && !o.gk).sort(() => random() - .5)[0], a = u ? ang : atan2(t.x - b.x, t.z - b.z), DD = u ? D : hypot(t.x - b.x, t.z - b.z); arranca('canon', .45, () => this.globo(b.x + sin(a) * DD, b.z + cos(a) * DD, 1.0, 0), .3) }
-    else { const t = this.buscaPase(q, ang, 1, 45); arranca('pase', .3, () => t ? this.pasa(q, t, pot) : this.suelta(ang, 9 + pot * 14, 0)) }
+    else if (cual === 'centro' || F.tipo === 'meta' && !F.corto) { const D = 24 + pot * 34, t = u ? null : this.mios(F.eq).filter(o => o !== q && !o.gk).sort(() => random() - .5)[0], a = u ? ang : atan2(t.x - b.x, t.z - b.z), DD = u ? D : hypot(t.x - b.x, t.z - b.z); arranca('canon', .45, () => this.globo(b.x + sin(a) * DD, b.z + cos(a) * DD, 1.0, 0), .3) }
+    else { const t = F.ob || this.buscaPase(q, ang, 1, 45); arranca('pase', .3, () => t ? this.pasa(q, t, pot) : this.suelta(ang, 9 + pot * 14, 0)) }
   }
+  /** Clip de carrera de cada pelota parada y desde que instante se usa. */
+  carrera(F) { return { penal: ['penal', .12], corner: ['tiroLibre', .55], meta: ['saqueMeta', .55], libre: F.directo ? ['tiroLibre', .55] : ['pase', 0] }[F.tipo] || [] }
+  /** Ubica al lanzador para que su pie llegue al balon en el instante del golpe. */
+  ubica(q, clip, desde, ang) { const K = clip && this.pateo?.(clip, q.pie, desde); if (!K) return null; const b = this.b, f = ang - K.ang; q.f = q.fd = f; q.x = b.x - sin(ang) * .15 - (K.x * cos(f) + K.z * sin(f)); q.z = b.z - cos(ang) * .15 - (-K.x * sin(f) + K.z * cos(f)); return K }
   gkPenal(s) { const g = this.arq(1 - s), b = this.b, T = 11 / hypot(b.vx, b.vz), zc = b.z + b.vz * T, yc = this.altEn(T), u = this.usuario === 1 - s; let ad; if (u) { ad = abs(this.gkU) > .2 ? sign(this.gkU) === sign(zc) && abs(zc) > .8 : abs(zc) < 1.1 } else ad = random() < .3 + .13 * this.nivel * (this.usuario === s ? 1 : .6); const lado = ad ? sign(zc) : u ? sign(this.gkU || 0) : -sign(zc), par = ad && abs(zc) < 3.35 && random() < .72 - (yc > 1.7 ? .3 : 0) - (abs(zc) - 2) * .15; this.gkU = 0; this.vuela(g, lado * max(1.2, abs(zc)), par ? yc : rnd(.4, 1.2), T); g.plan = { t: this.t + T, z: zc, y: yc, par, agarra: random() < .3 } }
 
   // ---------- golpes ----------
   /** Inicia una accion corporal; fn se ejecuta en el instante del golpe. */
   accion(q, clip, hit, fn, desde = 0, extra = {}) { q.acc = { clip, t: 0, hit, fn, desde, ...extra }; q.bl = hit + .12 }
-  suelta(ang, v, vy = 0, ef = 0) { const b = this.b, q = b.due || b.ult; b.due = null; b.vx = sin(ang) * v; b.vz = cos(ang) * v; b.vy = vy; b.ef = ef; if (q) { b.antes = b.ult !== q ? b.ult : b.antes; b.ult = q; q.inm = .35 } this.tTray = 0; this.pasePara = null; this.fijaFuera() }
+  /** Golpe en carrera: el balon llega al pie justo en el instante del contacto. */
+  golpea(q, ang, hit, fn, v = 14, clip, desde = 0) {
+    const b = this.b, e = angd(q.f, ang); if (this.rapido) { desde += max(0, hit - .1); hit = .1 } else hit += max(0, abs(e) - 1.15) * .11; const k = v > 20 ? 1.5 : .55; q.acc = { clip: clip || 'golpeo', t: 0, hit, fn, desde, ang, mar: clip ? .22 : .85, fr: k }; if (!clip) q.acc.corto = hit + .2; q.bl = hit + (clip ? .3 : .06); const K = clip && this.pateo?.(clip, q.pie, desde); if (K) { q.acc.ang = ang - K.ang; q.acc.mar = .08 } const f = q.f + (abs(e) > q.acc.mar ? e - sign(e) * q.acc.mar : 0), T = hit, m = 1 - k * T * .5, X = q.x + q.vx * T * m + sin(f) * .38 + cos(f) * -.14 * q.pie, Z = q.z + q.vz * T * m + cos(f) * .38 - sin(f) * -.14 * q.pie; let ux = (X - b.x) / T, uz = (Z - b.z) / T; if (b.due !== q) ux = uz = 0; const u = hypot(ux, uz), t = 3.2 + hypot(q.vx, q.vz); if (u > t) { ux *= t / u; uz *= t / u } if (b.due === q) { b.vx = ux + .5 * ux / (u || 1) * T; b.vz = uz + .5 * uz / (u || 1) * T; b.vr = 99 }
+    q.ges = { tipo: v > 20 || clip ? 'tiro' : 'golpe', th: this.t + T, x: b.x + ux * T, y: b.y, z: b.z + uz * T, dx: sin(ang), dz: cos(ang), v }
+  }
+  suelta(ang, v, vy = 0, ef = 0) { const b = this.b, q = b.due || b.ult; b.due = null; b.vx = sin(ang) * v; b.vz = cos(ang) * v; b.vy = vy; b.ef = ef; b.vr = v * .72; if (q) { b.antes = b.ult !== q ? b.ult : b.antes; b.ult = q; q.inm = .35 } this.tTray = 0; this.pasePara = null; this.fijaFuera() }
   fijaFuera() { const q = this.b.ult; if (!q) return; const d = this.dir[q.eq], r = this.riv(q.eq).map(o => o.x * d).sort((a, c) => c - a), l = max(r[1] ?? 0, this.b.x * d, 0); this.fuera = { eq: q.eq, l: this.mios(q.eq).filter(o => o !== q && o.x * d > l + .35) } }
-  static V(D, vf = 4.5) { return sqrt(vf * vf + 2 * 4.6 * D) }
+  /** Balon raso: primero desliza (roce fuerte) y al llegar a ~5/7 de la velocidad empieza a rodar (roce suave). */
+  static rueda(v0, D) { let v = v0, x = 0, t = 0; const vr = v0 * .72; while (x < D && v > .6 && t < 6) { const a = v > vr ? 4.4 : .95 + .0095 * v * v; v -= a * .04; x += v * .04; t += .04 } return [t, x >= D ? v : 0] }
+  static V(D, vf = 4.5) { let a = 3, c = 34; for (let i = 0; i < 9; i++) { const m = (a + c) / 2; if (Partido.rueda(m, D)[1] < vf) a = m; else c = m } return (a + c) / 2 }
   pasa(q, t, pot = .4, prof = 0) {
     const b = this.b, err = (100 - q.a.pas) / 100 * (q.eq === this.usuario ? .5 : .75 * this.N.err); let X = t.x, Z = t.z, v = 12, T = 0; const d = this.dir[q.eq]
-    for (let i = 0; i < 3; i++) { const lead = prof ? 1 : .8; X = t.x + t.vx * T * lead + (prof ? d * prof * (4 + T * 5) : 0); Z = t.z + t.vz * T * lead; X = lim(X, -LX + 1, LX - 1); Z = lim(Z, -LZ + 1, LZ - 1); const D = hypot(X - b.x, Z - b.z); v = min(27, Partido.V(D, prof ? 2.5 : 5 + pot * 3)); T = (v - (v * v - 2 * 4.6 * D > 0 ? sqrt(v * v - 9.2 * D) : 0)) / 4.6 }
+    for (let i = 0; i < 3; i++) { const lead = prof ? 1 : .8; X = t.x + t.vx * T * lead + (prof ? d * prof * (4 + T * 5) : 0); Z = t.z + t.vz * T * lead; X = lim(X, -LX + 1, LX - 1); Z = lim(Z, -LZ + 1, LZ - 1); const D = hypot(X - b.x, Z - b.z); v = min(27, Partido.V(D, prof ? 5.2 : 8.4 + pot * 3.6)); T = Partido.rueda(v, D)[0] }
     const a = atan2(X - b.x, Z - b.z) + gau() * err * .16; this.stat[q.eq].pases++; this.suelta(a, v * (1 + gau() * err * .3), .6); this.pasePara = t; t.cor = 0; this.ev('pase', { q, t, v }); if (q.eq === this.usuario) this.sel = t
   }
   globo(X, Z, k = 1, ef = 0, para = null) { const b = this.b, D = hypot(X - b.x, Z - b.z), T = (.75 + D / 26) * k, a = atan2(X - b.x, Z - b.z), v = D / T * 1.1; this.suelta(a - ef * T * .5 / v * .9, v, G * T / 2 * 1.04 - .1, ef); this.pasePara = para; this.ev('centro', { q: b.ult }) }
@@ -173,7 +185,7 @@ export class Partido {
     let mj = null, ms = 1e9; const b = this.b, d = this.dir[q.eq]; for (const o of this.mios(q.eq)) { if (o === q || (o.gk && cono)) continue; const dx = o.x + o.vx * .4 - q.x, dz = o.z + o.vz * .4 - q.z, D = hypot(dx, dz); if (D > maxD || D < 2.5) continue; const da = abs(angd(ang, atan2(dx, dz))); if (da > 1.15 * cono) continue; const s = da * 26 + abs(D - (pref || 13)) * .32 + (1 - this.linea(q, o)) * 7; if (s < ms) { ms = s; mj = o } } return mj
   }
   /** Claridad 0..1 de la linea de pase q->(x,z). */
-  linea(q, o) { const b = this.b, dx = o.x - b.x, dz = o.z - b.z, D = hypot(dx, dz) || 1, ux = dx / D, uz = dz / D; let c = 1; for (const r of this.riv(q.eq)) { const px = r.x - b.x, pz = r.z - b.z, s = px * ux + pz * uz; if (s < .8 || s > D + 1) continue; const l = abs(px * uz - pz * ux), lib = .8 + s * .1; if (l < lib) c = min(c, l / lib) } return c }
+  linea(q, o) { const b = this.b, dx = o.x - b.x, dz = o.z - b.z, D = hypot(dx, dz) || 1, ux = dx / D, uz = dz / D; let c = 1; for (const r of this.riv(q.eq)) { const px = r.x - b.x, pz = r.z - b.z, s = px * ux + pz * uz; if (s < .8 || s > D + 1) continue; const l = abs(px * uz - pz * ux), lib = .75 + s * .135; if (l < lib) c = min(c, l / lib) } return c }
 
   // ---------- usuario ----------
   elige() {
@@ -199,18 +211,26 @@ export class Partido {
   ejecuta(q, e, ang, I = NADA) {
     const b = this.b, d = this.dir[q.eq], pot = e.q ?? .4
     if (q.gk) { q.tiene = 0; this.saqueArquero(q, ang, e.b, pot); return }
-    if (e.b === 'pase') { const t = this.buscaPase(q, ang, 1, 50, 7 + pot * 22) || this.buscaPase(q, ang, 1.8, 50, 7 + pot * 22); q.f = t ? atan2(t.x - q.x, t.z - q.z) : ang; this.accion(q, 'pase', .1, () => t ? this.pasa(q, t, pot) : this.suelta(ang, 8 + pot * 15), .3) }
-    else if (e.b === 'prof') { const t = this.buscaPase(q, ang, 1.2, 55, 12 + pot * 22); q.f = ang; this.accion(q, 'pase', .12, () => t ? (pot > .62 ? this.globo(t.x + t.vx * 1.3 + d * 7, t.z + t.vz * 1.2, .95, 0, t) : this.pasa(q, t, .3, 1), this.sel = t) : this.suelta(ang, 10 + pot * 15), .28) }
-    else if (e.b === 'centro') { const enBanda = b.x * d > 26 && abs(b.z) > 11; let X, Z, t = null; if (enBanda) { const c = this.mios(q.eq).filter(o => o !== q && !o.gk && o.x * d > 34 && abs(o.z) < 14); t = c.sort((x, y) => (abs(angd(ang, atan2(x.x - q.x, x.z - q.z))) - abs(angd(ang, atan2(y.x - q.x, y.z - q.z)))) + rnd(-.1, .1))[0]; X = t ? t.x + t.vx * 1 : d * (LX - 9); Z = t ? t.z + t.vz * 1 : -sign(b.z) * 2 } else { const D = 14 + pot * 36; t = this.buscaPase(q, ang, .8, 60, D); X = t ? t.x + t.vx * 1.2 : q.x + sin(ang) * D; Z = t ? t.z + t.vz * 1.2 : q.z + cos(ang) * D } q.f = atan2(X - q.x, Z - q.z); this.accion(q, 'colocado', .2, () => { this.globo(lim(X, -LX + 1, LX - 1) + gau() * 1.5, lim(Z, -LZ + 1, LZ - 1) + gau() * 1.5, 1, enBanda ? -sign(b.z) * d * 2 : 0, t); if (t && q.eq === this.usuario) this.sel = t }, .25) }
-    else if (e.b === 'tiro') { const mz = I.mz || 0; q.f = atan2(d * LX - q.x, -q.z * .6); this.accion(q, pot > .7 ? 'canon' : 'remate', .2, () => this.remata(q, pot, mz), pot > .7 ? .32 : .25) }
-    else if (e.b === 'regate') { if (q.qt <= 0 && q.ene > .12) { const l = mejorLado(this, q, ang); q.reg = .55; q.regL = l; q.qt = 1.1; q.ene -= .05; q.vx += sin(ang + l * .9) * 3.4; q.vz += cos(ang + l * .9) * 3.4; this.ev('regate', { q }) } }
+    if (e.b === 'pase') { const t = this.buscaPase(q, ang, 1, 50, 7 + pot * 22) || this.buscaPase(q, ang, 1.8, 50, 7 + pot * 22); this.golpea(q, t ? atan2(t.x + t.vx * .7 - q.x, t.z + t.vz * .7 - q.z) : ang, .16, () => t ? this.pasa(q, t, pot) : this.suelta(ang, 8 + pot * 15), 11 + pot * 6) }
+    else if (e.b === 'prof') { const t = this.buscaPase(q, ang, 1.2, 55, 12 + pot * 22); this.golpea(q, t ? atan2(t.x + t.vx + d * 5 - q.x, t.z + t.vz - q.z) : ang, .18, () => t ? (pot > .62 ? this.globo(t.x + t.vx * 1.3 + d * 7, t.z + t.vz * 1.2, .95, 0, t) : this.pasa(q, t, .3, 1), this.sel = t) : this.suelta(ang, 10 + pot * 15), 13 + pot * 6) }
+    else if (e.b === 'centro') { const enBanda = b.x * d > 26 && abs(b.z) > 11; let X, Z, t = null; if (enBanda) { const c = this.mios(q.eq).filter(o => o !== q && !o.gk && o.x * d > 34 && abs(o.z) < 14); t = c.sort((x, y) => (abs(angd(ang, atan2(x.x - q.x, x.z - q.z))) - abs(angd(ang, atan2(y.x - q.x, y.z - q.z)))) + rnd(-.1, .1))[0]; X = t ? t.x + t.vx * 1 : d * (LX - 9); Z = t ? t.z + t.vz * 1 : -sign(b.z) * 2 } else { const D = 14 + pot * 36; t = this.buscaPase(q, ang, .8, 60, D); X = t ? t.x + t.vx * 1.2 : q.x + sin(ang) * D; Z = t ? t.z + t.vz * 1.2 : q.z + cos(ang) * D } this.golpea(q, atan2(X - q.x, Z - q.z), .24, () => { this.globo(lim(X, -LX + 1, LX - 1) + gau() * 1.5, lim(Z, -LZ + 1, LZ - 1) + gau() * 1.5, 1, enBanda ? -sign(b.z) * d * 2 : 0, t); if (t && q.eq === this.usuario) this.sel = t }, 19, hypot(q.vx, q.vz) < 5.5 ? 'colocado' : undefined, .21) }
+    else if (e.b === 'tiro') { const mz = I.mz || 0; const c = pot > .7 ? ['canon', .28] : hypot(d * LX - q.x, q.z) > 15 && random() < .5 ? ['colocado', .21] : ['remate', .21]; this.golpea(q, atan2(d * LX - q.x, -q.z * .6), .24, () => this.remata(q, pot, mz), 22 + pot * 6, c[0], c[1]) }
+    else if (e.b === 'regate') { if (q.qt <= 0 && q.ene > .12) this.gambeta(q, ang) }
+  }
+  /** Gambeta: amaga hacia un lado, sale por el otro y puede dejar pagando al rival mas cercano. */
+  gambeta(q, ang) {
+    const b = this.b, l = mejorLado(this, q, ang), v = hypot(q.vx, q.vz), tipo = v < 2.4 ? 'croqueta' : random() < .5 ? 'bicicleta' : 'recorte', t = tipo === 'croqueta' ? .1 : .24; q.reg = .75; q.regL = l; q.qt = 1.15; q.ene -= .05; q.fin = { t0: this.t, tc: this.t + t, t1: this.t + t + .5, ang: ang - l * (tipo === 'recorte' ? .5 : .22), l, base: ang, tipo, v: max(v, 3.2) }; q.ges = { tipo: 'finta', th: this.t + t * .55, x: b.x + b.vx * t * .55, y: RB, z: b.z + b.vz * t * .55, dx: sin(ang - l * 1.2), dz: cos(ang - l * 1.2) }
+    for (const o of this.riv(q.eq)) { const D = hypot(o.x - q.x, o.z - q.z), fr = abs(angd(ang, atan2(o.x - q.x, o.z - q.z))) < 1.5; if (D < 2.7 && fr && !o.gk && random() < .42 + (q.a.reg - o.a.def) * .012) { o.bl = max(o.bl, .34); o.eng = .5; o.vx += sin(ang - l * 1.5) * 1.9; o.vz += cos(ang - l * 1.5) * 1.9; break } } this.ev('regate', { q, tipo })
   }
   saqueArquero(q, ang, bt, pot) { q.f = ang; if (bt === 'centro' || bt === 'tiro') this.accion(q, 'canon', .3, () => { const D = 28 + pot * 30; this.b.y = .8; this.globo(q.x + sin(ang) * D, q.z + cos(ang) * D, 1) }, .25); else { const t = this.buscaPase(q, ang, 1.6, 42); this.accion(q, 'pase', .15, () => t ? this.pasa(q, t, .4) : this.suelta(ang, 16), .28) } }
-  entrada(q) { if (q.qt > 0 || q.acc) return; const b = this.b; q.qt = .55; q.ent = .34; const a = atan2(b.x - q.x, b.z - q.z); if (hypot(b.x - q.x, b.z - q.z) < 3) { q.vx += sin(a) * 2.6; q.vz += cos(a) * 2.6; q.f = a } this.accion(q, 'pase', .1, null, .36, { corto: .3 }); q.bl = .16 }
+  entrada(q) { if (q.qt > 0 || q.acc) return; const b = this.b; q.qt = .55; q.ent = .34; const a = atan2(b.x - q.x, b.z - q.z); if (hypot(b.x - q.x, b.z - q.z) < 3) { q.vx += sin(a) * 1.9; q.vz += cos(a) * 1.9; q.fd = a } this.quita(q); q.bl = .16 }
+  /** Gesto de meter el pie hacia el balon. */
+  quita(q, t = .09) { const b = this.b, a = atan2(b.x - q.x, b.z - q.z), D = hypot(b.x - q.x, b.z - q.z), k = min(1, 1.15 / (D || 1)); q.ges = { tipo: 'quite', th: this.t + t, x: q.x + (b.x + b.vx * t - q.x) * k, y: b.y, z: q.z + (b.z + b.vz * t - q.z) * k, dx: sin(a), dz: cos(a) } }
   barrida(q, ang) { if (q.acc || q.gk) return; const b = this.b, D = hypot(b.x - q.x, b.z - q.z), a = ang === null || D < 5 ? atan2(b.x + (b.due ? b.due.vx * .25 : 0) - q.x, b.z + (b.due ? b.due.vz * .25 : 0) - q.z) : ang; q.f = a; q.acc = { clip: 'barrida', t: 0, hit: 9, raiz: true, barre: true, tocado: new Set() }; q.bl = 1.35; q.vx = sin(a) * 1.5; q.vz = cos(a) * 1.5; this.ev('barrida', { q }) }
 
   // ---------- IA ----------
-  predice() { const b = this.b, t = []; let { x, y, z, vx, vy, vz, ef } = b; for (let i = 0; i < 34; i++) { t.push([x, y, z]); for (let k = 0; k < 2; k++) { const h = .05, v = hypot(vx, vz); if (y > RB + .02 || vy > .5) { vy -= G * h; const dr = 1 - .0105 * hypot(v, vy) * h; vx = vx * dr + ef * vz / (v || 1) * h; vz = vz * dr - ef * vx / (v || 1) * h; vy *= dr } else { const nv = max(0, v - (4.2 + v * .04) * h); vx *= nv / (v || 1); vz *= nv / (v || 1) } x += vx * h; y += vy * h; z += vz * h; if (y < RB) { y = RB; vy = abs(vy) > 1.2 ? -vy * .55 : 0; vx *= .9; vz *= .9 } } } this.tray = t }
+  predice() { const b = this.b, t = []; let { x, y, z, vx, vy, vz, ef } = b; const vr = b.vr || 0; for (let i = 0; i < 34; i++) { t.push([x, y, z]); for (let k = 0; k < 2; k++) { const h = .05, v = hypot(vx, vz); if (y > RB + .02 || vy > .5) { vy -= G * h; const dr = 1 - .0105 * hypot(v, vy) * h; vx = vx * dr + ef * vz / (v || 1) * h; vz = vz * dr - ef * vx / (v || 1) * h; vy *= dr } else { const nv = max(0, v - (v > vr ? 4.4 : .95 + .0095 * v * v) * h); vx *= nv / (v || 1); vz *= nv / (v || 1) } x += vx * h; y += vy * h; z += vz * h; if (y < RB) { y = RB; if (abs(vy) > 1.2) { vy *= -.55; vx *= .88; vz *= .88 } else vy = 0 } } } this.tray = t }
+  anticipa() { const b = this.b; if (b.due) return; for (const q of new Set([this.pasePara, this.act[0], this.act[1]])) { if (!q || q.gk || q.acc || q.inm > 0) continue; for (let i = 1; i < 5; i++) { const p = this.tray[i]; if (!p) break; const t = i * .1, X = q.x + q.vx * t, Z = q.z + q.vz * t; if (p[1] < 1.1 && hypot(p[0] - X, p[2] - Z) < .85) { const a = hypot(q.dvx, q.dvz) > .8 ? atan2(q.dvx, q.dvz) : q.f; q.ges = { tipo: 'control', th: this.t + t, x: p[0], y: max(RB, p[1]), z: p[2], dx: sin(a), dz: cos(a), s: q.ges?.tipo === 'control' ? q.ges.s : undefined }; break } } } }
   altEn(T) { return this.b.y + this.b.vy * T - G * T * T / 2 }
   corte(q) { const v = q.vm * .92; for (let i = 0; i < this.tray.length; i++) { const [x, y, z] = this.tray[i]; if (y > 2.2) continue; if (hypot(x - q.x, z - q.z) <= v * (i * .1) + .6) return { x, z, t: i * .1, y } } const u = this.tray[this.tray.length - 1] || [this.b.x, 0, this.b.z]; return { x: u[0], z: u[2], t: 3.4 + hypot(u[0] - q.x, u[2] - q.z) / v, y: 0 } }
   base(q, pos, bx = this.b.x, bz = this.b.z) {
@@ -237,7 +257,7 @@ export class Partido {
           q.tx = x; q.tz = z; const D = hypot(x - q.x, z - q.z); q.sp = q.corT > 0 ? 1 : lim(D / 9, 0, .82)
         } else {
           if (pres.includes(q)) { const k = pres.indexOf(q), gx = -d * LX - due.x, gz = -due.z * .75, g = hypot(gx, gz) || 1, j = k ? 3.2 : hypot(q.x - b.x, q.z - b.z) > 4 ? 1.6 : .2; q.tx = b.x + due.vx * .3 + gx / g * j; q.tz = b.z + due.vz * .3 + gz / g * j; q.sp = 1; continue }
-          let r = null, rd = 11 + (q.sx < .2 ? 5 : 0); for (const o of this.riv(s)) { if (o.gk || marc.has(o) || o === due) continue; const D = hypot(o.x - x, o.z - z) - (o.x * d < -20 ? 3 : 0); if (D < rd) { rd = D; r = o } } if (r) { marc.add(r); const gx = -d * LX - r.x, gz = -r.z, g = hypot(gx, gz) || 1, j = 1.5 + min(4, hypot(r.x - b.x, r.z - b.z) * .1), w = r.x * d < 0 ? .7 : .4; x += (r.x + gx / g * j - x) * w; z += (r.z + gz / g * j - z) * w }
+          let r = null, rd = 11 + (q.sx < .2 ? 5 : 0); for (const o of this.riv(s)) { if (o.gk || marc.has(o) || o === due) continue; const D = hypot(o.x - x, o.z - z) - (o.x * d < -20 ? 3 : 0); if (D < rd) { rd = D; r = o } } if (r) { marc.add(r); const gx = -d * LX - r.x, gz = -r.z, g = hypot(gx, gz) || 1, db = hypot(r.x - b.x, r.z - b.z), j = 1.7 + min(5.5, db * .16), w = r.x * d < -26 ? .72 : db < 16 ? .55 : .30; x += (r.x + gx / g * j - x) * w; z += (r.z + gz / g * j - z) * w }
           if (q.sx < .12) x = d * max(x * d, -48.5); q.tx = x; q.tz = z; const D = hypot(x - q.x, z - q.z); q.sp = lim(D / 6, 0, D > 7 || b.x * d < -22 ? 1 : .8)
         }
       }
@@ -246,17 +266,27 @@ export class Partido {
   dPres(q) { const b = this.b, d = this.dir[q.eq]; return hypot(q.x - b.x, q.z - b.z) + (q.x * d > b.x * d ? 3.5 : 0) }
   conBalon(q, dt) {
     const d = this.dir[q.eq], u = q.eq === this.usuario, N = this.N, b = this.b, ia = u ? NIVELES[2] : N
-    if (q.gk) { q.tiene = (q.tiene || 0) + dt; q.sp = 0; q.ma = 0; if (q.eq === this.usuario && q.tiene < 4) return; if (q.tiene > 1.6 && !q.acc?.fn) { q.tiene = 0; const c = this.mios(q.eq).filter(o => o !== q && hypot(o.x - q.x, o.z - q.z) < 34 && this.linea(q, o) > .8 && this.libre(o) > 5).sort(() => random() - .5)[0]; if (c && random() < .6) { q.f = atan2(c.x - q.x, c.z - q.z); this.accion(q, 'pase', .15, () => this.pasa(q, c, .4), .28) } else this.saqueArquero(q, atan2(d, rnd(-.6, .6)), 'centro', rnd(.3, .9)) } return }
-    if (q.acc?.fn) return; const X = q.x * d, D = hypot(LX - X, q.z), lib = this.libre(q), ad = (a, l) => { const vx = sin(a), vz = cos(a); let m = 9; for (const o of this.riv(q.eq)) { const px = o.x - q.x, pz = o.z - q.z, s = px * vx + pz * vz; if (s < 0 || s > l) continue; const la = abs(px * vz - pz * vx); if (la < 2.6) m = min(m, s + la) } const nx = q.x + vx * 4, nz = q.z + vz * 4; if (abs(nz) > LZ - 1.5 || abs(nx) > LX - 1) m = min(m, 1); return m }
+    if (q.gk) { q.tiene = (q.tiene || 0) + dt; q.sp = 0; q.ma = 0; if (q.eq === this.usuario && q.tiene < 4) return; if (q.tiene > 1.6 && !q.acc?.fn) { q.tiene = 0; const c = this.mios(q.eq).filter(o => o !== q && hypot(o.x - q.x, o.z - q.z) < 34 && this.linea(q, o) > .8 && this.libre(o) > 5).sort(() => random() - .5)[0]; if (c && random() < .82) { this.accion(q, 'pase', .22, () => this.pasa(q, c, .4), .2, { ang: atan2(c.x - q.x, c.z - q.z), mar: .15 }) } else this.saqueArquero(q, atan2(d, rnd(-.6, .6)), 'centro', rnd(.3, .9)) } return }
+    if (q.acc?.fn) return; const X = q.x * d, D = hypot(LX - X, q.z), lib = this.libre(q), ad = (a, l) => { const vx = sin(a), vz = cos(a); let m = l + 1; for (const o of this.riv(q.eq)) { const px = o.x + o.vx * .3 - q.x, pz = o.z + o.vz * .3 - q.z, s = px * vx + pz * vz; if (s < -.3 || s > l) continue; const la = abs(px * vz - pz * vx); if (la < 2.3) m = min(m, max(0, s) + la * .8) } const nx = q.x + vx * 4, nz = q.z + vz * 4; if (abs(nz) > LZ - 1.2 || abs(nx) > LX - .8) m = min(m, .8); return m }
+    q.tb = (q.tb0 === b.ult && this.t - (q.tbt || 0) < .1 ? q.tb || 0 : 0) + dt; q.tb0 = q; q.tbt = this.t
     if (q.dec <= 0) {
-      q.dec = rnd(.8, 1.3) * (.18 + ia.rea * .75); const ang = atan2(LX - X, abs(q.z)); let mejor = null, ms = .28 + min(lib, 6) * .045 + rnd(.12)
-      if (D < 27) { const ap = lim(1.25 - D / 27, 0, 1), ce = abs(q.z) < 4 + (LX - X) * .85 ? 1 : .25, tapa = this.linea(q, { x: d * LX, z: 0 }), s = ap * ce * (.5 + tapa * .55) * 1.7 + (D < 13 ? .5 : 0) + (D > 13 && lib > 1.1 && tapa > .45 ? .24 + rnd(.5) : 0) + (q.a.tir - 78) * .008; if (s > ms) { ms = s; mejor = { b: 'tiro', q: lim(rnd(.25, .75) + D * .006, .2, .95) } } }
-      if (X > 27 && abs(q.z) > 13) { const n = this.mios(q.eq).filter(o => o !== q && o.x * d > 35 && abs(o.z) < 11).length, s = .5 + n * .17; if (s > ms) { ms = s; mejor = { b: 'centro', q: .5 } } }
-      for (const o of this.mios(q.eq)) { if (o === q) continue; const L = hypot(o.x - q.x, o.z - q.z); if (L < 4 || L > 40) continue; if (this.enFuera(o, d)) continue; const li = this.linea(q, o), op = min(this.libre(o), 8) / 8, av = (o.x - q.x) * d / 30, s = .02 + li * .5 + op * .3 + av * .56 + (o.x * d > 34 && abs(o.z) < 12 ? .25 : 0) + (1 - lib / 6) * .16 - (L > 28 ? .15 : 0) - (o.gk ? .45 : 0) + rnd(-.1, .1); if (li > .62 && s > ms) { ms = s; mejor = { b: 'P', o } } if (o.corT > .3 && li > .25) { const s2 = s + .22 + q.a.pas * .001; if (s2 > ms) { ms = s2; mejor = { b: 'H', o } } } }
-      if (mejor) { if (mejor.b === 'P') { q.f = atan2(mejor.o.x - q.x, mejor.o.z - q.z); this.accion(q, 'pase', .12, () => hypot(mejor.o.x - q.x, mejor.o.z - q.z) > 27 ? this.globo(mejor.o.x + mejor.o.vx, mejor.o.z + mejor.o.vz, 1, 0, mejor.o) : this.pasa(q, mejor.o, .4), .3) } else if (mejor.b === 'H') { q.f = atan2(mejor.o.x - q.x + d * 5, mejor.o.z - q.z); this.accion(q, 'pase', .12, () => this.pasa(q, mejor.o, .3, 1), .3) } else this.ejecuta(q, mejor, atan2(d, 0)); return }
-      const go = atan2(d * LX - q.x, -q.z * (X > 25 ? 1 : .15)); let ma = go, mv = -1e9; for (let i = -5; i <= 5; i++) { const a = go + i * .34, e = ad(a, 8) - abs(i) * .55; if (e > mv) { mv = e; ma = a } } q.ra = ma; if (lib < 2.2 && q.qt <= 0 && random() < (q.a.reg - 62) / 90 * ia.qui) this.ejecuta(q, { b: 'regate' }, ma)
-    } const a = q.ra ?? atan2(d, 0); q.tx = q.x + sin(a) * 6; q.tz = q.z + cos(a) * 6; q.sp = lib > 4.5 ? 1 : .78; q.ma = 0
+      q.dec = rnd(.75, 1.25) * (.16 + ia.rea * .7); const V = Partido.valor, ru = () => 1 + gau() * .16 * (.6 + ia.rea), nec = lim((this.goles[1 - q.eq] - this.goles[q.eq]) * .1 + (this.reloj > 75 * 60 && this.goles[q.eq] <= this.goles[1 - q.eq] ? .12 : 0), -.05, .3), cen = this.linea(q, { x: d * LX, z: 0 })
+      // conducir: la mejor direccion segun lo que se gana y lo despejado que esta
+      const go = atan2(d * LX - q.x, -q.z * (X > 25 ? 1 : .15)); let ma = go, mv = -1e9; for (let i = -6; i <= 6; i++) { const a = go + i * .32, e = ad(a, 9), nx = (q.x + sin(a) * 6) * d, nz = q.z + cos(a) * 6, w = V(nx, nz) * (.42 + .58 * min(e, 6) / 6) - abs(angd(q.f, a)) * .0035; if (w > mv) { mv = w; ma = a } } q.ra = ma
+      let mejor = null, ms = mv * (lib < 1.6 ? .72 : lib < 2.6 ? .9 : 1) + .007 * min(lib, 6) / 6 - .0045 * max(0, q.tb - 1.6)
+      if (D < 30) { const ang2 = abs(atan2(GZ, LX - X)) * 0 + abs(angd(atan2(LX - X, -GZ - q.z), atan2(LX - X, GZ - q.z))), xg = lim(.62 * Math.exp(-D / 9.5) * (.35 + ang2 * 1.6) + .012, .01, .7) * (.42 + .58 * cen) * (lib < 1.2 ? .72 : 1), s = xg * (1.75 + nec + (q.a.tir - 78) * .014) * ru() + (D < 12 ? .05 : 0) + (D < 21 && cen > .6 && lib > 1.4 ? .045 : 0); if (s > ms) { ms = s; mejor = { b: 'tiro', q: lim(rnd(.25, .7) + D * .008, .2, .95) } } }
+      if (X > 29 && abs(q.z) > 12) { const n = this.mios(q.eq).filter(o => o !== q && !o.gk && o.x * d > 36 && abs(o.z) < 11).length, s = (.034 + n * .026) * (.7 + min(lib, 3) * .13) * (X > 42 ? 1.5 : 1) * ru(); if (n && s > ms) { ms = s; mejor = { b: 'centro', q: .5 } } }
+      for (const o of this.mios(q.eq)) {
+        if (o === q) continue; const L = hypot(o.x - q.x, o.z - q.z); if (L < 4 || L > 42 || this.enFuera(o, d)) continue; const li = this.linea(q, { x: o.x + o.vx * .8, z: o.z + o.vz * .8 }), lo = this.libre(o), op = min(lo, 6) / 6, u = lim((X + LX) / 105, 0, 1), des = this.devuelve === o ? .006 : 0
+        let p = L > 27 ? .2 + .55 * op : (.26 + .72 * li) * (.66 + .34 * min(1, lo / 3.4)) - max(0, L - 16) * .008; p = lim(p - (1 - min(lib, 2) / 2) * .10 + (q.a.pas - 78) * .003, .05, .97); const s = (p * V(o.x * d + 1.5, o.z) * (1 + .16 * op) - (1 - p) * (.022 + .03 * u * (1 - u))) * ru() - .007 - des - (o.gk ? .02 : 0) - (lib > 2 ? .012 * max(0, 1.5 - q.tb) : 0); if (s > ms) { ms = s; mejor = { b: 'P', o } }
+        if (o.corT > .25 && !o.gk) { const X2 = o.x * d + 7, p2 = lim(.24 + .42 * this.linea(q, { x: X2 * d, z: o.z + o.vz * .6 }) + (o.a.vel - 78) * .005 + (q.a.pas - 78) * .004, .1, .8), s2 = (p2 * V(X2, o.z) * 1.45 - (1 - p2) * .024) * ru(); if (s2 > ms) { ms = s2; mejor = { b: 'H', o } } }
+      }
+      if (mejor) { if (mejor.b === 'P') { this.devuelve = q; const lar = hypot(mejor.o.x - q.x, mejor.o.z - q.z); this.golpea(q, atan2(mejor.o.x + mejor.o.vx * .5 - q.x, mejor.o.z + mejor.o.vz * .5 - q.z), lar > 24 ? .24 : .18, () => hypot(mejor.o.x - q.x, mejor.o.z - q.z) > 27 ? this.globo(mejor.o.x + mejor.o.vx, mejor.o.z + mejor.o.vz, 1, 0, mejor.o) : this.pasa(q, mejor.o, .35), lar > 24 ? 19 : 13) } else if (mejor.b === 'H') { this.golpea(q, atan2(mejor.o.x - q.x + d * 6, mejor.o.z - q.z), .2, () => this.pasa(q, mejor.o, .3, 1), 14) } else this.ejecuta(q, mejor, atan2(d, 0)); return }
+      if (lib < 2.4 && q.qt <= 0 && random() < (q.a.reg - 58) / 80 * ia.qui * (X > 15 ? 1 : .5)) this.ejecuta(q, { b: 'regate' }, ma)
+    } const a = q.ra ?? atan2(d, 0), des = ad(a, 9); q.tx = q.x + sin(a) * 6; q.tz = q.z + cos(a) * 6; q.sp = lib > 4 && des > 6 ? .96 : lib > 2.4 ? .74 : .62; q.ma = 0
   }
+  /** Valor esperado de tener el balon en (x, z), con x hacia el arco rival. */
+  static valor(x, z) { const u = lim((x + LX) / 105, 0, 1), D = hypot(LX - x, z), c = Math.exp(-z * z / 330); return .012 + .026 * u + .05 * u * u * u + .13 * Math.exp(-D * D / 190) * (.35 + .65 * c) + .042 * Math.exp(-((D - 19) ** 2) / 90) * c }
   enFuera(o, d) { if (o.x * d < 0 || o.x * d < this.b.x * d) return false; const r = this.riv(o.eq).map(q => q.x * d).sort((a, c) => c - a); return o.x * d > (r[1] ?? 0) + .3 }
   libre(q) { let m = 20; for (const o of this.riv(q.eq)) m = min(m, hypot(o.x - q.x, o.z - q.z)); return m }
 
@@ -265,27 +295,59 @@ export class Partido {
     const b = this.b
     for (const q of this.p) {
       if (q.exp) continue; q.bl = max(0, q.bl - dt); q.qt = max(0, q.qt - dt); q.inm = max(0, q.inm - dt); q.reg = max(0, q.reg - dt); q.ent = max(0, (q.ent || 0) - dt)
-      if (q.acc) { const a = q.acc; a.t += dt; if (a.fn && a.t >= a.hit) { const f = a.fn; a.fn = null; if (!b.due || b.due === q) f() } a.dur ??= (this.duracion?.(a.clip) ?? 1.1) / (a.vel || 1); const fin = a.corto ?? (a.raiz ? a.dur : a.dur - a.desde - .12); if (a.t >= fin && !a.fn) { if (a.raiz) { const r = this.raizFin?.(a) || [0, 0]; q.x += r[0] * cos(q.f) + r[1] * sin(q.f); q.z += -r[0] * sin(q.f) + r[1] * cos(q.f) } q.acc = null } }
+      if (q.acc) { const a = q.acc; a.t += dt; if (a.fn && a.t >= a.hit) { const f = a.fn; a.fn = null; if (!b.due || b.due === q) f() } a.dur ??= (this.duracion?.(a.clip) ?? 1.1) / (a.vel || 1); const fin = a.corto ?? (a.raiz ? a.dur - (a.desde || 0) : a.dur - (a.desde || 0) - .12); if (a.t >= fin && !a.fn) { if (a.raiz) { const r = this.raizFin?.(a, q) || [0, 0]; q.x += r[0] * cos(q.f) + r[1] * sin(q.f); q.z += -r[0] * sin(q.f) + r[1] * cos(q.f) } q.acc = a.sig ? { clip: a.sig, t: 0, hit: 9, raiz: true } : null; q.w = 0 } }
       if (fijo && this.fase.lan === q || q.barrera && fijo) { q.vx = q.vz = 0; continue } if (!fijo && q.barrera && this.fase.tipo === 'juego') q.barrera = 0
-      let tx = 0, tz = 0; const en = .86 + .14 * q.ene
-      if (pausa) { if (!q.acc) { const s = .25; tx = q.vx * (1 - dt * 1.6); tz = q.vz * (1 - dt * 1.6) } } else if (fijo) { tx = tz = 0 } else if (q.sp > 0 && q.bl <= 0) { const dx = q.tx - q.x, dz = q.tz - q.z, D = hypot(dx, dz); if (D > .15) { let v = q.vm * q.sp * en * this.fac(q) * (b.due === q ? .9 + q.a.reg * .0005 : 1) * (q.reg > 0 ? 1.12 : 1); if (!q.ma) v = min(v, D * 3.2); tx = dx / D * v; tz = dz / D * v } }
-      if (q.acc && !q.acc.raiz && q.bl > 0) { tx = q.vx * .92; tz = q.vz * .92 } if (q.acc?.raiz) { tx = q.vx * .9; tz = q.vz * .9 } if (q.acc?.desliza) { tx = q.vx * .978; tz = q.vz * .978 }
+      let tx = 0, tz = 0; const en = .86 + .14 * q.ene, con = b.due === q && !b.mano
+      if (pausa) { if (!q.acc) { tx = q.vx * (1 - dt * 1.6); tz = q.vz * (1 - dt * 1.6) } } else if (fijo) { tx = tz = 0 } else if (q.sp > 0 && q.bl <= 0) { const dx = q.tx - q.x, dz = q.tz - q.z, D = hypot(dx, dz); if (D > .15) { let v = q.vm * q.sp * en * this.fac(q) * (con ? .9 + q.a.reg * .0005 : 1) * (q.reg > 0 ? 1.08 : 1); if (!q.ma) v = min(v, sqrt(2 * 5.2 * max(0, D - .1)) + .15); tx = dx / D * v; tz = dz / D * v } }
+      if (q.fin) { const F = q.fin; if (this.t >= F.t1 || !con) q.fin = null; else if (this.t < F.tc) { const a = F.base - F.l * .5; tx = sin(a) * F.v * .8; tz = cos(a) * F.v * .8 } else { if (!F.ya) { F.ya = 1; F.ang = F.base + F.l * (F.tipo === 'recorte' ? 1.0 : .62); q.dvx = sin(F.ang) * q.vm * .92; q.dvz = cos(F.ang) * q.vm * .92; this.toque(q, .4) } const v = q.vm * .94; tx = sin(F.ang) * v; tz = cos(F.ang) * v } }
+      if (con && !pausa && !fijo) [tx, tz] = this.sigueBalon(q, tx, tz)
+      if (q.acc && !q.acc.raiz && q.bl > 0) { const k = 1 - dt * (q.acc.fr ?? 1.3); tx = q.vx * k; tz = q.vz * k } if (q.acc?.raiz) { tx = q.vx * .9; tz = q.vz * .9 } if (q.acc?.desliza) { tx = q.vx * .978; tz = q.vz * .978 }
       if (!q.gk && !pausa && !q.acc) for (const o of this.p) if (o !== q && o.eq === q.eq && !o.exp) { const dx = q.x - o.x, dz = q.z - o.z, D = dx * dx + dz * dz; if (D < 6 && D > .001 && b.due !== q && this.act[q.eq] !== q) { tx += dx / D * 1.8; tz += dz / D * 1.8 } }
-      const ac = (b.due === q ? 13 + q.a.reg * .05 : 15) * (.8 + q.a.vel * .003), dvx = tx - q.vx, dvz = tz - q.vz, dv = hypot(dvx, dvz), m = ac * dt; if (dv > m) { q.vx += dvx / dv * m; q.vz += dvz / dv * m } else { q.vx = tx; q.vz = tz }
+      q.dvx = tx; q.dvz = tz; const w = this.acelera(q, q.vx, q.vz, tx, tz, dt); q.vx = w[0]; q.vz = w[1]
       q.x += q.vx * dt; q.z += q.vz * dt; q.x = lim(q.x, -LX - 4, LX + 4); q.z = lim(q.z, -LZ - 3, LZ + 3); const v = hypot(q.vx, q.vz)
       q.ene = lim(q.ene + (v > 6.4 ? -.011 : v < 3 ? .012 : .002) * dt * (150 / this.dur), .05, 1)
-      if (!q.acc || q.acc.corto) { let f = q.f; if (v > 1.1) f = atan2(q.vx, q.vz); const db = hypot(b.x - q.x, b.z - q.z), ab = atan2(b.x - q.x, b.z - q.z); if (b.due !== q && (v < 2.4 && !(v > 1.1 && q.ma) || (q.gk && db < 40) || (v < 5.2 && abs(angd(ab, f)) > 1.9 && db < 22 && !q.ma))) f = ab; q.f += angd(q.f, f) * min(1, dt * (b.due === q ? 13 : 9)) }
+      // orientacion: gira con velocidad y aceleracion angular limitadas
+      let f = q.f; const db = hypot(b.x - q.x, b.z - q.z), ab = atan2(b.x - q.x, b.z - q.z), vd = hypot(tx, tz); if (q.acc?.ang !== undefined) { const e = angd(q.f, q.acc.ang), m = q.acc.mar ?? .55; f = abs(e) > m ? q.f + e - sign(e) * m : q.f } else if (!q.acc || q.acc.corto) {
+        if (v > .9 || vd > 1) f = v > .9 && (vd < 1 || hypot(tx - q.vx, tz - q.vz) < v) ? atan2(q.vx + tx * .35, q.vz + tz * .35) : atan2(tx, tz)
+        if (!con && (v < 2.2 && vd < 2.2 && !(v > 1.1 && q.ma) || (q.gk && db < 40) || (v < 4.4 && vd < 4.6 && abs(angd(ab, f)) > .5 && db < 20 && !q.ma && (b.due ? b.due.eq !== q.eq : false)) || (v < 5 && abs(angd(ab, f)) > 1.9 && db < 24 && !q.ma))) f = ab
+        if (q.fin && this.t < q.fin.t1) f = q.fin.ang }
+      else if (q.acc.raiz) { q.w = 0; continue } else f = q.f
+      q.fd = f; const er = angd(q.f, f), wm = 11 - min(5, v * .6), k = con || this.esU(q) ? 15 : 11; q.w += lim(er * k * k - 2 * k * q.w, -150, 150) * dt; q.w = lim(q.w, -wm, wm); q.f += q.w * dt
     }
     // choque entre cuerpos
     for (let i = 0; i < 22; i++) { const q = this.p[i]; if (q.exp || q.acc?.raiz) continue; for (let j = i + 1; j < 22; j++) { const o = this.p[j]; if (o.exp || o.acc?.raiz) continue; const dx = o.x - q.x, dz = o.z - q.z, D = hypot(dx, dz); if (D < .62 && D > .001) { const e = (.62 - D) / 2 / D; q.x -= dx * e; q.z -= dz * e; o.x += dx * e; o.z += dz * e } } }
   }
+  /** Aceleracion humana: arranque que decae con la velocidad, frenada y cambio de direccion acotados. */
+  acelera(q, vx, vz, tx, tz, dt) {
+    const v = hypot(vx, vz), u = this.esU(q) ? 1.18 : 1, c = this.b.due === q ? .95 : 1, ag = (.86 + q.a.vel * .0018) * u * c * (q.reg > 0 ? 1.35 : 1), dx = tx - vx, dz = tz - vz; if (v < .5) { const l = hypot(dx, dz), m = 7.6 * ag * dt; return l > m ? [vx + dx / l * m, vz + dz / l * m] : [tx, tz] }
+    const ux = vx / v, uz = vz / v, A = 8.6 * (1 - .66 * min(1, v / q.vm)) * ag, F = 10.2 * u, L = (9.4 - v * .16) * ag, al = lim(dx * ux + dz * uz, -F * dt, A * dt), la = lim(dx * uz - dz * ux, -L * dt, L * dt); return [vx + ux * al + uz * la, vz + uz * al - ux * la]
+  }
+  futuro(q, T) { let x = q.x, z = q.z, vx = q.vx, vz = q.vz; const n = max(1, Math.round(T / .06)), h = T / n; for (let i = 0; i < n; i++) { [vx, vz] = this.acelera(q, vx, vz, q.dvx, q.dvz, h); x += vx * h; z += vz * h } return [x, z, vx, vz] }
+  /** Quien conduce corre detras de su balon: corrige la linea y lo alcanza si se le adelanta. */
+  sigueBalon(q, tx, tz) {
+    const b = this.b, v = hypot(tx, tz), ex = b.x - q.x, ez = b.z - q.z, D = hypot(ex, ez) || 1e-6; if (v < .3) { if (D > .75) { const k = min(3.2, (D - .5) * 4); return [ex / D * k, ez / D * k] } return [tx, tz] }
+    if (D > 1.15) { const X = ex + b.vx * .22, Z = ez + b.vz * .22, l = hypot(X, Z) || 1, k = min(1, (D - 1.15) * 1.6), w = min(q.vm, max(v, hypot(b.vx, b.vz) + 1.2)); return [tx * (1 - k) + X / l * w * k, tz * (1 - k) + Z / l * w * k] } const ux = tx / v, uz = tz / v, pe = ex * uz - ez * ux, ad = ex * ux + ez * uz, k = lim(pe * 2.6, -v * .5 - .8, v * .5 + .8); let vv = v; if (ad > 1.5) vv = min(q.vm, v * 1.12); if (ad < .2) vv = v * .82; return [ux * vv + uz * k, uz * vv - ux * k]
+  }
+  /** Toque de conduccion: empuja el balon a donde el jugador lo alcanzara en el siguiente apoyo. */
+  toque(q, T0) {
+    const b = this.b, vd = hypot(q.dvx, q.dvz), v = hypot(q.vx, q.vz), lib = this.libre(q); let T = T0 ?? (vd < .6 ? .55 : vd < 3 ? .5 : vd < 5.6 ? .56 : lib > 6 ? .86 : lib > 3 ? .7 : .56), pie; const zs = this.zancada?.(q); if (zs && vd > 1) { let e = .24; for (const [t, s] of zs) if (t > .24 && abs(t - T) < e) { e = abs(t - T); T = t; pie = s } }
+    const [px, pz, vx, vz] = this.futuro(q, T), vf = hypot(vx, vz), a = vd > .6 ? atan2(q.dvx, q.dvz) : q.f, l = vd < .6 ? .38 : .35 + .02 * vf, er = (100 - q.a.reg) * .0016 * (1 + v * .16), lt = (pie === undefined ? q.pie : pie ? 1 : -1) * -.1, X = px + sin(a) * l + cos(a) * lt + gau() * er, Z = pz + cos(a) * l - sin(a) * lt + gau() * er
+    const D = hypot(X - b.x, Z - b.z), u = min(D / T + .75 * T, 13), k = D > .02 ? u / D : 0; b.vx = (X - b.x) * k; b.vz = (Z - b.z) * k; b.vr = 99; b.ef = 0; q.toq = T; q.ut = this.t; q.ges = vd > .6 ? { tipo: 'toque', th: this.t + T, x: X, y: RB, z: Z, dx: sin(a), dz: cos(a), pie } : null; if (u > 1.2) this.ev('toque', { q, v: u })
+  }
+  conduce(q, dt) {
+    const b = this.b, v = hypot(b.vx, b.vz), D = hypot(b.x - q.x, b.z - q.z), vd = hypot(q.dvx, q.dvz)
+    if (b.y > RB + .02 || abs(b.vy) > .3) { b.vy -= G * dt; b.y += b.vy * dt; if (b.y < RB) { b.y = RB; b.vy = b.vy < -1.6 ? -b.vy * .35 : 0 } } if (v > 0) { const nv = max(0, v - 1.5 * dt); b.vx *= nv / v; b.vz *= nv / v } b.x += b.vx * dt; b.z += b.vz * dt
+    if (q.sig && this.t - q.ut > .17) { q.ges = q.sig; q.sig = null } q.toq -= dt; if (q.acc?.fn) return; const des = this.t - (q.ut || 0), gi = v > .5 && vd > .8 ? abs(angd(atan2(b.vx, b.vz), atan2(q.dvx, q.dvz))) : vd > .8 && v < .8 ? 9 : vd < .5 && v > 1.1 ? 9 : 0
+    if (gi > .42 && des > .12 && q.toq > .085 && D < .8 && !(q.fin && this.t < q.fin.t1)) { q.toq = .08; const X = b.x + b.vx * .08, Z = b.z + b.vz * .08, a = vd > .5 ? atan2(q.dvx, q.dvz) : q.f; q.ges = { tipo: vd > .5 ? 'toque' : 'control', th: this.t + .08, x: X, y: RB, z: Z, dx: sin(a), dz: cos(a) } }
+    if (q.toq <= 0) { if (D < .95) { if (vd > .5 || v > .5) this.toque(q); else q.toq = .1 } else if (D > 2.3) { b.due = null; b.vr = 0; q.ges = null; this.tTray = 0 } }
+  }
   fisica(dt) {
     const b = this.b
-    if (b.due) { const q = b.due; if (q.gk && this.enArea(q)) { b.x = q.x + sin(q.f) * .34; b.z = q.z + cos(q.f) * .34; b.y = 1.12; b.vx = q.vx; b.vz = q.vz; b.vy = 0; b.mano = true; return } b.mano = false; const v = hypot(q.vx, q.vz); q.toq = ((q.toq || 0) + dt * (1.1 + v * .16)) % 1; const l = .42 + (v > 1 ? (.12 + v * .062) * (.45 + .75 * sin(q.toq * PI)) : 0), lat = q.reg > 0 ? sin(q.reg * 22) * .28 : q.pie * -.1, X = q.x + sin(q.f) * l + cos(q.f) * lat, Z = q.z + cos(q.f) * l - sin(q.f) * lat, k = min(1, dt * 22), ox = b.x, oz = b.z; b.x += (X - b.x) * k; b.z += (Z - b.z) * k; b.y += (RB - b.y) * min(1, dt * 14); b.vx = (b.x - ox) / dt; b.vz = (b.z - oz) / dt; b.vy = 0; return }
+    if (b.due) { const q = b.due; if (q.gk && this.enArea(q)) { b.x = q.x + sin(q.f) * .34; b.z = q.z + cos(q.f) * .34; b.y = 1.12; b.vx = q.vx; b.vz = q.vz; b.vy = 0; b.mano = true; return } b.mano = false; this.conduce(q, dt); return }
     b.mano = false; const n = 2, h = dt / n
     for (let i = 0; i < n; i++) {
       const v = hypot(b.vx, b.vz), px = b.x
-      if (b.y > RB + .02 || abs(b.vy) > .5) { b.vy -= G * h; const dr = 1 - .0105 * hypot(v, b.vy) * h; if (v > .1) { const ex = b.vz / v * b.ef * h, ez = -b.vx / v * b.ef * h; b.vx += ex; b.vz += ez } b.vx *= dr; b.vz *= dr; b.vy *= dr } else if (v > 0) { const nv = max(0, v - (4.2 + v * .04) * h); b.vx *= nv / v; b.vz *= nv / v }
+      if (b.y > RB + .02 || abs(b.vy) > .5) { b.vy -= G * h; const dr = 1 - .0105 * hypot(v, b.vy) * h; if (v > .1) { const ex = b.vz / v * b.ef * h, ez = -b.vx / v * b.ef * h; b.vx += ex; b.vz += ez } b.vx *= dr; b.vz *= dr; b.vy *= dr } else if (v > 0) { const nv = max(0, v - (v > (b.vr || 0) ? 4.4 : .95 + .0095 * v * v) * h); b.vx *= nv / v; b.vz *= nv / v }
       b.x += b.vx * h; b.y += b.vy * h; b.z += b.vz * h
       if (b.y < RB) { b.y = RB; if (abs(b.vy) > 1.2) { this.ev('bote', { v: abs(b.vy) }); b.vy *= -.55; b.vx *= .88; b.vz *= .88; b.ef *= .5 } else b.vy = 0 }
       const s = sign(b.x)
@@ -298,8 +360,13 @@ export class Partido {
   enArea(q) { return q.x * this.dir[q.eq] < -LX + 16.5 && abs(q.z) < 20.16 }
   toma(q) {
     const b = this.b; if (this.fuera && this.fuera.eq === q.eq && this.fuera.l.includes(q) && this.fase.tipo === 'juego') { this.stat[q.eq].off++; this.ev('offside', { q }); this.ev('silbato', { n: 1 }); this.fuera = null; this.parar({ tipo: 'libre', eq: 1 - q.eq, x: q.x, z: q.z }); return }
-    if (b.ult && b.ult !== q) { if (b.ult.eq === q.eq) { this.stat[q.eq].bien++; b.asis = b.ult } else { b.asis = null; if (this.pasePara) this.ev('intercepta', { q }) } } b.due = q; b.ult = q; b.dentro = false; this.pasePara = null; this.fuera = null; q.dec = rnd(.12, .35) + (q.eq === this.usuario ? .2 : this.N.rea * .6); q.toq = 0; this.tiro = null
-    if (this.usuario === q.eq) { this.sel = q; const o = this.orden; if (o && !q.gk) { this.orden = null; this.ejecuta(q, o, hypot(o.mx, o.mz) > .2 ? atan2(o.mx, o.mz) : q.f, o); if (q.acc?.fn) q.acc.hit = min(q.acc.hit, .08) } }
+    if (b.ult && b.ult !== q) { if (b.ult.eq === q.eq) { this.stat[q.eq].bien++; b.asis = b.ult } else { b.asis = null; if (this.pasePara) this.ev('intercepta', { q }) } } b.due = q; b.ult = q; b.dentro = false; this.pasePara = null; this.fuera = null; { const l = this.libre(q), D = hypot(this.dir[q.eq] * LX - q.x, q.z), k = l < 1.7 || D < 15 ? rnd(.10, .26) : rnd(.4, 1.0) * (l > 4 ? 1.25 : 1); q.dec = k + (q.eq === this.usuario ? .15 : this.N.rea * .5) } this.tiro = null; q.fin = null; if (!q.gk || !this.enArea(q)) this.control(q)
+    if (this.usuario === q.eq) { this.sel = q; const o = this.orden; if (o && !q.gk) { this.orden = null; this.rapido = true; this.ejecuta(q, o, hypot(o.mx, o.mz) > .2 ? atan2(o.mx, o.mz) : q.f, o); this.rapido = false } }
+  }
+  /** Primer control: amortigua y orienta hacia donde quiere salir. */
+  control(q) {
+    const b = this.b, I = this.inp, v = hypot(b.vx, b.vz), m = I ? hypot(I.mx, I.mz) : 0; if (this.esU(q) && m > .2) { const u = max(2.4, hypot(q.vx, q.vz)); q.dvx = I.mx / m * u; q.dvz = I.mz / m * u } if (b.y > .5) b.vy = min(b.vy * .2, -.4); const a = hypot(q.dvx, q.dvz) > .6 ? atan2(q.dvx, q.dvz) : q.f
+    const g = { tipo: 'control', th: this.t + .01, x: b.x, y: min(b.y, .75), z: b.z, dx: sin(a), dz: cos(a), s: q.ges?.tipo === 'control' ? q.ges.s : undefined }; this.toque(q, .42 + min(.12, v * .006)); q.sig = q.ges; q.ges = g; q.ut = this.t
   }
   contacto(dt) {
     const b = this.b; if (this.fase.tipo !== 'juego') return
@@ -310,8 +377,8 @@ export class Partido {
         if (q.acc?.barre && q.acc.t > .08 && q.acc.t < .75) { const l = .5 + q.acc.t * 1.6, cx = q.x + sin(q.f) * l, cz = q.z + cos(q.f) * l, db = hypot(cx - b.x, cz - b.z), dq = hypot(cx - o.x, cz - o.z); if (db < .95 || dq < .75) { if (q.acc.tocado.has(o)) continue; q.acc.tocado.add(o); const atras = abs(angd(q.f, o.f)) < 1.0, limpio = db < .95 && random() < (atras ? .35 : .8) * (q.a.def / 80) && !(o.reg > 0 && random() < .6); if (limpio) { const a = q.f + rnd(-.6, .6); b.ult = q; b.due = null; b.asis = null; b.vx = sin(a) * 7; b.vz = cos(a) * 7; b.vy = 1; o.inm = .5; q.inm = .6; this.tTray = 0; this.ev('quite', { q, o }); if (random() < .4) this.derriba(o) } else if (dq < .95) { this.falta(q, o, atras); return } } continue }
         if (q.bl > 0 && !q.ent || q.qt > 0 && !(q.ent > 0)) continue
         if (D < (q.ent > 0 ? 1.4 : 1.12)) {
-          const u = q === this.sel && q.eq === this.usuario, ia = q.eq === this.usuario || this.usuario < 0 ? 1 : this.N.qui, frente = abs(angd(o.f, atan2(q.x - o.x, q.z - o.z))) < 1.9; let p = (.29 + (q.a.def - o.a.reg) * .009) * (frente ? 1 : .42) * (q.ent > 0 ? 2.1 : u ? .75 : 1) * ia * (o.reg > 0 ? .12 : 1); if (o.eq === this.usuario && this.usuario >= 0) p *= 1 - .3 * this.N.ayu; const enF = q.ent > 0; q.qt = enF ? .5 : rnd(.45, .75); q.ent = 0
-          if (random() < p) { b.asis = null; b.ult = q; b.due = null; o.inm = .55; o.bl = max(o.bl, .22); if (o.acc?.fn) o.acc = null; this.ev('quite', { q, o }); if (random() < .62) this.toma(q); else { const a = q.f + rnd(-1, 1), w = abs(b.z) > 24 ? 4 : 0; b.vx = sin(a) * 6; b.vz = cos(a) * 6 + sign(b.z) * w; this.tTray = 0 } return } q.vx *= .45; q.vz *= .45; q.bl = max(q.bl, enF ? .4 : .2); if (random() < .04 + (enF ? .05 : 0) + (enF && !frente ? .14 : 0)) { this.falta(q, o, !frente); return }
+          const u = q === this.sel && q.eq === this.usuario, ia = q.eq === this.usuario || this.usuario < 0 ? 1 : this.N.qui, frente = abs(angd(o.f, atan2(q.x - o.x, q.z - o.z))) < 1.9; let p = (.29 + (q.a.def - o.a.reg) * .009) * (frente ? 1 : .42) * (q.ent > 0 ? 2.1 : u ? .75 : 1) * ia * (o.reg > 0 ? .12 : 1); if (o.eq === this.usuario && this.usuario >= 0) p *= 1 - .3 * this.N.ayu; const enF = q.ent > 0; q.qt = enF ? .5 : rnd(.45, .75); q.ent = 0; if (!enF) this.quita(q, .05)
+          if (random() < p) { b.asis = null; b.ult = q; b.due = null; o.inm = .55; o.bl = max(o.bl, .28); o.eng = .4; if (o.acc?.fn) o.acc = null; this.ev('quite', { q, o }); if (random() < .62) this.toma(q); else { const a = q.f + rnd(-1, 1), w = abs(b.z) > 24 ? 4 : 0; b.vx = sin(a) * 6; b.vz = cos(a) * 6 + sign(b.z) * w; this.tTray = 0 } return } q.vx *= .45; q.vz *= .45; q.bl = max(q.bl, enF ? .4 : .2); if (random() < .04 + (enF ? .05 : 0) + (enF && !frente ? .14 : 0)) { this.falta(q, o, !frente); return }
         }
       } return
     }
@@ -330,7 +397,7 @@ export class Partido {
     if (q.acc?.barre) { const a = q.f + rnd(-.5, .5); b.ult = q; b.vx = sin(a) * 9; b.vz = cos(a) * 9; q.inm = .7; this.tTray = 0; return }
     const ctl = 10 + q.a.reg * .13 + (miP ? 7 : 0); if ((v < ctl || miP && v < 28) && !(this.tiro && this.tiro.q.eq !== q.eq && v > 13)) { this.toma(q) } else { b.ult = q; q.inm = .45; const k = rnd(.2, .45); b.vx = -b.vx * k + gau() * 3; b.vz = b.vz * k + gau() * 4; b.vy = rnd(.5, 3); this.tTray = 0; this.pasePara = null; this.ev('rebote', { q }) ; if (this.tiro) this.tiro = null }
   }
-  derriba(o) { o.acc = { clip: 'derribo', t: 0, hit: 9, raiz: true }; o.bl = 2.7 }
+  derriba(o) { const v = hypot(o.vx, o.vz); if (v > 1.2) o.f = atan2(o.vx, o.vz); o.acc = this.duracion ? { clip: v > 2.4 || random() < .5 ? 'caeFrente' : 'caeAtras', t: 0, hit: 9, raiz: true, sig: 'levanta', esc: lim(.7 + v * .12, .8, 1.5) } : { clip: 'derribo', t: 0, hit: 9, raiz: true }; o.ges = null; o.bl = 2.7 }
   falta(q, o, atras) {
     const d = this.dir[o.eq], s = o.eq; this.stat[q.eq].faltas++; this.derriba(o); let tar = null; const pen = o.x * d > LX - 16.5 && abs(o.z) < 20.16, barr = !!q.acc?.barre
     if (random() < (barr ? .42 : .1) + (atras ? .25 : 0) + (pen ? .2 : 0)) { const roja = barr && atras && random() < .14; if (roja || q.am) { tar = 'roja'; this.stat[q.eq].ro++; q.exp = true } else { tar = 'amarilla'; q.am = 1; this.stat[q.eq].am++ } }
