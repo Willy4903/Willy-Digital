@@ -1,49 +1,36 @@
 {
- "checked": "2026-12-25T16:19:43.884784+00:00",
+ "checked": "2026-12-25T20:19:46.663872+00:00",
  "changes": {
-  "checked": "2026-12-25T16:19:43.884784+00:00",
-  "baseline": "2026-12-25T16:07:19.418441+00:00",
+  "checked": "2026-12-25T20:19:46.663872+00:00",
+  "baseline": "2026-12-25T20:07:13.623441+00:00",
   "comparable": true,
   "added_count": 0,
-  "revised_count": 1,
-  "items": [
-   {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
-    "r": "Latam",
-    "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
-    "change": "revised"
-   }
-  ]
+  "revised_count": 0,
+  "items": []
  },
  "last_changes": {
-  "checked": "2026-12-25T16:19:43.884784+00:00",
-  "baseline": "2026-12-25T16:07:19.418441+00:00",
+  "checked": "2026-12-25T20:07:13.623441+00:00",
+  "baseline": "2026-12-25T19:50:32.572402+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 1,
   "items": [
    {
-    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
-    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
-    "d": "2026-12-11T14:31:21+00:00",
-    "f": "altavoz.pe",
+    "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+    "d": "2026-12-16T08:00:00+00:00",
+    "f": "24-horas.mx",
     "r": "Latam",
     "s": "",
-    "src": "uso-pe",
-    "c": "uso",
-    "topic": "uso",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
     "change": "revised"
    }
   ]
  },
- "updated": "2026-12-25T16:19:43.884784+00:00",
- "updated_lima": "25/12/2026 11:19",
+ "updated": "2026-12-25T20:19:46.663872+00:00",
+ "updated_lima": "25/12/2026 15:19",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -99,7 +86,7 @@
    "feed": "https://elcomercio.pe/arc/outboundfeeds/rss/category/tecnologia/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 0
+   "count": 1
   },
   {
    "id": "andina",
@@ -139,7 +126,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "cepal",
@@ -169,7 +156,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 54
+   "count": 56
   },
   {
    "id": "uso-pe",
@@ -179,7 +166,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 43
+   "count": 41
   },
   {
    "id": "privacidad-pe",
@@ -189,7 +176,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 50
+   "count": 51
   },
   {
    "id": "normas-latam",
@@ -199,7 +186,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 74
+   "count": 75
   },
   {
    "id": "normas-mundo",
@@ -213,6 +200,28 @@
   }
  ],
  "items": [
+  {
+   "t": "Jalisco apuntala liderazgo en América Latina en IA ética con estrategia construida de forma participativa con apoyo técnico de la UNESCO",
+   "u": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQYWszQnY1ZEx2TXpmRnpoOGJ2ckpha3pnOEtzVjd6elEyWTdWRjdsWDQzVU5wTWtzM0JaTWpQNU5pV2VQaVZ5ZFFqTUx6TFN2dnFtOUhfWmlZdjR4T0xNcEJqN3pxVTV1WklyazhBNzVqenZRZGxkdzM3YXYteGpJWmdVWmpYajlhWFRjU3pRbGFNZmJVZ2NZaFVoNGwzMFBhXzJuZ0tibjdEUnVNUWMzWGlyaURlbnh2VER6b3dXMHpjblV5WnBzZVdzWjBUZDNwYnVlM2xlWEVjUlNNdVgtZ29rLVhZWUx3bTdHM2hiMThMN2pFd1RUU0lTRF9uWXE3RllISVQ0dDBVbmFLMGc?oc=5",
+   "d": "2026-12-25T18:02:38+00:00",
+   "f": "Alcaldes de México",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "etica"
+  },
+  {
+   "t": "¿Hemos dejado de pensar? La peligrosa tendencia que se impone en la era de la Inteligencia Artificial",
+   "u": "https://elcomercio.pe/eldominical/actualidad/hemos-dejado-de-pensar-la-peligrosa-tendencia-que-se-impone-en-la-era-de-la-inteligencia-artificial-noticia/",
+   "d": "2026-12-25T16:40:46+00:00",
+   "f": "El Comercio",
+   "r": "Perú",
+   "s": "Recientes escándalos sobre novelas redactadas con Inteligencia Artificial revelan que, más allá del fraude literario, estamos renunciando a nuestra capacidad de reflexionar y crear.",
+   "src": "elcomercio",
+   "c": "etica",
+   "topic": "seguridad"
+  },
   {
    "t": "Alice Siu, experta en conjugar democracia e inteligencia artificial: \"La regulación de la IA es una carrera por ver quién se mueve más rápido\"",
    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsbE0wZGJmZ1BoUFI4QloyTjR6RVRqYVVkaEZGWE5DalZ3OFU1RXVQNjJFU19PSUJqbTJNVGkyUXFiNDVreElaaHFBVlJrTkpBUEpwb0l2QjNqblVPcXc2OWo0SmM2VXl5cGljRDcxQmxyMVJZVHRaSNIBeEFVX3lxTFA5ZlhQN29ZWXFzV3BlUUZxUl8zYVN4QzhJQlE2R0x6NWZEZGFPMENJYjhaR3R0U1FzR1FUZjhDNTNWeGZEWllyaV9QN0puMUNtRklZTzJjYTd5OU9pNEUxemtoaU1OWXVBMm84a0tic1hBakI3MzkzcQ?oc=5",
@@ -929,6 +938,17 @@
    "topic": "normativa"
   },
   {
+   "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
+   "d": "2026-12-16T08:00:00+00:00",
+   "f": "24-horas.mx",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Trump rechaza una regulación global de la IA y abre la puerta a un acuerdo con China",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQcEN6cXhmUlpZdGE2MFlfcDNNLXg2WkNnWGlLSVhiYmM1ZGFzUVFpbjNYTkx0MkxCbkRYczctM05Jbk9kd2RjMjhUMWN6MVl5Z2RYYmE4VDVUeS1aYU03VWpld3E3SHVKY3k0RjlnYWQtUVUyU3czNkJ3a2dwWUJIeVppdENqRFF3RDNNVVpnQzRhUG9hYkRUdFZMZlVPVkNFYjd0cUg0S29mRlpUTFNhamlmWTJEQ3VNTmtFY3Jn?oc=5",
    "d": "2026-12-16T07:32:13+00:00",
@@ -1002,17 +1022,6 @@
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Ley de inteligencia artificial en México: AIMX alerta sobre riesgos económicos y pide regulación",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVmEzSWZwUnhESklHbXF6clZMc2ZfUG91OEZRR2RMV21zQXJtOS11RFdBSGxqV0ZFWmJGQjRoQjlXSXVvbVZSbnpBd2FaZllnWE53MGVJTEl0ZWgwQV9rMktPTDlOU1FCNTM4Tk9hRlJiT1VNSUtGYk1sNnV3Yk9jY3ZrWml4MmFRdDc1S2dPZGhGLTJSdWd1X2pnaklIQUFGd2RqeHBBSXVtWE1YX1VKZzNQVFNkNVVmY0FERjMwNDBzUQ?oc=5",
-   "d": "2026-12-16T02:47:17+00:00",
-   "f": "24-horas.mx",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
   },
@@ -1537,7 +1546,7 @@
    "t": "Estudiantes de Perú y Chile desarrollan proyectos de inteligencia artificial para abordar la salud mental",
    "u": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVFhTSUVFelJGOUdxUWJiT0JCdUtRMmw4ZHU4eDJUT1EwdVNpeFE1QzFKQ2xDRWVLbzhDdXFzZUJpYTFyRHYtVVY5RmQ3cmh1NEdTa2xONFMxLTNybjVwaDBMbTh2YVZlNlZuVHZKTDBEWjNSZUFwYUg2d1dlcG8tYlVYTVdfWU5uekZvTjZSc3FqcDk1Z3FLellqZzd4ck9sVXZqWWktQlZEZ25zNV9PRThvMVV4bnVaMTB3dVhsMXF5dmdjaXJfV3Y0MDBFaGZKTS1Pd2hzaFh3UlBTbXpRT3VaSzBQSHdQUTM4ckRn?oc=5",
    "d": "2026-12-11T14:31:21+00:00",
-   "f": "altavoz.pe",
+   "f": "Diario Altavoz",
    "r": "Latam",
    "s": "",
    "src": "uso-pe",
@@ -1734,7 +1743,7 @@
   {
    "t": "Microsoft alerta de la pérdida de control sobre la inteligencia artificial y reclama una regulación urgente",
    "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbWVUQ3pTNGVMTk4xZ1o4STQyTTJWc3Y2VnZHd2xyMXZhQWJOem9NRW1PYXE4Z1laRkt6d0lFbG9UazdUTHNPOXZHRVNWbDdUcVdWYk9iRkhzQWRpREVSdGhXVGVYX3lIQ2szbDVlRGN1VG1KWmNPVkxzRUdua0xINW9Rc0NjVkp2WEdVRWJIbGZiVndpQVhia2libkNRQUF6N0ZSZHV0VXFWV212aXNF?oc=5",
-   "d": "2026-12-09T08:08:00+00:00",
+   "d": "2026-12-09T08:12:45+00:00",
    "f": "Reason Why",
    "r": "Mundo",
    "s": "",
@@ -2126,17 +2135,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "normativa"
-  },
-  {
-   "t": "Jalisco apuntala liderazgo en América Latina en IA ética con estrategia construida de forma participativa con apoyo técnico de la UNESCO",
-   "u": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSkZjaUd6UkVESUdqUkZTb2JJeDlhR0JKWFl3bXQ1QUZoWDhWNUZQblFwUW51SVhNdm9JNHFyTXltVXNFa3M5dFd4b0kyYlBwbU1oMGtpVDZrRFNCNWVHb1ZaYWtlR2hWc2ViZlhUN0dyTms2S1M1RWtTcFk2MmhtUW9YNWY0U2g4cG96R3dZSXBmVllpM3gwUVJFaVJ3Z2dZMk45bm5uWUhvdG0tUzdtRDIwNmhGVkpkM1psbTJqeUsza3BKc0Uwb1ZCV3Exdw?oc=5",
-   "d": "2026-12-03T22:15:25+00:00",
-   "f": "Naciones Unidas en México",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "etica"
   },
   {
    "t": "Recursos Humanos gana poder: 6 de cada 10 empresas peruanas ya le dan voz y voto, ¿y el resto?",
