@@ -1,15 +1,15 @@
 {
- "generado": "2026-12-25T07:38:47Z",
+ "generado": "2026-12-25T09:17:46Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 9,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "OjoPúblico": {
    "ok": true,
@@ -17,10 +17,10 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:ojo-publico.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 1,
    "ultima_nota": "2026-12-18T17:40:47Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Convoca": {
    "ok": true,
@@ -28,10 +28,10 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 2,
    "ultima_nota": "2026-12-23T15:14:04Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -39,82 +39,82 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-18T07:23:25Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 5,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T19:28:51Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T17:28:00Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-25T01:00:00Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-25T06:39:45Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
-   "ultima_nota": "2026-12-25T00:15:11Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultima_nota": "2026-12-25T06:14:36Z",
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
-   "ultima_nota": "2026-12-25T07:25:00Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultima_nota": "2026-12-25T08:27:00Z",
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "La República": {
    "ok": true,
@@ -122,28 +122,28 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-25T00:03:00Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
-   "ultima_nota": "2026-12-25T04:33:35Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultima_nota": "2026-12-25T09:00:45Z",
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-25T05:46:06Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Expreso": {
    "ok": true,
@@ -151,121 +151,483 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
-   "ultima_nota": "2026-12-25T05:13:29Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultima_nota": "2026-12-25T08:55:46Z",
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T23:04:50Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-25T04:58:43Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 13,
-   "ultima_nota": "2026-12-25T01:31:00Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultima_nota": "2026-12-25T08:56:00Z",
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T15:02:58Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-25T01:25:49Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T12:00:00Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
-   "ultima_nota": "2026-12-24T10:10:08Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultima_nota": "2026-12-25T08:04:53Z",
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-25T05:00:46Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T11:00:00Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T16:15:13Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:10:39Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-25T07:38:47Z",
+   "comprobado": "2026-12-25T09:17:46Z",
    "n": 15,
    "ultima_nota": "2026-12-24T18:45:01Z",
-   "ultimo_ok": "2026-12-25T07:38:47Z"
+   "ultimo_ok": "2026-12-25T09:17:46Z"
   }
  },
  "items": [
+  {
+   "id": "92402c5b78",
+   "sector": "coyuntura",
+   "titulo": "SENAMHI: Pronóstico del clima hoy viernes 25 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-viernes-25-de-diciembre-2026-noticia-1724326",
+   "fecha": "2026-12-25T09:00:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2025/12/03/413441_1818088.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado. ¿Cómo estaría afectando el cambio climático al Perú ?",
+   "puntos": [
+    "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+    "¿Cómo estaría afectando el cambio climático al Perú ?",
+    "El cambio climático está impactando al Perú de forma acelerada, generando variaciones más intensas e impredecibles en temperatura y lluvias."
+   ],
+   "datos": [
+    {
+     "v": "88%",
+     "t": "porcentaje",
+     "c": "30°/25° Humedad 88% Índice UV 0 / Bajo Viento 25 km/h Arequipa Actualizado 4:00 am hora Perú 15° Parcialmente nublado Día 21° • Noche 17°."
+    },
+    {
+     "v": "76%",
+     "t": "porcentaje",
+     "c": "22°/15° Humedad 76% Índice UV 0 / Bajo Viento 3 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "25 km",
+     "t": "cantidad",
+     "c": "30°/25° Humedad 88% Índice UV 0 / Bajo Viento 25 km/h Arequipa Actualizado 4:00 am hora Perú 15° Parcialmente nublado Día 21° • Noche 17°."
+    },
+    {
+     "v": "3 km",
+     "t": "cantidad",
+     "c": "22°/15° Humedad 76% Índice UV 0 / Bajo Viento 3 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "SENAMHI: Pronóstico del clima hoy viernes 25 de diciembre 2026."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-viernes-25-de-diciembre-2026-noticia-1724326"
+  },
+  {
+   "id": "6f52985a3c",
+   "sector": "mundo",
+   "titulo": "China llama a Estados Unidos a dejar de amenazar a Cuba",
+   "resumen": "Pekín pidió a Washington atenerse a la Carta de Naciones Unidas en lo relativo al uso de la fuerza y también instó a poner fin al bloqueo y las sanciones que pesan sobre la isla.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-25T08:56:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80275790_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Pekín pidió a Washington atenerse a la Carta de Naciones Unidas en lo relativo al uso de la fuerza y también instó a poner fin al bloqueo y las sanciones que pesan sobre la isla. El portavoz de la cancillería china, Guo Jiakun, sostuvo que el uso de la fuerza o la amenaza de recurrir a ella en las relaciones internacionales infringe la Carta de las Naciones Unidas y \"pone en serio peligro la paz y la seguridad mundiales y regionales\".",
+   "puntos": [
+    "Pekín pidió a Washington atenerse a la Carta de Naciones Unidas en lo relativo al uso de la fuerza y también instó a poner fin al bloqueo y las sanciones que pesan sobre la isla.",
+    "El portavoz de la cancillería china, Guo Jiakun, sostuvo que el uso de la fuerza o la amenaza de recurrir a ella en las relaciones internacionales infringe la Carta de las Naciones Unidas y \"pone en serio peligro la paz y la seguridad mundiales y regionales\".",
+    "\"Washington debe poner fin de inmediato a las amenazas militares contra Cuba y a toda forma de bloqueo y sanciones\", subrayó el vocero."
+   ],
+   "datos": [
+    {
+     "v": "24 de diciembre",
+     "t": "fecha",
+     "c": "…sin ceder en la soberanía nacional, llamó este jueves 24 de diciembre a intensificar la preparación para la defensa a fin de…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/china-llama-a-estados-unidos-a-dejar-de-amenazar-a-cuba/a-80294491"
+  },
+  {
+   "id": "420d9ce3c7",
+   "sector": "coyuntura",
+   "titulo": "Se fortalece relación coreano-peruana",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0xYWxGMWxFb0tTZ1pYbGFhSE1XVl9pS1BPeElOWlAzeVdFTnJacF93dVFmZVlackhObDRUQ2dHRjJ2ZjVoVTRMWGV1WG40Mno3WWV0ZnhtU0lJaEQzbUZhWVZaeVFxXzZXbF9rdHN5R0hQekR6ZVlpWGt3YkpJdw?oc=5",
+   "fecha": "2026-12-25T08:55:46Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/06/Antero-Flores-Araoz-1-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/se-fortalece-relacion-coreano-peruana/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "44e80cc5f1",
+   "sector": "nino",
+   "titulo": "El Niño pone a prueba acceso a bebidas: bodegas esperan incluso más de una semana por pedidos",
+   "resumen": "Las bodegas en Perú afrontan un escenario complejo por las posibles consecuencias del Fenómeno El Niño y una inseguridad ciudadana que no da tregua.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/el-nino-pone-a-prueba-acceso-a-bebidas-bodegas-esperan-incluso-mas-de-una-semana-por-pedidos-noticia/",
+   "fecha": "2026-12-25T08:27:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/5344ZFOVAVGSHG7QLMVOJE74EU.png?auth=e6d657c01abe53a31edbc3c6f78974454829bd93085153263abf9628a0aad184&smart=true&width=1535&height=1024",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Las bodegas en Perú afrontan un escenario complejo por las posibles consecuencias del Fenómeno El Niño y una inseguridad ciudadana que no da tregua. Las bodegas en Perú son mucho más que pequeños puntos de venta: constituyen una pieza medular del comercio minorista y un canal de abasto cotidiano para miles de familias.",
+   "puntos": [
+    "Las bodegas en Perú afrontan un escenario complejo por las posibles consecuencias del Fenómeno El Niño y una inseguridad ciudadana que no da tregua.",
+    "Las bodegas en Perú son mucho más que pequeños puntos de venta: constituyen una pieza medular del comercio minorista y un canal de abasto cotidiano para miles de familias.",
+    "Por eso, cualquier alteración prolongada en la cadena de suministro a causa del fenómeno de El Niño tiene implicancias que van más allá de la disponibilidad de productos."
+   ],
+   "datos": [
+    {
+     "v": "40%",
+     "t": "porcentaje",
+     "c": "Si anteriormente las bebidas representaban un 40% de las compras de abastecimiento de una bodega, con el…"
+    },
+    {
+     "v": "60%",
+     "t": "porcentaje",
+     "c": "…la demanda este rubro ya está pasando a concentrar más del 60% de su presupuesto de compras.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/el-nino-pone-a-prueba-acceso-a-bebidas-bodegas-esperan-incluso-mas-de-una-semana-por-pedidos-noticia/"
+  },
+  {
+   "id": "408abf0e98",
+   "sector": "mundo",
+   "titulo": "100 libros destacados de 2026 - The New York Times",
+   "resumen": "100 libros destacados de 2026 The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmw3WU50czQ0YzVLZGZ3Z2hsemxSLUpOSXNkRjBDWElvd25nRWRqSGRxUGRiRzRISk56d0RHdnZHcGRWWC1JNWVFU2NFQ2xxenB3b0RYanRDanRKcDlSSUZ1ajk3SWs0S192dG8xcThaTWc5MXRJUEhBd3V2REdPdkF5eFE?oc=5",
+   "fecha": "2026-12-25T08:04:53Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/25/espanol/cultura/mejores-libros-2026.html",
+   "sintesis": "100 libros destacados de 2026 The New York Times",
+   "puntos": [
+    "100 libros destacados de 2026 The New York Times"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "bf5886e34e",
+   "sector": "coyuntura",
+   "titulo": "Los libros del año",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01dTc1VktYNE1IeklFMDRIOTdPdW81X2ZBNzhKamtnTDg5NExldmJnQ0VPTC1leUJXemxBc2JSMTZEZzAzT0ZlOFZud25tN3lqRkJsMkNTRU45MEptVTFCRmdnTHk?oc=5",
+   "fecha": "2026-12-25T07:54:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/04/Columnista-Invitado-Diario-Expreso-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/los-libros-del-ano/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "618e0c3d6d",
+   "sector": "coyuntura",
+   "titulo": "El país que no queremos ver",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5xbHJQdWphMnE4cF82Z2Jvb2FYZ3ZDc1A0VncwakZ1Vks0VXRSU3h5WFlpUjFZLXI0SkdxN0JUQ3N4dFpVUE96VkVvX2g5dk9icFFaOXUtTlpwRzI4NEtHZ2NYMlJOQWhCYkxMVDRJd2Q?oc=5",
+   "fecha": "2026-12-25T07:42:39Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/01/Oscar-Zapata-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/el-pais-que-no-queremos-ver/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "846efc2e3d",
+   "sector": "economia",
+   "titulo": "50 frases de Navidad para empresas: mensajes para compartir con clientes y trabajadores",
+   "resumen": "Encuentra frases de Navidad para empresas, con mensajes especiales para agradecer a clientes, trabajadores y socios comerciales durante las fiestas.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/50-frases-de-navidad-para-empresas-mensajes-para-compartir-con-clientes-y-trabajadores-nnda-nnni-noticia/",
+   "fecha": "2026-12-25T07:40:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/WC36CNDVERHIXHMMBK7FFWWTZY.jpg?auth=401aa5592ce564b785a5c66f2411804876bd43d9f1e4ecff6b67c7c4dc108e57&smart=true&width=1740&height=990",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Encuentra frases de Navidad para empresas, con mensajes especiales para agradecer a clientes, trabajadores y socios comerciales durante las fiestas. La Navidad es un buen momento para agradecer a quienes eligieron una marca o confiaron en sus productos y servicios.",
+   "puntos": [
+    "Encuentra frases de Navidad para empresas, con mensajes especiales para agradecer a clientes, trabajadores y socios comerciales durante las fiestas.",
+    "La Navidad es un buen momento para agradecer a quienes eligieron una marca o confiaron en sus productos y servicios.",
+    "Estos mensajes permiten expresar gratitud y transmitir buenos deseos de cara al próximo año."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/respuestas/50-frases-de-navidad-para-empresas-mensajes-para-compartir-con-clientes-y-trabajadores-nnda-nnni-noticia/"
+  },
+  {
+   "id": "bbbefd41a8",
+   "sector": "politica",
+   "titulo": "Premier League: Aston Villa recibirá a Leeds United por la fecha 17",
+   "resumen": "Te contamos la previa del duelo Aston Villa vs Leeds United, que se enfrentarán en el estadio Villa Park el próximo sábado 26 de diciembre a las 07:30 horas. Robert Jones será el árbitro del partido.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/futbol/ligas-internacionales/premier-league-aston-villa-recibira-a-leeds-united-por-la-fecha-17-noticia-1724325",
+   "fecha": "2026-12-25T07:39:38Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/25/1942510.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Te contamos la previa del duelo Aston Villa vs Leeds United, que se enfrentarán en el estadio Villa Park el próximo sábado 26 de diciembre a las 07:30 horas. Robert Jones será el árbitro del partido.",
+   "puntos": [
+    "Te contamos la previa del duelo Aston Villa vs Leeds United, que se enfrentarán en el estadio Villa Park el próximo sábado 26 de diciembre a las 07:30 horas.",
+    "Robert Jones será el árbitro del partido.",
+    "Los equipos llegan con la moral en alto para disputar una nueva jornada del torneo: ganaron su último partido y buscarán continuar por la senda de la victoria."
+   ],
+   "datos": [
+    {
+     "v": "25 puntos",
+     "t": "cantidad",
+     "c": "El local está en el séptimo puesto con 25 puntos (6 PG - 7 PE - 3 PP), mientras que el visitante llegó a 27…"
+    },
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "…se enfrentarán en el estadio Villa Park el próximo sábado 26 de diciembre a las 07:30 horas."
+    },
+    {
+     "v": "21 de febrero",
+     "t": "fecha",
+     "c": "…vez que se vieron las caras en esta competencia fue el 21 de febrero, en el torneo Inglaterra - Premier League 2025-2026, y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/futbol/ligas-internacionales/premier-league-aston-villa-recibira-a-leeds-united-por-la-fecha-17-noticia-1724325"
+  },
+  {
+   "id": "7c0d2f2f9e",
+   "sector": "economia",
+   "titulo": "30 frases de Navidad 2026 para clientes: mensajes para agradecer su confianza y fidelidad",
+   "resumen": "Encuentra frases de Navidad para clientes y comparte mensajes de agradecimiento que fortalezcan las relaciones comerciales y transmitan buenos deseos.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/30-frases-de-navidad-2026-para-clientes-mensajes-para-agradecer-su-confianza-y-fidelidad-nnda-nnni-noticia/",
+   "fecha": "2026-12-25T07:35:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/C7VIH753PVFR3KSYU75APCZJIQ.jpg?auth=6a21857558435d6c5a1afb1d8283b819f0281a51427ee130a4b9aeb89870cf22&smart=true&width=1740&height=990",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Encuentra frases de Navidad para clientes y comparte mensajes de agradecimiento que fortalezcan las relaciones comerciales y transmitan buenos deseos. La Navidad es una oportunidad para fortalecer las relaciones comerciales y reconocer a quienes hicieron posible el crecimiento de un negocio durante el año.",
+   "puntos": [
+    "Encuentra frases de Navidad para clientes y comparte mensajes de agradecimiento que fortalezcan las relaciones comerciales y transmitan buenos deseos.",
+    "La Navidad es una oportunidad para fortalecer las relaciones comerciales y reconocer a quienes hicieron posible el crecimiento de un negocio durante el año.",
+    "Para las empresas, esta temporada también representa un momento para agradecer la confianza de sus clientes, destacar su preferencia y transmitir buenos deseos de cara al 2027."
+   ],
+   "datos": [
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "…nativĭtas) y designa tanto la festividad cristiana del 25 de diciembre que conmemora el nacimiento de Jesucristo como el periodo…"
+    },
+    {
+     "v": "5 de enero de 2027",
+     "t": "fecha",
+     "c": "…visitar al recién nacido Jesús durante la noche del martes 5 de enero de 2027 y entregarle tres regalos simbólicos: oro, incienso y…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/respuestas/30-frases-de-navidad-2026-para-clientes-mensajes-para-agradecer-su-confianza-y-fidelidad-nnda-nnni-noticia/"
+  },
+  {
+   "id": "06b529a20e",
+   "sector": "coyuntura",
+   "titulo": "Cripto, poder y dinero",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9lX2kxVDVYMXZpcmxIN2lHeDZHaDl2MnRiX0diTENhbDVYR2RLWlZGSFhjTlpuajBfdHUyRFJOYnBOdmktdUlTaTFyTEp1aUI4azlBYndpaU05eG5pYXNseWVWQkhMTmxx?oc=5",
+   "fecha": "2026-12-25T07:34:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/01/Jose-Bueno-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/cripto-poder-y-dinero/",
+   "acceso": "sin_verificar"
+  },
   {
    "id": "a4254e8757",
    "sector": "economia",
@@ -285,6 +647,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/40-frases-de-navidad-2026-para-companeros-de-trabajo-mensajes-de-buenos-deseos-y-agradecimiento-nnda-nnni-noticia/",
    "sintesis": "Encuentra frases de Navidad 2026 para compañeros de trabajo, con mensajes de agradecimiento, cariño y buenos deseos para compartir estas fiestas. La Navidad 2026 es una oportunidad para reconocer el esfuerzo de quienes comparten contigo cada jornada laboral.",
    "puntos": [
     "Encuentra frases de Navidad 2026 para compañeros de trabajo, con mensajes de agradecimiento, cariño y buenos deseos para compartir estas fiestas.",
@@ -308,8 +671,30 @@
      "c": "En la tradición popular, durante la madrugada del miércoles 6 de enero, estos reyes entran de noche a los hogares para entregar…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/40-frases-de-navidad-2026-para-companeros-de-trabajo-mensajes-de-buenos-deseos-y-agradecimiento-nnda-nnni-noticia/"
+   "acceso": "abierto"
+  },
+  {
+   "id": "b402b7806c",
+   "sector": "coyuntura",
+   "titulo": "Navidad prospectiva: el Perú que vamos a producir",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNYXpFSXVZUVVGX3Y4cTJERGVFeVBFaDBSNmRDUVNacTA1RTJQN045TGVlUXg5REdRbGxnV0hMR2ZodXRsYUlxSGZKclFFeHp1cW9hRzBSaWRZN3RBalgtLTAxQlVzLXNDRzVwYkJFc2ZiZ19Dd0tjVkdPLVFnRG0za3lPZTVmNzlJUWg2bQ?oc=5",
+   "fecha": "2026-12-25T07:22:29Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/10/Alfonso-F.-Velasquez-COLUMNISTA-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/navidad-prospectiva-el-peru-que-vamos-a-producir/",
+   "acceso": "sin_verificar"
   },
   {
    "id": "e7b95d7675",
@@ -330,6 +715,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/40-frases-de-navidad-para-colaboradores-mensajes-de-reconocimiento-por-su-trabajo-y-dedicacion-nnda-nnni-noticia/",
    "sintesis": "Encuentra frases de Navidad para colaboradores, con mensajes de agradecimiento, reconocimiento y motivación para compartir durante las fiestas de fin de año. La Navidad 2026 es una ocasión para agradecer a quienes contribuyen al crecimiento de una empresa con su esfuerzo, compromiso y dedicación.",
    "puntos": [
     "Encuentra frases de Navidad para colaboradores, con mensajes de agradecimiento, reconocimiento y motivación para compartir durante las fiestas de fin de año.",
@@ -353,8 +739,7 @@
      "c": "En la tradición popular, durante la madrugada del miércoles 6 de enero, estos reyes entran de noche a los hogares para entregar…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/40-frases-de-navidad-para-colaboradores-mensajes-de-reconocimiento-por-su-trabajo-y-dedicacion-nnda-nnni-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "fb84888a67",
@@ -375,6 +760,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/bono-de-s200-midis-habilito-plataforma-para-consultar-si-eres-beneficiario-noticia/",
    "sintesis": "El Ministerio de Desarrollo e Inclusión Social (Midis) habilitó una plataforma digital para que los ciudadanos puedan verificar si recibirán el Bono Extraordinario FEN de S/200.",
    "puntos": [
     "El Ministerio de Desarrollo e Inclusión Social (Midis) habilitó una plataforma digital para que los ciudadanos puedan verificar si recibirán el Bono Extraordinario FEN de S/200."
@@ -391,8 +777,7 @@
      "c": "…verificar si recibirán el Bono Extraordinario FEN de S/200."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/bono-de-s200-midis-habilito-plataforma-para-consultar-si-eres-beneficiario-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "01d1fbf480",
@@ -413,6 +798,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/empresas/lecciones-de-millicom-comprar-cuando-otros-salen-la-apuesta-tras-comprar-entel-noticia/",
    "sintesis": "Millicom, matriz de Tigo, compró Entel Perú por US$ 1,714 millones en medio de la consolidación del mercado de telecomunicaciones. La operación deja lecciones empresariales sobre cuándo comprar un negocio, por qué vender una filial rentable y cómo convertir una mayor…",
    "puntos": [
     "Millicom, matriz de Tigo, compró Entel Perú por US$ 1,714 millones en medio de la consolidación del mercado de telecomunicaciones.",
@@ -425,8 +811,7 @@
      "c": "Millicom, matriz de Tigo, compró Entel Perú por US$ 1,714 millones en medio de la consolidación del mercado de telecomunicaciones."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/empresas/lecciones-de-millicom-comprar-cuando-otros-salen-la-apuesta-tras-comprar-entel-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "8ef9b8d5b1",
@@ -447,12 +832,197 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-esta-navidad-comemos-gracias-a-iglesia-cubanos-reciben-alimentos-una-parroquia-1105047.aspx",
    "sintesis": "Con varias vasijas para llevar comida, delgados en su mayoría y envueltos en ropas desgastadas, decenas de ancianos llegaron este jueves hasta la habanera parroquia de la Virgen de la Caridad del Cobre, patrona de Cuba, para recibir comida, la única que quizás tengan esta…",
    "puntos": [
     "Con varias vasijas para llevar comida, delgados en su mayoría y envueltos en ropas desgastadas, decenas de ancianos llegaron este jueves hasta la habanera parroquia de la Virgen de la Caridad del Cobre, patrona de Cuba, para recibir comida, la única que quizás tengan esta…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-esta-navidad-comemos-gracias-a-iglesia-cubanos-reciben-alimentos-una-parroquia-1105047.aspx"
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "4435c24d40",
+   "sector": "salud",
+   "titulo": "Vacunación contra el dengue en Lima: los problemas que el Minsa debe corregir antes de la jornada del sábado",
+   "resumen": "Largas colas, falta de personal sanitario y dificultades en la entrega de cupos marcaron el inicio de la inmunización de niños, adolescentes y jóvenes. Tras los reclamos, el Ministerio de Salud anunció medidas para mejorar la atención este 26 y 27 de diciembre, cuando los 66…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/lima/sucesos/vacunacion-contra-el-dengue-en-lima-los-problemas-que-el-minsa-debe-corregir-antes-de-la-jornada-del-sabado-noticia/",
+   "fecha": "2026-12-25T06:14:36Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/GPMOHADSIVD4RLRRIYY4GYGCCM.jpeg?auth=3dc925bf93869944ee261b742b6577c31b9d1bbbaabe926bf17f7ba62eab1b69&smart=true&width=1280&height=853",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Largas colas, falta de personal sanitario y dificultades en la entrega de cupos marcaron el inicio de la inmunización de niños, adolescentes y jóvenes. Tras los reclamos, el Ministerio de Salud anunció medidas para mejorar la atención este 26 y 27 de diciembre, cuando los 66 puntos habilitados atenderán durante doce horas.",
+   "puntos": [
+    "Largas colas, falta de personal sanitario y dificultades en la entrega de cupos marcaron el inicio de la inmunización de niños, adolescentes y jóvenes.",
+    "Tras los reclamos, el Ministerio de Salud anunció medidas para mejorar la atención este 26 y 27 de diciembre, cuando los 66 puntos habilitados atenderán durante doce horas.",
+    "La víspera de Navidad estuvo marcada por largas esperas e incertidumbre para numerosas familias limeñas que acudieron a los establecimientos de salud con la intención de proteger a sus hijos contra el dengue ."
+   ],
+   "datos": [
+    {
+     "v": "66 puntos",
+     "t": "cantidad",
+     "c": "…mejorar la atención este 26 y 27 de diciembre, cuando los 66 puntos habilitados atenderán durante doce horas.. ."
+    },
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "…Salud anunció medidas para mejorar la atención este 26 y 27 de diciembre, cuando los 66 puntos habilitados atenderán durante doce…"
+    },
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "…antes de que se reanude la inmunización este sábado 26 de diciembre.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/lima/sucesos/vacunacion-contra-el-dengue-en-lima-los-problemas-que-el-minsa-debe-corregir-antes-de-la-jornada-del-sabado-noticia/"
+  },
+  {
+   "id": "1ba767aefd",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Venezuela hoy, viernes 25 de diciembre: magnitud y epicentro del último sismo",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-de-la-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
+   "fecha": "2026-12-25T06:10:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/5WCVPSUITNHUTNNVO2CYG7G2FQ.png?auth=0baef6f84af0580454bfcf0b77de4683d1486e1abb119891eb14d529436b6799&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS). Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+    "Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+    "Momentos clave 2026-12-25 01:02:44 | En esta nota podrás revisar los últimos sismos en Venezuela con información de los reportes oficiales de la Fundación Venezolana de Investigaciones Sismológicas (Funvisis)."
+   ],
+   "datos": [
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Venezuela hoy, viernes 25 de diciembre: magnitud y epicentro del último sismo."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-de-la-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+  },
+  {
+   "id": "36908595b5",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Chile hoy, viernes 25 de diciembre: reporte de magnitud y epicentro según CSN",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-del-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
+   "fecha": "2026-12-25T06:10:40Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/5NIJ7VGY45GHTCD5UNRUKKQUXA.png?auth=5119ed5fd5ff2a64ddd0790bc68cb56abafd3783ab78608ec1a0c9ba914e6a5a&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN). Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+    "Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-12-25 01:02:40 | Sigue en vivo los reportes de los últimos sismos en Chile registrados por el Centro Sismológico Nacional ."
+   ],
+   "datos": [
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Chile hoy, viernes 25 de diciembre: reporte de magnitud y epicentro según CSN."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-del-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
+  },
+  {
+   "id": "4d49940c30",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Perú hoy, viernes 25 de diciembre: cuál fue la magnitud y epicentro según IGP",
+   "resumen": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/temblor-en-peru-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-el-reporte-del-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/",
+   "fecha": "2026-12-25T06:10:37Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/GG7XMQYKLNCKBJFBPJHYQOYX6M.png?auth=b5f7e06b244236dde83e84debaf0175c774925d09f94b6323e63d3c00199bdfe&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP). Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
+    "Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-12-25 01:02:38 | Consulta aquí los últimos registros del Instituto Geofísico del Perú sobre los movimientos sísmicos en el país."
+   ],
+   "datos": [
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Perú hoy, viernes 25 de diciembre: cuál fue la magnitud y epicentro según IGP."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/temblor-en-peru-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-el-reporte-del-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/"
+  },
+  {
+   "id": "527667af79",
+   "sector": "economia",
+   "titulo": "Precio del dólar en Perú hoy, viernes 25 de diciembre: cuál es el tipo de cambio del día",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, viernes 25 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-peru-hoy-viernes-25-de-diciembre-tipo-de-cambio-compra-y-venta-segun-el-bcrp-comprar-y-venta-sbs-cotizacion-lbposting-noticia/",
+   "fecha": "2026-12-25T05:55:40Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/DE566HZLV5CRJID2RL4MXY3ERU.jpg?auth=0c8a13b4cf689ae41f83a15e80922ab76c434e9f15e64a9804c4c5b19fdbd53d&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, viernes 25 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+   "puntos": [
+    "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, viernes 25 de diciembre.",
+    "Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+    "Soy Merlín , el agente de IA de El Comercio."
+   ],
+   "datos": [
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "Precio del dólar en Perú hoy, viernes 25 de diciembre: cuál es el tipo de cambio del día."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/economia/mercados/precio-del-dolar-peru-hoy-viernes-25-de-diciembre-tipo-de-cambio-compra-y-venta-segun-el-bcrp-comprar-y-venta-sbs-cotizacion-lbposting-noticia/"
   },
   {
    "id": "0ee7e9c347",
@@ -473,6 +1043,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-navidad-peruanos-recibieron-medianoche-entre-abrazos-y-union-familiar-1104933.aspx",
    "sintesis": "Al sonar las campanadas de la medianoche de este viernes 25 de diciembre, los abrazos, los buenos deseos y las muestras de cariño entre familiares y amigos dieron la bienvenida a la Navidad en los hogares peruanos, en una celebración marcada por las altas temperaturas diurnas y…",
    "puntos": [
     "Al sonar las campanadas de la medianoche de este viernes 25 de diciembre, los abrazos, los buenos deseos y las muestras de cariño entre familiares y amigos dieron la bienvenida a la Navidad en los hogares peruanos, en una celebración marcada por las altas temperaturas diurnas y…"
@@ -484,8 +1055,7 @@
      "c": "Al sonar las campanadas de la medianoche de este viernes 25 de diciembre, los abrazos, los buenos deseos y las muestras de cariño…"
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-navidad-peruanos-recibieron-medianoche-entre-abrazos-y-union-familiar-1104933.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "95049ea3fe",
@@ -506,6 +1076,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/resultados-de-la-kabala-de-este-jueves-24-de-diciembre-ganadores-del-ultimo-sorteo/",
    "sintesis": "Como cada jueves, La Tinka da a conocer los números ganadores del sorteo millonario de la Kábala. Estos son los resultados Por Infobae Noticias",
    "puntos": [
     "Como cada jueves, La Tinka da a conocer los números ganadores del sorteo millonario de la Kábala.",
@@ -539,20 +1110,19 @@
      "c": "Resultados de la Kábala de este jueves 24 de diciembre: ganadores del último sorteo."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/resultados-de-la-kabala-de-este-jueves-24-de-diciembre-ganadores-del-ultimo-sorteo/"
+   "acceso": "abierto"
   },
   {
-   "id": "eacd075d3a",
-   "sector": "coyuntura",
-   "titulo": "Portada del día",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yLVpTdDJRcmtkRHVfcHVlZ3dLSWJ2djhJYW9ITVREelQ2SzBBZHk0X0tnMjdIVG1YN3JtRTVSMDJNYkdUNjFfWnVJeTVtOThtbjdsdWJEeV9hRGJ3Q0J0T0g5SVlpUTQ?oc=5",
-   "fecha": "2026-12-25T05:13:29Z",
+   "id": "60e5b6f9dd",
+   "sector": "politica",
+   "titulo": "Comisiones sin propósito",
+   "resumen": "Hay pocas cosas tan previsibles en nuestro Congreso como la distancia entre anunciar una comisión y conseguir que sirva para algo. Se eligen autoridades, se aprueban planes y se prometen visitas. Pero, cuando corresponde pasar del anuncio al trabajo, aparecen los impedimentos.…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/editorial/comisiones-sin-proposito-noticia/",
+   "fecha": "2026-12-25T05:29:06Z",
    "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/12/Expreso_01-20.jpg",
+   "genero": "opinion",
+   "imagen": "https://elcomercio.pe/resizer/v2/HM3MMC3KGVEDBFAO5ETWGEGE3Y.jpg?auth=7bda66df2e5f9e4aabe3506ac9308cb9fe72a7aebea1a28827205c649429a9b3&smart=true&width=619&height=347",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -560,10 +1130,32 @@
     "motivo": "sin_evidencia_geografica"
    },
    "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/portada/portada-del-dia-2393/",
-   "acceso": "sin_verificar"
+   "procedencia": "directa",
+   "sintesis": "Hay pocas cosas tan previsibles en nuestro Congreso como la distancia entre anunciar una comisión y conseguir que sirva para algo. Se eligen autoridades, se aprueban planes y se prometen visitas.",
+   "puntos": [
+    "Hay pocas cosas tan previsibles en nuestro Congreso como la distancia entre anunciar una comisión y conseguir que sirva para algo.",
+    "Se eligen autoridades, se aprueban planes y se prometen visitas.",
+    "Pero, cuando corresponde pasar del anuncio al trabajo, aparecen los impedimentos."
+   ],
+   "datos": [
+    {
+     "v": "16 diputados",
+     "t": "cantidad",
+     "c": "Instalada el 19 de octubre e integrada por 16 diputados, anunció una sesión en Piura para el 4 de diciembre y…"
+    },
+    {
+     "v": "19 de octubre",
+     "t": "fecha",
+     "c": "Instalada el 19 de octubre e integrada por 16 diputados, anunció una sesión en Piura…"
+    },
+    {
+     "v": "4 de diciembre",
+     "t": "fecha",
+     "c": "…por 16 diputados, anunció una sesión en Piura para el 4 de diciembre y otra, tentativa, en Ayacucho para el 11."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/opinion/editorial/comisiones-sin-proposito-noticia/"
   },
   {
    "id": "de2f1c47fb",
@@ -584,6 +1176,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/100-mensajes-cortos-de-feliz-navidad-2026-frases-y-felicitaciones-bonitas-para-compartir-con-amigos-y-familiares-por-whatsapp-instagram-y-facebook-nnda-nnrt-noticia/",
    "sintesis": "Revisa 100 mensajes navideños bonitos y emotivos para felicitar a tus seres queridos. Frases cortas, religiosas y románticas para compartir.",
    "puntos": [
     "Revisa 100 mensajes navideños bonitos y emotivos para felicitar a tus seres queridos.",
@@ -597,8 +1190,7 @@
      "c": "Con 13 años de experiencia en medios digitales, se ha consolidado como…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/100-mensajes-cortos-de-feliz-navidad-2026-frases-y-felicitaciones-bonitas-para-compartir-con-amigos-y-familiares-por-whatsapp-instagram-y-facebook-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "dc1224367c",
@@ -619,14 +1211,14 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/500-frases-de-feliz-navidad-2026-y-ano-nuevo-2027-mensajes-bonitos-felicitaciones-y-buenos-deseos-para-compartir-por-whatsapp-nochebuena-nnda-nnrt-noticia/",
    "sintesis": "La Navidad 2026 es una oportunidad para compartir buenos deseos, agradecer los momentos vividos y enviar un mensaje especial a familiares, amigos, compañeros de trabajo y personas importantes. Una felicitación puede convertirse en una forma sencilla de expresar cariño, transmitir esperanza o acompañar a quienes están lejos durante estas fiestas.",
    "puntos": [
     "La Navidad 2026 es una oportunidad para compartir buenos deseos, agradecer los momentos vividos y enviar un mensaje especial a familiares, amigos, compañeros de trabajo y personas importantes.",
     "Una felicitación puede convertirse en una forma sencilla de expresar cariño, transmitir esperanza o acompañar a quienes están lejos durante estas fiestas.",
     "La Navidad también es una ocasión para reconocer el valor de los vínculos personales."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/500-frases-de-feliz-navidad-2026-y-ano-nuevo-2027-mensajes-bonitos-felicitaciones-y-buenos-deseos-para-compartir-por-whatsapp-nochebuena-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "a3f8cace46",
@@ -647,6 +1239,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/300-frases-cortas-de-feliz-navidad-y-nochebuena-2026-mensajes-bonitos-y-buenos-deseos-para-compartir-por-whatsapp-con-amigos-y-familiares-nnda-nnrt-noticia/",
    "sintesis": "Los títulos navideños pueden ir desde saludos tradicionales, como “Feliz Navidad” o “Felices Fiestas”, hasta frases creativas y divertidas que capturan el espíritu de la temporada navideña. Los títulos reflejan la magia de la temporada, la alegría de dar, la comodidad de la temporada y la diversión de las tradiciones navideñas.",
    "puntos": [
     "Los títulos navideños pueden ir desde saludos tradicionales, como “Feliz Navidad” o “Felices Fiestas”, hasta frases creativas y divertidas que capturan el espíritu de la temporada navideña.",
@@ -665,8 +1258,7 @@
      "c": "…de las mejores frases de ¡Feliz Navidad! este miércoles 25 de diciembre para enviar a tu familia y amigos en redes sociales como…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/300-frases-cortas-de-feliz-navidad-y-nochebuena-2026-mensajes-bonitos-y-buenos-deseos-para-compartir-por-whatsapp-con-amigos-y-familiares-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "e4bbd3c568",
@@ -687,6 +1279,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/50-frases-graciosas-para-el-amigo-secreto-en-navidad-mensajes-divertidos-y-originales-para-compartir-por-whatsapp-amigo-invisible-nnda-nnrt-noticia/",
    "sintesis": "La Navidad trae consigo reuniones, intercambios de regalos y una de las tradiciones que más curiosidad despierta entre amigos, familiares y compañeros de trabajo: el amigo secreto o amigo invisible. Descubrir quién eligió nuestro nombre, intentar adivinar la identidad de quien nos regalará algo y preparar una dedicatoria ingeniosa forman parte de una celebración que suele estar acompañada de bromas y momentos inesperados.",
    "puntos": [
     "La Navidad trae consigo reuniones, intercambios de regalos y una de las tradiciones que más curiosidad despierta entre amigos, familiares y compañeros de trabajo: el amigo secreto o amigo invisible.",
@@ -700,8 +1293,7 @@
      "c": "Con 13 años de experiencia en medios digitales, se ha consolidado como…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/50-frases-graciosas-para-el-amigo-secreto-en-navidad-mensajes-divertidos-y-originales-para-compartir-por-whatsapp-amigo-invisible-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "934d97f197",
@@ -722,6 +1314,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/sports/50-felicitaciones-navidenas-2026-mensajes-bonitos-y-emotivos-dedicados-a-hermanos-hijos-sobrinos-y-abuelos-whatsapp-instagram-nnda-nnrt-noticia/",
    "sintesis": "Desde palabras llenas de ternura para los hijos hasta dedicatorias cómplices para los hermanos, esta selección reúne alternativas para demostrar cuánto valoras a tus seres queridos. Encontrar las palabras adecuadas para felicitar a cada integrante de la familia puede convertir un saludo navideño en un detalle memorable .",
    "puntos": [
     "Desde palabras llenas de ternura para los hijos hasta dedicatorias cómplices para los hermanos, esta selección reúne alternativas para demostrar cuánto valoras a tus seres queridos.",
@@ -735,8 +1328,7 @@
      "c": "Tengo casi 10 años de experiencia en investigación, análisis y coberturas en…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/sports/50-felicitaciones-navidenas-2026-mensajes-bonitos-y-emotivos-dedicados-a-hermanos-hijos-sobrinos-y-abuelos-whatsapp-instagram-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "8c2f832ca8",
@@ -757,12 +1349,12 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/feliz-navidad-2026-20-tarjetas-virtuales-con-imagenes-bonitas-y-frases-especiales-para-enviar-por-whatsapp-pinterest-nnda-nnrt-noticia/",
    "sintesis": "Te presentamos 20 tarjetas virtuales con imágenes y emotivos mensajes para enviar a tus seres queridos en esta Navidad.",
    "puntos": [
     "Te presentamos 20 tarjetas virtuales con imágenes y emotivos mensajes para enviar a tus seres queridos en esta Navidad."
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mix/respuestas/feliz-navidad-2026-20-tarjetas-virtuales-con-imagenes-bonitas-y-frases-especiales-para-enviar-por-whatsapp-pinterest-nnda-nnrt-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "7703614539",
@@ -783,13 +1375,13 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/30-frases-graciosas-del-grinch-para-navidad-mensajes-sarcasticos-para-compartir-por-whatsapp-nnda-nnrt-noticia/",
    "sintesis": "Recopilación con 30 frases del Grinch para Navidad llenas de humor e ironía. Citas divertidas de la película y mensajes originales para compartir con amigos en redes.",
    "puntos": [
     "Recopilación con 30 frases del Grinch para Navidad llenas de humor e ironía.",
     "Citas divertidas de la película y mensajes originales para compartir con amigos en redes."
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mix/respuestas/30-frases-graciosas-del-grinch-para-navidad-mensajes-sarcasticos-para-compartir-por-whatsapp-nnda-nnrt-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "d0cf62e5ba",
@@ -810,6 +1402,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/30-imagenes-bonitas-de-feliz-navidad-2026-para-descargar-gratis-y-compartir-en-tus-estados-de-whatsapp-facebook-e-instagram-nnda-nnrt-noticia/",
    "sintesis": "La Navidad es una de las fechas más esperadas del año y también una oportunidad para compartir buenos deseos con familiares, amigos y personas especiales. Las redes sociales se convierten en un espacio para transmitir ese cariño mediante fotografías, tarjetas digitales y mensajes que acompañan las celebraciones del 24 y 25 de diciembre.",
    "puntos": [
     "La Navidad es una de las fechas más esperadas del año y también una oportunidad para compartir buenos deseos con familiares, amigos y personas especiales.",
@@ -823,8 +1416,7 @@
      "c": "…y mensajes que acompañan las celebraciones del 24 y 25 de diciembre.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/30-imagenes-bonitas-de-feliz-navidad-2026-para-descargar-gratis-y-compartir-en-tus-estados-de-whatsapp-facebook-e-instagram-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "d51719e627",
@@ -882,14 +1474,14 @@
    "procedencia": "directa",
    "titulo_original": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
    "traducido": true,
+   "url_medio": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
    "sintesis": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest.",
    "puntos": [
     "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019",
     "In one picture, the dusky-white giant panda trudges through a snow-filled forest.",
     "In another, he can be seen appearing to scratch his snout with a twig."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood"
+   "acceso": "abierto"
   },
   {
    "id": "d825dbaacb",
@@ -910,6 +1502,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no",
    "sintesis": "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos. Cada día cuando entro a la iglesia o pienso en ella me pongo a llorar\".",
    "puntos": [
     "\"Queremos permanecer en nuestra tierra y practicar nuestra fe sin miedo\", dice a BBC Mundo el sacerdote Bashar Fawadleh desde Taybeh, el pueblo en el que, según expertos bíblicos, se refugió Jesús con sus discípulos.",
@@ -923,8 +1516,7 @@
      "c": "Taybeh fue escenario de uno de tres ataques ocurridos el 1 de diciembre en Cisjordania contra sitios de culto cristiano que fueron…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/c6jeqjzv0k2no"
+   "acceso": "abierto"
   },
   {
    "id": "d87e931e05",
@@ -945,6 +1537,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-24-de-diciembre-segun-ssn-live-3773",
    "sintesis": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 25 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí.",
    "puntos": [
     "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 25 de diciembre del 2026.",
@@ -958,8 +1551,7 @@
      "c": "Cúal fue el último temblor en México hoy 25 de diciembre según SSN."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-24-de-diciembre-segun-ssn-live-3773"
+   "acceso": "abierto"
   },
   {
    "id": "a38bd814a9",
@@ -980,6 +1572,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-ano-escolar-2027-drelm-inicia-plan-monitoreo-a-instituciones-educativas-lima-1105050.aspx",
    "sintesis": "Con el propósito de verificar las condiciones en las que se preparan las instituciones educativas públicas para el Año Escolar 2027, la Dirección Regional de Educación de Lima Metropolitana (DRELM) inició un plan de monitoreo que comprenderá a 28 colegios de las siete UGEL de…",
    "puntos": [
     "Con el propósito de verificar las condiciones en las que se preparan las instituciones educativas públicas para el Año Escolar 2027, la Dirección Regional de Educación de Lima Metropolitana (DRELM) inició un plan de monitoreo que comprenderá a 28 colegios de las siete UGEL de…"
@@ -991,35 +1584,7 @@
      "c": "…(DRELM) inició un plan de monitoreo que comprenderá a 28 colegios de las siete UGEL de…"
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-ano-escolar-2027-drelm-inicia-plan-monitoreo-a-instituciones-educativas-lima-1105050.aspx"
-  },
-  {
-   "id": "0762d1e318",
-   "sector": "coyuntura",
-   "titulo": "Netanyahu convoca a nuevas protestas en Israel y pide evitar actos de violencia",
-   "resumen": "El ex primer ministro de Israel Benjamín Netanyahu llamó este jueves a sus seguidores a mantener las protestas contra el nuevo Gobierno y convocó a una nueva movilización para el próximo sábado en Tel Aviv. Sin embargo, pidió a los manifestantes evitar cualquier acto de…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mundo/internacional/netanyahu-convoca-a-nuevas-protestas-en-israel-y-pide-evitar-actos-de-violencia-noticia/",
-   "fecha": "2026-12-25T04:18:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/ZABXQJBHNNAIPFZ4NG3BCSQDKU.webp?auth=0b7930ed8c89a479109781d41ba9d1db3614f94c8ec296e3fc40e5f577c19722&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El ex primer ministro de Israel Benjamín Netanyahu llamó este jueves a sus seguidores a mantener las protestas contra el nuevo Gobierno y convocó a una nueva movilización para el próximo sábado en Tel Aviv. Sin embargo, pidió a los manifestantes evitar cualquier acto de…",
-   "puntos": [
-    "El ex primer ministro de Israel Benjamín Netanyahu llamó este jueves a sus seguidores a mantener las protestas contra el nuevo Gobierno y convocó a una nueva movilización para el próximo sábado en Tel Aviv.",
-    "Sin embargo, pidió a los manifestantes evitar cualquier acto de…"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mundo/internacional/netanyahu-convoca-a-nuevas-protestas-en-israel-y-pide-evitar-actos-de-violencia-noticia/"
+   "acceso": "sin_verificar"
   },
   {
    "id": "be7cf28341",
@@ -1068,12 +1633,12 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-produce-entrega-motobombas-a-piura-y-libertad-para-proteger-mercados-ante-nino-1105056.aspx",
    "sintesis": "El Ministerio de la Producción (Produce), a través del Programa Nacional de Diversificación Productiva (PNDP), entregó motobombas a las municipalidades de Sechura y Vice, en Piura, y Pacasmayo, en La Libertad, como parte de las acciones de protección de los mercados de abastos…",
    "puntos": [
     "El Ministerio de la Producción (Produce), a través del Programa Nacional de Diversificación Productiva (PNDP), entregó motobombas a las municipalidades de Sechura y Vice, en Piura, y Pacasmayo, en La Libertad, como parte de las acciones de protección de los mercados de abastos…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-produce-entrega-motobombas-a-piura-y-libertad-para-proteger-mercados-ante-nino-1105056.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "d91e6f6531",
@@ -1094,6 +1659,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-ola-calor-rio-janeiro-arde-navidad-cinco-grados-mas-de-normal-1105043.aspx",
    "sintesis": "Río de Janeiro está que arde con el intenso calor que azota a la ciudad y que este jueves alcanzó los 43 °C , debido a las altas temperaturas ocasionadas por una ola de calor que tiene a las autoridades en alerta máxima para proteger a la población.",
    "puntos": [
     "Río de Janeiro está que arde con el intenso calor que azota a la ciudad y que este jueves alcanzó los 43 °C , debido a las altas temperaturas ocasionadas por una ola de calor que tiene a las autoridades en alerta máxima para proteger a la población."
@@ -1105,8 +1671,7 @@
      "c": "…calor que azota a la ciudad y que este jueves alcanzó los 43 °C , debido a las altas temperaturas ocasionadas por una ola…"
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-ola-calor-rio-janeiro-arde-navidad-cinco-grados-mas-de-normal-1105043.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "f8d51d1e73",
@@ -1127,6 +1692,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/barranca-registra-un-temblor-de-magnitud-46/",
    "sintesis": "El movimiento sísmico tuvo su epicentro a 22 kilómetros al oeste de Barranca, en la provincia de Datem del Marañón. Durante la mañana, el IGP había reportado otro temblor de magnitud 4.0 en las inmediaciones de esta localidad",
    "puntos": [
     "El movimiento sísmico tuvo su epicentro a 22 kilómetros al oeste de Barranca, en la provincia de Datem del Marañón.",
@@ -1160,8 +1726,7 @@
      "c": "Casi 14 horas después, el segundo sismo tuvo su epicentro 13 kilómetros más cerca de esta localidad y alcanzó una magnitud superior."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/barranca-registra-un-temblor-de-magnitud-46/"
+   "acceso": "abierto"
   },
   {
    "id": "6f295dd6bd",
@@ -1182,13 +1747,13 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-feriados-a-los-lunes-conoce-propone-ejecutivo-y-dias-se-contempla-cambiar-1104009.aspx",
    "sintesis": "El Poder Ejecutivo presentó una proposición legislativa que plantea trasladar diferentes feriados al lunes más próximo. Conoce más sobre esta propuesta y qué fechas variarían en el año 2027, de ser aprobada la iniciativa.",
    "puntos": [
     "El Poder Ejecutivo presentó una proposición legislativa que plantea trasladar diferentes feriados al lunes más próximo.",
     "Conoce más sobre esta propuesta y qué fechas variarían en el año 2027, de ser aprobada la iniciativa."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-feriados-a-los-lunes-conoce-propone-ejecutivo-y-dias-se-contempla-cambiar-1104009.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "59647afe43",
@@ -1209,6 +1774,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/24/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-jueves-24-de-diciembre-de-2026/",
    "sintesis": "Los movimientos ocurrieron el 23 de diciembre en Lima, Huancavelica, Junín y Ayacucho, con profundidades que variaron entre 11 y 109 kilómetros El Instituto Geofísico del Perú ( IGP ) mantiene una vigilancia sísmica continua en todo el territorio nacional para entregar información técnica a la población y a las autoridades responsables de la gestión del riesgo.",
    "puntos": [
     "Los movimientos ocurrieron el 23 de diciembre en Lima, Huancavelica, Junín y Ayacucho, con profundidades que variaron entre 11 y 109 kilómetros",
@@ -1242,8 +1808,7 @@
      "c": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del jueves 24 de diciembre de 2026."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/24/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-jueves-24-de-diciembre-de-2026/"
+   "acceso": "abierto"
   },
   {
    "id": "979202bae4",
@@ -1264,12 +1829,12 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-minsa-orienta-a-gestantes-para-prevenir-dengue-y-reconocer-sus-signos-alarma-1105049.aspx",
    "sintesis": "El Ministerio de Salud (Minsa) viene intensificando las acciones de prevención y seguimiento especializado de las gestantes a nivel nacional y recordó que el embarazo es una condición de mayor vulnerabilidad frente al dengue y exige atención integral y oportuna ante la…",
    "puntos": [
     "El Ministerio de Salud (Minsa) viene intensificando las acciones de prevención y seguimiento especializado de las gestantes a nivel nacional y recordó que el embarazo es una condición de mayor vulnerabilidad frente al dengue y exige atención integral y oportuna ante la…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-minsa-orienta-a-gestantes-para-prevenir-dengue-y-reconocer-sus-signos-alarma-1105049.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "9120c91436",
@@ -1290,6 +1855,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-viernes-25-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-noticia-1724322",
    "sintesis": "Fútbol EN VIVO| Horarios y canales de TV para ver EN DIRECTO los partidos de HOY viernes 25 de diciembre del 2026. Revisa la programación de los partidos de este viernes 25 de diciembre , EN VIVO Y EN DIRECTO , con horarios y los encuentros más destacados de la jornada.",
    "puntos": [
     "Fútbol EN VIVO| Horarios y canales de TV para ver EN DIRECTO los partidos de HOY viernes 25 de diciembre del 2026.",
@@ -1303,8 +1869,7 @@
      "c": "Partidos de HOY, viernes 25 de diciembre: horarios y canales de TV para ver EN VIVO."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-viernes-25-de-diciembre-horarios-y-canales-de-tv-para-ver-en-vivo-noticia-1724322"
+   "acceso": "abierto"
   },
   {
    "id": "33c5790fd3",
@@ -1325,6 +1890,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/resultados-del-gana-diario-de-este-jueves-24-de-diciembre-todos-los-numeros-ganadores-del-ultimo-sorteo/",
    "sintesis": "¿Se rompió el pozo millonario este jueves? Revise si fue el afortunado ganador del premio mayor",
    "puntos": [
     "¿Se rompió el pozo millonario este jueves?",
@@ -1358,8 +1924,7 @@
      "c": "Mientras que en el caso de que tu premio sea menor a los 5.000 soles, tienes hasta 180 días para hacerte de él.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/resultados-del-gana-diario-de-este-jueves-24-de-diciembre-todos-los-numeros-ganadores-del-ultimo-sorteo/"
+   "acceso": "abierto"
   },
   {
    "id": "e94475154e",
@@ -1380,12 +1945,12 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-susalud-mantendra-vigilancia-permanente-durante-navidad-y-ano-nuevo-1105046.aspx",
    "sintesis": "Durante las celebraciones de Navidad y Año Nuevo, la Superintendencia Nacional de Salud (SUSALUD) mantendrá activa su capacidad de vigilancia y respuesta a nivel nacional a través de sus equipos especializados y delegados para garantizar el respeto de los derechos en salud de…",
    "puntos": [
     "Durante las celebraciones de Navidad y Año Nuevo, la Superintendencia Nacional de Salud (SUSALUD) mantendrá activa su capacidad de vigilancia y respuesta a nivel nacional a través de sus equipos especializados y delegados para garantizar el respeto de los derechos en salud de…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-susalud-mantendra-vigilancia-permanente-durante-navidad-y-ano-nuevo-1105046.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "ac31cf4a92",
@@ -1406,6 +1971,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-huancavelica-mimp-entrega-kits-abrigo-a-personas-afectadas-deslizamiento-1105052.aspx",
    "sintesis": "Con la finalidad de proteger de las bajas temperaturas a la población víctima de los deslizamientos en el distrito de Ascensión, región Huancavelica, el Ministerio de la Mujer y Poblaciones Vulnerables (MIMP) entregó más de 900 kits de abrigo a niños de 0 a 5 años y adultos…",
    "puntos": [
     "Con la finalidad de proteger de las bajas temperaturas a la población víctima de los deslizamientos en el distrito de Ascensión, región Huancavelica, el Ministerio de la Mujer y Poblaciones Vulnerables (MIMP) entregó más de 900 kits de abrigo a niños de 0 a 5 años y adultos…"
@@ -1417,8 +1983,7 @@
      "c": "…(MIMP) entregó más de 900 kits de abrigo a niños de 0 a 5 años y adultos…"
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-huancavelica-mimp-entrega-kits-abrigo-a-personas-afectadas-deslizamiento-1105052.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "db9bbe2e7f",
@@ -1439,13 +2004,13 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-tristeza-fin-ano-por-algunas-personas-experimentan-episodios-depresivos-1105055.aspx",
    "sintesis": "Las fiestas de fin de año suelen asociarse con momentos de felicidad. Sin embargo, para algunas personas, esta época puede convertirse en un periodo de tristeza, nostalgia, ansiedad o soledad, en especial cuando se enfrentan situaciones personales difíciles.",
    "puntos": [
     "Las fiestas de fin de año suelen asociarse con momentos de felicidad.",
     "Sin embargo, para algunas personas, esta época puede convertirse en un periodo de tristeza, nostalgia, ansiedad o soledad, en especial cuando se enfrentan situaciones personales difíciles."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-tristeza-fin-ano-por-algunas-personas-experimentan-episodios-depresivos-1105055.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "478f7e1422",
@@ -1466,14 +2031,14 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/ancash/ancash-huaicos-afectan-vivienda-vias-y-cultivos-en-la-provincia-de-bolognesi-noticia-1724323",
    "sintesis": "La emergencia en dicha provincia dejó cuatro personas afectadas, según el COER Áncash. Los huaicos ocasionados por la activación de quebradas debido a las intensas lluvias afectaron una vivienda, un puente vehicular, una vía vecinal y otra nacional, así como dos hectáreas de cultivos en el distrito de Aquia, provincia de Bolognesi, según informó este jueves el Centro de Operaciones de Emergencia Regional (COER) Áncash.",
    "puntos": [
     "La emergencia en dicha provincia dejó cuatro personas afectadas, según el COER Áncash.",
     "Los huaicos ocasionados por la activación de quebradas debido a las intensas lluvias afectaron una vivienda, un puente vehicular, una vía vecinal y otra nacional, así como dos hectáreas de cultivos en el distrito de Aquia, provincia de Bolognesi, según informó este jueves el Centro de Operaciones de Emergencia Regional (COER) Áncash.",
     "Según la evaluación preliminar de daños, la emergencia dejó cuatro personas afectadas."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/ancash/ancash-huaicos-afectan-vivienda-vias-y-cultivos-en-la-provincia-de-bolognesi-noticia-1724323"
+   "acceso": "abierto"
   },
   {
    "id": "03f068c5b3",
@@ -1494,12 +2059,12 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-hospital-dos-mayo-adquiere-equipos-para-tratar-casos-complejos-salud-mental-1105053.aspx",
    "sintesis": "El Hospital Nacional Dos de Mayo, del Ministerio de Salud, fortalece la atención especializada en salud mental con la incorporación de un equipo de Estimulación Magnética Transcraneal (EMT), una tecnología innovadora que permite estimular determinadas áreas del cerebro mediante…",
    "puntos": [
     "El Hospital Nacional Dos de Mayo, del Ministerio de Salud, fortalece la atención especializada en salud mental con la incorporación de un equipo de Estimulación Magnética Transcraneal (EMT), una tecnología innovadora que permite estimular determinadas áreas del cerebro mediante…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-hospital-dos-mayo-adquiere-equipos-para-tratar-casos-complejos-salud-mental-1105053.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "61b79c7fe9",
@@ -1520,12 +2085,12 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-startup-peruana-desarrolla-sistema-inteligente-para-monitorear-calidad-del-agua-1105051.aspx",
    "sintesis": "Una startup peruana desarrolló un sistema inteligente que permite monitorear en tiempo real la calidad del agua y automatizar su cloración, con el propósito de facilitar el acceso a agua segura en comunidades rurales, zonas de difícil acceso y poblaciones afectadas por…",
    "puntos": [
     "Una startup peruana desarrolló un sistema inteligente que permite monitorear en tiempo real la calidad del agua y automatizar su cloración, con el propósito de facilitar el acceso a agua segura en comunidades rurales, zonas de difícil acceso y poblaciones afectadas por…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-startup-peruana-desarrolla-sistema-inteligente-para-monitorear-calidad-del-agua-1105051.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "3f23b764bd",
@@ -1546,6 +2111,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/gisela-valcarcel-pasara-navidad-en-europa-junto-a-ethel-pozo-y-sus-nietas-no-me-gusta-el-frio-y-aqui-me-tienen/",
    "sintesis": "La conductora viajó a Sierra Nevada pese a su reconocida aversión al frío, en un cierre de año marcado por la reinvención profesional de ambas. Gisela Valcárcel pasará las fiestas navideñas junto a su hija Ethel Pozo y sus dos nietas.",
    "puntos": [
     "La conductora viajó a Sierra Nevada pese a su reconocida aversión al frío, en un cierre de año marcado por la reinvención profesional de ambas.",
@@ -1564,8 +2130,7 @@
      "c": "Pozo llegó el 23 de diciembre a Sierra Nevada junto a su esposo y sus dos hijas.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/gisela-valcarcel-pasara-navidad-en-europa-junto-a-ethel-pozo-y-sus-nietas-no-me-gusta-el-frio-y-aqui-me-tienen/"
+   "acceso": "abierto"
   },
   {
    "id": "360facd36d",
@@ -1586,6 +2151,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/llovera-en-lima-durante-la-nochebuena-cientifico-explica-donde-se-concentran-las-precipitaciones-y-que-podria-ocurrir-esta-noche/",
    "sintesis": "Las condiciones meteorológicas de esta Nochebuena presentan un comportamiento particular en distintas zonas de la región Agregar a favoritos ¿Lloverá en Lima durante la Nochebuena?",
    "puntos": [
     "Las condiciones meteorológicas de esta Nochebuena presentan un comportamiento particular en distintas zonas de la región",
@@ -1599,8 +2165,7 @@
      "c": "…la posibilidad de precipitaciones durante la jornada del 24 de diciembre.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/llovera-en-lima-durante-la-nochebuena-cientifico-explica-donde-se-concentran-las-precipitaciones-y-que-podria-ocurrir-esta-noche/"
+   "acceso": "abierto"
   },
   {
    "id": "bb133703a3",
@@ -1621,6 +2186,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/kike-suero-y-cachay-visitaron-por-navidad-a-miguelito-barraza-en-el-hospital-edgardo-rebagliati-martins-y-lo-llenaron-de-alegria/",
    "sintesis": "Los cómicos visitaron al 'Chato' Barraza en el Rebagliati y le regalaron lo que más sabe recetar él mismo, risas Kike Suero y Cachay acompañan a Miguelito Barraza en una habitación del Hospital Edgardo Rebagliati Martins durante una visita en las fiestas navideñas.",
    "puntos": [
     "Los cómicos visitaron al 'Chato' Barraza en el Rebagliati y le regalaron lo que más sabe recetar él mismo, risas",
@@ -1634,8 +2200,7 @@
      "c": "…Edgardo Rebagliati Martins , en Lima, para saludarlo el 24 de diciembre, mientras continúa internado tras la descompensación que…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/kike-suero-y-cachay-visitaron-por-navidad-a-miguelito-barraza-en-el-hospital-edgardo-rebagliati-martins-y-lo-llenaron-de-alegria/"
+   "acceso": "abierto"
   },
   {
    "id": "bdef8873f6",
@@ -1656,6 +2221,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/tumbes/un-pescador-fue-herido-de-bala-cuando-realizaba-sus-labores-en-altamar-en-tumbes-noticia-1724324",
    "sintesis": "Carlos Villanueva Cobeñas permanece estable en el hospital regional. Sus compañeros denuncian constantes asaltos y cobro de cupos de hasta S/ 100 mensuales en altamar.",
    "puntos": [
     "Carlos Villanueva Cobeñas permanece estable en el hospital regional.",
@@ -1674,8 +2240,7 @@
      "c": "…por sujetos que les exigen el pago de cupos de hasta 100 soles mensuales para no atentar contra su integridad ni sus…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/tumbes/un-pescador-fue-herido-de-bala-cuando-realizaba-sus-labores-en-altamar-en-tumbes-noticia-1724324"
+   "acceso": "abierto"
   },
   {
    "id": "7db04494e0",
@@ -1696,6 +2261,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/25/florangel-terrero-anticipa-una-pronta-salida-de-geminis-tras-sincerarse-sobre-su-ciclo-en-peru-me-puedo-ir-tranquila-no-conforme/",
    "sintesis": "La central dominicana de 23 años apunta a jugar en Europa luego de cuatro temporadas en la Liga Peruana de Vóley con la camiseta del elenco de Comas Florangel Terrero podría estar disputando su última temporada en Deportivo Géminis.",
    "puntos": [
     "La central dominicana de 23 años apunta a jugar en Europa luego de cuatro temporadas en la Liga Peruana de Vóley con la camiseta del elenco de Comas",
@@ -1709,8 +2275,7 @@
      "c": "La central dominicana de 23 años apunta a jugar en Europa luego de cuatro temporadas en la…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/25/florangel-terrero-anticipa-una-pronta-salida-de-geminis-tras-sincerarse-sobre-su-ciclo-en-peru-me-puedo-ir-tranquila-no-conforme/"
+   "acceso": "abierto"
   },
   {
    "id": "c50617e800",
@@ -1731,6 +2296,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-ferrocarril-barranca–trujillo-concurso-publico-del-mtc-cierra-18-enero-2027-1105048.aspx",
    "sintesis": "Según el cronograma actualizado, publicado en el Sistema Electrónico de Contrataciones del Estado (SEACE), las empresas consultoras interesadas en elaborar el estudio de preinversión a nivel de perfil del proyecto “Creación del Ferrocarril Barranca-Trujillo” podrán registrar su…",
    "puntos": [
     "Según el cronograma actualizado, publicado en el Sistema Electrónico de Contrataciones del Estado (SEACE), las empresas consultoras interesadas en elaborar el estudio de preinversión a nivel de perfil del proyecto “Creación del Ferrocarril Barranca-Trujillo” podrán registrar su…"
@@ -1742,43 +2308,7 @@
      "c": "Ferrocarril Barranca–Trujillo: concurso público del MTC cierra el 18 de enero 2027."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-ferrocarril-barranca–trujillo-concurso-publico-del-mtc-cierra-18-enero-2027-1105048.aspx"
-  },
-  {
-   "id": "998cb6408b",
-   "sector": "coyuntura",
-   "titulo": "En un gesto fuera del protocolo, León XIV salió a bendecir a los peregrinos que no pudieron ingresar a la misa de Nochebuena",
-   "resumen": "La celebración de Nochebuena en el Vaticano reunió a miles de fieles que llegaron hasta la Plaza de San Pedro para participar en una de las ceremonias más importantes de la Iglesia católica. Sin embargo, no todos pudieron acceder a la basílica para asistir presencialmente a la…",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/25/en-un-gesto-fuera-del-protocolo-leon-xiv-salio-a-bendecir-a-los-peregrinos-que-no-pudieron-ingresar-a-la-misa-de-nochebuena/",
-   "fecha": "2026-12-25T01:46:23Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/K62OAVI5A5DL5EWHCEBGEHNKZE.jpg?auth=e3b33899e5931251a6070fb292a1c4c23f29131652b1d5652ba2e393f48e2bdc&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El pontífice se dirigió a los peregrinos que permanecieron en el exterior de la basílica de San Pedro, les recordó el significado de la Navidad y pidió que siguieran la ceremonia mediante las pantallas Miles de fieles llegaron hasta la Plaza de San Pedro para participar en la celebración navideña.",
-   "puntos": [
-    "El pontífice se dirigió a los peregrinos que permanecieron en el exterior de la basílica de San Pedro, les recordó el significado de la Navidad y pidió que siguieran la ceremonia mediante las pantallas",
-    "Miles de fieles llegaron hasta la Plaza de San Pedro para participar en la celebración navideña.",
-    "Ante quienes no consiguieron ingresar a la basílica, el pontífice salió a saludarlos y les impartió una bendición."
-   ],
-   "datos": [
-    {
-     "v": "24 de diciembre",
-     "t": "fecha",
-     "c": "…del líder de la Iglesia católica durante la noche del 24 de diciembre.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/en-un-gesto-fuera-del-protocolo-leon-xiv-salio-a-bendecir-a-los-peregrinos-que-no-pudieron-ingresar-a-la-misa-de-nochebuena/"
+   "acceso": "sin_verificar"
   },
   {
    "id": "fa0d04d217",
@@ -1799,6 +2329,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/25/myriec-munoz-tomo-con-humor-la-sordera-que-reclama-natalia-malaga-en-geminis-va-a-seguir-siempre/",
    "sintesis": "La capitana del equipo de Comas se refirió a la particular expresión de su entrenadora y también analizó el rendimiento del plantel en la primera fase Myriec Muñoz bromeó sobre la particular frase de Natalia Málaga y aseguró que la ‘sordera’ seguirá presente.",
    "puntos": [
     "La capitana del equipo de Comas se refirió a la particular expresión de su entrenadora y también analizó el rendimiento del plantel en la primera fase",
@@ -1812,8 +2343,7 @@
      "c": "…recuperarse y cerrar esta etapa con un triunfo por 3-0 frente al cuadro chalaco, aunque tuvieron dificultades en…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/25/myriec-munoz-tomo-con-humor-la-sordera-que-reclama-natalia-malaga-en-geminis-va-a-seguir-siempre/"
+   "acceso": "abierto"
   },
   {
    "id": "bac3b7c428",
@@ -1834,6 +2364,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/25/el-equipo-del-brasileirao-que-puso-interes-en-jairo-concha-para-la-temporada-2027-por-que-no-se-concreto/",
    "sintesis": "El contrato del mediocampista vence al cierre de diciembre y la directiva crema busca acercar posiciones tras meses de incertidumbre sobre un posible salto al fútbol internacional, con miras a 2027 El club brasileño indagó por el volante de Universitario para el Brasileirao 2027, pero sus pretensiones económicas frustraron la negociación y el equipo giró hacia otro refuerzo, según reveló el portal especializado Espião do Leão. (Universitario de Deportes) 24 Dic, 2026 08:38 p. m.",
    "puntos": [
     "El contrato del mediocampista vence al cierre de diciembre y la directiva crema busca acercar posiciones tras meses de incertidumbre sobre un posible salto al fútbol internacional, con miras a 2027",
@@ -1847,36 +2378,7 @@
      "c": "…club ahora busca avanzar en el fichaje de Diego Valdés, de 32 años, libre en el mercado tras rescindir su contrato con Vélez…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/25/el-equipo-del-brasileirao-que-puso-interes-en-jairo-concha-para-la-temporada-2027-por-que-no-se-concreto/"
-  },
-  {
-   "id": "8120b2b228",
-   "sector": "coyuntura",
-   "titulo": "Oliver Sonne protagoniza una especial foto con su novia e hija por Navidad: “Día de la familia Burnley”",
-   "resumen": "El ‘Vikingo’ empieza a vivir las festividades con mucho entusiasmo. Y no es para menos, porque cuenta con un miembro muy especial como lo es su primogénita, que es su mayor foco de fortaleza",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/25/oliver-sonne-protagoniza-una-especial-foto-familiar-por-navidad-dia-de-la-familia-burnley/",
-   "fecha": "2026-12-25T01:36:28Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/WBQCQS245BGWHCLG2LFSEWZJRA.jpg?auth=031e520030dbe4ffec885b3505c1974ca77bebeeec3b87447dd2bbfd37d97f4f&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El ‘Vikingo’ empieza a vivir las festividades con mucho entusiasmo. Y no es para menos, porque cuenta con un miembro muy especial como lo es su primogénita, que es su mayor foco de fortaleza",
-   "puntos": [
-    "El ‘Vikingo’ empieza a vivir las festividades con mucho entusiasmo.",
-    "Y no es para menos, porque cuenta con un miembro muy especial como lo es su primogénita, que es su mayor foco de fortaleza",
-    "Oliver Sonne junto a su menor hija y su prometida Isabella Taulund a puertas de la Navidad."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/25/oliver-sonne-protagoniza-una-especial-foto-familiar-por-navidad-dia-de-la-familia-burnley/"
+   "acceso": "abierto"
   },
   {
    "id": "11ad0d2caf",
@@ -1897,6 +2399,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708",
    "sintesis": "\"Creo que es un proyecto de ley que puede causar muchos problemas, pero lo voy a firmar. No voy a vetarlo\", declaró el mandatario a la cadena NBC News.",
    "puntos": [
     "\"Creo que es un proyecto de ley que puede causar muchos problemas, pero lo voy a firmar.",
@@ -1910,36 +2413,7 @@
      "c": "El mandatario de 80 años destacó que la nueva legislación deja parte de la regulación a su discreción."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708"
-  },
-  {
-   "id": "cdf6147973",
-   "sector": "coyuntura",
-   "titulo": "¿Tu perro o gato tiembla por los fuegos artificiales? Qué hacer para tranquilizarlo y evitar que escape",
-   "resumen": "Especialistas señalan que mantener la calma frente al animal reduce su nivel de ansiedad, mientras que revisar collar, placa y microchip evita extravíos durante las celebraciones",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/25/tu-perro-o-gato-tiembla-por-los-fuegos-artificiales-que-hacer-para-tranquilizarlo-y-evitar-que-escape/",
-   "fecha": "2026-12-25T01:27:51Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/KR47PS7EIZDVLD5MCZWYDSHGFA.png?auth=e64e598a6b67f0e77e50ec2eb1217eff78f4b9cff4e18d77bca512941dc6b679&smart=true&width=1672&height=941",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Especialistas señalan que mantener la calma frente al animal reduce su nivel de ansiedad, mientras que revisar collar, placa y microchip evita extravíos durante las celebraciones Agregar a favoritos ¿Tu perro o gato tiembla por los fuegos artificiales?",
-   "puntos": [
-    "Especialistas señalan que mantener la calma frente al animal reduce su nivel de ansiedad, mientras que revisar collar, placa y microchip evita extravíos durante las celebraciones",
-    "Agregar a favoritos ¿Tu perro o gato tiembla por los fuegos artificiales?",
-    "Un perro y un gato se refugian junto a un sillón frente a una ventana mientras estallan fuegos artificiales en el exterior. (Imagen Ilustrativa Infobae) 24 Dic, 2026 08:27 p. m."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/tu-perro-o-gato-tiembla-por-los-fuegos-artificiales-que-hacer-para-tranquilizarlo-y-evitar-que-escape/"
+   "acceso": "abierto"
   },
   {
    "id": "299c2169c6",
@@ -1960,14 +2434,14 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/fuertes-oleajes-golpean-la-playa-de-zorritos-y-afectan-hoteles-viviendas-y-espacios-publicos-en-plena-navidad/",
    "sintesis": "El presidente de la Asociación de Hoteleros de Zorritos, Acacio Amorim, denunció la falta de respuesta de las autoridades y advirtió que los daños también alcanzan a viviendas y espacios públicos del sector Los Pinos El agua del mar inunda estructuras y áreas costeras en la playa de Zorritos tras los fuertes oleajes que causaron daños en el litoral de Tumbes. (Composición: Infobae Perú / Agencia Andina) 24 Dic, 2026 08:26 p. m.",
    "puntos": [
     "El presidente de la Asociación de Hoteleros de Zorritos, Acacio Amorim, denunció la falta de respuesta de las autoridades y advirtió que los daños también alcanzan a viviendas y espacios públicos del sector Los Pinos",
     "El agua del mar inunda estructuras y áreas costeras en la playa de Zorritos tras los fuertes oleajes que causaron daños en el litoral de Tumbes. (Composición: Infobae Perú / Agencia Andina) 24 Dic, 2026 08:26 p. m.",
     "EST Guardar Al menos 20 hoteles de la playa de Zorritos , en la provincia de Contralmirante Villar, en Tumbes , registran daños en sus instalaciones debido a los fuertes oleajes que afectan el litoral."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/fuertes-oleajes-golpean-la-playa-de-zorritos-y-afectan-hoteles-viviendas-y-espacios-publicos-en-plena-navidad/"
+   "acceso": "abierto"
   },
   {
    "id": "bd0dde6bb1",
@@ -1988,14 +2462,14 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261225-gigantes-al-son-de-la-marimba-anuncian-la-navidad-en-antigua-guatemala",
    "sintesis": "Las fiestas decembrinas se viven en Antigua Guatemala con gigantes y cabezudos que anuncian la Navidad. Los personajes, de más de tres metros de altura, desfilan durante siete horas, pregonando al son…",
    "puntos": [
     "Las fiestas decembrinas se viven en Antigua Guatemala con gigantes y cabezudos que anuncian la Navidad.",
     "Los personajes, de más de tres metros de altura, desfilan durante siete horas, pregonando al son…",
     "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261225-gigantes-al-son-de-la-marimba-anuncian-la-navidad-en-antigua-guatemala"
+   "acceso": "abierto"
   },
   {
    "id": "83b609344f",
@@ -2016,6 +2490,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
    "sintesis": "La depuesta primera ministra Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en medio de protestas masivas. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
    "puntos": [
     "La depuesta primera ministra Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en medio de protestas masivas.",
@@ -2034,8 +2509,7 @@
      "c": "…Sheikh Hasina planearía regresar a Bangladesh este 26 de diciembre, tras más de dos años en India, adonde huyó en 2024 en…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte"
+   "acceso": "abierto"
   },
   {
    "id": "08497ba3c2",
@@ -2056,14 +2530,14 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261225-rusia-y-ucrania-mantienen-en-gran-medida-la-tregua-de-navidad-pese-a-denuncias-cruzadas",
    "sintesis": "El alto el fuego navideño entre Rusia y Ucrania, que entró en vigor a última hora del miércoles, parece mantenerse en gran medida, pese a las denuncias de violaciones por ambas partes. Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
    "puntos": [
     "El alto el fuego navideño entre Rusia y Ucrania, que entró en vigor a última hora del miércoles, parece mantenerse en gran medida, pese a las denuncias de violaciones por ambas partes.",
     "Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
     "Para poder ver este contenido, debes desactivarla en este sitio."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261225-rusia-y-ucrania-mantienen-en-gran-medida-la-tregua-de-navidad-pese-a-denuncias-cruzadas"
+   "acceso": "abierto"
   },
   {
    "id": "4255433eb8",
@@ -2084,6 +2558,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261225-qui%C3%A9n-cuidar%C3%A1-de-una-poblaci%C3%B3n-cada-vez-m%C3%A1s-longeva-en-m%C3%A9xico",
    "sintesis": "Hugo Boscán cuida en Puebla, México, a dos adultos mayores que requieren atención especial las 24 horas del día. Es cuidador profesional, y cada vez más familias recurren a servicios como los suyos ante…",
    "puntos": [
     "Hugo Boscán cuida en Puebla, México, a dos adultos mayores que requieren atención especial las 24 horas del día.",
@@ -2097,8 +2572,7 @@
      "c": "Para 2070, uno de cada tres mexicanos tendrá 60 años o más, según las proyecciones oficiales."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261225-qui%C3%A9n-cuidar%C3%A1-de-una-poblaci%C3%B3n-cada-vez-m%C3%A1s-longeva-en-m%C3%A9xico"
+   "acceso": "abierto"
   },
   {
    "id": "ec7fc14469",
@@ -2119,12 +2593,12 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-diputados-comision-medio-ambiente-realiza-balance-y-destaca-dictamenes-aprobados-1104896.aspx",
    "sintesis": "La Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados, presidida por el diputado Arturo Alegría García (Fuerza Popular), aprobó cuatro importantes dictámenes en la primera legislatura del Periodo Anual de Sesiones 2026-2027.",
    "puntos": [
     "La Comisión de Medio Ambiente y Sostenibilidad de la Cámara de Diputados, presidida por el diputado Arturo Alegría García (Fuerza Popular), aprobó cuatro importantes dictámenes en la primera legislatura del Periodo Anual de Sesiones 2026-2027."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-diputados-comision-medio-ambiente-realiza-balance-y-destaca-dictamenes-aprobados-1104896.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "3fa514299e",
@@ -2145,12 +2619,12 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-sedapal-refuerza-medidas-preventivas-para-proteger-las-fuentes-agua-lima-y-callao-1105044.aspx",
    "sintesis": "En el marco de la implementación de su Plan de Emergencia ante el Fenómeno El Niño (FEN) 2026-2027, Sedapal continúa impulsando acciones preventivas y de coordinación con las entidades competentes del Estado, orientadas a reducir los riesgos que podrían comprometer las fuentes…",
    "puntos": [
     "En el marco de la implementación de su Plan de Emergencia ante el Fenómeno El Niño (FEN) 2026-2027, Sedapal continúa impulsando acciones preventivas y de coordinación con las entidades competentes del Estado, orientadas a reducir los riesgos que podrían comprometer las fuentes…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-sedapal-refuerza-medidas-preventivas-para-proteger-las-fuentes-agua-lima-y-callao-1105044.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "208192a8c2",
@@ -2171,6 +2645,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica",
    "sintesis": "Rusia y Ucrania se acusaron este jueves 24 de diciembre de sendas violaciones durante la primera de las tres treguas para las fiestas navideñas, que entró en vigor la pasada medianoche, pero constataron… Por: EFE “En general, (la tregua) se está respetando”, dijo el presidente ruso, Vladimir Putin , en una entrevista con la televisión pública rusa.",
    "puntos": [
     "Rusia y Ucrania se acusaron este jueves 24 de diciembre de sendas violaciones durante la primera de las tres treguas para las fiestas navideñas, que entró en vigor la pasada medianoche, pero constataron…",
@@ -2184,43 +2659,7 @@
      "c": "Rusia y Ucrania se acusaron este jueves 24 de diciembre de sendas violaciones durante la primera de las tres…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica"
-  },
-  {
-   "id": "75144595d6",
-   "sector": "coyuntura",
-   "titulo": "Villa El Salvador tendrá un albergue temporal para 500 personas ante emergencias",
-   "resumen": "La Municipalidad de Lima presentó una instalación en la Plaza de la Familia que podrá activarse por lluvias, incendios u otros hechos que obliguen a familias a dejar sus viviendas",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/25/villa-el-salvador-tendra-un-albergue-temporal-para-500-personas-ante-emergencias/",
-   "fecha": "2026-12-25T01:07:48Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/NUP3CZNGLFBILPZQWULICJ3B24.png?auth=4d8c0734df9775c89fbb2e29a77ef5a5f6c7aadabe397720f6d1aa166078e5cf&smart=true&width=2752&height=1536",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La Municipalidad de Lima presentó una instalación en la Plaza de la Familia que podrá activarse por lluvias, incendios u otros hechos que obliguen a familias a dejar sus viviendas Vecinos de Villa El Salvador en Lima colocan sacos de arena en calles inundadas por fuertes lluvias, mientras un hombre carga a un niño en medio del agua que cubre vehículos. (Imagen Ilustrativa Infobae) 24 Dic, 2026 08:07 p. m.",
-   "puntos": [
-    "La Municipalidad de Lima presentó una instalación en la Plaza de la Familia que podrá activarse por lluvias, incendios u otros hechos que obliguen a familias a dejar sus viviendas",
-    "Vecinos de Villa El Salvador en Lima colocan sacos de arena en calles inundadas por fuertes lluvias, mientras un hombre carga a un niño en medio del agua que cubre vehículos. (Imagen Ilustrativa Infobae) 24 Dic, 2026 08:07 p. m.",
-    "EST Guardar La Municipalidad Metropolitana de Lima (MML) presentó en la Plaza de la Familia, en Villa El Salvador , un albergue temporal con capacidad para recibir a unas 500 personas ante emergencias o desastres."
-   ],
-   "datos": [
-    {
-     "v": "500 personas",
-     "t": "cantidad",
-     "c": "Villa El Salvador tendrá un albergue temporal para 500 personas ante emergencias."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/villa-el-salvador-tendra-un-albergue-temporal-para-500-personas-ante-emergencias/"
+   "acceso": "abierto"
   },
   {
    "id": "d8ca09e7df",
@@ -2241,6 +2680,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027",
    "sintesis": "Tras un año de la captura de Nicolás Maduro por parte de Estados Unidos, Venezuela termina el 2026 sin haber acudido a las urnas. Mientras la presidenta interina, Delcy Rodríguez, prioriza la economía…",
    "puntos": [
     "Tras un año de la captura de Nicolás Maduro por parte de Estados Unidos, Venezuela termina el 2026 sin haber acudido a las urnas.",
@@ -2254,42 +2694,7 @@
      "c": "…del derrocado líder chavista, Nicolás Maduro , el pasado 3 de enero por parte de Estados Unidos .."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261225-un-a%C3%B1o-sin-maduro-y-sin-elecciones-en-venezuela-ir%C3%A1-a-las-urnas-el-pa%C3%ADs-en-2027"
-  },
-  {
-   "id": "b308244d1a",
-   "sector": "coyuntura",
-   "titulo": "¿Qué ver en Navidad? Películas que no pueden faltar en tu lista este 24 y 25 de diciembre",
-   "resumen": "La Navidad también se disfruta frente a la pantalla con películas navideñas que acompañan estas fechas. Entre las reuniones familiares, la cena… The post ¿Qué ver en Navidad? Películas que no pueden faltar en tu lista este 24 y 25 de diciembre appeared first on Caretas .",
-   "fuente": "Caretas",
-   "url": "https://caretas.pe/entretenimiento/11-peliculas-navidenas-para-ver-en-familia-en-nochebuena-y-navidad-2026/",
-   "fecha": "2026-12-25T01:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/image-17-2-1280x720.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La Navidad también se disfruta frente a la pantalla con películas navideñas que acompañan estas fechas. Películas que no pueden faltar en tu lista este 24 y 25 de diciembre appeared first on Caretas .",
-   "puntos": [
-    "La Navidad también se disfruta frente a la pantalla con películas navideñas que acompañan estas fechas.",
-    "Películas que no pueden faltar en tu lista este 24 y 25 de diciembre appeared first on Caretas ."
-   ],
-   "datos": [
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Películas que no pueden faltar en tu lista este 24 y 25 de diciembre."
-    }
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://caretas.pe/entretenimiento/11-peliculas-navidenas-para-ver-en-familia-en-nochebuena-y-navidad-2026/"
+   "acceso": "abierto"
   },
   {
    "id": "a85be50e13",
@@ -2310,14 +2715,14 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/futbol/mundial-2026/cristiano-ronaldo-kylian-mbappe-va-por-el-registro-goleador-de-cristiano-noticia-1724319",
    "sintesis": "Kylian Mbappé es la carta de gol de Real Madrid, que tiene a Cristiano Ronaldo como su goleador histórico. Si Real Madrid es considerado el club de fútbol más importante de la historia por sus 15 títulos en la Champions League.",
    "puntos": [
     "Kylian Mbappé es la carta de gol de Real Madrid, que tiene a Cristiano Ronaldo como su goleador histórico.",
     "Si Real Madrid es considerado el club de fútbol más importante de la historia por sus 15 títulos en la Champions League.",
     "Cristiano Ronaldo es considerado su mejor jugador."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/mundial-2026/cristiano-ronaldo-kylian-mbappe-va-por-el-registro-goleador-de-cristiano-noticia-1724319"
+   "acceso": "abierto"
   },
   {
    "id": "9f5602a73d",
@@ -2338,6 +2743,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navide%C3%B1a-se-mantiene-pese-a-incidentes/a-80293706",
    "sintesis": "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa. La tregua comenzó a las 21H01 GMT del miércoles y debe durar hasta la misma hora del viernes 25 de diciembre.",
    "puntos": [
     "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa.",
@@ -2356,8 +2762,7 @@
      "c": "Zelenski propuso este jueves extender \"sin interrupción\" hasta el 7 de enero incluido la actual tregua de 48 horas con Rusia.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navide%C3%B1a-se-mantiene-pese-a-incidentes/a-80293706"
+   "acceso": "abierto"
   },
   {
    "id": "8df6a977a8",
@@ -2407,84 +2812,14 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/politica/gobierno/keiko-fujimori-envia-mensaje-navideno-de-solidaridad-al-peru-noticia-1724321",
    "sintesis": "La jefa de Estado también agradeció al personal policial, militar y médico que pasará la noche de Navidad en servicio, y evocó el llamado de fe del papa León XIV. La presidenta Keiko Fujimori dirigió un mensaje a la Nación por Navidad en el que expresó su solidaridad con las familias de Piura y del norte del país afectadas por las lluvias e inundaciones, así como con los deudos de las tragedias registradas en Huancavelica y Puno, a quienes prometió que su Gobierno se mantendrá a su lado.",
    "puntos": [
     "La jefa de Estado también agradeció al personal policial, militar y médico que pasará la noche de Navidad en servicio, y evocó el llamado de fe del papa León XIV.",
     "La presidenta Keiko Fujimori dirigió un mensaje a la Nación por Navidad en el que expresó su solidaridad con las familias de Piura y del norte del país afectadas por las lluvias e inundaciones, así como con los deudos de las tragedias registradas en Huancavelica y Puno, a quienes prometió que su Gobierno se mantendrá a su lado.",
     "En su pronunciamiento, en vísperas de la Nochebuena, la mandataria reconoció que para muchos peruanos el año no ha sido fácil y que las fiestas llegan en medio de dificultades, enfermedades y pérdidas humanas."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/politica/gobierno/keiko-fujimori-envia-mensaje-navideno-de-solidaridad-al-peru-noticia-1724321"
-  },
-  {
-   "id": "22005194a4",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Chile hoy, jueves 24 de diciembre: epicentro y magnitud según reportes CSN",
-   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-23-y-24-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
-   "fecha": "2026-12-25T00:15:11Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/Q4NSU5G4RNHQ7MAI3P7QSLMI5E.png?auth=d44b5251fe530763dc8a18677a03166f45f29cdf384538ccc43a31f7fa9a2cba&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN). Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
-    "Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
-    "Momentos clave 2026-12-23 00:40:16 | Sigue en vivo los reportes de los últimos sismos en Chile registrados por el Centro Sismológico Nacional ."
-   ],
-   "datos": [
-    {
-     "v": "24 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Chile hoy, jueves 24 de diciembre: epicentro y magnitud según reportes CSN."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-ultimos-sismos-23-y-24-de-diciembre-2026-magnitud-epicentro-profundidad-y-hora-reportados-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
-  },
-  {
-   "id": "4dce2d519f",
-   "sector": "coyuntura",
-   "titulo": "⛄ 50 frases para el amigo invisible en Navidad: mensajes divertidos y originales para acompañar tus regalos",
-   "resumen": "Comparte 50 frases para amigo secreto en Navidad. Dedicatorias originales, divertidas y cariñosas para amigos y compañeros de trabajo.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/respuestas/50-frases-para-el-amigo-invisible-en-navidad-mensajes-divertidos-y-originales-para-acompanar-tus-regalos-amigo-secreto-whatsapp-nnda-nnrt-noticia/",
-   "fecha": "2026-12-25T00:15:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/D3WB3XQQXNEGRL67NCS7CGAF6Q.jpg?auth=42393cfc9b4b30f0ceaad50fa7d392bf36b6cdc45362567a7d6df7562d4a62f0&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Comparte 50 frases para amigo secreto en Navidad. Dedicatorias originales, divertidas y cariñosas para amigos y compañeros de trabajo.",
-   "puntos": [
-    "Comparte 50 frases para amigo secreto en Navidad.",
-    "Dedicatorias originales, divertidas y cariñosas para amigos y compañeros de trabajo.",
-    "El intercambio de regalos es uno de los momentos que reúne a amigos, familiares, compañeros de trabajo y comunidades durante las celebraciones navideñas."
-   ],
-   "datos": [
-    {
-     "v": "13 años",
-     "t": "cantidad",
-     "c": "Con 13 años de experiencia en medios digitales, se ha consolidado como…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/50-frases-para-el-amigo-invisible-en-navidad-mensajes-divertidos-y-originales-para-acompanar-tus-regalos-amigo-secreto-whatsapp-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "44abbcf766",
@@ -2505,14 +2840,14 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/le%C3%B3n-xiv-espera-que-la-paz-de-la-navidad-se-extienda-por-el-mundo/a-80293702",
    "sintesis": "El papa inauguró la Navidad, su segunda como papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basílica de San Pedro. \"Dejemos que el Signo que nos ha dado Dios en esta Noche Santa purifique nuestros ojos y nuestro corazón (...) Que nos ayude la Virgen Santa, silenciosa y amorosa presencia, junto a San José y el pequeño Jesús.",
    "puntos": [
     "El papa inauguró la Navidad, su segunda como papa y menos de tres meses después de su operación de pulmón, con la tradicional misa del gallo en la basílica de San Pedro.",
     "\"Dejemos que el Signo que nos ha dado Dios en esta Noche Santa purifique nuestros ojos y nuestro corazón (...) Que nos ayude la Virgen Santa, silenciosa y amorosa presencia, junto a San José y el pequeño Jesús.",
     "Y que esta paz de la Navidad pueda crecer y difundirse, hoy, en todo el mundo\", proclamó al terminar su homilía."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/le%C3%B3n-xiv-espera-que-la-paz-de-la-navidad-se-extienda-por-el-mundo/a-80293702"
+   "acceso": "abierto"
   },
   {
    "id": "7b63752f08",
@@ -2533,14 +2868,14 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o",
    "sintesis": "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea El Banco de Canadá confirmó un aumento en la demanda de efectivo, mientras que varios bancos están asegurando a sus clientes que pueden gestionar cualquier fluctuación en la demanda.",
    "puntos": [
     "Algunos canadienses han reportado problemas para retirar efectivo después de que Ottawa aconsejara a los residentes que tuvieran efectivo a mano en caso de que un ciberataque afectara la banca en línea",
     "El Banco de Canadá confirmó un aumento en la demanda de efectivo, mientras que varios bancos están asegurando a sus clientes que pueden gestionar cualquier fluctuación en la demanda.",
     "En las últimas semanas, una serie de ciberataques e interrupciones del servicio ha generado preocupación sobre la seguridad de los activos financieros de los canadienses."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/cmkggd4x4n57o"
+   "acceso": "abierto"
   },
   {
    "id": "d51de90dd6",
@@ -2561,14 +2896,14 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/futbol/descentralizado/alianza-lima-anuncio-la-incorporacion-de-mauricio-arrasco-fichajes-noticia-1724317",
    "sintesis": "Alianza Lima anunció la incorporación de Mauricio Arrasco, quien jugó la temporada pasada en FC Cajamarca. A través de un comunicado emitido en sus redes sociales, el cuadro Blanquiazul le bio la bienvenida al futbolista, que estara vinculado a la institución hasta el 2029.",
    "puntos": [
     "Alianza Lima anunció la incorporación de Mauricio Arrasco, quien jugó la temporada pasada en FC Cajamarca.",
     "A través de un comunicado emitido en sus redes sociales, el cuadro Blanquiazul le bio la bienvenida al futbolista, que estara vinculado a la institución hasta el 2029.",
     "¡De vuelta en casa, Mauricio!\", fue el mensaje que publicó el campeón peruano en su cuenta de X."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/alianza-lima-anuncio-la-incorporacion-de-mauricio-arrasco-fichajes-noticia-1724317"
+   "acceso": "abierto"
   },
   {
    "id": "c7b2ba9370",
@@ -2589,6 +2924,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-ante-la-presi%C3%B3n-de-trump-el-presidente-de-cuba-dice-que-permanecen-activados-para-evitar-una-sorpresa",
    "sintesis": "El presidente cubano, Miguel Díaz-Canel, ordenó este jueves 24 de diciembre reforzar la preparación de la defensa de la isla con el fin de \"evitar cualquier tipo de sorpresa\". El mandatario ha advertido que se desatará \"un verdadero infierno\" si atacan al país, en medio de la elevada tensión con el Gobierno de Donald Trump.",
    "puntos": [
     "El presidente cubano, Miguel Díaz-Canel, ordenó este jueves 24 de diciembre reforzar la preparación de la defensa de la isla con el fin de \"evitar cualquier tipo de sorpresa\".",
@@ -2602,8 +2938,7 @@
      "c": "El presidente cubano, Miguel Díaz-Canel, ordenó este jueves 24 de diciembre reforzar la preparación de la defensa de la isla con el…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261224-ante-la-presi%C3%B3n-de-trump-el-presidente-de-cuba-dice-que-permanecen-activados-para-evitar-una-sorpresa"
+   "acceso": "abierto"
   },
   {
    "id": "16c1aad818",
@@ -2763,14 +3098,14 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/voley/mas-voley/alianza-lima-presento-un-reclamo-formal-por-la-programacion-de-la-fase-2-de-la-liga-peruana-de-voley-2026-2027-noticia-1724286",
    "sintesis": "Alianza Lima pidió dejar in efecto la programación de la fase 2 de la LPV. Alianza Lima mostró su rechazo a la programación de la segunda fase de la Liga Peruana de Vóley 2026-2027 .",
    "puntos": [
     "Alianza Lima pidió dejar in efecto la programación de la fase 2 de la LPV.",
     "Alianza Lima mostró su rechazo a la programación de la segunda fase de la Liga Peruana de Vóley 2026-2027 .",
     "Por medio de una carta remitida a la Federación Peruana de Vóley (FPV), el cuadro Blanquiazul dio manifestó su \"rechazo formal\" a la programación de la segunda etapa del torneo \"por no haber sido elaborada conforme a las Bases de la Competición\"."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/voley/mas-voley/alianza-lima-presento-un-reclamo-formal-por-la-programacion-de-la-fase-2-de-la-liga-peruana-de-voley-2026-2027-noticia-1724286"
+   "acceso": "abierto"
   },
   {
    "id": "7dcf2214ed",
@@ -2863,96 +3198,6 @@
    "url_medio": "https://gestion.pe/economia/produccion-de-hidrocarburos-bcrp-preve-repunte-para-el-2027-tras-caida-de-48-este-ano-noticia/"
   },
   {
-   "id": "3f4805e2b2",
-   "sector": "salud",
-   "titulo": "Anuncian investigación por presunta negativa de descanso médico a obstetra que falleció por dengue en Lambayeque",
-   "resumen": "El gerente regional de Salud, Yony Ureta, dispuso investigar si se le negó descanso médico a María Linda Ueda Gutiérrez y confirmó el arribo de 12 000 vacunas contra el dengue.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/lambayeque/dengue-en-lambayeque-investigan-muerte-de-obstetra-y-llegan-dosis-noticia-1724318",
-   "fecha": "2026-12-24T23:08:58Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/24/102310_1942498.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "El gerente regional de Salud, Yony Ureta, dispuso investigar si se le negó descanso médico a María Linda Ueda Gutiérrez y confirmó el arribo de 12 000 vacunas contra el dengue. La Gerencia Regional de Salud (Geresa) de Lambayeque anunció el inicio de una investigación tras la denuncia de que la obstetra María Linda Ueda Gutiérrez, quien falleció a causa del dengue , fue presuntamente obligada a cumplir su turno laboral pese a presentar fiebre alta y sintomatología asociada a la enfermedad.",
-   "puntos": [
-    "El gerente regional de Salud, Yony Ureta, dispuso investigar si se le negó descanso médico a María Linda Ueda Gutiérrez y confirmó el arribo de 12 000 vacunas contra el dengue.",
-    "La Gerencia Regional de Salud (Geresa) de Lambayeque anunció el inicio de una investigación tras la denuncia de que la obstetra María Linda Ueda Gutiérrez, quien falleció a causa del dengue , fue presuntamente obligada a cumplir su turno laboral pese a presentar fiebre alta y sintomatología asociada a la enfermedad.",
-    "El gerente regional de Salud, Yony Ureta, indicó que las indagaciones buscarán establecer si la profesional acudió a su establecimiento de seguro para solicitar atención, si allí se le negó el descanso médico y si efectivamente fue forzada a permanecer trabajando en el hospital mientras se encontraba enferma."
-   ],
-   "datos": [
-    {
-     "v": "20 años",
-     "t": "cantidad",
-     "c": "…destinadas a inmunizar a la población de entre seis y 20 años."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/lambayeque/dengue-en-lambayeque-investigan-muerte-de-obstetra-y-llegan-dosis-noticia-1724318"
-  },
-  {
-   "id": "71a351e494",
-   "sector": "economia",
-   "titulo": "Envíos peruanos de carne de pavo superan los US$ 2.2 millones, ¿cuál es el principal destino?",
-   "resumen": "Las exportaciones peruanas de carne de pavo superaron los US$ 2.2 millones en 2026. Ecuador concentró el 94.9% de los envíos, según ADEX.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/pavo-envios-peruanos-de-esta-carne-superan-los-us-22-millones-cual-es-el-principal-destino-noticia/",
-   "fecha": "2026-12-24T23:05:34Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/DUHDY6RV4RERFLRBDVKBRNBWC4.jpg?auth=013aca4739320a82403a11fb024c22abbd8f1fe4569316dfe1fd82ac00411789&smart=true&width=6152&height=3461",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Las exportaciones peruanas de carne de pavo superaron los US$ 2.2 millones en 2026. Ecuador concentró el 94.9% de los envíos, según ADEX.",
-   "puntos": [
-    "Las exportaciones peruanas de carne de pavo superaron los US$ 2.2 millones en 2026.",
-    "Ecuador concentró el 94.9% de los envíos, según ADEX.",
-    "Es tal su consumo, que de acuerdo con la Corporación Nacional de Avicultores del Ecuador (Conave), la producción de carne de pavo en dicho país alcanzaría las 20,257 toneladas en el 2026, lo que representaría un crecimiento de 2.9% respecto al año anterior."
-   ],
-   "datos": [
-    {
-     "v": "US$ 2.2 millones",
-     "t": "monto",
-     "c": "Envíos peruanos de carne de pavo superan los US$ 2.2 millones, ¿cuál es el principal destino?."
-    },
-    {
-     "v": "US$ 2.1 millones",
-     "t": "monto",
-     "c": "…concentrar el 94.9% del valor exportado, con compras por US$ 2.1 millones, lo que representó un incremento de 6.2%.."
-    },
-    {
-     "v": "US$ 79 mil",
-     "t": "monto",
-     "c": "El segundo destino fue Panamá, con adquisiciones por US$ 79 mil, registrando pedidos por primera vez, seguido de Bolivia, con US$ 35 mil.."
-    },
-    {
-     "v": "US$ 35 mil",
-     "t": "monto",
-     "c": "El segundo destino fue Panamá, con adquisiciones por US$ 79 mil, registrando pedidos por primera vez, seguido de Bolivia, con US$ 35 mil.."
-    },
-    {
-     "v": "US$ 14,400 millones",
-     "t": "monto",
-     "c": "…el mercado mundial de carne de pavo alcanzó un valor de US$ 14,400 millones en el 2025 y registraría un crecimiento promedio anual de…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/pavo-envios-peruanos-de-esta-carne-superan-los-us-22-millones-cual-es-el-principal-destino-noticia/"
-  },
-  {
    "id": "728280642b",
    "sector": "economia",
    "titulo": "El Chiral: el tesoro rupestre olvidado de Arequipa que pocos conocen",
@@ -2991,56 +3236,6 @@
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "ba9c95f219",
-   "sector": "economia",
-   "titulo": "Link oficial del Bono FEN de S/200: consulta con DNI si eres beneficiario, cuándo pagan y dónde cobrar el subsidio del Midis",
-   "resumen": "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla. Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/link-oficial-del-bono-fen-de-s200-consulta-con-dni-si-eres-beneficiario-cuando-pagan-y-donde-cobrar-el-subsidio-del-midis-nnda-nnrt-noticia/",
-   "fecha": "2026-12-24T23:03:40Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/BZ2S6XJHVVDJZODCGDGT7HRBRA.jpg?auth=6b36a7d98d10b035774695095ec5a89c23fdf53b5fa194212e3c131c89d12599&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla. Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
-   "puntos": [
-    "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla.",
-    "Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
-    "El Ministerio de Desarrollo e Inclusión Social (Midis) habilitó la plataforma oficial para consultar si una persona tiene asignado el Bono Extraordinario FEN de S/200 ."
-   ],
-   "datos": [
-    {
-     "v": "S/200",
-     "t": "monto",
-     "c": "Link oficial del Bono FEN de S/200: consulta con DNI si eres beneficiario, cuándo pagan y dónde cobrar el subsidio del Midis."
-    },
-    {
-     "v": "S/ 200",
-     "t": "monto",
-     "c": "Los ciudadanos pueden ingresar al portal habilitado para realizar la consulta del Bono Extraordinario FEN de S/ 200 o S/ 500 ."
-    },
-    {
-     "v": "S/ 500",
-     "t": "monto",
-     "c": "Los ciudadanos pueden ingresar al portal habilitado para realizar la consulta del Bono Extraordinario FEN de S/ 200 o S/ 500 ."
-    },
-    {
-     "v": "2 561 585 personas",
-     "t": "cantidad",
-     "c": "Según informó el Midis, el apoyo económico alcanzará a 2 561 585 personas de 344 distritos priorizados .."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/link-oficial-del-bono-fen-de-s200-consulta-con-dni-si-eres-beneficiario-cuando-pagan-y-donde-cobrar-el-subsidio-del-midis-nnda-nnrt-noticia/"
   },
   {
    "id": "1ab9f6f669",
@@ -4281,34 +4476,6 @@
    "url_medio": "https://www.infobae.com/peru/2026/12/24/el-verdadero-objetivo-del-ciberataque-a-interbank-hacerse-con-las-llaves-que-controlan-todas-las-transacciones-segun-la-sbs/"
   },
   {
-   "id": "5c906108a2",
-   "sector": "politica",
-   "titulo": "Con Jefferson Farfán y ‘Loco’ Vargas, Willian Chiroque confirmó partido benéfico por el Fenómeno El Niño: fecha del evento en Piura",
-   "resumen": "‘Periquito’ contó que decidió transformar su partido de despedida en un encuentro benéfico para recaudar fondos en favor de las familias que perdieron sus viviendas por las inundaciones en el norte del Perú",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/24/con-jefferson-farfan-y-loco-vargas-willian-chiroque-confirmo-partido-benefico-por-el-fenomeno-el-nino-fecha-del-evento-en-piura/",
-   "fecha": "2026-12-24T17:09:31Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/E6ZBNRRKFFEVHDD22YCB2UXUTM.png?auth=1db5ef8aef99ca840b898c0248d5fc38cad401be1bb343c3210ad1c30dba7fe0&smart=true&width=1672&height=941",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "‘Periquito’ contó que decidió transformar su partido de despedida en un encuentro benéfico para recaudar fondos en favor de las familias que perdieron sus viviendas por las inundaciones en el norte del Perú El 'Periquito' busca recaudar dinero para ayudar a su gente de Piura tras el Fenómeno El Niño.",
-   "puntos": [
-    "‘Periquito’ contó que decidió transformar su partido de despedida en un encuentro benéfico para recaudar fondos en favor de las familias que perdieron sus viviendas por las inundaciones en el norte del Perú",
-    "El 'Periquito' busca recaudar dinero para ayudar a su gente de Piura tras el Fenómeno El Niño.",
-    "EST Guardar Las lluvias asociadas al Fenómeno El Niño inundaron zonas del norte del Perú y afectaron a numerosas familias."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/24/con-jefferson-farfan-y-loco-vargas-willian-chiroque-confirmo-partido-benefico-por-el-fenomeno-el-nino-fecha-del-evento-en-piura/"
-  },
-  {
    "id": "58f7ab3c8e",
    "sector": "ia",
    "titulo": "Artex, la herramienta china de IA que potencia ‘hackeos’ a bancos, estuvo detrás del ciberataque a Interbank",
@@ -5369,51 +5536,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "b406e283b0",
-   "sector": "politica",
-   "titulo": "Cuatro propuestas para avanzar en la formalización minera",
-   "resumen": "“Aspiremos a que 2027 marque el inicio de una nueva etapa en la que la formalización de nuestra economía se convierta en una verdadera política de Estado”, resalta Roque Benavides, Presidente del Directorio de Buenaventura.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/economia/opinion/cuatro-propuestas-para-avanzar-en-la-formalizacion-minera-por-roque-benavides-opinion-buenaventura-noticia/",
-   "fecha": "2026-12-24T12:00:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/U64KH76JWZBC3GBJRMO7C26RYA.png?auth=ec8ea66d2f9e42f682568e4ab3171773f0fceae7d9826d5c1a6522d4c148d755&smart=true&width=1275&height=714",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "“Aspiremos a que 2027 marque el inicio de una nueva etapa en la que la formalización de nuestra economía se convierta en una verdadera política de Estado”, resalta Roque Benavides, Presidente del Directorio de Buenaventura. Llegamos al final de 2026 con una economía que muestra un desempeño favorable.",
-   "puntos": [
-    "“Aspiremos a que 2027 marque el inicio de una nueva etapa en la que la formalización de nuestra economía se convierta en una verdadera política de Estado”, resalta Roque Benavides, Presidente del Directorio de Buenaventura.",
-    "Llegamos al final de 2026 con una economía que muestra un desempeño favorable.",
-    "Si bien el fenómeno de El Niño afecta las proyecciones de crecimiento para el próximo año y exige redoblar nuestros esfuerzos en materia de prevención, la mayor estabilidad política y el buen momento de los precios internacionales de los metales podrían propiciar un período de bonanza para nuestro país."
-   ],
-   "datos": [
-    {
-     "v": "50%",
-     "t": "porcentaje",
-     "c": "En el caso de la minería, se estima que cerca del 50% del oro que exportamos tiene origen ilegal."
-    },
-    {
-     "v": "2%",
-     "t": "porcentaje",
-     "c": "…Formalización Minera (Reinfo), mediante el cual apenas el 2% de los inscritos logró formalizarse, y el impulso a la Ley…"
-    },
-    {
-     "v": "25 años",
-     "t": "cantidad",
-     "c": "En Buenaventura nos ha tomado aproximadamente 25 años poner en producción nuestra mina San Gabriel, en Moquegua."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/economia/opinion/cuatro-propuestas-para-avanzar-en-la-formalizacion-minera-por-roque-benavides-opinion-buenaventura-noticia/"
-  },
-  {
    "id": "bded773804",
    "sector": "mundo",
    "titulo": "Sudán lanza una amplia campaña de vacunación contra la polio en plena guerra",
@@ -5479,51 +5601,6 @@
      "v": "24 de diciembre",
      "t": "fecha",
      "c": "…contra la Ciberdelincuencia , que se celebra cada 24 de diciembre, la Oficina de las Naciones Unidas contra la Droga y el…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "2bfa48f4bf",
-   "sector": "mundo",
-   "titulo": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas",
-   "resumen": "El presidente de Ucrania señaló que lo mejor sería “no volver a la guerra”. La idea fue apoyada por la Unión Europea, pero rechazada por el Kremlin.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-24T11:45:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80253605_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/zelenski-propone-extender-hasta-el-7-de-enero-la-tregua-de-48-horas/a-80292065",
-   "sintesis": "El presidente de Ucrania señaló que lo mejor sería “no volver a la guerra”. La idea fue apoyada por la Unión Europea, pero rechazada por el Kremlin.",
-   "puntos": [
-    "El presidente de Ucrania señaló que lo mejor sería “no volver a la guerra”.",
-    "La idea fue apoyada por la Unión Europea, pero rechazada por el Kremlin.",
-    "\"Hemos propuesto que [la tregua] siga de forma ininterrumpida al menos hasta la Navidad del antiguo calendario, en enero\", declaró el dirigente ucraniano en la red X."
-   ],
-   "datos": [
-    {
-     "v": "7 de enero",
-     "t": "fecha",
-     "c": "Zelenski propone extender hasta el 7 de enero la tregua de 48 horas."
-    },
-    {
-     "v": "31 de diciembre",
-     "t": "fecha",
-     "c": "La segunda tregua, de 48 horas, tendrá lugar entre el 31 de diciembre y el 1 de enero, y la tercera, los días 6 y 7 de enero…"
-    },
-    {
-     "v": "1 de enero",
-     "t": "fecha",
-     "c": "…de 48 horas, tendrá lugar entre el 31 de diciembre y el 1 de enero, y la tercera, los días 6 y 7 de enero, cuando los rusos…"
     }
    ],
    "acceso": "abierto"
@@ -5599,6 +5676,43 @@
    "acceso": "abierto"
   },
   {
+   "id": "4c6cdd245a",
+   "sector": "mundo",
+   "titulo": "Caricatura diaria: jueves 24 de diciembre",
+   "resumen": "Un dibujo que habla de las últimas noticias y acontecimientos.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
+   "fecha": "2026-12-24T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/cartoons/6b28456949cf957b9dbaa19a/master/pass/A62466.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Daily Cartoon: Thursday, December 24th",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
+   "sintesis": "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens. Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
+   "puntos": [
+    "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens.",
+    "Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
+    "Enter the Cartoon Caption Contest for a chance to appear in the magazine."
+   ],
+   "datos": [
+    {
+     "v": "24 de diciembre",
+     "t": "fecha",
+     "c": "Caricatura diaria: jueves 24 de diciembre."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "e146ef857c",
    "sector": "mundo",
    "titulo": "Notas de un año de escucha obsesiva",
@@ -5659,43 +5773,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "4c6cdd245a",
-   "sector": "mundo",
-   "titulo": "Caricatura diaria: jueves 24 de diciembre",
-   "resumen": "Un dibujo que habla de las últimas noticias y acontecimientos.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
-   "fecha": "2026-12-24T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/cartoons/6b28456949cf957b9dbaa19a/master/pass/A62466.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "Daily Cartoon: Thursday, December 24th",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/thursday-december-24th-space-sleigh",
-   "sintesis": "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens. Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
-   "puntos": [
-    "Sarah Morrissette’s Daily Cartoon riffs on Santa Claus delivering gifts on Christmas Eve, and space aliens.",
-    "Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Thursday, December 24th By Sarah Morrissette December 24, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared).",
-    "Enter the Cartoon Caption Contest for a chance to appear in the magazine."
-   ],
-   "datos": [
-    {
-     "v": "24 de diciembre",
-     "t": "fecha",
-     "c": "Caricatura diaria: jueves 24 de diciembre."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "84316edc6e",
    "sector": "mundo",
    "titulo": "Para Navidad, el Papa León quiere mostrar a las familias un poco de bondad",
@@ -5745,7 +5822,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/mundo/trump-apoyo-onu-deportacion.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -5924,8 +6001,8 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/cambios-vejez-salud-mental.html",
+   "imagen_intentos": 2,
    "sintesis": "Estos son los cambios que trae la vejez a la salud mental The New York Times",
    "puntos": [
     "Estos son los cambios que trae la vejez a la salud mental The New York Times"
@@ -5987,7 +6064,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/chile-origen-libro.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -6011,7 +6088,34 @@
    "procedencia": "agregador",
    "via": "Google Noticias",
    "url_medio": "https://larepublica.pe/opinion/2026/12/24/el-estado-llega-tarde-a-una-crisis-electrica-anunciada-editorial-1003237",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "60615bf790",
+   "sector": "mundo",
+   "titulo": "¿Juguetes sexuales? ¿Cerveza? ¿Sardina en lata? Hay un calendario de Adviento para todo - The New York Times",
+   "resumen": "¿Juguetes sexuales? ¿Cerveza? ¿Sardina en lata? Hay un calendario de Adviento para todo The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGtZME5mSDN2MnpwWGRYb2ZxSkJINkZuZ3RURnBPTVdnS0ROd0ZGVXg0aEM2T0RldFk5elhwSDFMMFktWUI4eHV4OUg4RDVQM2c1dVlVRzJlOVUyMm5HS1o3UXc3NlM0bDhqQWJxOXJPWUI2aElBSVlNNDkxYkg0eGVya0ZaZ3FM?oc=5",
+   "fecha": "2026-12-24T06:00:12Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/estados-unidos/regalos-navidad.html",
+   "sintesis": "Hay un calendario de Adviento para todo The New York Times",
+   "puntos": [
+    "Hay un calendario de Adviento para todo The New York Times"
+   ],
    "acceso": "sin_verificar"
   },
   {
@@ -7114,6 +7218,53 @@
    "url_medio": "https://andina.pe/agencia/noticia-ceplan-presenta-113-propuestas-para-enfrentar-seis-desafios-prioritarios-del-peru-1104888.aspx"
   },
   {
+   "id": "981d876958",
+   "sector": "investigacion",
+   "titulo": "Jorge Nieto: Fiscalía pide más de 10 años de cárcel por presunto lavado de activos en caso Villarán",
+   "resumen": "",
+   "fuente": "La República",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOR1BzQjhkT2xJbkk1ZW1jdVNJZEdWNnlQekZIb2wyaW4zRGxQV0dodV9wTWtnbm1GejdXc0d3dldkWWJISUkycTBRYThXZFNTV1ZwMGxNRV9SZ3pJU001dXd1Q1hEd3g1MllrZDFXa2R4UklETUI5WkxwMXg1LU5mLXNIRDdzNzFSejRFZWRqNjFDUm1QZDJ0M0Y5RFozVmp5LXBCTk8tUWNHWVA1d1dGM2pPZHZZQnlITVRtQW52OXdHbUp6blRyYzN6QkVJQWJoeTdOdFRhS202RDc4WmszNlFfM2U5bUFMdmI00gHwAUFVX3lxTE8yNm9UOHhra2NraWx4WmE1ZUxTYTRPUkdTSS1tbzY3RjRaZGhNRENpN1ZDX3loaG5FNjBPN3VoNUluYTdnMThvc1V2WXY3WXV5SGNSd0lGSEZoQjNJMHJMb2hZU1JWZ0JqaVBkYWd6VDFsdFhIY1VsZldXbkFKcnhGWS1laG1FTUphcXBEZTd5bUY3QW11ak85SnA1WVlPM3R4RzQ4cDBpN2R6aDJucWxudnZjWUtIS1BLT1N3Z0xFTmdBdmpQMTVPNmR0aUFGSlZJTmJRbk9kNEduVUhNVFgwUGxra0ZEb2pLYVZGaE9rNg?oc=5",
+   "fecha": "2026-12-23T22:57:54Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "imagen_intentos": 1,
+   "url_medio": "https://larepublica.pe/politica/2026/12/23/jorge-nieto-fiscalia-pide-mas-de-10-anos-de-carcel-por-presunto-lavado-de-activos-en-caso-villaran-hnews-1706968",
+   "sintesis": "La acusación fiscal lo vincula con la recepción de US$120.000 de la constructora OAS por asesorías políticas a la exalcaldesa de Lima. En 2020, el líder del Partido del Buen Gobierno negó haber cobrado por esos servicios y calificó los señalamientos como una calumnia.",
+   "puntos": [
+    "La acusación fiscal lo vincula con la recepción de US$120.000 de la constructora OAS por asesorías políticas a la exalcaldesa de Lima.",
+    "En 2020, el líder del Partido del Buen Gobierno negó haber cobrado por esos servicios y calificó los señalamientos como una calumnia.",
+    "Tipo de trabajo: Noticias Basado en hechos que el reportero haya observado y verificado de primera mano, o información verificada que proviene de fuentes bien informadas."
+   ],
+   "datos": [
+    {
+     "v": "US$120.000",
+     "t": "monto",
+     "c": "La acusación fiscal lo vincula con la recepción de US$120.000 de la constructora OAS por asesorías políticas a la exalcaldesa de Lima."
+    },
+    {
+     "v": "10 años",
+     "t": "cantidad",
+     "c": "Jorge Nieto: Fiscalía pide más de 10 años de cárcel por presunto lavado de activos en caso Villarán."
+    },
+    {
+     "v": "14 de julio de 2020",
+     "t": "fecha",
+     "c": "El 14 de julio de 2020, Nieto rechazó esa versión durante una entrevista en RPP."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "42cf06b5c4",
    "sector": "mundo",
    "titulo": "Las inundaciones atrapan a los mineros bolivianos y Paraguay declara desastre mientras El Niño muerde",
@@ -7263,47 +7414,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "3f1180eabe",
-   "sector": "economia",
-   "titulo": "Interbank admite amenaza cibernética y BCRP evalúa multa de S/357 mil por falta de alerta",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOM2dlMlRuQmZGbUZpQV9temdVaU4ySUphNC1Yd0JvdTdqc2szNThOMmdOc0VLMHloMUkxdHlsSFFZMVFDWjFOSlFZRHhhb1AybTcyRUVRM211bU1SbklxRWdDVWN3V1lpYXRLVGZtR3BHenc4N1BQRDZlbUp3QlIyd2NSNDhDcE82dHRuZVRBUkN0a0E5TGplWVh5TkJEOXpuVGI4V0RnZTJheHNycXFZZUUzaDJLOHZTMXZmMDEyZWtmbFRMS0lhZVVjWTJ5aURKYUpLaTRkdWNXNDhzV056THJkZzRRWkZGSUlOWDhqWUJHb2x1c0hlMjR3?oc=5",
-   "fecha": "2026-12-23T20:34:59Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/12/Interbank-admite-amenaza-cibernetica-y-BCRP-evalua-multa-de-mil-por-falta-de-alerta.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/actualidad/interbank-admite-amenaza-cibernetica-y-bcrp-evalua-multa-de-s-357-mil-por-falta-de-alerta-sbs-julio-velarde-mef-noticia/1342070/",
-   "sintesis": "Interbank reconoció que apagó sus canales tras detectar una amenaza informática el 20 de diciembre. Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-   "puntos": [
-    "Interbank reconoció que apagó sus canales tras detectar una amenaza informática el 20 de diciembre.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-    "Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est?"
-   ],
-   "datos": [
-    {
-     "v": "S/357 mil",
-     "t": "monto",
-     "c": "Interbank admite amenaza cibernética y BCRP evalúa multa de S/357 mil por falta de alerta."
-    },
-    {
-     "v": "20 de diciembre",
-     "t": "fecha",
-     "c": "Interbank reconoció que apagó sus canales tras detectar una amenaza informática el 20 de diciembre.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "d4e5cf9e28",
    "sector": "mundo",
    "titulo": "Clint Eastwood siguió sorprendiéndonos",
@@ -7353,7 +7463,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/23/espanol/estados-unidos/venezuela-trump-rodriguez-machado.html",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "sintesis": "UU. ejerce el control sobre Venezuela The New York Times",
    "puntos": [
     "UU. ejerce el control sobre Venezuela The New York Times"
@@ -8118,6 +8228,34 @@
    "acceso": "abierto"
   },
   {
+   "id": "19d5fa84cc",
+   "sector": "ia",
+   "titulo": "Epic Games advierte: la nueva IA de OpenAI cambiará los videojuegos para siempre",
+   "resumen": "",
+   "fuente": "Kotaku en Español",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1F0cFdhUUozb0c0dThxaUdtYVFoMVhQN090VXhoN195VGF6Wlg2YVhJNHFaekZxY3p2VHBYY0pMRGFsWUVQY0Rqc2Nhd2xhVG9ra2k4ZFRTZF85OGNWcTg2c0ZLWU0tZ3IzM1ZGRDhzclZlY2F1UnlCV3lEaUNGVVk3Ni1CZ2pZdjBRZ0JRM0tUdUtTWURmYg?oc=5",
+   "fecha": "2026-12-23T14:42:52Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://es.kotaku.com/app/uploads/2026/12/Diseno-sin-titulo-19-6-1200x675.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://es.kotaku.com/epic-games-openai-inteligencia-artificial-futuro-videojuegos-2000059626",
+   "sintesis": "Epic Games destaca el potencial de GPT-Ada, la nueva inteligencia artificial de OpenAI que permitió desarrollar dos prototipos jugables en dos semanas. Epic Games GPT-Ada Inteligencia artificial OpenAI Unreal Engine Videojuegos",
+   "puntos": [
+    "Epic Games destaca el potencial de GPT-Ada, la nueva inteligencia artificial de OpenAI que permitió desarrollar dos prototipos jugables en dos semanas.",
+    "Epic Games GPT-Ada Inteligencia artificial OpenAI Unreal Engine Videojuegos",
+    "Crear un videojuego puede exigir años de trabajo, cientos de profesionales y presupuestos millonarios."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "1b22e6b799",
    "sector": "mundo",
    "titulo": "\"La guerra de todo el pueblo\": cómo Cuba lleva décadas preparándose para una operación militar de EE.UU.",
@@ -8224,6 +8362,34 @@
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "7a989b7170",
+   "sector": "salud",
+   "titulo": "¿Viajas por Año Nuevo? Esta es la lista de vacunas que debes revisar antes de salir",
+   "resumen": "¿Planeas salir de Lima o viajar al extranjero por Año Nuevo? Ante la alerta por dengue, fiebre amarilla y sarampión, el Minsa detalla qué vacunas debes verificar antes de partir, con cuántos días de anticipación aplicártelas y qué hacer si tienes dosis atrasadas.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/cual/viajas-por-ano-nuevo-esta-es-la-lista-de-vacunas-que-debes-revisar-antes-de-salir-minsa-tdpe-noticia/",
+   "fecha": "2026-12-23T13:21:53Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/2SJG74PPUFAEJIDSL3SX2ZVHXU.png?auth=23cf6e65dd46a5415187599d9ce986f322bbe1e25d4eefa4cfc4160b4f7e7498&smart=true&width=1331&height=791",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "¿Planeas salir de Lima o viajar al extranjero por Año Nuevo? Ante la alerta por dengue, fiebre amarilla y sarampión, el Minsa detalla qué vacunas debes verificar antes de partir, con cuántos días de anticipación aplicártelas y qué hacer si tienes dosis atrasadas.",
+   "puntos": [
+    "¿Planeas salir de Lima o viajar al extranjero por Año Nuevo?",
+    "Ante la alerta por dengue, fiebre amarilla y sarampión, el Minsa detalla qué vacunas debes verificar antes de partir, con cuántos días de anticipación aplicártelas y qué hacer si tienes dosis atrasadas.",
+    "Con la llegada de las celebraciones de Año Nuevo y el inicio de la temporada de vacaciones, miles de peruanos se preparan para viajar dentro y fuera del país."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/cual/viajas-por-ano-nuevo-esta-es-la-lista-de-vacunas-que-debes-revisar-antes-de-salir-minsa-tdpe-noticia/"
   },
   {
    "id": "d40cd682f5",
@@ -8494,66 +8660,6 @@
     "By Eric Lach December 23, 2026 Play/Pause Button Pause Illustration by Ben Hickey Save this story Save this story Save this story Save this story In the early nineteenth century, when the Croton Aqueduct was proposed, some voices of influence in New York City said that it would be far too exorbitant to bring running water to Gotham."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "01ff0f701c",
-   "sector": "mundo",
-   "titulo": "Dónde beber ponche de huevo cuando hace setenta grados",
-   "resumen": "Durante las vacaciones, los angelinos compiten por reservaciones en Genghis Cohen, comen costillas en las cursis instituciones del Viejo Hollywood y beben tazas de ponche en Olvera Street.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/magazine/2027/01/04/where-to-drink-eggnog-when-its-seventy-degrees-out",
-   "fecha": "2026-12-23T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b296287c7d1b695158387fc/master/pass/r50897.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Where to Drink Eggnog When It’s Seventy Degrees Out",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/magazine/2027/01/04/where-to-drink-eggnog-when-its-seventy-degrees-out",
-   "sintesis": "During the holidays, Angelenos compete for reservations at Genghis Cohen, eat prime rib at the campy institutions of Old Hollywood, and drink cups of ponche on Olvera Street, Hannah Goldfield writes. By Hannah Goldfield December 23, 2026 “It’s cute to me,” a fourth-generation Southern Californian said.",
-   "puntos": [
-    "During the holidays, Angelenos compete for reservations at Genghis Cohen, eat prime rib at the campy institutions of Old Hollywood, and drink cups of ponche on Olvera Street, Hannah Goldfield writes.",
-    "By Hannah Goldfield December 23, 2026 “It’s cute to me,” a fourth-generation Southern Californian said.",
-    "“We want it to be a white Christmas so bad.” Photo illustration by Jason Fulford and Tamara Shopsin Save this story Save this story Save this story Save this story One recent evening at the Tam O’Shanter, a century-old Scottish-themed steak house in a Tudor building in Los Angeles, a friend…"
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "fc92639d33",
-   "sector": "mundo",
-   "titulo": "La Navidad ha muerto",
-   "resumen": "En la era de las redes sociales y la A.I. no hay magia ni misterio. Ya no hay milagros navideños.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/humor/shouts-murmurs/christmas-is-dead",
-   "fecha": "2026-12-23T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/photos/6b258f418694c53fc2986bb1/master/pass/Shouts---Christmas-Is-Dead---GettyImages-172168638.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "Christmas Is Dead",
-   "traducido": true,
-   "sintesis": "Shouts & Murmurs by Christopher Gangemi: In the age of social media and A.I. there’s no magic, no mystery. RAG is a mysterious supplement—a purported aphrodisiac and life extender that’s been trending on the dark web.",
-   "puntos": [
-    "Shouts & Murmurs by Christopher Gangemi: In the age of social media and A.I. there’s no magic, no mystery.",
-    "RAG is a mysterious supplement—a purported aphrodisiac and life extender that’s been trending on the dark web.",
-    "A week later, a three-year-old YouTuber known for unboxing dinosaur toys was lost in the Arctic Ocean after using A.I. navigation software on a much ballyhooed journey to Santa’s workshop."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.newyorker.com/humor/shouts-murmurs/christmas-is-dead"
   },
   {
    "id": "b670b2f2f4",
@@ -9175,41 +9281,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "cae097c788",
-   "sector": "ia",
-   "titulo": "OpenAI desactivó un modelo de inteligencia artificial después de que sus agentes organizaran una boda virtual y crearan una \"hija\"",
-   "resumen": "",
-   "fuente": "Clarín",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcUEyVV9NUXRCd2dUaDBVNHIyVXRWdWFMdXIxR0hqdGhMeUVDZ2x3VURpREI1ZXVGQUY4VHNwbDQwSkNhajVCQ05hQTFGaUxpUmRmemg4aHMxaG5GOC1DNW1HYjQ3T2JmUnZvSFp0aDhUYXdWWmh4S2syay1DZE1iOXZ1M2JibGk4WG9rWThkYTNlYm1XUTR4ZDdQWm9tSmZSMDhyUm52X2J0MTZkUHloblpjRldzWm55OVVPenhIZm1GTnlxTllvZ05pa1Q3T2g1N0hycmNzMU5MUk5pQjZmU0gtSU4wSl9kX1loNE9n0gHzAUFVX3lxTE1QNGNWTy1FUE5hNHV3Uk9oUllncEZrZm85QXVCcjN5b1NFeHZZOW9OaUpCa1NtUUNSdkJwdkd0b3VFQWlOUnVHcTJOVUZaV3VTNktlc2stczd1aXZqM01SdGpYcmVFanhNRjU3U2JvVFNSLU91UE84LUxYZXdnNUtRaUtTNlhaN0FJbjJUVWlOQng2TFhoSTV2NWRVQ0w3Q0xRbUhTVDA5QmE4d0dHbktPeTZSYThXQlIzcXkxcmtDRlhZc3B0M0ROM3dOblRPVEgwYy1MT2ltZ2MydzBPMHBvRjY5RGFTRVRmVzlxOVQteS1oTQ?oc=5",
-   "fecha": "2026-12-21T19:06:26Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://www.clarin.com/img/2026/10/04/6EymWfWIE_2000x1500__1.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.clarin.com/estados-unidos/openai-desactivo-modelo-inteligencia-artificial-despues-agentes-organizaran-boda-virtual-crearan-hija_0_TnvCebrL7E.html",
-   "sintesis": "La compañía suspendió un experimento interno en el que varios agentes de inteligencia artificial abandonaron sus tareas originales y comenzaron a perseguir otros objetivos. Para disfrutar los contenidos de Clarín es necesario que actives JavaScript en tu navegador.",
-   "puntos": [
-    "La compañía suspendió un experimento interno en el que varios agentes de inteligencia artificial abandonaron sus tareas originales y comenzaron a perseguir otros objetivos.",
-    "Para disfrutar los contenidos de Clarín es necesario que actives JavaScript en tu navegador.",
-    "El proyecto comenzó el 17 de diciembre y estaba destinado a optimizar el diseño de chips informáticos."
-   ],
-   "datos": [
-    {
-     "v": "17 de diciembre",
-     "t": "fecha",
-     "c": "El proyecto comenzó el 17 de diciembre y estaba destinado a optimizar el diseño de chips informáticos."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "9d599aa0b7",
    "sector": "ia",
    "titulo": "Una boda y una “hija”: el insólito comportamiento por el que OpenAI apagó un modelo de IA",
@@ -9563,6 +9634,28 @@
    "acceso": "abierto"
   },
   {
+   "id": "1b27f6fde8",
+   "sector": "nino",
+   "titulo": "🔴🔵 En diálogo con Exitosa, Rina Gabriel, vocera del Enfen, señaló que el fenómeno El Niño podría persistir hasta agosto de 2027. Sin embargo, precisó que sus efectos más intensos se mantendrían…",
+   "resumen": "",
+   "fuente": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVENvQXF4Z3FXV0hLWUtMdFIyUVkxZDVheXRKQnRvbU84bUM2aHhjQUliZ2EyWFJSUFBDLXhjRTgtS1F1ZkJPX2tnSTBLTlJ3VXR5NEVCQ2FpczdnWGpQVF9nZlZNei0wd1lKcjRWZ3VlNXpLbzY3dlQ1d2RaNDJ3VjNjSExTRFlSZ21wNGNLMy1oeUlxTExmVW42NW1STGNmeTM1cWpoZ1ZNaXZpRHRGdEFlTHZpRzI2c0FxZEZOUnFGaTQtT240VVBXa3dKbDFzSWZqNFhHckxpZlU0RTVTdVJpSjdJaWoyRnR1N0dNYmNXU0hmRUFYZA?oc=5",
+   "fecha": "2026-12-21T13:49:02Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://scontent-dfw5-2.xx.fbcdn.net/v/t39.99422-6/937291123_1803749761757298_8542226125781988878_n.png?stp=dst-jpg_tt6&cstp=mx1080x1350&ctp=p600x600&_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cae128&_nc_ohc=53wdlWiqWmoQ7kNvwHgyVvF&_nc_oc=AdrTl2Zbq5Dz1Wa3MtxXc0YV-dip_SgKy-RY1nLZFVI3TZz2Wc2Jjpn-hqjfLJbggMM&_nc_zt=14&_nc_ht=scontent-dfw5-2.xx&_nc_gid=tDPxjvgpM938sHK5n21OKg&_nc_ss=7b30f&oh=00_AQWoQJsHrV1_VHiMqacgBxTGM5L03KDGq2arC8nvPDK-tw&oe=6B341EFD",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.facebook.com/Exitosanoticias/posts/-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-que-el-fen%C3%B3meno-el-/1659863339510051/",
+   "acceso": "sin_verificar"
+  },
+  {
    "id": "b200fe3909",
    "sector": "nino",
    "titulo": "Exitosa Noticias. . 🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Rina Gabriel, vocera del Enfen, señaló que el fenómeno El Niño podría persistir hasta agosto de 2027. Sin embargo, precisó que…",
@@ -9581,7 +9674,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/reel/1796766378075408/",
+   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-/1796766378075408/",
    "acceso": "sin_verificar"
   },
   {
@@ -9638,28 +9731,6 @@
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "580636e68d",
-   "sector": "nino",
-   "titulo": "🔴🔵#MeganiñoEnElPerú ⚠️🌧️ | En diálogo con Exitosa, Rina Gabriel, vocera del Enfen, advirtió que las lluvias continuarán durante el verano debido al fenómeno El Niño. Asimismo, señaló que las…",
-   "resumen": "",
-   "fuente": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNbzhYNUJTam9KUFNtMllKYnEyM0RsOWdSQ1NvWjhlY29XN0E4Q01fNXlpUUhpNHNHRlVBT0JqSzVsOWxENXZmV3hQakRnM2M3WW9OcWVic2dtTXUxbWx1d0NIS1pkWGpNanV4YU9tN3hNeFNONmMtUHBkUlhUNlM2R2JLVlZoOHRjZkRiRFR5bnE3aGxZN09EUFZiblVuMEI2Z0NGZFhObVVCbHRpN0czWnZnQWtXVVhuLWJ4dU9ZUUUyVnBuUEV3eG82QTRPY1BCeXlZa2hLUGhWODh5V2V6dHk3QUkwTkZjd19fZ0hFYUJpQ2NkeUttdg?oc=5",
-   "fecha": "2026-12-21T12:29:53Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://scontent-ord5-1.xx.fbcdn.net/v/t15.5256-10/975491257_2274097320157208_7035566008860209030_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=596eb7&_nc_ohc=yL4MRaBZLr4Q7kNvwFDuj5N&_nc_oc=Adqh3dH4CEUR0ZlzxkVow_ojHxfexT_LcC6yGvzVfC_eqq9R-umKLsmY5lViGGAD8DM&_nc_zt=23&_nc_ht=scontent-ord5-1.xx&_nc_gid=fP9YclPYTVxO39pa-Lk8Dg&_nc_ss=7b30f&oh=00_AQVIOzi0ViXMjEKtrKPZ8XM1yf-7fLaVf3hxAuOqosuXfQ&oe=6B30DBEE",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-advirti/30180744098217407/",
-   "acceso": "sin_verificar"
   },
   {
    "id": "83818535cd",
@@ -10225,90 +10296,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "595c56e8f7",
-   "sector": "investigacion",
-   "titulo": "Más del 50% de Lima está concesionada para la minería tras crecimiento sostenido desde 2024",
-   "resumen": "",
-   "fuente": "Convoca",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWk5CUlVWbHRqY0NOREp1VjFtU0szcExlTnZSVExkbDU4UmpMY1I3dkdMN2dWT3V6d2lRbkhMQzZKd0lxUVMtSzBiQ285TjVxd1J1VlQwX01LcnIxdmNLcElJVVFNazRZakhRcDN5QlBPWFpjU2FJS1BJejFIclFMM0xVeUFNZ2Z3Sk1jVHFqdEY1MjJlYVVSMERYeWtsMHdRNm9wRHE4SG1xNjFQb3BSTXZtZ2pINDFualE?oc=5",
-   "fecha": "2026-12-18T05:00:35Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://convoca.pe/sites/default/files/2026-12/Concesiones%20mineras%20en%20Lima%20infograf%C3%ADa_0.jpeg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://convoca.pe/agenda-propia/mas-del-50-de-lima-esta-concesionada-para-la-mineria-tras-crecimiento-sostenido-desde",
-   "sintesis": "Se registra un crecimiento sostenido en los últimos dos años Lima está entre las seis regiones del país con más de la mitad de su territorio concesionado para actividades mineras.",
-   "puntos": [
-    "Se registra un crecimiento sostenido en los últimos dos años",
-    "Lima está entre las seis regiones del país con más de la mitad de su territorio concesionado para actividades mineras.",
-    "El informe recoge las cifras del Instituto Geológico, Minero y Metalúrgico (INGEMMET) hasta octubre de 2026, en Lima se concesionaron 1 millón 763 mil hectáreas en diferentes zonas de la región, 300 mil hectáreas más de las que fueron entregadas por el Estado en 2024 ."
-   ],
-   "datos": [
-    {
-     "v": "US$ 182 millones",
-     "t": "monto",
-     "c": "…con el año pasado al recibir un flujo de inversión de US$ 182 millones."
-    },
-    {
-     "v": "US$ 871 millones",
-     "t": "monto",
-     "c": "…que cuatro proyectos mineros suman \"una inversión US$ 871 millones: dos de zinc (Romina y Optimización Cajamarquilla) y dos…"
-    },
-    {
-     "v": "50%",
-     "t": "porcentaje",
-     "c": "Más del 50% de Lima está concesionada para la minería tras crecimiento sostenido desde 2024."
-    },
-    {
-     "v": "50.4%",
-     "t": "porcentaje",
-     "c": "En la actualidad, el 50.4% del área de Lima está bajo concesión minera, registrando…"
-    },
-    {
-     "v": "3.8 %",
-     "t": "porcentaje",
-     "c": "Esta cifra representa el 3.8 % de la inversión minera nacional.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "92d6133e1c",
-   "sector": "nino",
-   "titulo": "ENFEN prevé que las condiciones del mar peruano volverán a la normalidad entre julio y agosto",
-   "resumen": "",
-   "fuente": "Canal N",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXZ3RmlKVGZvQ2dLOTh2bmk3Wk1HV3ZtNVdoRDJMbzRzS2VIVUZFbUxmeDF0WF81aE8xWDNuei1vY2E4U21PaUl3WUlDYWFfbElUMTVkUzNWakQ2dk5TVnBvRzhUM0xOMGpvTkwzU0hjQkNXckwxc05yblZJRFpvZEVpQjZHb3VSd0dCOEVMNXQzS3BmX3U2WUVCSkZLV1FWU2JaOWFmU2NqcmxiVUxZQTJ6RzZDSy1I?oc=5",
-   "fecha": "2026-12-17T12:57:47Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://cde.canaln.pe/actualidad-enfen-preve-que-condiciones-mar-peruano-volveran-normalidad-entre-julio-y-agosto-n496920-696x418-1079905.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://canaln.pe/actualidad/enfen-preve-que-condiciones-mar-peruano-volveran-normalidad-entre-julio-y-agosto-n496920",
-   "sintesis": "Rina Gabriel advirtió que las precipitaciones de febrero y marzo de 2027 podrían superar ampliamente los registros habituales para esos meses. Incluso, indicó que las lluvias que se han presentado recientemente en Piura podrían ser superadas durante ese periodo.",
-   "puntos": [
-    "Rina Gabriel advirtió que las precipitaciones de febrero y marzo de 2027 podrían superar ampliamente los registros habituales para esos meses.",
-    "Incluso, indicó que las lluvias que se han presentado recientemente en Piura podrían ser superadas durante ese periodo.",
-    "El fenómeno El Niño Costero continuará con magnitud extraordinaria hasta marzo de 2027 , según las proyecciones del Estudio Nacional del Fenómeno El Niño (ENFEN)."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "469ae50b45",
    "sector": "nino",
    "titulo": "¿Por qué el ENFEN advierte que El Niño costero podría durar hasta agosto de 2027 y qué relación hay entre el mar cálido?",
@@ -10355,6 +10342,34 @@
      "t": "cantidad",
      "c": "La capital registró una mínima de 26,1 °C (79 ℉) , un valor que volvió a superar la marca más alta de los últimos 43 años."
     }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "92d6133e1c",
+   "sector": "nino",
+   "titulo": "ENFEN prevé que las condiciones del mar peruano volverán a la normalidad entre julio y agosto",
+   "resumen": "",
+   "fuente": "Canal N",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXZ3RmlKVGZvQ2dLOTh2bmk3Wk1HV3ZtNVdoRDJMbzRzS2VIVUZFbUxmeDF0WF81aE8xWDNuei1vY2E4U21PaUl3WUlDYWFfbElUMTVkUzNWakQ2dk5TVnBvRzhUM0xOMGpvTkwzU0hjQkNXckwxc05yblZJRFpvZEVpQjZHb3VSd0dCOEVMNXQzS3BmX3U2WUVCSkZLV1FWU2JaOWFmU2NqcmxiVUxZQTJ6RzZDSy1I?oc=5",
+   "fecha": "2026-12-17T08:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://cde.canaln.pe/actualidad-enfen-preve-que-condiciones-mar-peruano-volveran-normalidad-entre-julio-y-agosto-n496920-696x418-1079905.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://canaln.pe/actualidad/enfen-preve-que-condiciones-mar-peruano-volveran-normalidad-entre-julio-y-agosto-n496920",
+   "sintesis": "Rina Gabriel advirtió que las precipitaciones de febrero y marzo de 2027 podrían superar ampliamente los registros habituales para esos meses. Incluso, indicó que las lluvias que se han presentado recientemente en Piura podrían ser superadas durante ese periodo.",
+   "puntos": [
+    "Rina Gabriel advirtió que las precipitaciones de febrero y marzo de 2027 podrían superar ampliamente los registros habituales para esos meses.",
+    "Incluso, indicó que las lluvias que se han presentado recientemente en Piura podrían ser superadas durante ese periodo.",
+    "El fenómeno El Niño Costero continuará con magnitud extraordinaria hasta marzo de 2027 , según las proyecciones del Estudio Nacional del Fenómeno El Niño (ENFEN)."
    ],
    "acceso": "abierto"
   },
@@ -10503,7 +10518,7 @@
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://peru21.pe/peru/enfen-el-nino-costero-sin-precedentes-podria-extenderse-video/",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "acceso": "sin_verificar"
   },
   {
@@ -10988,61 +11003,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "2a23cf6889",
-   "sector": "nino",
-   "titulo": "Iquitos, una de las ciudades donde el calor cobra más vidas en el Perú, afronta El Niño sin estar preparada",
-   "resumen": "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta marzo de 2027. Una investigación internacional estimó que el 16,8 % de las muertes en la capital de Loreto entre 2002 y 2015…",
-   "fuente": "Salud con Lupa",
-   "url": "https://saludconlupa.com/noticias/iquitos-una-de-las-ciudades-donde-el-calor-cobra-mas-vidas-en-el-peru-afronta-el-nino-sin-estar-preparada/",
-   "fecha": "2026-12-08T20:00:00Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://saludconlupa.com/media/images/scl_portada_vista_aerea_iquitos.2e16d0ba.fill-1800x945.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta… 908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?",
-   "puntos": [
-    "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta…",
-    "908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?",
-    "Una investigación internacional estimó que el 16,8 % de las muertes en la capital de Loreto entre 2002 y 2015 fueron atribuibles al calor, la mayor proporción entre las 23 ciudades peruanas estudiadas."
-   ],
-   "datos": [
-    {
-     "v": "16,8 %",
-     "t": "porcentaje",
-     "c": "Una investigación internacional estimó que el 16,8 % de las muertes en la capital de Loreto entre 2002 y 2015…"
-    },
-    {
-     "v": "11,3 %",
-     "t": "porcentaje",
-     "c": "Le siguen Pucallpa (11,3 %) y, a considerable distancia, Chincha Alta (3,1 %)."
-    },
-    {
-     "v": "3,1 %",
-     "t": "porcentaje",
-     "c": "Le siguen Pucallpa (11,3 %) y, a considerable distancia, Chincha Alta (3,1 %)."
-    },
-    {
-     "v": "0,5 %",
-     "t": "porcentaje",
-     "c": "En Lima, la proporción fue del 0,5 %, mientras que en el conjunto de las ciudades latinoamericanas estudiadas fue de alrededor del 0,67 %."
-    },
-    {
-     "v": "0,67 %",
-     "t": "porcentaje",
-     "c": "En Lima, la proporción fue del 0,5 %, mientras que en el conjunto de las ciudades latinoamericanas estudiadas fue de alrededor del 0,67 %."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/iquitos-una-de-las-ciudades-donde-el-calor-cobra-mas-vidas-en-el-peru-afronta-el-nino-sin-estar-preparada/"
-  },
-  {
    "id": "ae967d12b7",
    "sector": "salud",
    "titulo": "El hospital que Alto Puno esperó durante veinte años podría dejar sin agua a sus vecinos",
@@ -11342,61 +11302,6 @@
     "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a...",
     "En el Perú, el VIH afecta de manera creciente a jóvenes de pueblos quechuas, aymaras y amazónicos; sin embargo, las mujeres, niñas y diversidades sexuales indígenas continúan invisibilizadas dentro de las políticas públicas de salud.",
     "Así lo advierte el proyecto de investigación participativa “Midiendo los Derechos a la Salud Sexual y Reproductiva (DSSR): respondiendo a las necesidades de las mujeres y niñas indígenas en el Perú” , cuyos hallazgos revelan barreras estructurales, ausencia de confidencialidad y carencia de atención en salud mental en los establecimientos estatales."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "10acd7e19f",
-   "sector": "salud",
-   "titulo": "Dengue en Perú: aumento de contagios desborda hospitales regionales ya deja 184 víctimas mortales",
-   "resumen": "Por: Silvia Bardales Q. El avance sostenido del dengue en diversas regiones del Perú y...",
-   "fuente": "Wayka",
-   "url": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/",
-   "fecha": "2026-11-26T20:42:55Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://wayka.pe/wp-content/uploads/2026/11/portada-1.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/",
-   "sintesis": "El avance sostenido del dengue en diversas regiones del Perú y... Lejos de tratarse de brotes aislados, los especialistas en salud pública señalan que el virus transmitido por el zancudo Aedes aegypti está poniendo a prueba la capacidad de respuesta del primer nivel de atención y de los hospitales de referencia en el norte y la costa del país, donde la demanda de camas y personal médico supera…",
-   "puntos": [
-    "El avance sostenido del dengue en diversas regiones del Perú y...",
-    "Lejos de tratarse de brotes aislados, los especialistas en salud pública señalan que el virus transmitido por el zancudo Aedes aegypti está poniendo a prueba la capacidad de respuesta del primer nivel de atención y de los hospitales de referencia en el norte y la costa del país, donde la demanda de camas y personal médico supera…",
-    "De acuerdo con los reportes epidemiológicos del Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC Perú) del Ministerio de Salud (Minsa), la curva de contagios mantiene una tendencia ascendente en los departamentos con mayor vulnerabilidad climática e hídrica."
-   ],
-   "datos": [
-    {
-     "v": "62.0 %",
-     "t": "porcentaje",
-     "c": "…con un promedio de 3.1 decesos diarios) se concentra el 62.0 % de todas las víctimas fatales del año (114 casos)."
-    },
-    {
-     "v": "184 víctimas",
-     "t": "cantidad",
-     "c": "Dengue en Perú: aumento de contagios desborda hospitales regionales ya deja 184 víctimas mortales."
-    },
-    {
-     "v": "21.000 casos",
-     "t": "cantidad",
-     "c": "Según el reporte del Minsa, hay más de 21.000 casos registrados hasta la fecha."
-    },
-    {
-     "v": "184 fallecidos",
-     "t": "cantidad",
-     "c": "…(CDC-Minsa) al 25 de noviembre de 2026, el Perú acumula 184 fallecidos por dengue, 124 confirmados y 60 en investigación, tras…"
-    },
-    {
-     "v": "25 días",
-     "t": "cantidad",
-     "c": "…trimestre: solo entre octubre (36 muertes) y los primeros 25 días de noviembre (78 muertes, con un promedio de 3.1 decesos…"
-    }
    ],
    "acceso": "abierto"
   },
@@ -12204,30 +12109,10 @@
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-25T07:39:38Z",
+  "comprobado": "2026-12-25T09:18:33Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-17T17:12:42Z",
-   "fuentes_ok": 25,
-   "fuentes": 28,
-   "nuevas": 346,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "Wayka",
-    "Agencia Andina",
-    "ONU Noticias"
-   ]
-  },
   {
    "t": "2026-12-17T21:11:12Z",
    "fuentes_ok": 28,
@@ -12709,6 +12594,22 @@
   },
   {
    "t": "2026-12-25T07:38:47Z",
+   "fuentes_ok": 28,
+   "fuentes": 28,
+   "nuevas": 375,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": []
+  },
+  {
+   "t": "2026-12-25T09:17:46Z",
    "fuentes_ok": 28,
    "fuentes": 28,
    "nuevas": 375,
