@@ -32,6 +32,11 @@ window.JUEGOS = [
     texto: 'Carreras y combate en vista isométrica: seis pilotos armados, cuatro pistas, batalla, taller de mejoras y tres dificultades.',
   },
   {
+    id: 'golazo-27', nombre: 'Golazo 27', genero: 'Fútbol', url: 'https://willy4903.github.io/demo-taller-ia/golazo/',
+    imagen: 'img/golazo-27.webp', equipos: ['PC', 'Celular'], jugadores: '1',
+    texto: 'Fútbol en 3D con 62 selecciones y 114 clubes: Mundial, Copa América, Libertadores, liga peruana y más. Cinco dificultades, penales y editor de jugadores. Pensado para iPhone.',
+  },
+  {
     id: 'memoria', nombre: 'Juego de Memoria', genero: 'Memoria', url: 'memoria/',
     imagen: 'img/memoria.webp', equipos: ['PC', 'Celular'], jugadores: '1',
     texto: 'Encuentra las parejas de cartas.',
