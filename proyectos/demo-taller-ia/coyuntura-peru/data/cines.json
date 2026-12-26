@@ -1,12 +1,11 @@
 {
- "corte": "2026-12-25T12:26:43-05:00",
+ "corte": "2026-12-25T18:15:00-05:00",
  "peliculas": [
   {
    "id": "angry birds 3 la pelicula",
    "titulo": "Angry Birds 3 La Pelicula",
    "generos": [
-    "Animación",
-    "Aventuras"
+    "Animación"
    ],
    "sinopsis": "Esta temporada navideña, un pájaro enojado enfrentará su mayor desafío hasta ahora: sobrevivir a la paternidad… ¡mientras salva al mundo!",
    "reparto": [],
@@ -18,18 +17,13 @@
      "dias": {
       "2026-12-25": [
        "Arequipa",
-       "Cajamarca",
        "Chiclayo",
        "Cusco",
        "Huancayo",
-       "Huánuco",
-       "Juliaca",
        "Lima",
        "Piura",
        "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
+       "Tacna"
       ],
       "2026-12-26": [
        "Arequipa",
@@ -151,34 +145,6 @@
      }
     },
     {
-     "cadena": "Cinemark",
-     "url": "https://www.cinemark-peru.com/pelicula/angry-birds-3-la-pelicula",
-     "dias": {
-      "2026-12-25": [
-       "Arequipa",
-       "Huancayo",
-       "Huanuco",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
-      "2026-12-26": [
-       "Arequipa",
-       "Huanuco",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
-      "2026-12-27": [
-       "Arequipa",
-       "Huanuco",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ]
-     }
-    },
-    {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
@@ -213,6 +179,7 @@
       "2026-12-25": [
        "Cajamarca",
        "Cañete",
+       "Chincha",
        "Iquitos",
        "Pisco"
       ],
@@ -267,6 +234,49 @@
    "nueva_desde": "2026-12-22"
   },
   {
+   "id": "angry birds 3 la pelicula pre",
+   "titulo": "ANGRY BIRDS 3 LA PELÍCULA [PRE]",
+   "generos": [
+    "Animación",
+    "Aventuras"
+   ],
+   "sinopsis": "Esta temporada navideña, un pájaro enojado enfrentará su mayor desafío hasta ahora: sobrevivir a la paternidad… ¡mientras salva al mundo!",
+   "reparto": [],
+   "origen": "",
+   "cines": [
+    {
+     "cadena": "Cinemark",
+     "url": "https://www.cinemark-peru.com/pelicula/angry-birds-3-la-pelicula-pre",
+     "dias": {
+      "2026-12-25": [
+       "Arequipa",
+       "Huancayo",
+       "Huanuco",
+       "Lima",
+       "Piura"
+      ],
+      "2026-12-26": [
+       "Arequipa",
+       "Huanuco",
+       "Lima",
+       "Piura",
+       "Trujillo"
+      ],
+      "2026-12-27": [
+       "Arequipa",
+       "Huanuco",
+       "Lima",
+       "Piura",
+       "Trujillo"
+      ]
+     }
+    }
+   ],
+   "poster": "https://cdn.cinemark-peru.com/content/posters/HO00010300.jpg",
+   "fuente_sinopsis": "Cinemark",
+   "nueva_desde": "2026-12-25"
+  },
+  {
    "id": "avengers doomsday 3d",
    "titulo": "AVENGERS DOOMSDAY (3D) (DOB)",
    "generos": [],
@@ -293,9 +303,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1103",
      "dias": {
-      "2026-12-25": [
-       "Lima"
-      ],
       "2026-12-26": [
        "Lima"
       ],
@@ -603,28 +610,6 @@
    "fuente_sinopsis": "Movie Time"
   },
   {
-   "id": "avengers endgame bonus",
-   "titulo": "AVENGERS ENDGAME BONUS",
-   "generos": [],
-   "sinopsis": "El épico final de la Saga del Infinito regresa a las salas de cine como Avengers: Endgame: Bonus el 24 de septiembre de 2026.",
-   "reparto": [],
-   "origen": "",
-   "cines": [
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/avengers-endgame-bonus-dob",
-     "dias": {
-      "2026-12-25": [
-       "Lima"
-      ]
-     }
-    }
-   ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/b515ef8a-4882-4eb3-9bdc-191c9dadc95d.png",
-   "fuente_sinopsis": "Cine Star",
-   "nueva_desde": "2026-12-24"
-  },
-  {
    "id": "avengers doomsday infinity vision",
    "titulo": "Avengers: Doomsday Infinity Vision",
    "generos": [
@@ -821,9 +806,6 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
-      "2026-12-25": [
-       "Arequipa"
-      ],
       "2026-12-26": [
        "Arequipa"
       ],
@@ -847,8 +829,7 @@
        "Lima"
       ],
       "2026-12-26": [
-       "Iquitos",
-       "Lima"
+       "Iquitos"
       ],
       "2026-12-27": [
        "Iquitos",
@@ -916,9 +897,6 @@
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-sub",
      "dias": {
-      "2026-12-25": [
-       "Lima"
-      ],
       "2026-12-26": [
        "Lima"
       ],
@@ -951,7 +929,8 @@
        "Huaral",
        "Iquitos",
        "Jaén",
-       "Lima"
+       "Lima",
+       "Pisco"
       ],
       "2026-12-26": [
        "Cajamarca",
@@ -1236,11 +1215,6 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/ebenezer-los-fantasmas-de-la-navidad",
      "dias": {
-      "2026-12-25": [
-       "Arequipa",
-       "Cusco",
-       "Lima"
-      ],
       "2026-12-26": [
        "Arequipa",
        "Cusco",
@@ -1357,9 +1331,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-25": [
-       "Lima"
-      ],
       "2026-12-26": [
        "Lima"
       ],
@@ -1393,9 +1364,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-25": [
-       "Lima"
-      ],
       "2026-12-26": [
        "Lima"
       ],
@@ -1418,15 +1386,7 @@
      "url": "https://www.cineplanet.com.pe/peliculas/hechizo-bienvenidos-a-hexe",
      "dias": {
       "2026-12-25": [
-       "Arequipa",
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Huánuco",
-       "Lima",
-       "Piura",
-       "Tacna",
-       "Trujillo"
+       "Lima"
       ],
       "2026-12-26": [
        "Arequipa",
@@ -1486,10 +1446,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1136",
      "dias": {
-      "2026-12-25": [
-       "Lima",
-       "Tumbes"
-      ],
       "2026-12-26": [
        "Lima",
        "Tumbes"
@@ -1532,9 +1488,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-25": [
-       "Lima"
-      ],
       "2026-12-26": [
        "Lima"
       ],
@@ -1833,9 +1786,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-25": [
-       "Lima"
-      ],
       "2026-12-26": [
        "Lima"
       ],
@@ -1985,9 +1935,6 @@
       "2026-12-25": [
        "Lima"
       ],
-      "2026-12-26": [
-       "Lima"
-      ],
       "2026-12-27": [
        "Lima"
       ]
@@ -1996,6 +1943,28 @@
    ],
    "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
    "fuente_sinopsis": "Cineplanet"
+  },
+  {
+   "id": "werewulf",
+   "titulo": "WEREWULF",
+   "generos": [],
+   "sinopsis": "En la Inglaterra medieval, una misteriosa criatura acecha entre la niebla, convirtiendo las leyendas locales en una aterradora realidad mientras los aldeanos se enfrentan a una antigua amenaza sobrenatural.",
+   "reparto": [],
+   "origen": "",
+   "cines": [
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/werewulf-sub",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ]
+     }
+    }
+   ],
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/6c01ff5d-e564-406e-a774-c4a01ce9901b.jpeg",
+   "fuente_sinopsis": "Movie Time",
+   "nueva_desde": "2026-12-25"
   },
   {
    "id": "werwulf",
@@ -2034,6 +2003,7 @@
      "url": "https://www.movietime.com.pe/peliculas/werwulf-dob",
      "dias": {
       "2027-01-01": [
+       "Iquitos",
        "Lima"
       ]
      }
@@ -2043,6 +2013,7 @@
      "url": "https://www.cinestar.com.pe/peliculas/werwulf-dob",
      "dias": {
       "2027-01-01": [
+       "Chimbote",
        "Lima"
       ]
      }
@@ -2070,9 +2041,6 @@
      "url": "https://www.movietime.com.pe/peliculas/yo-soy-rocky-sub",
      "dias": {
       "2026-12-25": [
-       "Lima"
-      ],
-      "2026-12-26": [
        "Lima"
       ],
       "2026-12-27": [
