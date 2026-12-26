@@ -1,22 +1,22 @@
 {
- "generado": "2026-12-26T05:17:53Z",
+ "generado": "2026-12-26T07:17:43Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 9,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "OjoPúblico": {
    "ok": false,
    "procedencia": "sin datos",
    "error": "HTTPError: HTTP Error 404: Not Found",
    "error_respaldo": "respuesta válida pero sin notas recientes",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "ultimo_ok": "2026-12-25T16:31:40Z",
    "ultima_nota": "2026-12-18T17:40:47Z"
   },
@@ -26,10 +26,10 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 3,
    "ultima_nota": "2026-12-24T08:00:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -37,81 +37,82 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-18T07:23:25Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Wayka": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
-   "comprobado": "2026-12-26T05:17:53Z",
-   "ultimo_ok": "2026-12-26T03:17:38Z",
-   "ultima_nota": "2026-12-16T18:37:56Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://wayka.pe/feed/",
+   "comprobado": "2026-12-26T07:17:43Z",
+   "n": 5,
+   "ultima_nota": "2026-12-16T18:37:56Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-24T19:28:51Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-24T17:28:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-26T01:00:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-26T03:47:35Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
-   "ultima_nota": "2026-12-26T05:10:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultima_nota": "2026-12-26T06:38:16Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
-   "ultima_nota": "2026-12-26T05:01:41Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultima_nota": "2026-12-26T06:44:18Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "La República": {
    "ok": true,
@@ -119,28 +120,28 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-26T00:03:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
-   "ultima_nota": "2026-12-26T04:48:54Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultima_nota": "2026-12-26T05:26:19Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
-   "ultima_nota": "2026-12-26T05:04:41Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultima_nota": "2026-12-26T06:27:17Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Expreso": {
    "ok": true,
@@ -148,121 +149,1056 @@
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
-   "ultima_nota": "2026-12-25T15:21:32Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultima_nota": "2026-12-26T06:52:55Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-25T16:04:13Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-26T04:59:27Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 11,
-   "ultima_nota": "2026-12-26T04:03:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultima_nota": "2026-12-26T05:55:00Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-26T03:43:53Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-26T03:05:15Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-25T12:00:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-25T16:17:56Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
-   "ultima_nota": "2026-12-25T05:00:46Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultima_nota": "2026-12-26T05:27:33Z",
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-25T11:00:00Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-25T16:40:46Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:10:39Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-26T05:17:53Z",
+   "comprobado": "2026-12-26T07:17:43Z",
    "n": 15,
    "ultima_nota": "2026-12-25T14:56:34Z",
-   "ultimo_ok": "2026-12-26T05:17:53Z"
+   "ultimo_ok": "2026-12-26T07:17:43Z"
   }
  },
  "items": [
+  {
+   "id": "35274f3601",
+   "sector": "coyuntura",
+   "titulo": "Dos palabras a tiempo",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5wVkNGbmdTaXpnZHQ4WEl4NGVZLVFTc0xJZEl1WTdlb2hjT2w4UnU0VGhfWVJkQnhPV09tVnFMcml3SVVwQllqbGt5R0NhNkcxSG1FQm9UdnBHVHFaTGZCclhtSXZFaG9U?oc=5",
+   "fecha": "2026-12-26T06:52:55Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2023/01/Sergio-Bolivar.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/dos-palabras-a-tiempo/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "fe8f401e74",
+   "sector": "economia",
+   "titulo": "▷ ¿Cómo consultar el Bono FEN con DNI? Revisa si estás en el padrón de beneficiarios y cuándo recibirás el subsidio",
+   "resumen": "Consulta el Bono FEN de S/200 con DNI en la plataforma oficial del Midis. Revisa si estás en el padrón de beneficiarios, los requisitos y cómo recibir el subsidio.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/como-consultar-el-bono-fen-con-dni-revisa-si-estas-en-el-padron-de-beneficiarios-y-cuando-recibiras-el-subsidio-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:44:18Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/DARCFH5VQZEG5AELIDJ6W2Y67I.jpg?auth=2b993eba035556931af69f56825b3c76309543067b0767f392992d2a51be0cbe&smart=true&width=1200&height=750",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Consulta el Bono FEN de S/200 con DNI en la plataforma oficial del Midis. Revisa si estás en el padrón de beneficiarios, los requisitos y cómo recibir el subsidio.",
+   "puntos": [
+    "Consulta el Bono FEN de S/200 con DNI en la plataforma oficial del Midis.",
+    "Revisa si estás en el padrón de beneficiarios, los requisitos y cómo recibir el subsidio.",
+    "El Gobierno peruano habilitó la plataforma digital para que los ciudadanos puedan consultar si forman parte del padrón de beneficiarios del Bono Extraordinario FEN de S/200 ."
+   ],
+   "datos": [
+    {
+     "v": "S/200",
+     "t": "monto",
+     "c": "Consulta el Bono FEN de S/200 con DNI en la plataforma oficial del Midis."
+    },
+    {
+     "v": "S/500",
+     "t": "monto",
+     "c": "¿Y qué sucede con el bono de S/500?"
+    },
+    {
+     "v": "S/300",
+     "t": "monto",
+     "c": "Este subsidio se entregará por única vez y en dos partes: S/300 en el primer desembolso y S/200 dentro de los 30 días…"
+    },
+    {
+     "v": "30 días",
+     "t": "cantidad",
+     "c": "…S/300 en el primer desembolso y S/200 dentro de los 30 días calendario posteriores.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/respuestas/como-consultar-el-bono-fen-con-dni-revisa-si-estas-en-el-padron-de-beneficiarios-y-cuando-recibiras-el-subsidio-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "c09782b2e6",
+   "sector": "coyuntura",
+   "titulo": "La mesa más larga de Perú",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBNWHRzeHU1ZW5JSFBuZmdlSlJvMERzNDhjdWxuZFRlMmY0TDZYbXFPdGc1dmhEUEZIdmdEWEJxVFl4MFJtRlA3ZThSMVhzRWJ6Sk9ZUFk1c3ptVUF1elZQSnVRRl9sVXY2a0l2eG5R?oc=5",
+   "fecha": "2026-12-26T06:43:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2023/01/Cesar-Alfredo-Montes-de-Oca-Diban.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/la-mesa-mas-larga-de-peru/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "a1d5f0fff8",
+   "sector": "economia",
+   "titulo": "Cobro del Bono FEN 2026: cuándo pagan los S/200, cómo saber si eres beneficiario y dónde cobrar el subsidio con tu DNI",
+   "resumen": "Conoce el cronograma oficial de pagos, los bancos autorizados y los pasos para consultar con tu DNI si accedes al apoyo económico de S/200, correspondiente al Bono Preventivo Fenómeno El Niño (FEN).",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/cobro-del-bono-fen-2026-cuando-pagan-los-s200-y-donde-cobrar-el-subsidio-con-tu-dni-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:42:42Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/PHT4E6BKONFYVJSEPCUKLGIAZM.jpg?auth=86e43aeea0cb8de4a124d034a59acb9962d0c4f87213e75019ad4724271b2cfa&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Conoce el cronograma oficial de pagos, los bancos autorizados y los pasos para consultar con tu DNI si accedes al apoyo económico de S/200, correspondiente al Bono Preventivo Fenómeno El Niño (FEN). Para respaldar a las familias damnificadas por las fuertes precipitaciones y emergencias climáticas, el Gobierno del Perú oficializó la entrega del Bono Preventivo Fenómeno El Niño (FEN) 2026, un subsidio económico extraordinario de S/200 .",
+   "puntos": [
+    "Conoce el cronograma oficial de pagos, los bancos autorizados y los pasos para consultar con tu DNI si accedes al apoyo económico de S/200, correspondiente al Bono Preventivo Fenómeno El Niño (FEN).",
+    "Para respaldar a las familias damnificadas por las fuertes precipitaciones y emergencias climáticas, el Gobierno del Perú oficializó la entrega del Bono Preventivo Fenómeno El Niño (FEN) 2026, un subsidio económico extraordinario de S/200 .",
+    "En esta nota te detallamos cómo consultar el padrón con tu DNI, verificar si eres beneficiario, conocer la fecha exacta de pago y los puntos autorizados para cobrar el dinero."
+   ],
+   "datos": [
+    {
+     "v": "S/200",
+     "t": "monto",
+     "c": "Cobro del Bono FEN 2026: cuándo pagan los S/200, cómo saber si eres beneficiario y dónde cobrar el subsidio con tu DNI."
+    },
+    {
+     "v": "S/500",
+     "t": "monto",
+     "c": "…debe equiparar con el otro auxilio económico anunciado de S/500 para los hogares damnificados por El Niño, ya que este…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/respuestas/cobro-del-bono-fen-2026-cuando-pagan-los-s200-y-donde-cobrar-el-subsidio-con-tu-dni-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "c03d57abf7",
+   "sector": "nino",
+   "titulo": "◉ Bono FEN de S/200: consulta el padrón de beneficiarios, verifica si te corresponde y cuándo cobrar",
+   "resumen": "Revisa con tu número de DNI si eres beneficiario del Bono Preventivo Fenómeno El Niño de S/200. Conoce el link oficial de consulta, los requisitos exigidos por el Gobierno y el cronograma de pagos.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/bono-fen-de-s200-consulta-el-padron-y-verifica-si-te-corresponde-el-subsidio-y-en-que-fecha-cobrar-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:41:57Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/WTLTH4Q7J5FHTKMYYIEOYAZNLE.jpg?auth=b9db2b7f870d387ee9182981c8292fb340489d39d59b71b09d3227abe8bd09c1&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Revisa con tu número de DNI si eres beneficiario del Bono Preventivo Fenómeno El Niño de S/200. Conoce el link oficial de consulta, los requisitos exigidos por el Gobierno y el cronograma de pagos.",
+   "puntos": [
+    "Revisa con tu número de DNI si eres beneficiario del Bono Preventivo Fenómeno El Niño de S/200.",
+    "Conoce el link oficial de consulta, los requisitos exigidos por el Gobierno y el cronograma de pagos.",
+    "El Gobierno del Perú oficializó la entrega del Bono Preventivo Fenómeno El Niño (FEN) de S/200 , un subsidio económico extraordinario dirigido a las familias afectadas por las intensas lluvias y emergencias climáticas debido al Fenómeno del Niño."
+   ],
+   "datos": [
+    {
+     "v": "S/200",
+     "t": "monto",
+     "c": "◉ Bono FEN de S/200: consulta el padrón de beneficiarios, verifica si te corresponde y cuándo cobrar."
+    },
+    {
+     "v": "S/500",
+     "t": "monto",
+     "c": "No debe confundirse con el otro apoyo anunciado, de S/500 por familia afectada por El Niño, que tiene otra lógica y otros criterios.."
+    },
+    {
+     "v": "24 de diciembre de 2026",
+     "t": "fecha",
+     "c": "El 24 de diciembre de 2026 se habilitó una plataforma digital donde bastará ingresar el número de DNI para saber si accedes al beneficio.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/respuestas/bono-fen-de-s200-consulta-el-padron-y-verifica-si-te-corresponde-el-subsidio-y-en-que-fecha-cobrar-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "2b1e6db7a1",
+   "sector": "economia",
+   "titulo": "Consulta el Bono FEN 2026 - link de la plataforma oficial para saber si te corresponde el subsidio y cómo verificar tus datos",
+   "resumen": "Acceda al enlace oficial del Bono FEN 2026 en el Perú. Consulte si le corresponde el subsidio, revise los requisitos y siga los pasos para verificar sus datos en línea.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/consulta-el-bono-fen-2026-link-de-la-plataforma-oficial-para-saber-si-te-corresponde-el-subsidio-y-como-verificar-tus-datos-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:40:18Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/G3MVMVMSIZHMHPSISWK547MHHQ.png?auth=fe58e9ba768129d2527c5b055c0e56fd72ec4d9fd7c1efb98ee4f2824e9da9d9&smart=true&width=2320&height=1320",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Acceda al enlace oficial del Bono FEN 2026 en el Perú. Consulte si le corresponde el subsidio, revise los requisitos y siga los pasos para verificar sus datos en línea.",
+   "puntos": [
+    "Acceda al enlace oficial del Bono FEN 2026 en el Perú.",
+    "Consulte si le corresponde el subsidio, revise los requisitos y siga los pasos para verificar sus datos en línea."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/mix/respuestas/consulta-el-bono-fen-2026-link-de-la-plataforma-oficial-para-saber-si-te-corresponde-el-subsidio-y-como-verificar-tus-datos-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "24c2561e77",
+   "sector": "coyuntura",
+   "titulo": "Sin adenda no significa sin reglas",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBTVkFQNzJWWWpkbmc1VVlCcDZMQ1AxaXMwb040MERuLTFJUm9IZzFHeUtSOG8xc2oxdW1VS0dMT29vcWdpd3Zhblg0eEpqaUVfNlBYZVp0bjg5NUt4cXpZalR4djJTMk9wVjBWS19BVG9xM2NYVFhJaEFR?oc=5",
+   "fecha": "2026-12-26T06:40:01Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/01/Valeria-Leveratto-Landauro-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/sin-adenda-no-significa-sin-reglas/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "1b24753865",
+   "sector": "economia",
+   "titulo": "◉ Link del Bono FEN de S/200 - consulta con DNI si eres beneficiario, cuándo pagan y cómo cobrar el subsidio del Midis",
+   "resumen": "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla. Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/respuestas/link-del-bono-fen-de-s200-consulta-aqui-con-dni-si-eres-beneficiario-cuando-pagan-y-como-cobrar-el-subsidio-del-midis-fenomeno-el-nino-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:39:53Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/BZ2S6XJHVVDJZODCGDGT7HRBRA.jpg?auth=6b36a7d98d10b035774695095ec5a89c23fdf53b5fa194212e3c131c89d12599&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla. Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
+   "puntos": [
+    "Los beneficiarios del Bono FEN pueden recibir los S/200 mediante depósito bancario, Yape, Interbank - Plin o ventanilla.",
+    "Conoce el procedimiento de cada modalidad y el plazo máximo de cobro.",
+    "El Ministerio de Desarrollo e Inclusión Social (Midis) habilitó el 24 de diciembre de 2026 la plataforma oficial para consultar si una persona tiene asignado el Bono Extraordinario FEN de S/200 ."
+   ],
+   "datos": [
+    {
+     "v": "S/200",
+     "t": "monto",
+     "c": "◉ Link del Bono FEN de S/200 - consulta con DNI si eres beneficiario, cuándo pagan y cómo cobrar el subsidio del Midis."
+    },
+    {
+     "v": "S/ 200",
+     "t": "monto",
+     "c": "Los ciudadanos pueden ingresar al portal habilitado para realizar la consulta del Bono Extraordinario FEN de S/ 200 o S/ 500 ."
+    },
+    {
+     "v": "S/ 500",
+     "t": "monto",
+     "c": "Los ciudadanos pueden ingresar al portal habilitado para realizar la consulta del Bono Extraordinario FEN de S/ 200 o S/ 500 ."
+    },
+    {
+     "v": "2 561 585 personas",
+     "t": "cantidad",
+     "c": "Según informó el Midis, el apoyo económico alcanzará a 2 561 585 personas de 344 distritos priorizados .."
+    },
+    {
+     "v": "24 de diciembre de 2026",
+     "t": "fecha",
+     "c": "…de Desarrollo e Inclusión Social (Midis) habilitó el 24 de diciembre de 2026 la plataforma oficial para consultar si una persona tiene…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/respuestas/link-del-bono-fen-de-s200-consulta-aqui-con-dni-si-eres-beneficiario-cuando-pagan-y-como-cobrar-el-subsidio-del-midis-fenomeno-el-nino-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "6a664f6e57",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Chile EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
+   "resumen": "Reporte en vivo de los temblores en Chile hoy, 26 de diciembre de 2026. Consulte la hora exacta, la magnitud, la profundidad y el epicentro del último sismo según el CSN.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:38:16Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/2SMJUUDPZJCLDEZDZZH5FCTKVE.png?auth=0980e7cdc0f3169ac5ceacdaf9d193c827ba65b681bcac03a612673070e60f15&smart=true&width=3600&height=2430",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Reporte en vivo de los temblores en Chile hoy, 26 de diciembre de 2026. Consulte la hora exacta, la magnitud, la profundidad y el epicentro del último sismo según el CSN.",
+   "puntos": [
+    "Reporte en vivo de los temblores en Chile hoy, 26 de diciembre de 2026.",
+    "Consulte la hora exacta, la magnitud, la profundidad y el epicentro del último sismo según el CSN.",
+    "El Centro Sismológico Nacional (CSN) de la Universidad de Chile actualiza de forma ininterrumpida su red de monitoreo durante este sábado 26 de diciembre de 2026 ."
+   ],
+   "datos": [
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Chile EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "a21febe221",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Colombia EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el SGC",
+   "resumen": "Consulta el reporte oficial del SGC sobre los últimos temblores registrados en Colombia este sábado 26 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Bogotá, Bucaramanga, Medellín, Cali, Popayán, Armenia y otras…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:35:51Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/X673TWTH4RATLAXZQBD52VP2W4.jpg?auth=c446b9ff655b5512c96fa4497b83ceeaeeba3cd259e8cab21517a3d54782d998&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Consulta el reporte oficial del SGC sobre los últimos temblores registrados en Colombia este sábado 26 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Bogotá, Bucaramanga, Medellín, Cali, Popayán, Armenia y otras zonas del país. Colombia se encuentra en una región de intensa actividad tectónica debido a la interacción de varias placas y sistemas de fallas geológicas que atraviesan su territorio.",
+   "puntos": [
+    "Consulta el reporte oficial del SGC sobre los últimos temblores registrados en Colombia este sábado 26 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Bogotá, Bucaramanga, Medellín, Cali, Popayán, Armenia y otras zonas del país.",
+    "Colombia se encuentra en una región de intensa actividad tectónica debido a la interacción de varias placas y sistemas de fallas geológicas que atraviesan su territorio.",
+    "Este sábado 26 de diciembre de 2026 , el Servicio Geológico Colombiano (SGC) mantiene el monitoreo de los movimientos telúricos mediante la Red Sismológica Nacional y difunde información sobre los eventos detectados, incluidos su magnitud, profundidad, hora de ocurrencia y ubicación del epicentro."
+   ],
+   "datos": [
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Colombia EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el SGC."
+    },
+    {
+     "v": "25 de diciembre de 2026",
+     "t": "fecha",
+     "c": "Este 25 de diciembre de 2026 seguimos en tiempo real la actividad sísmica en Colombia."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "310aff11d9",
+   "sector": "coyuntura",
+   "titulo": "Temblor en California EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el USGS",
+   "resumen": "Monitoreo del temblor en California hoy, 26 de diciembre de 2026. Revise la hora exacta, magnitud, profundidad y epicentro del último sismo según el USGS.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T06:32:55Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/EZ4BWKS6LBB67LQGSDFVX6QSQ4.png?auth=2560d0f7bd6e936ba7047d255a8d8f52b905c04cf4322c01d926c798528baece&smart=true&width=3600&height=2430",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Monitoreo del temblor en California hoy, 26 de diciembre de 2026. Revise la hora exacta, magnitud, profundidad y epicentro del último sismo según el USGS.",
+   "puntos": [
+    "Monitoreo del temblor en California hoy, 26 de diciembre de 2026.",
+    "Revise la hora exacta, magnitud, profundidad y epicentro del último sismo según el USGS."
+   ],
+   "datos": [
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en California EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el USGS."
+    }
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "dd46ff6513",
+   "sector": "coyuntura",
+   "titulo": "El progreso tiene hambre",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CcmVoUzVXU0RMQmJpQk1pV01BV1dvSXdEU0pHcXpIcEs0QXVJNDdlbzRMUkZpc2xuOU56RTVDM3lxOWJWYUtrYWE1SHN2X2c2VFhWUUEwaG1HUjBVRzQxWE15RFlkUlJIaGo0UQ?oc=5",
+   "fecha": "2026-12-26T06:28:35Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Cristina-Luna-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/el-progreso-tiene-hambre/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "4baaef61e4",
+   "sector": "coyuntura",
+   "titulo": "Huaicos en Perú EN VIVO: Carretera Central, Panamericana Sur y otras vías bloqueadas por intensas lluvias este 25 de diciembre",
+   "resumen": "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país. La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la…",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
+   "fecha": "2026-12-26T06:27:17Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/7DVSLR42YBF2RBT3S7L25JHFFI.png?auth=feaf990f59b81d42c542869c4a4b995240ce74231330dd001579ae2431e2b273&smart=true&width=1672&height=941",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
+   "sintesis": "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país. La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú.",
+   "puntos": [
+    "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país.",
+    "La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú.",
+    "En Chosica, el incremento del caudal del río Rímac dejó maquinaria pesada atrapada."
+   ],
+   "datos": [
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "Huaicos en Perú EN VIVO: Carretera Central, Panamericana Sur y otras vías bloqueadas por intensas lluvias este 25 de diciembre."
+    },
+    {
+     "v": "24 de diciembre",
+     "t": "fecha",
+     "c": "Un huaico registrado durante la noche del jueves 24 de diciembre cubrió la vía con lodo, piedras y rocas, lo que obligó a…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "ee87352ba4",
+   "sector": "economia",
+   "titulo": "Sin inversión privada no hay desarrollo",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGducGFDZ0wzOFNHLTFSakNGcXU1dmRVazA1N1RZOEM3eFZFdjJVdVZ6UzBiYnhSc2dHeTVTNWVqQ0hZTEhkUHZvbVN6T2hBTC1iaTBDbnNISTRPWVRxX1ZOdXdqTzJ6YmdjQ2o3ZTZteGsweWt0bk5wc0hoenZqdw?oc=5",
+   "fecha": "2026-12-26T06:18:58Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/04/Cesar-Tello-Ramirez-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/sin-inversion-privada-no-hay-desarrollo/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "ac01ae5ee6",
+   "sector": "economia",
+   "titulo": "Nuevo salario mínimo desde el 1 de enero en EE.UU.: los 16 estados con aumento y los montos por hora",
+   "resumen": "Más de 6.6 millones de trabajadores recibirán un aumento, según el Instituto de Política Económica (EPI). Aquí te contamos cuáles son los estados y los nuevos montos por hora.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/mix/usa/nuevo-salario-minimo-desde-el-1-de-enero-en-eeuu-los-16-estados-con-aumento-y-los-montos-por-hora-nnda-nnlt-noticia/",
+   "fecha": "2026-12-26T06:18:42Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/IMC5CKMN7JDI3MS7RXUUV7VQHQ.jpg?auth=550c11e66b2e1646675c76539ce9bb40af493852f901a3e8a14f7e93eaffc80f&smart=true&width=1740&height=989",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Más de 6.6 millones de trabajadores recibirán un aumento, según el Instituto de Política Económica (EPI). Aquí te contamos cuáles son los estados y los nuevos montos por hora.",
+   "puntos": [
+    "Más de 6.6 millones de trabajadores recibirán un aumento, según el Instituto de Política Económica (EPI).",
+    "Aquí te contamos cuáles son los estados y los nuevos montos por hora.",
+    "Si trabajas por el salario mínimo, tu sueldo por hora aumentará el 1 de enero de 2027 en 16 estados del país."
+   ],
+   "datos": [
+    {
+     "v": "6.6 millones de trabajadores",
+     "t": "escala",
+     "c": "Más de 6.6 millones de trabajadores recibirán un aumento, según el Instituto de Política Económica (EPI)."
+    },
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "Nuevo salario mínimo desde el 1 de enero en EE.UU.: los 16 estados con aumento y los montos por hora."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/mix/usa/nuevo-salario-minimo-desde-el-1-de-enero-en-eeuu-los-16-estados-con-aumento-y-los-montos-por-hora-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "c72c0297a3",
+   "sector": "economia",
+   "titulo": "Sube el salario mínimo en 16 estados el 1 de enero: cuánto ganarás por hora en cada uno",
+   "resumen": "En la mayoría de los estados el aumento es automático y sigue la inflación. Revisa si el tuyo está en la lista y cuánto subirá tu salario mínimo por hora.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/salario-minimo-2027-estos-son-los-16-estados-donde-subira-el-1-de-enero-y-cuanto-pagaran-estados-unidos-nnda-nnlt-noticia/",
+   "fecha": "2026-12-26T06:11:51Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/G6B6PWP2YBABBAQQEGRPFDAB6I.jpg?auth=12e500015fc9beb26573860b6379305a6715749f28e4238ba5cbb4aa8e800219&smart=true&width=1200&height=811",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "En la mayoría de los estados el aumento es automático y sigue la inflación. Revisa si el tuyo está en la lista y cuánto subirá tu salario mínimo por hora.",
+   "puntos": [
+    "En la mayoría de los estados el aumento es automático y sigue la inflación.",
+    "Revisa si el tuyo está en la lista y cuánto subirá tu salario mínimo por hora.",
+    "Si cobras el salario mínimo , tu pago por hora subirá a partir del 1 de enero de 2027 en 16 estados de Estados Unidos."
+   ],
+   "datos": [
+    {
+     "v": "6.6 millones de trabajadores",
+     "t": "escala",
+     "c": "El cambio beneficiará a más de 6.6 millones de trabajadores, según el Instituto de Política Económica (EPI) ."
+    },
+    {
+     "v": "15 años",
+     "t": "cantidad",
+     "c": "Periodista con más de 15 años de experiencia, redacto información de interés general…"
+    },
+    {
+     "v": "1 de enero",
+     "t": "fecha",
+     "c": "Sube el salario mínimo en 16 estados el 1 de enero: cuánto ganarás por hora en cada uno."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/salario-minimo-2027-estos-son-los-16-estados-donde-subira-el-1-de-enero-y-cuanto-pagaran-estados-unidos-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "2d049f8e47",
+   "sector": "mundo",
+   "titulo": "El líder militar de Birmania visitará China en busca de legitimación",
+   "resumen": "La visita de Min Aung Hlaing a China se produjce luego del fallo de la CIJ que condenó al Estado de Birmania por genocidio contra la comunidad rohinyá.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/el-líder-militar-de-birmania-visitará-china-en-busca-de-legitimación/a-80296997?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-26T05:55:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80217905_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "La visita de Min Aung Hlaing a China se produjce luego del fallo de la CIJ que condenó al Estado de Birmania por genocidio contra la comunidad rohinyá. Su participación en esa reunión es un nuevo esfuerzo del régimen castrense para ganar legitimidad internacional después de que la Corte Internacional de Justicia (CIJ) declarara al Estado responsable de genocidio contra la minoría musulmana rohinyá.",
+   "puntos": [
+    "La visita de Min Aung Hlaing a China se produjce luego del fallo de la CIJ que condenó al Estado de Birmania por genocidio contra la comunidad rohinyá.",
+    "Su participación en esa reunión es un nuevo esfuerzo del régimen castrense para ganar legitimidad internacional después de que la Corte Internacional de Justicia (CIJ) declarara al Estado responsable de genocidio contra la minoría musulmana rohinyá.",
+    "La cumbre, que copresiden el primer ministro chino, Li Qiang, y su homólogo tailandés, Anutin Charnvirakul, reunirá en la ciudad china de Guilin a los líderes de Camboya, Laos, Birmania y Vietnam con el objetivo de reducir la pobreza y las brechas de desarrollo en los países de la cuenca del Mekong."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/el-l%C3%ADder-militar-de-birmania-visitar%C3%A1-china-en-busca-de-legitimaci%C3%B3n/a-80296997"
+  },
+  {
+   "id": "150303cd56",
+   "sector": "coyuntura",
+   "titulo": "Temblor en EE.UU. EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS",
+   "resumen": "Consulta los últimos temblores registrados hoy, sábado 26 de diciembre de 2026, en Estados Unidos, según los reportes oficiales del Servicio Geológico de Estados Unidos (USGS), con información sobre California, Nueva York, Texas, Hawái, Georgia, Alaska y otros estados.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T05:54:48Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/GJIFI4JOARBHNBQXRARJ3ZE6AY.jpg?auth=30541c8a762b1ea69a2c9bfd6fd8adf9eed346c352ce65990e1ffda586ceba0f&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Consulta los últimos temblores registrados hoy, sábado 26 de diciembre de 2026, en Estados Unidos, según los reportes oficiales del Servicio Geológico de Estados Unidos (USGS), con información sobre California, Nueva York, Texas, Hawái, Georgia, Alaska y otros estados. Estados Unidos registra actividad sísmica durante todo el año debido a la presencia de fallas geológicas, la interacción de placas tectónicas y los procesos volcánicos de algunas regiones.",
+   "puntos": [
+    "Consulta los últimos temblores registrados hoy, sábado 26 de diciembre de 2026, en Estados Unidos, según los reportes oficiales del Servicio Geológico de Estados Unidos (USGS), con información sobre California, Nueva York, Texas, Hawái, Georgia, Alaska y otros estados.",
+    "Estados Unidos registra actividad sísmica durante todo el año debido a la presencia de fallas geológicas, la interacción de placas tectónicas y los procesos volcánicos de algunas regiones.",
+    "Este sábado 26 de diciembre de 2026 , el Servicio Geológico de Estados Unidos (USGS) mantiene el monitoreo de estos fenómenos y publica información sobre los terremotos detectados, incluidos su magnitud, profundidad, ubicación y hora de ocurrencia."
+   ],
+   "datos": [
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía USGS."
+    },
+    {
+     "v": "25 de diciembre de 2026",
+     "t": "fecha",
+     "c": "Bienvenido(a) al seguimiento en vivo del reporte de temblores en Estados Unidos correspondiente a este viernes 25 de diciembre de 2026."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/temblor-en-eeuu-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-usgs-california-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "89cc2378e4",
+   "sector": "coyuntura",
+   "titulo": "Temblor en México EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SSN",
+   "resumen": "Consulta el reporte oficial del Servicio Sismológico Nacional (SSN) EN VIVO y ONLINE sobre los últimos sismos registrados en México este sábado 26 de diciembre, desde CDMX, Michoacán, Oaxaca, Jalisco, Guerrero, Chiapas, entre otros estados.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-ssn-cdmx-nnda-nnrt-noticia/",
+   "fecha": "2026-12-26T05:52:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/W2LIOM5M6ZDFDJ56UFIOQV6YAE.jpg?auth=8700453cf26682ad200d7528a461e8126b3a7dd4712e639e322dc092733e92fc&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Consulta el reporte oficial del Servicio Sismológico Nacional (SSN) EN VIVO y ONLINE sobre los últimos sismos registrados en México este sábado 26 de diciembre, desde CDMX, Michoacán, Oaxaca, Jalisco, Guerrero, Chiapas, entre otros estados. México se mantiene bajo vigilancia sísmica permanente debido a su ubicación en una de las regiones tectónicas más activas del mundo.",
+   "puntos": [
+    "Consulta el reporte oficial del Servicio Sismológico Nacional (SSN) EN VIVO y ONLINE sobre los últimos sismos registrados en México este sábado 26 de diciembre, desde CDMX, Michoacán, Oaxaca, Jalisco, Guerrero, Chiapas, entre otros estados.",
+    "México se mantiene bajo vigilancia sísmica permanente debido a su ubicación en una de las regiones tectónicas más activas del mundo.",
+    "Este sábado 26 de diciembre de 2026 , el Servicio Sismológico Nacional (SSN) continúa registrando los temblores que se producen en el territorio mexicano y difundiendo información oficial sobre su magnitud, epicentro, profundidad y hora de ocurrencia."
+   ],
+   "datos": [
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en México EN VIVO hoy, sábado 26 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el SSN."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-mexico-en-vivo-hoy-sabado-26-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-ssn-cdmx-nnda-nnrt-noticia/"
+  },
+  {
+   "id": "7e5184ebc3",
+   "sector": "coyuntura",
+   "titulo": "Lánguido villancico",
+   "resumen": "Existe una resaca navideña. Una que emerge poco a poco cuando el estruendo de los fuegos artificiales se ha extinguido y la espuma de los champanes rascabuches empieza a ralear. Su manifestación plena, sin embargo, solo se da al día siguiente de la fiesta del 24. Esto es,…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/languido-villancico-por-mario-ghibellini-noticia/",
+   "fecha": "2026-12-26T05:35:00Z",
+   "tipo": "comercial",
+   "genero": "opinion",
+   "imagen": "https://elcomercio.pe/resizer/v2/W37X3MXNPJBWVBZ3VZVQXG22AA.jpg?auth=c9d92a9f6ac5216edcb450e874dbbfc25fea1868887ee4de14e33962f5b9cc47&smart=true&width=1205&height=649",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Una que emerge poco a poco cuando el estruendo de los fuegos artificiales se ha extinguido y la espuma de los champanes rascabuches empieza a ralear. Su manifestación plena, sin embargo, solo se da al día siguiente de la fiesta del 24.",
+   "puntos": [
+    "Una que emerge poco a poco cuando el estruendo de los fuegos artificiales se ha extinguido y la espuma de los champanes rascabuches empieza a ralear.",
+    "Su manifestación plena, sin embargo, solo se da al día siguiente de la fiesta del 24.",
+    "Esto es, cuando toca consumir el “arroz cementerio” –ese ‘langoy’ pascual que reúne las sobras del pavo con un concolón desangelado– y barrer los vidrios rotos que dejó el brindis postrero de la noche: aquel que hizo notar a todos que ya era hora de irse a casa."
+   ],
+   "datos": [
+    {
+     "v": "49.641 votos",
+     "t": "cantidad",
+     "c": "…para luego saber que había caído derrotado por 49.641 votos."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/opinion/columnistas/languido-villancico-por-mario-ghibellini-noticia/"
+  },
+  {
+   "id": "5f752159f9",
+   "sector": "coyuntura",
+   "titulo": "Sabe dónde va, pero no comunica",
+   "resumen": "Este es un gobierno que sabe dónde va, pero no lo comunica. Su talón de Aquiles es la lucha contra la inseguridad. La población no ve efectividad, y por eso la popularidad presidencial, que se mantenía estable, cayó cuatro puntos, a 33%. Ha habido algunos avances: control…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/sabe-donde-va-pero-no-comunica-por-jaime-de-althaus-noticia/",
+   "fecha": "2026-12-26T05:32:00Z",
+   "tipo": "comercial",
+   "genero": "opinion",
+   "imagen": "https://elcomercio.pe/resizer/v2/D4DIMR4PENFTXI45MIISNDPHKI.jpg?auth=5a9bf0953d8773f37019e20e66a9cc95bc7558b4b657d1482387c80c19a21bb3&smart=true&width=1203&height=646",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Este es un gobierno que sabe dónde va, pero no lo comunica. Su talón de Aquiles es la lucha contra la inseguridad.",
+   "puntos": [
+    "Este es un gobierno que sabe dónde va, pero no lo comunica.",
+    "Su talón de Aquiles es la lucha contra la inseguridad.",
+    "La población no ve efectividad, y por eso la popularidad presidencial, que se mantenía estable, cayó cuatro puntos, a 33%."
+   ],
+   "datos": [
+    {
+     "v": "33%",
+     "t": "porcentaje",
+     "c": "La población no ve efectividad, y por eso la popularidad presidencial, que se mantenía estable, cayó cuatro puntos, a 33%."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/opinion/columnistas/sabe-donde-va-pero-no-comunica-por-jaime-de-althaus-noticia/"
+  },
+  {
+   "id": "6e6d1e6a76",
+   "sector": "economia",
+   "titulo": "Un millón de afiliados ya pueden evitar que AFP les descuente de su sueldo, ¿quiénes?",
+   "resumen": "En el 2012, a raíz de una reforma introducida al Sistema Privado de Pensiones, los afiliados de las AFP enfrentaron la disyuntiva, ¿de qué se trató?",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/tu-dinero/afp-desde-hoy-un-millon-de-afiliados-pueden-evitar-que-les-descuente-de-su-sueldo-quienes-noticia/",
+   "fecha": "2026-12-26T05:28:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/TN77VOAAFZAW3KGCXZMMU3MRFE.png?auth=9df53f4de73f25b2463efae6dd37278187df406cb1502bfc6e339ad5c5e427d7&smart=true&width=1400&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "En el 2012, a raíz de una reforma introducida al Sistema Privado de Pensiones, los afiliados de las AFP enfrentaron la disyuntiva, ¿de qué se trató? Los cotizantes podía escoger de migrar desde la comisión por flujo (un porcentaje del sueldo) que era la que todos pagaban, a otra denominada mixta.",
+   "puntos": [
+    "En el 2012, a raíz de una reforma introducida al Sistema Privado de Pensiones, los afiliados de las AFP enfrentaron la disyuntiva, ¿de qué se trató?",
+    "Los cotizantes podía escoger de migrar desde la comisión por flujo (un porcentaje del sueldo) que era la que todos pagaban, a otra denominada mixta.",
+    "La mayoría cambió a la por entonces nueva comisión, por un detalle: los afiliados debían señalar expresamente que preferían mantenerse en la comisión por flujo para continuar con ese tipo de pago –que se descuenta de la remuneración–."
+   ],
+   "datos": [
+    {
+     "v": "83%",
+     "t": "porcentaje",
+     "c": "…y solo quedó la actual comisión por saldo, que hoy paga el 83% de afilados al sistema privado, o unos 8.9 millones.."
+    },
+    {
+     "v": "1.20%",
+     "t": "porcentaje",
+     "c": "…de saldo pasó, entre el 2013 y el presente, de un rango de 1.20% a 1.40% al actual de 0.68% a 1.25%, según datos de la SBS.."
+    },
+    {
+     "v": "1.40%",
+     "t": "porcentaje",
+     "c": "…pasó, entre el 2013 y el presente, de un rango de 1.20% a 1.40% al actual de 0.68% a 1.25%, según datos de la SBS.."
+    },
+    {
+     "v": "0.68%",
+     "t": "porcentaje",
+     "c": "…y el presente, de un rango de 1.20% a 1.40% al actual de 0.68% a 1.25%, según datos de la SBS.."
+    },
+    {
+     "v": "1.25%",
+     "t": "porcentaje",
+     "c": "…de un rango de 1.20% a 1.40% al actual de 0.68% a 1.25%, según datos de la SBS.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/tu-dinero/afp-desde-hoy-un-millon-de-afiliados-pueden-evitar-que-les-descuente-de-su-sueldo-quienes-noticia/"
+  },
+  {
+   "id": "cdbc3a7722",
+   "sector": "coyuntura",
+   "titulo": "Trinidad y Tobago rebaja el nivel de sus relaciones con Cuba y retira personal diplomático",
+   "resumen": "El Ministerio de Asuntos Exteriores trinitense explicó en un comunicado que la decisión afecta las relaciones diplomáticas entre ambos países, peor no significa la interrupción de las relaciones consulares.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/mundo/latinoamerica/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba-y-retira-personal-diplomatico-noticia-1724426",
+   "fecha": "2026-12-26T05:26:19Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/26/153515_1942666.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El Ministerio de Asuntos Exteriores trinitense explicó en un comunicado que la decisión afecta las relaciones diplomáticas entre ambos países, peor no significa la interrupción de las relaciones consulares. El Gobierno de Trinidad y Tobago ha decidido rebajar el nivel de sus relaciones diplomáticas con Cuba con efecto inmediato, así como retirar a su personal diplomático de La Habana, coincidiendo con un aumento de la presión de Estados Unidos .",
+   "puntos": [
+    "El Ministerio de Asuntos Exteriores trinitense explicó en un comunicado que la decisión afecta las relaciones diplomáticas entre ambos países, peor no significa la interrupción de las relaciones consulares.",
+    "El Gobierno de Trinidad y Tobago ha decidido rebajar el nivel de sus relaciones diplomáticas con Cuba con efecto inmediato, así como retirar a su personal diplomático de La Habana, coincidiendo con un aumento de la presión de Estados Unidos .",
+    "Si bien reafirmó su amistad con el pueblo cubano, la nota de Exteriores no especificó las razones de esta reducción en el nivel de las relaciones diplomáticas."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/mundo/latinoamerica/trinidad-y-tobago-rebaja-el-nivel-de-sus-relaciones-con-cuba-y-retira-personal-diplomatico-noticia-1724426"
+  },
+  {
+   "id": "f1ed3f607c",
+   "sector": "economia",
+   "titulo": "Compras de último minuto: las tendencias de compra online en diciembre",
+   "resumen": "¿Quiénes gastan más? Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/",
+   "fecha": "2026-12-26T05:22:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/HKZOSW7UIVDNDJAM43E4UOIPS4.jpg?auth=8c9e8d6657ee77f2629524e14fa903defcaa5f018c6c9b151aab641cea23089c&smart=true&width=1500&height=1000",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/",
+   "sintesis": "Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos. Las compras de fin de año ya dinamizan el comercio y movilizan la demanda de distintas categorías.",
+   "puntos": [
+    "Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos.",
+    "Las compras de fin de año ya dinamizan el comercio y movilizan la demanda de distintas categorías.",
+    "Esta temporada se desarrolla en un contexto extraordinario en el que las familias prestan atención a sus presupuestos y consideran distintos factores al planificar sus gastos, entre ellos al Fenómeno de El Niño."
+   ],
+   "datos": [
+    {
+     "v": "S/ 400",
+     "t": "monto",
+     "c": "El ticket promedio alcanza los S/ 400, una cifra superior a la registrada en otros meses del año."
+    },
+    {
+     "v": "80%",
+     "t": "porcentaje",
+     "c": "Según datos de Mercado Libre, el 80% de las ventas navideñas se concentra a lo largo de…"
+    },
+    {
+     "v": "6%",
+     "t": "porcentaje",
+     "c": "…diciembre y los días 23 y 24 representan, por sí solos, el 6% del total de las ventas de la campaña, una muestra del…"
+    },
+    {
+     "v": "20%",
+     "t": "porcentaje",
+     "c": "No obstante, frente al año anterior, el gasto por usuario se redujo 20%.."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "e3a38cb60f",
+   "sector": "coyuntura",
+   "titulo": "Huarochirí: Reanudan el tránsito en la Carretera Central tras retirar el huaico que bloqueó la vía y dejó a miles varados en Navidad",
+   "resumen": "La circulación se reanudó de forma parcial en Huarochirí, donde maquinaria pesada retiró el material arrastrado por una quebrada activada por las lluvias",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/26/huarochiri-reanudan-el-transito-por-la-carretera-central-tras-retirar-el-huaico-que-afecto-san-mateo/",
+   "fecha": "2026-12-26T05:19:37Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/IDROXGLC5BCUBEZB3NNPBXKN5A.jpg?auth=a69c985e5b1a261a2f0a3334c9258fa02bc24ad0b9263cc4965b679e07bd86c5&smart=true&width=1200&height=675",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/26/huarochiri-reanudan-el-transito-por-la-carretera-central-tras-retirar-el-huaico-que-afecto-san-mateo/",
+   "sintesis": "La circulación se reanudó de forma parcial en Huarochirí, donde maquinaria pesada retiró el material arrastrado por una quebrada activada por las lluvias Tras casi 22 horas de interrupción por un huaico, el tránsito volvió de manera parcial a la Carretera Central, en el distrito de San Mateo.",
+   "puntos": [
+    "La circulación se reanudó de forma parcial en Huarochirí, donde maquinaria pesada retiró el material arrastrado por una quebrada activada por las lluvias",
+    "Tras casi 22 horas de interrupción por un huaico, el tránsito volvió de manera parcial a la Carretera Central, en el distrito de San Mateo.",
+    "Las autoridades mantienen habilitado un carril mientras continúan los trabajos para restablecer la circulación en ambos sentidos."
+   ],
+   "datos": [
+    {
+     "v": "24 de diciembre",
+     "t": "fecha",
+     "c": "La emergencia comenzó cerca de la medianoche del jueves 24 de diciembre, cuando se activó una quebrada debido a las lluvias…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "c4047ebd15",
+   "sector": "deporte",
+   "titulo": "1926: Sensacional match de box profesional",
+   "resumen": "Más de siete mil personas acudieron al “Ring aire libre” a presenciar el espectáculo de box que tenía como número principal la disputa del campeonato peruano y sudamericano de la categoría de peso medio pesado, que lo tenía Alex Rely. Una hora antes del espectáculo, casi todas…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/efemerides/1926-sensacional-match-de-box-profesional-noticia/",
+   "fecha": "2026-12-26T05:15:00Z",
+   "tipo": "comercial",
+   "genero": "opinion",
+   "imagen": "https://elcomercio.pe/resizer/v2/3ZS2MT4IEBEKFLHIPNONVR4MIA.jpg?auth=42ad7857b3eb25de3e670db9d3c45492c932bb39bc70713eb342f3fd9112c030&smart=true&width=580&height=330",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Más de siete mil personas acudieron al “Ring aire libre” a presenciar el espectáculo de box que tenía como número principal la disputa del campeonato peruano y sudamericano de la categoría de peso medio pesado, que lo tenía Alex Rely. Una hora antes del espectáculo, casi todas las localidades del amplio recinto se veían ocupadas.",
+   "puntos": [
+    "Más de siete mil personas acudieron al “Ring aire libre” a presenciar el espectáculo de box que tenía como número principal la disputa del campeonato peruano y sudamericano de la categoría de peso medio pesado, que lo tenía Alex Rely.",
+    "Una hora antes del espectáculo, casi todas las localidades del amplio recinto se veían ocupadas.",
+    "Al finalizar el encuentro principal, una ruidosa ovación aclamaba al nuevo campeón y premiaba la valentía y firmeza de Rely."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/opinion/efemerides/1926-sensacional-match-de-box-profesional-noticia/"
+  },
   {
    "id": "84dd1bf101",
    "sector": "salud",
@@ -282,6 +1218,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/opinion/editorial/editorial-noticia/",
    "sintesis": "La decisión de ampliar la vacunación contra el dengue merece respaldo. Que las familias acudan a proteger a sus hijos es una respuesta valiosa que el Estado debe acompañar con una atención a la altura.",
    "puntos": [
     "La decisión de ampliar la vacunación contra el dengue merece respaldo.",
@@ -300,8 +1237,7 @@
      "c": "El recorrido que este Diario realizó el pasado 24 de diciembre identificó falta de personal, demoras y problemas con los cupos."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/opinion/editorial/editorial-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "e80dc4f2b8",
@@ -322,14 +1258,14 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-andre-carrillo-listo-y-pedro-gallese-con-pie-y-medio-las-gestiones-paso-a-paso-en-alianza-para-repatriar-a-dos-mundialistas-y-sonar-con-el-bicampeonato-noticia/",
    "sintesis": "Alianza Lima empieza a darle forma a su plantel para la temporada 2027 con dos nombres de peso. Pedro Gallese y André Carrillo, mundialistas con la selección peruana en Rusia 2018, están en los planes del cuadro blanquiazul para reforzar al equipo de Pablo Guede.",
    "puntos": [
     "Alianza Lima empieza a darle forma a su plantel para la temporada 2027 con dos nombres de peso.",
     "Pedro Gallese y André Carrillo, mundialistas con la selección peruana en Rusia 2018, están en los planes del cuadro blanquiazul para reforzar al equipo de Pablo Guede.",
     "Sin embargo, aunque ambos tienen la intención de volver a La Victoria, sus situaciones contractuales son distintas: mientras la ‘Culebra’ ya tiene todo acordado, el regreso del ‘Pulpo’ todavía requiere resolver algunos detalles con Deportivo Cali."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/alianza-lima-andre-carrillo-listo-y-pedro-gallese-con-pie-y-medio-las-gestiones-paso-a-paso-en-alianza-para-repatriar-a-dos-mundialistas-y-sonar-con-el-bicampeonato-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "5fc6042e22",
@@ -350,6 +1286,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-mundial/cristiano-ronaldo-y-la-obsesion-de-los-1000-goles-cuando-alcanzaria-la-cifra-historica-y-por-que-su-record-seria-diferente-al-de-pele-al-nassr-noticia/",
    "sintesis": "A ocho goles de una cifra inédita en el fútbol oficial, Cristiano Ronaldo inicia la cuenta regresiva hacia el récord. Hoy disputará su último partido del año con Al Nassr.",
    "puntos": [
     "A ocho goles de una cifra inédita en el fútbol oficial, Cristiano Ronaldo inicia la cuenta regresiva hacia el récord.",
@@ -368,8 +1305,7 @@
      "c": "Este domingo 27 de diciembre, ante Al Wasl (11:00 a.m.), disputará su último partido del año con el conjunto saudí."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-mundial/cristiano-ronaldo-y-la-obsesion-de-los-1000-goles-cuando-alcanzaria-la-cifra-historica-y-por-que-su-record-seria-diferente-al-de-pele-al-nassr-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "aeee79b12e",
@@ -390,14 +1326,14 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/26/lluvias-en-lambayeque-obligan-a-suspender-el-transito-en-un-tramo-de-la-carretera-olmospiura/",
    "sintesis": "El Ministerio de Transportes y Comunicaciones informó que las lluvias elevaron el caudal por encima de la capacidad de las alcantarillas en el kilómetro 139. El Senamhi prevé más precipitaciones en Lambayeque, Piura y Tumbes",
    "puntos": [
     "El Ministerio de Transportes y Comunicaciones informó que las lluvias elevaron el caudal por encima de la capacidad de las alcantarillas en el kilómetro 139.",
     "El Senamhi prevé más precipitaciones en Lambayeque, Piura y Tumbes",
     "El agua y el lodo cubren el badén Querpón en la carretera Olmos-Piura tras las lluvias que incrementaron el caudal en Lambayeque."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/26/lluvias-en-lambayeque-obligan-a-suspender-el-transito-en-un-tramo-de-la-carretera-olmospiura/"
+   "acceso": "abierto"
   },
   {
    "id": "af9f9d668d",
@@ -418,6 +1354,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/usa/habra-cheque-de-us2000-en-diciembre-lo-que-se-sabe-sobre-el-dividendo-arancelario-de-trump-nnda-nnlt-noticia/",
    "sintesis": "La propuesta despertó ilusión, dudas y rumores sobre fechas de pago. Te explicamos en qué punto está, a quiénes alcanzaría y qué debe ocurrir para que se concrete.",
    "puntos": [
     "La propuesta despertó ilusión, dudas y rumores sobre fechas de pago.",
@@ -431,8 +1368,7 @@
      "c": "¿Habrá cheque de US$2,000 en diciembre?"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/usa/habra-cheque-de-us2000-en-diciembre-lo-que-se-sabe-sobre-el-dividendo-arancelario-de-trump-nnda-nnlt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "a1957eda2c",
@@ -453,6 +1389,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/lima/sucesos/huaico-hizo-colapsar-la-carretera-central-puentes-hechos-con-fierros-y-palos-vidas-en-riesgo-y-todo-lo-que-paso-en-san-mateo-noticia/",
    "sintesis": "Las lluvias intensas que se presentaron en la parte alta de la cuenca del río Rímac causaron la caída de un huaico a la altura del kilómetro 95 de la Carretera Central. Centenares de pasajeros recibieron la Navidad varados en la Carretera Central, ya que un huaico cayó la noche del último jueves a la altura del kilómetro 95 de dicha vía, en el sector Gratón Túnel, en el distrito de San Mateo, provincia de Huarochirí (Lima Provincias), causando el cierre de la vía y, por ende, la formación de filas de vehículos de hasta 5 kilómetros.",
    "puntos": [
     "Las lluvias intensas que se presentaron en la parte alta de la cuenca del río Rímac causaron la caída de un huaico a la altura del kilómetro 95 de la Carretera Central.",
@@ -465,35 +1402,7 @@
      "c": "…y, por ende, la formación de filas de vehículos de hasta 5 kilómetros.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/huaico-hizo-colapsar-la-carretera-central-puentes-hechos-con-fierros-y-palos-vidas-en-riesgo-y-todo-lo-que-paso-en-san-mateo-noticia/"
-  },
-  {
-   "id": "8f58b5e212",
-   "sector": "coyuntura",
-   "titulo": "Robert Eggers, director de “Werwulf”: “Solía tener muchas pesadillas donde estoy en el bosque, sobrecogido por el poder de la naturaleza”",
-   "resumen": "El hombre lobo como jamás lo habías visto es la propuesta del cineasta Robert Eggers con “Werwulf”, película en la que el protagonista es víctima, pero también victimario. Desde Ciudad de México hablamos en exclusiva con el director.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/somos/historias/robert-eggers-director-de-werwulf-solia-tener-muchas-pesadillas-donde-estoy-en-el-bosque-sobrecogido-por-el-poder-de-la-naturaleza-noticia/",
-   "fecha": "2026-12-26T05:01:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/YUR5JSZGYJC2PC7PYATGMN5OAA.jpg?auth=0546be0d960b77dd81bb5ec85c4dcbf3b98abe79c636fc875505bdcb5b58d9cc&smart=true&width=1200&height=625",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "contexto_latinoamerica_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "El hombre lobo como jamás lo habías visto es la propuesta del cineasta Robert Eggers con “Werwulf”, película en la que el protagonista es víctima, pero también victimario. Desde Ciudad de México hablamos en exclusiva con el director.",
-   "puntos": [
-    "El hombre lobo como jamás lo habías visto es la propuesta del cineasta Robert Eggers con “Werwulf”, película en la que el protagonista es víctima, pero también victimario.",
-    "Desde Ciudad de México hablamos en exclusiva con el director."
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://elcomercio.pe/somos/historias/robert-eggers-director-de-werwulf-solia-tener-muchas-pesadillas-donde-estoy-en-el-bosque-sobrecogido-por-el-poder-de-la-naturaleza-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "dec5b63a00",
@@ -514,47 +1423,12 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/somos/restaurantes/maras-los-sabores-del-callao-y-del-norte-peruano-reunidos-en-la-carta-de-miguel-pulache-noticia/",
    "sintesis": "Miguel Pulache ya no combina ingredientes en Maras: mete un plato dentro de otro, combina países y técnicas con soltura. Los viernes, además, decide lo que probarás en una experiencia que llama El Viaje.",
    "puntos": [
     "Miguel Pulache ya no combina ingredientes en Maras: mete un plato dentro de otro, combina países y técnicas con soltura.",
     "Los viernes, además, decide lo que probarás en una experiencia que llama El Viaje.",
     "Virgilio Martínez: “Hace años que cumplimos roles más globalizados, ahora hay que empezar a practicarlos y articularlos” Rafael Piqueras, entre el duelo y la pasión por su oficio: “La cocina siempre ha sido mi refugio” Leer resumen Seguir en Guardar Resumen"
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/somos/restaurantes/maras-los-sabores-del-callao-y-del-norte-peruano-reunidos-en-la-carta-de-miguel-pulache-noticia/"
-  },
-  {
-   "id": "4d49940c30",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Perú: magnitud y epicentro del sábado 26 de diciembre",
-   "resumen": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/temblor-en-peru-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-el-reporte-del-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/",
-   "fecha": "2026-12-26T05:00:56Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/GG7XMQYKLNCKBJFBPJHYQOYX6M.png?auth=b5f7e06b244236dde83e84debaf0175c774925d09f94b6323e63d3c00199bdfe&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/temblor-en-peru-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-el-reporte-del-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/",
-   "sintesis": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP). Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
-    "Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
-    "Momentos clave 2026-12-25 01:02:38 | Consulta aquí los últimos registros del Instituto Geofísico del Perú sobre los movimientos sísmicos en el país."
-   ],
-   "datos": [
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Perú hoy: dónde fue el epicentro y cuál fue la magnitud del último sismo este 25 de diciembre."
-    }
    ],
    "acceso": "abierto"
   },
@@ -577,6 +1451,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/lima/sucesos/alertan-oleaje-anomalo-en-la-costa-peruana-hasta-el-28-de-diciembre-ultimas-noticia/",
    "sintesis": "La Dirección de Hidrografía y Navegación informó que las condiciones del mar se normalizarán de manera progresiva entre la tarde del domingo 27 y la mañana del lunes 28 de diciembre. La Dirección de Hidrografía y Navegación de la Marina de Guerra del Perú informó que el oleaje anómalo continuará afectando el litoral peruano hasta el próximo 27 de diciembre , como consecuencia del ingreso de corrientes provenientes del noroeste.",
    "puntos": [
     "La Dirección de Hidrografía y Navegación informó que las condiciones del mar se normalizarán de manera progresiva entre la tarde del domingo 27 y la mañana del lunes 28 de diciembre.",
@@ -593,42 +1468,6 @@
      "v": "28 de diciembre",
      "t": "fecha",
      "c": "…entre la tarde del domingo 27 y la mañana del lunes 28 de diciembre.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/alertan-oleaje-anomalo-en-la-costa-peruana-hasta-el-28-de-diciembre-ultimas-noticia/"
-  },
-  {
-   "id": "36908595b5",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Chile: magnitud y epicentro del sábado 26 de diciembre",
-   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-del-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
-   "fecha": "2026-12-26T04:59:46Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/5NIJ7VGY45GHTCD5UNRUKKQUXA.png?auth=5119ed5fd5ff2a64ddd0790bc68cb56abafd3783ab78608ec1a0c9ba914e6a5a&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-del-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
-   "sintesis": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN). Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
-    "Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
-    "Momentos clave 2026-12-25 01:02:40 | Sigue en vivo los reportes de los últimos sismos en Chile registrados por el Centro Sismológico Nacional ."
-   ],
-   "datos": [
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Chile hoy, viernes 25 de diciembre: reporte de magnitud y epicentro según CSN."
     }
    ],
    "acceso": "abierto"
@@ -652,6 +1491,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/c65y178j7zx5o",
    "sintesis": "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica. ¿Cómo se explica su disolución tan rápida e inesperada, que se oficializó en la Navidad de 1991?",
    "puntos": [
     "La Unión de Repúblicas Socialistas Soviéticas (URSS) era un enorme y poderoso Estado integrado por 15 repúblicas, que llegó a tener una enorme influencia política, económica y tecnológica.",
@@ -665,48 +1505,7 @@
      "c": "6 factores que explican el sorpresivo y espectacular colapso de la Unión Soviética hace 35 años (y su impacto hasta nuestros días)."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/c65y178j7zx5o"
-  },
-  {
-   "id": "c7182d87a3",
-   "sector": "coyuntura",
-   "titulo": "Kábala: sigue aquí los resultados y premios del sábado 26 de diciembre",
-   "resumen": "Kábala EN VIVO: Conoce aquí los resultados de la Kábala del sábado 26 de diciembre, que tiene un pozo acumulado de S/ 2'994,338. Además, puedes seguir el sorteo de Chau Chamba.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/loterias/la-kabala-en-vivo-resultados-de-hoy-sabado-26-de-diciembre-de-2026-numeros-ganadores-y-premios-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia/",
-   "fecha": "2026-12-26T04:54:10Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/HYQCBZTUF5AMHJWRDW6Q2K2A7Q.jpg?auth=dd2b76adc4dd05ed1b677c4b305b0a50ffe9662c71f555e37cffeabc03bf5ab9&smart=true&width=962&height=541",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Kábala EN VIVO: Conoce aquí los resultados de la Kábala del sábado 26 de diciembre, que tiene un pozo acumulado de S/ 2'994,338. Además, puedes seguir el sorteo de Chau Chamba.",
-   "puntos": [
-    "Kábala EN VIVO: Conoce aquí los resultados de la Kábala del sábado 26 de diciembre, que tiene un pozo acumulado de S/ 2'994,338.",
-    "Además, puedes seguir el sorteo de Chau Chamba.",
-    "Mira a continuación los resultados del sorteo de Kábala del sábado 26 de diciembre."
-   ],
-   "datos": [
-    {
-     "v": "S/ 2",
-     "t": "monto",
-     "c": "Kábala EN VIVO: Conoce aquí los resultados de la Kábala del sábado 26 de diciembre, que tiene un pozo acumulado de S/ 2'994,338."
-    },
-    {
-     "v": "26 de diciembre",
-     "t": "fecha",
-     "c": "Kábala: sigue aquí los resultados y premios del sábado 26 de diciembre."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/loterias/la-kabala-en-vivo-resultados-de-hoy-sabado-26-de-diciembre-de-2026-numeros-ganadores-y-premios-pozo-buenazo-la-tinka-chau-chamba-intralot-tinkanet-loteria-lbposting-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "2ad8c15560",
@@ -727,6 +1526,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/arequipa/arequipa-alcalde-de-uchumayo-murio-tras-ingresar-al-mar-en-zona-donde-no-habia-personal-de-salvataje-noticia-1724425",
    "sintesis": "La Policía Nacional informó que el alcalde fue arrastrado por una corriente marina, cuando ingresó al mar durante la tarde. Pese a que lo rescataron y lo trasladaron a un centro médico, solo se pudo confirmar su deceso.",
    "puntos": [
     "La Policía Nacional informó que el alcalde fue arrastrado por una corriente marina, cuando ingresó al mar durante la tarde.",
@@ -740,8 +1540,7 @@
      "c": "Según informó la Policía Nacional , el alcalde de 64 años viajó junto a sus familiares a la playa Arizona que está…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/arequipa/arequipa-alcalde-de-uchumayo-murio-tras-ingresar-al-mar-en-zona-donde-no-habia-personal-de-salvataje-noticia-1724425"
+   "acceso": "abierto"
   },
   {
    "id": "b67bcf5915",
@@ -903,206 +1702,6 @@
    "acceso": "restringido"
   },
   {
-   "id": "e3a38cb60f",
-   "sector": "coyuntura",
-   "titulo": "Huarochirí: Reanudan el tránsito por la Carretera Central tras retirar el huaico que afectó San Mateo",
-   "resumen": "La circulación se reanudó de forma parcial en Huarochirí, donde maquinaria pesada retiró el material arrastrado por una quebrada activada por las lluvias",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/26/huarochiri-reanudan-el-transito-por-la-carretera-central-tras-retirar-el-huaico-que-afecto-san-mateo/",
-   "fecha": "2026-12-26T04:31:21Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/IDROXGLC5BCUBEZB3NNPBXKN5A.jpg?auth=a69c985e5b1a261a2f0a3334c9258fa02bc24ad0b9263cc4965b679e07bd86c5&smart=true&width=1200&height=675",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "La circulación se reanudó de forma parcial en Huarochirí, donde maquinaria pesada retiró el material arrastrado por una quebrada activada por las lluvias Tras casi 22 horas de interrupción por un huaico, el tránsito volvió de manera parcial a la Carretera Central, en el distrito de San Mateo.",
-   "puntos": [
-    "La circulación se reanudó de forma parcial en Huarochirí, donde maquinaria pesada retiró el material arrastrado por una quebrada activada por las lluvias",
-    "Tras casi 22 horas de interrupción por un huaico, el tránsito volvió de manera parcial a la Carretera Central, en el distrito de San Mateo.",
-    "Las autoridades mantienen habilitado un carril mientras continúan los trabajos para restablecer la circulación en ambos sentidos."
-   ],
-   "datos": [
-    {
-     "v": "24 de diciembre",
-     "t": "fecha",
-     "c": "La emergencia comenzó cerca de la medianoche del jueves 24 de diciembre, cuando se activó una quebrada debido a las lluvias…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/26/huarochiri-reanudan-el-transito-por-la-carretera-central-tras-retirar-el-huaico-que-afecto-san-mateo/"
-  },
-  {
-   "id": "1ba767aefd",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Venezuela: magnitud y epicentro del sábado 26 de diciembre",
-   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-de-la-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
-   "fecha": "2026-12-26T04:30:21Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/5WCVPSUITNHUTNNVO2CYG7G2FQ.png?auth=0baef6f84af0580454bfcf0b77de4683d1486e1abb119891eb14d529436b6799&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-ultimos-sismos-de-diciembre-hoy-en-vivo-cual-fue-la-magnitud-y-epicentro-segun-reporte-de-la-funvisis-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
-   "sintesis": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS). Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
-   "puntos": [
-    "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
-    "Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
-    "Momentos clave 2026-12-25 01:02:44 | En esta nota podrás revisar los últimos sismos en Venezuela con información de los reportes oficiales de la Fundación Venezolana de Investigaciones Sismológicas (Funvisis)."
-   ],
-   "datos": [
-    {
-     "v": "25%",
-     "t": "porcentaje",
-     "c": "El peso ideal no debe superar el 25% del peso corporal de la persona que la va a cargar, garantizando una evacuación rápida y ágil.."
-    },
-    {
-     "v": "12-25",
-     "t": "marcador",
-     "c": "Momentos clave 2026-12-25 01:02:44 | En esta nota podrás revisar los últimos sismos…"
-    },
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Venezuela hoy, viernes 25 de diciembre: magnitud y epicentro del último sismo."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "a35c9e0752",
-   "sector": "coyuntura",
-   "titulo": "Temblor y sismo en México: magnitud y epicentro del sábado 26 de diciembre",
-   "resumen": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-25-y-26-de-diciembre-de-2026-segun-el-ssn-y-reportes-de-los-ultimos-sismos-alerta-sismica-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
-   "fecha": "2026-12-26T04:30:04Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/OILA5VEV75ADPBXCA6K3Z3T6IQ.png?auth=eb593b394ae9142dd576be33c769897f29b793e9e767d05d3e0443242c499a7d&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-25-y-26-de-diciembre-de-2026-segun-el-ssn-y-reportes-de-los-ultimos-sismos-alerta-sismica-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
-   "sintesis": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN). Temblor en México: mira aquí la magnitud, el epicentro de los sismos reportados por el SSN. (Diseño: El Comercio) Momentos clave 2026-12-24 23:42:43 | ¿De qué magnitud y en dónde fue el último temblor en México ?",
-   "puntos": [
-    "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
-    "Temblor en México: mira aquí la magnitud, el epicentro de los sismos reportados por el SSN. (Diseño: El Comercio) Momentos clave 2026-12-24 23:42:43 | ¿De qué magnitud y en dónde fue el último temblor en México ?",
-    "Mira aquí en vivo los reportes del Servicio Sismológico Nacional ( SSN ) sobre los sismos en el país."
-   ],
-   "datos": [
-    {
-     "v": "60%",
-     "t": "porcentaje",
-     "c": "…a 4 grados en la escala de Richter, lo que equivale a un 60% de todos los movimientos telúricos que se registran en el…"
-    },
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Temblor y sismo en México hoy 25 de diciembre: última hora, magnitud y reportes."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "fcdc1150ed",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Colombia: magnitud y epicentro del sábado 26 de diciembre",
-   "resumen": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-25-y-26-de-diciembre-de-2026-y-ultimos-sismos-registrados-por-el-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
-   "fecha": "2026-12-26T04:29:43Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/WSLPGF7XINBVNAKPAISHXPNS5I.png?auth=d659fe9b73f78b81c44525e4e074136a2efadec49694a7fd8e08b7391c840b0f&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC). Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-24 23:04:25 | ¿De qué magnitud y en dónde fue el último temblor ?",
-   "puntos": [
-    "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-    "Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-24 23:04:25 | ¿De qué magnitud y en dónde fue el último temblor ?",
-    "Mira aquí los reportes del Servicio Geológico Colombiano ( SGC ) sobre los últimos sismos en el país."
-   ],
-   "datos": [
-    {
-     "v": "12-24",
-     "t": "marcador",
-     "c": "…en el país (Diseño: El Comercio) Momentos clave 2026-12-24 23:04:25 | ¿De qué magnitud y en dónde fue el último…"
-    },
-    {
-     "v": "26 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Colombia: magnitud y epicentro del sábado 26 de diciembre."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-25-y-26-de-diciembre-de-2026-y-ultimos-sismos-registrados-por-el-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/"
-  },
-  {
-   "id": "4baaef61e4",
-   "sector": "coyuntura",
-   "titulo": "Huaicos en Perú EN VIVO: Carretera Central, Panamericana Sur y otras vías bloqueadas por intensas lluvias este 25 de diciembre",
-   "resumen": "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país. La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la…",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
-   "fecha": "2026-12-26T04:27:47Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/7DVSLR42YBF2RBT3S7L25JHFFI.png?auth=feaf990f59b81d42c542869c4a4b995240ce74231330dd001579ae2431e2b273&smart=true&width=1672&height=941",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
-   "sintesis": "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país. La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú.",
-   "puntos": [
-    "Las precipitaciones asociadas al fenómeno El Niño provocaron la activación de quebradas, deslizamientos y daños en distintas vías del país.",
-    "La Carretera Central permanece interrumpida en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú.",
-    "En Chosica, el incremento del caudal del río Rímac dejó maquinaria pesada atrapada."
-   ],
-   "datos": [
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Huaicos en Perú EN VIVO: Carretera Central, Panamericana Sur y otras vías bloqueadas por intensas lluvias este 25 de diciembre."
-    },
-    {
-     "v": "24 de diciembre",
-     "t": "fecha",
-     "c": "Un huaico registrado durante la noche del jueves 24 de diciembre cubrió la vía con lodo, piedras y rocas, lo que obligó a…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "69001f77a8",
    "sector": "investigacion",
    "titulo": "Chiclayo: menor fue sustraída de su madre y la Policía Nacional investiga el caso",
@@ -1121,20 +1720,20 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/actualidad/chiclayo-menor-fue-sustraida-de-su-madre-y-la-policia-nacional-investiga-el-caso-noticia-1724424",
    "sintesis": "Los agentes policiales buscan determinar si se trataría de un conflicto familiar entre los progenitores o de un presunto rapto. Compartir Actualidad Share Chiclayo: menor fue sustraída de su madre y la Policía investiga el caso Chiclayo: menor fue sustraída de su madre y la Policía investiga el caso 00:00 · 02:35 La Policía Nacional del Perú ( PNP ) investiga el caso de una menor que fue arrebatada de su madre en la residencial Jockey Club de Chiclayo, en la región de Lambayeque .",
    "puntos": [
     "Los agentes policiales buscan determinar si se trataría de un conflicto familiar entre los progenitores o de un presunto rapto.",
     "Compartir Actualidad Share Chiclayo: menor fue sustraída de su madre y la Policía investiga el caso Chiclayo: menor fue sustraída de su madre y la Policía investiga el caso 00:00 · 02:35 La Policía Nacional del Perú ( PNP ) investiga el caso de una menor que fue arrebatada de su madre en la residencial Jockey Club de Chiclayo, en la región de Lambayeque .",
     "En las imágenes captadas por las cámaras de seguridad se observa a la niña caminando junto a su madre."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/actualidad/chiclayo-menor-fue-sustraida-de-su-madre-y-la-policia-nacional-investiga-el-caso-noticia-1724424"
+   "acceso": "abierto"
   },
   {
    "id": "a733403079",
    "sector": "coyuntura",
-   "titulo": "Temblor en Chile hoy 25 de diciembre: Epicentro del sismo según CSN",
-   "resumen": "¿Cuál fue el último Temblor en Chile hoy 25 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
+   "titulo": "Temblor en Chile hoy 26 de diciembre: Epicentro del sismo según CSN",
+   "resumen": "¿Cuál fue el último Temblor en Chile hoy 26 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
    "fuente": "RPP",
    "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-25-de-diciembre-epicentro-del-sismo-segun-csn-live-3774",
    "fecha": "2026-12-26T04:09:45Z",
@@ -1149,20 +1748,21 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "¿Cuál fue el último Temblor en Chile hoy 25 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
+   "url_medio": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-25-de-diciembre-epicentro-del-sismo-segun-csn-live-3774",
+   "sintesis": "¿Cuál fue el último Temblor en Chile hoy 26 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
    "puntos": [
-    "¿Cuál fue el último Temblor en Chile hoy 25 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)?",
-    "Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
+    "¿Cuál fue el último Temblor en Chile hoy 26 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)?",
+    "Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
+    "Últimas Noticias del Temblor en Chile Consulta el registro oficial de los últimos sismos de hoy , mediante los reportes sísmicos del servicio Sismológico Nacional de Chile ( CSN ) sobre la magnitud, epicentro y cómo prevenir accidentes después del sismo."
    ],
    "datos": [
     {
-     "v": "25 de diciembre",
+     "v": "26 de diciembre",
      "t": "fecha",
-     "c": "Temblor en Chile hoy 25 de diciembre: Epicentro del sismo según CSN."
+     "c": "Temblor en Chile hoy 26 de diciembre: Epicentro del sismo según CSN."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-25-de-diciembre-epicentro-del-sismo-segun-csn-live-3774"
+   "acceso": "abierto"
   },
   {
    "id": "fa475dfa61",
@@ -1183,14 +1783,14 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/china-prev%C3%A9-caos-si-trump-firma-la-ley-de-restricci%C3%B3n-de-chips/a-80296674",
    "sintesis": "El ministerio chino de Comercio advirtió que adoptará sin duda “contramedidas firmes” y “defenderá con determinación sus intereses de desarrollo”. En un comunicado, un portavoz de la cartera subrayó que la normativa \"interfiere gravemente en la soberanía de otros países, socava el orden económico y comercial internacional, golpea la estabilidad de las cadenas globales de producción y suministro y obstaculiza el desarrollo inclusivo de la ciencia y la tecnología y la sana competencia\".",
    "puntos": [
     "El ministerio chino de Comercio advirtió que adoptará sin duda “contramedidas firmes” y “defenderá con determinación sus intereses de desarrollo”.",
     "En un comunicado, un portavoz de la cartera subrayó que la normativa \"interfiere gravemente en la soberanía de otros países, socava el orden económico y comercial internacional, golpea la estabilidad de las cadenas globales de producción y suministro y obstaculiza el desarrollo inclusivo de la ciencia y la tecnología y la sana competencia\".",
     "China adoptará sin duda contramedidas firmes y defenderá con determinación su soberanía, su seguridad y sus intereses de desarrollo\", aseveró el vocero."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/china-prev%C3%A9-caos-si-trump-firma-la-ley-de-restricci%C3%B3n-de-chips/a-80296674"
+   "acceso": "abierto"
   },
   {
    "id": "4d73b29dbf",
@@ -1211,12 +1811,12 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-carretera-central-se-restablece-transito-huarochiri-tras-22-horas-bloqueo-1105123.aspx",
    "sintesis": "El tránsito por la Carretera Central en la zona de San Mateo, provincia de Huarochirí, se restableció esta noche tras permanecer bloqueado cerca de 22 horas debido a la caída de un huaico, informó el titular del Ministerio de Transportes y Comunicaciones (MTC), Angello…",
    "puntos": [
     "El tránsito por la Carretera Central en la zona de San Mateo, provincia de Huarochirí, se restableció esta noche tras permanecer bloqueado cerca de 22 horas debido a la caída de un huaico, informó el titular del Ministerio de Transportes y Comunicaciones (MTC), Angello…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-carretera-central-se-restablece-transito-huarochiri-tras-22-horas-bloqueo-1105123.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "d33c289675",
@@ -1237,6 +1837,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-sabado-26-de-diciembre-en-vivo-en-directo-online-premier-league-donde-seguir-horarios-y-canales-de-tv-para-ver-futbol-minuto-a-minuto-noticia-1724399",
    "sintesis": "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY sábado 26 de diciembre del 2026. Revisa la programación de los partidos de este sábado 26 de diciembre , EN VIVO Y EN DIRECTO , con horarios y canales de TV, y sigue la transmisión MINUTO A MINUTO .",
    "puntos": [
     "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY sábado 26 de diciembre del 2026.",
@@ -1250,8 +1851,7 @@
      "c": "Partidos de HOY, sábado 26 de diciembre: horarios y canales de TV para ver EN VIVO Premier League."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-sabado-26-de-diciembre-en-vivo-en-directo-online-premier-league-donde-seguir-horarios-y-canales-de-tv-para-ver-futbol-minuto-a-minuto-noticia-1724399"
+   "acceso": "abierto"
   },
   {
    "id": "42c5091003",
@@ -1272,6 +1872,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
    "sintesis": "Un video verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana Un video, compartido en redes sociales y verificado por Reuters —grabado el jueves 24 de diciembre, día de Nochebuena—, muestra al buque de guerra a 12 kilómetros de Playa Covarrubias, a una distancia de unas 10 horas por carretera desde La Habana .",
    "puntos": [
     "Un video verificado por Reuters muestra el barco a 12 kilómetros de Playa Covarrubias, al este de la isla, en medio de una creciente tensión entre Washington y La Habana",
@@ -1290,8 +1891,7 @@
      "c": "…redes sociales y verificado por Reuters —grabado el jueves 24 de diciembre, día de Nochebuena—, muestra al buque de guerra a 12…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html"
+   "acceso": "abierto"
   },
   {
    "id": "c084e2bd21",
@@ -1312,6 +1912,7 @@
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/tu-dinero/cts-personas-aceleran-retiros-antes-de-candado-en-2027-a-quienes-se-restringira-noticia/",
    "sintesis": "Los depósitos de la Compensación de Tiempo de Servicios (CTS) están próximos a dar un giro radical en lo que concierne a la disponibilidad de esos recursos por parte de sus titulares: los trabajadores. Luego un quinquenio de libre disposición de estos fondos, facilidad que empezó en el 2021 como paliativo a la crisis económica desatada por la pandemia, y que el Congreso extendió con sendas leyes en los años posteriores pese a la recuperación de la actividad desde el 2024, esa flexibilidad llega a su fin.",
    "puntos": [
     "Los depósitos de la Compensación de Tiempo de Servicios (CTS) están próximos a dar un giro radical en lo que concierne a la disponibilidad de esos recursos por parte de sus titulares: los trabajadores.",
@@ -1345,8 +1946,7 @@
      "c": "En 10 días expira la libertad de retirar hasta el 100% del dinero…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/tu-dinero/cts-personas-aceleran-retiros-antes-de-candado-en-2027-a-quienes-se-restringira-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "34127634bc",
@@ -1367,14 +1967,14 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/actualidad/emergencia-en-piura-fuertes-lluvias-inundan-varios-jirones-de-la-ciudad-en-plena-navidad-video-noticia-1724423",
    "sintesis": "Ante esta situación, vecinos pidieron a las autoridades poner en marcha los equipos de evacuación de agua acumulada. En el norte del país, la ciudad de Piura registra una emergencia urbana a causa de fuertes lluvias acompañadas de descargas eléctricas y vientos fuertes.",
    "puntos": [
     "Ante esta situación, vecinos pidieron a las autoridades poner en marcha los equipos de evacuación de agua acumulada.",
     "En el norte del país, la ciudad de Piura registra una emergencia urbana a causa de fuertes lluvias acompañadas de descargas eléctricas y vientos fuertes.",
     "En una entrevista con RPP , el ingeniero César Quevedo Pozo, residente de la cuenca El Chilcal , alertó sobre el anegamiento de diversos jirones."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/actualidad/emergencia-en-piura-fuertes-lluvias-inundan-varios-jirones-de-la-ciudad-en-plena-navidad-video-noticia-1724423"
+   "acceso": "abierto"
   },
   {
    "id": "3ff374a008",
@@ -1395,6 +1995,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/actualidad/tacna-huaico-en-el-rio-colocaya-arrasa-con-maquinaria-y-afecta-obras-de-defensa-riberena-y-represa-de-ilabaya-noticia-1724419",
    "sintesis": "Hasta el momento, no se ha precisado el monto de los daños ni el estado de las obras afectadas por el desborde. Un huaico de gran magnitud registrado en el río Colocaya , en el distrito de Ilabaya, provincia tacneña de Jorge Basadre , arrasó con maquinaria, vehículos y equipos de construcción.",
    "puntos": [
     "Hasta el momento, no se ha precisado el monto de los daños ni el estado de las obras afectadas por el desborde.",
@@ -1408,8 +2009,7 @@
      "c": "…en la costa de la región de Tacna entre el 26 y el 28 de diciembre.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/actualidad/tacna-huaico-en-el-rio-colocaya-arrasa-con-maquinaria-y-afecta-obras-de-defensa-riberena-y-represa-de-ilabaya-noticia-1724419"
+   "acceso": "abierto"
   },
   {
    "id": "a116b01c0b",
@@ -1548,34 +2148,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "bf6033ddff",
-   "sector": "coyuntura",
-   "titulo": "¿Qué son los GLP-1 y los SGLT2? Los fármacos que la ADA prioriza contra la diabetes y que ayudan a perder peso",
-   "resumen": "Las nuevas recomendaciones para 2027 también consideran la protección del corazón y los riñones. Sin embargo, estos fármacos pueden provocar efectos secundarios que deben evaluarse",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/26/que-son-los-glp-1-y-los-sglt2-los-farmacos-que-la-ada-prioriza-contra-la-diabetes-y-que-ayudan-a-perder-peso/",
-   "fecha": "2026-12-26T02:53:07Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/MLIEZQQCKFHLLOCXGUYN5G3LUY.png?auth=f0bd6944745c004a1a87445b311a16da509adb75e76bb5f7e6a7d7e18af1db02&smart=true&width=2752&height=1536",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/26/que-son-los-glp-1-y-los-sglt2-los-farmacos-que-la-ada-prioriza-contra-la-diabetes-y-que-ayudan-a-perder-peso/",
-   "sintesis": "Las nuevas recomendaciones para 2027 también consideran la protección del corazón y los riñones. Sin embargo, estos fármacos pueden provocar efectos secundarios que deben evaluarse",
-   "puntos": [
-    "Las nuevas recomendaciones para 2027 también consideran la protección del corazón y los riñones.",
-    "Sin embargo, estos fármacos pueden provocar efectos secundarios que deben evaluarse",
-    "Agregar a favoritos ¿Qué son los GLP-1 y los SGLT2?"
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "12d0307b47",
    "sector": "salud",
    "titulo": "Dengue cobra la vida de una segunda obstetra en el norte del Perú: murió en Navidad, tres días después de otra colega",
@@ -1631,169 +2203,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "9918f063f3",
-   "sector": "coyuntura",
-   "titulo": "Huaico en la Carretera Central paraliza viajes desde Yerbateros hacia Huancayo y otras ciudades del centro del país",
-   "resumen": "Las empresas que mantienen sus servicios utilizan la ruta alterna de Canta, por lo que los viajes a Huancayo pueden tomar hasta 12 horas, cuatro más de lo habitual",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/26/huaico-en-la-carretera-central-paraliza-viajes-desde-yerbateros-hacia-huancayo-y-otras-ciudades-del-centro-del-pais/",
-   "fecha": "2026-12-26T02:51:09Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/DPPZIHMGIJEE3JH4KMWWRY6CRQ.jpg?auth=b2db63c2c8b2006bb057c7aaa643c4902ec486e956c0a64a63f5ea20a18d5376&smart=true&width=1193&height=593",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/26/huaico-en-la-carretera-central-paraliza-viajes-desde-yerbateros-hacia-huancayo-y-otras-ciudades-del-centro-del-pais/",
-   "sintesis": "Las empresas que mantienen sus servicios utilizan la ruta alterna de Canta, por lo que los viajes a Huancayo pueden tomar hasta 12 horas, cuatro más de lo habitual Decenas de pasajeros permanecen varados en el kilómetro 95 de la Carretera Central tras el bloqueo de la vía en Huarochirí.",
-   "puntos": [
-    "Las empresas que mantienen sus servicios utilizan la ruta alterna de Canta, por lo que los viajes a Huancayo pueden tomar hasta 12 horas, cuatro más de lo habitual",
-    "Decenas de pasajeros permanecen varados en el kilómetro 95 de la Carretera Central tras el bloqueo de la vía en Huarochirí.",
-    "EST Guardar El bloqueo de la Carretera Central por un huaico en el kilómetro 95 , en San Mateo de Huarochirí , también afecta a los pasajeros que buscan viajar desde Lima hacia las regiones del centro del país."
-   ],
-   "datos": [
-    {
-     "v": "80%",
-     "t": "porcentaje",
-     "c": "…terrestre de Yerbateros , en San Luis, alrededor del 80% de las agencias suspendió sus salidas ante la…"
-    },
-    {
-     "v": "24 de diciembre",
-     "t": "fecha",
-     "c": "La emergencia, que comenzó durante la noche del 24 de diciembre, dejó a cientos de vehículos varados en ambos sentidos y…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "b24865023c",
-   "sector": "coyuntura",
-   "titulo": "Mar peruano registra calor extremo frente al Callao: Marina de Guerra alerta anomalías de hasta 10 °C",
-   "resumen": "El reporte de la Dirección de Hidrografía y Navegación registró temperaturas elevadas a lo largo del litoral. El escenario coincide con récords de calor en Lima y la proyección de hasta 36 °C para el verano",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/26/mar-peruano-registra-calor-extremo-frente-al-callao-marina-de-guerra-alerta-anomalias-de-hasta-10-c/",
-   "fecha": "2026-12-26T02:43:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/MMWNDM6ZGBGADH2HELFQLFIWWI.png?auth=9f7a1bf5a4c15791f81649ff672df722d6f06b0af8f042fd7d374dc2a057031a&smart=true&width=1536&height=1024",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/26/mar-peruano-registra-calor-extremo-frente-al-callao-marina-de-guerra-alerta-anomalias-de-hasta-10-c/",
-   "sintesis": "El reporte de la Dirección de Hidrografía y Navegación registró temperaturas elevadas a lo largo del litoral. El escenario coincide con récords de calor en Lima y la proyección de hasta 36 °C para el verano",
-   "puntos": [
-    "El reporte de la Dirección de Hidrografía y Navegación registró temperaturas elevadas a lo largo del litoral.",
-    "El escenario coincide con récords de calor en Lima y la proyección de hasta 36 °C para el verano",
-    "Una composición fotográfica compara el litoral del Callao con una playa norteña junto a un termómetro que señala el aumento de la temperatura marina. (Imagen Ilustrativa Infobae) 25 Dic, 2026 09:43 p. m."
-   ],
-   "datos": [
-    {
-     "v": "10 °C",
-     "t": "temperatura",
-     "c": "Mar peruano registra calor extremo frente al Callao: Marina de Guerra alerta anomalías de hasta 10 °C."
-    },
-    {
-     "v": "36 °C",
-     "t": "temperatura",
-     "c": "El escenario coincide con récords de calor en Lima y la proyección de hasta 36 °C para el verano."
-    },
-    {
-     "v": "25,8 °C",
-     "t": "temperatura",
-     "c": "El reporte del 25 de diciembre registró 25,8 °C en la superficie marina, una cifra equivalente a una…"
-    },
-    {
-     "v": "10,0 °C",
-     "t": "temperatura",
-     "c": "…marina, una cifra equivalente a una anomalía de +10,0 °C respecto del valor esperado para la fecha."
-    },
-    {
-     "v": "9,8 °C",
-     "t": "temperatura",
-     "c": "Los promedios de anomalía térmica fueron de +9,8 °C en el norte, +8,9 °C en el centro y +6,8 °C en el sur."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "41fe3e2250",
-   "sector": "nino",
-   "titulo": "Ecuador: al menos 17 muertos por deslizamientos de tierra provocados por El Niño en Esmeraldas",
-   "resumen": "Las intensas precipitaciones durante Nochebuena y Navidad provocaron deslizamientos, inundaciones y daños en carreteras y servicios básicos en ocho provincias ecuatorianas. Hay personas desaparecidas y comunidades aisladas",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mundo/latinoamerica/ecuador-esmeraldas-al-menos-17-muertos-por-deslizamientos-de-tierra-provocados-por-el-nino-noticia/",
-   "fecha": "2026-12-26T02:40:28Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/QCNSAM3NTRGG7A336CFBAEJUSU.jpg?auth=1e55d6ebf6d09f03cc7fba2e3bee4c9725388a25f0a7943b000dfd634ae857e1&smart=true&width=5297&height=3531",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/mundo/latinoamerica/ecuador-esmeraldas-al-menos-17-muertos-por-deslizamientos-de-tierra-provocados-por-el-nino-noticia/",
-   "sintesis": "Las intensas precipitaciones durante Nochebuena y Navidad provocaron deslizamientos, inundaciones y daños en carreteras y servicios básicos en ocho provincias ecuatorianas. Hay personas desaparecidas y comunidades aisladas",
-   "puntos": [
-    "Las intensas precipitaciones durante Nochebuena y Navidad provocaron deslizamientos, inundaciones y daños en carreteras y servicios básicos en ocho provincias ecuatorianas.",
-    "Hay personas desaparecidas y comunidades aisladas",
-    "Ascienden a al menos 17 las personas que fallecieron por deslizamientos de tierra derivados del fenómeno climático de El Niño en la provincia costera de Esmeraldas , según confirmó el ministro de Infraestructura, Roberto Luque, en una jornada marcada por las emergencias provocadas por las fuertes lluvias en ocho de las 24 provincias de Ecuador ."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "0fb554bdf2",
-   "sector": "economia",
-   "titulo": "Chorrillos: Playa Agua Dulce queda llena de basura tras masiva visita por el feriado",
-   "resumen": "Miles de familias limeñas y del interior del país visitaron Agua Dulce desde temprano por Navidad, pero dejaron botellas, latas, bolsas y restos orgánicos en la arena.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/chorrillos-playa-agua-dulce-queda-llena-de-basura-tras-masiva-visita-por-el-feriado-ultimas-noticia/",
-   "fecha": "2026-12-26T02:36:43Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/7JHCKYADFVHRRKUN6KNLII4QTA.jpg?auth=28d089ed56ddbc26531f89ade451e14a4ad64ef68c4e2154de908334427db372&smart=true&width=1200&height=801",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/chorrillos-playa-agua-dulce-queda-llena-de-basura-tras-masiva-visita-por-el-feriado-ultimas-noticia/",
-   "sintesis": "Miles de familias limeñas y del interior del país visitaron Agua Dulce desde temprano por Navidad, pero dejaron botellas, latas, bolsas y restos orgánicos en la arena. Miles de personas pasaron el 25 de diciembre en la playa Agua Dulce, en Chorrillos y dejaron el balneario completamente contaminado .",
-   "puntos": [
-    "Miles de familias limeñas y del interior del país visitaron Agua Dulce desde temprano por Navidad, pero dejaron botellas, latas, bolsas y restos orgánicos en la arena.",
-    "Miles de personas pasaron el 25 de diciembre en la playa Agua Dulce, en Chorrillos y dejaron el balneario completamente contaminado .",
-    "Como ya es tradición, por la celebración de Navidad , familias limeñas y del interior del país acudieron, desde tempranas horas de la mañana, a la popular playa ."
-   ],
-   "datos": [
-    {
-     "v": "32 °C",
-     "t": "temperatura",
-     "c": "El calor se hizo sentir con fuerza durante el día, cuando la temperatura alcanzó los 32 °C."
-    },
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Miles de personas pasaron el 25 de diciembre en la playa Agua Dulce, en Chorrillos y dejaron el balneario completamente contaminado ."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "7b15b95aa0",
    "sector": "politica",
    "titulo": "Convocatoria de empleo CAS 2027: Sunarp busca egresados y titulados para el próximo año",
@@ -1839,62 +2248,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "c1136fa37c",
-   "sector": "coyuntura",
-   "titulo": "Ciudad Sagrada de Caral contará con siete policías de forma permanente para proteger el patrimonio, visitantes y trabajadores del complejo",
-   "resumen": "El Ministerio del Interior dispuso la instalación de un destacamento de la PNP integrado por un oficial y seis suboficiales",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/26/ciudad-sagrada-de-caral-contara-con-siete-policias-de-forma-permanente-para-proteger-el-patrimonio-visitantes-y-trabajadores-del-complejo/",
-   "fecha": "2026-12-26T02:28:14Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/BWLEOE5BBREVZHZUVLLP4TBNHY.jpeg?auth=963f32dd0f1c2fb3a7ec1f157c355f80ac04bfd16b80d158c9fca6cbaae3b9b4&smart=true&width=1375&height=1204",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/26/ciudad-sagrada-de-caral-contara-con-siete-policias-de-forma-permanente-para-proteger-el-patrimonio-visitantes-y-trabajadores-del-complejo/",
-   "sintesis": "El Ministerio del Interior dispuso la instalación de un destacamento de la PNP integrado por un oficial y seis suboficiales La disposición llega después de las denuncias sobre ocupaciones ilegales, daños al terreno y presuntas organizaciones vinculadas al tráfico de terrenos.",
-   "puntos": [
-    "El Ministerio del Interior dispuso la instalación de un destacamento de la PNP integrado por un oficial y seis suboficiales",
-    "La disposición llega después de las denuncias sobre ocupaciones ilegales, daños al terreno y presuntas organizaciones vinculadas al tráfico de terrenos.",
-    "La arqueóloga Ruth Shady había advertido sobre la falta de resguardo en el valle de Supe."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "5d9174a05e",
-   "sector": "coyuntura",
-   "titulo": "MTC rehabilita tránsito vehicular en la Carretera Central tras huaico en Huarochirí que bloqueó tramo de la vía",
-   "resumen": "Esta situación ha perjudicó a conductores y pasajeros que no han podido alimentarse y solo consiguieron agua en una bodega. Desde el Ministerio de Transportes y Comunicaciones indicaron que, de momento, se trata de un carril habilitado.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/lima/actualidad/mtc-rehabilita-transito-vehicular-en-la-carretera-central-tras-huaico-en-huarochiri-que-bloqueo-tramo-de-la-via-noticia-1724420",
-   "fecha": "2026-12-26T02:27:09Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/25/145214_1942656.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/lima/actualidad/mtc-rehabilita-transito-vehicular-en-la-carretera-central-tras-huaico-en-huarochiri-que-bloqueo-tramo-de-la-via-noticia-1724420",
-   "sintesis": "Esta situación ha perjudicó a conductores y pasajeros que no han podido alimentarse y solo consiguieron agua en una bodega. Desde el Ministerio de Transportes y Comunicaciones indicaron que, de momento, se trata de un carril habilitado.",
-   "puntos": [
-    "Esta situación ha perjudicó a conductores y pasajeros que no han podido alimentarse y solo consiguieron agua en una bodega.",
-    "Desde el Ministerio de Transportes y Comunicaciones indicaron que, de momento, se trata de un carril habilitado.",
-    "Tras casi 22 horas de bloqueo, el tránsito vehicular en la Carretera Central fue restablecido en un carril, luego de que un huaico bloqueara el kilómetro 95 de la Carretera Central . y generara una larga fila de vehículos."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "ed2d538e9b",
    "sector": "mundo",
    "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
@@ -1921,46 +2274,6 @@
     "A última hora del jueves, el presidente de Estados Unidos, Donald Trump, dijo: \"La firmaré\", después de que el Congreso aprobara la legislación a principios de semana."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "33352cfd39",
-   "sector": "economia",
-   "titulo": "El adulto mayor de Texas que causó conmoción por trabajar hasta 14 horas diarias para cubrir los gastos médicos de su esposa: usuarios reúnen casi $1 millón",
-   "resumen": "La labor de este anciano de 81 años ocasionó que su comunidad le apoye económicamente.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/usa/local-us/el-adulto-mayor-de-texas-que-causo-conmocion-por-trabajar-hasta-14-horas-diarias-para-cubrir-los-gastos-medicos-de-su-esposa-usuarios-reunen-casi-1-millon-nnda-nnrt-noticia/",
-   "fecha": "2026-12-26T02:17:31Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/NT7HVORNSJFKXNWA7X5IWXBIXI.jpg?auth=ac03bad0abd8bf5c646d23bc031345b75ee3c212085f90fc059afe197f996c21&smart=true&width=2400&height=1600",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "La labor de este anciano de 81 años ocasionó que su comunidad le apoye económicamente. Don Johnson , un anciano de 81 años que reside en el área de Dallas Fort-Worth, jamás imaginó que su ardua labor le generaría una gran recompensa.",
-   "puntos": [
-    "La labor de este anciano de 81 años ocasionó que su comunidad le apoye económicamente.",
-    "Don Johnson , un anciano de 81 años que reside en el área de Dallas Fort-Worth, jamás imaginó que su ardua labor le generaría una gran recompensa.",
-    "A esta edad, lo ideal es que pueda disfrutar de su vejez en compañía de su familia, pero este hombre decidió seguir trabajando con un propósito: cubrir los gastos médicos de su esposa, quien padece de cáncer."
-   ],
-   "datos": [
-    {
-     "v": "1 millón",
-     "t": "escala",
-     "c": "…los gastos médicos de su esposa: usuarios reúnen casi $1 millón."
-    },
-    {
-     "v": "81 años",
-     "t": "cantidad",
-     "c": "La labor de este anciano de 81 años ocasionó que su comunidad le apoye económicamente.."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/usa/local-us/el-adulto-mayor-de-texas-que-causo-conmocion-por-trabajar-hasta-14-horas-diarias-para-cubrir-los-gastos-medicos-de-su-esposa-usuarios-reunen-casi-1-millon-nnda-nnrt-noticia/"
   },
   {
    "id": "7fc440aa1a",
@@ -2182,56 +2495,6 @@
    "acceso": "restringido"
   },
   {
-   "id": "c4f0f7430d",
-   "sector": "salud",
-   "titulo": "Confirman el fallecimiento de una segunda obstetra por dengue en el norte del país",
-   "resumen": "Este trágico suceso ocurre a tan solo tres días del fallecimiento de otra integrante del gremio, una profesional de 35 años que perdió la vida el pasado 22 de diciembre en la región de Lambayeque.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/peru/actualidad/confirman-el-fallecimiento-de-una-segunda-obstetra-por-dengue-en-el-norte-del-pais-noticia-1724415",
-   "fecha": "2026-12-26T01:35:30Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/25/165816_1942643.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/peru/actualidad/confirman-el-fallecimiento-de-una-segunda-obstetra-por-dengue-en-el-norte-del-pais-noticia-1724415",
-   "sintesis": "Este trágico suceso ocurre a tan solo tres días del fallecimiento de otra integrante del gremio, una profesional de 35 años que perdió la vida el pasado 22 de diciembre en la región de Lambayeque. Compartir Actualidad Share Ante el agravamiento de la situación epidemiológica, la decana nacional del Colegio de Obstetras del Perú, obstetra Gloria Marlene Moreno Ponce, expresó su profunda preocupación por el impacto del brote en el personal asistencial.",
-   "puntos": [
-    "Este trágico suceso ocurre a tan solo tres días del fallecimiento de otra integrante del gremio, una profesional de 35 años que perdió la vida el pasado 22 de diciembre en la región de Lambayeque.",
-    "Compartir Actualidad Share Ante el agravamiento de la situación epidemiológica, la decana nacional del Colegio de Obstetras del Perú, obstetra Gloria Marlene Moreno Ponce, expresó su profunda preocupación por el impacto del brote en el personal asistencial.",
-    "La víctima fue una obstetra de 48 años, identificada como Verónica Angélica Arana Gastelo de Paredes, cuyo deceso se registró este 25 de diciembre en las instalaciones del Hospital de Apoyo Tomás Lafora, ubicado en el distrito de Guadalupe, provincia de Pacasmayo, en la región de La Libertad."
-   ],
-   "datos": [
-    {
-     "v": "35 años",
-     "t": "cantidad",
-     "c": "…de otra integrante del gremio, una profesional de 35 años que perdió la vida el pasado 22 de diciembre en la región…"
-    },
-    {
-     "v": "48 años",
-     "t": "cantidad",
-     "c": "La víctima fue una obstetra de 48 años, identificada como Verónica Angélica Arana Gastelo de…"
-    },
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "…una profesional de 35 años que perdió la vida el pasado 22 de diciembre en la región de Lambayeque.."
-    },
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "…Arana Gastelo de Paredes, cuyo deceso se registró este 25 de diciembre en las instalaciones del Hospital de Apoyo Tomás Lafora…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "4fff7acac3",
    "sector": "mundo",
    "titulo": "Ataques aéreos israelíes en Gaza golpean edificios residenciales en tres localidades",
@@ -2269,7 +2532,7 @@
   {
    "id": "cbd20c3752",
    "sector": "mundo",
-   "titulo": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles luego de la tregua por Navidad",
+   "titulo": "El alcalde de Kiev dice que la capital de Ucrania ha sido atacada con misiles tras la tregua por Navidad",
    "resumen": "Ucrania y Rusia habían denunciado violaciones al cese al fuego de 48 horas, el primero de tres pactados con la intermediación de Estados Unidos",
    "fuente": "El País América",
    "url": "https://elpais.com/internacional/2026-12-26/el-alcalde-de-kiev-dice-que-la-capital-de-ucrania-ha-sido-atacada-con-misiles-luego-de-la-tregua-por-navidad.html",
@@ -2447,32 +2710,6 @@
    "sintesis": "El Produce señala que los peces varados en playas del litoral no deben consumirse porque se desconoce su efecto en la salud de las personas.",
    "puntos": [
     "El Produce señala que los peces varados en playas del litoral no deben consumirse porque se desconoce su efecto en la salud de las personas."
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "052f73d40d",
-   "sector": "economia",
-   "titulo": "China advierte que restricciones de EE.UU. a los chips provocarían “caos”",
-   "resumen": "China advirtió que responderá a las nuevas restricciones de Estados Unidos sobre las exportaciones de chips y aseguró que su aplicación podría generar fuertes alteraciones en las cadenas globales de suministro.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mundo/internacional/china-advierte-que-restricciones-de-eeuu-a-los-chips-provocarian-caos-noticia/",
-   "fecha": "2026-12-26T00:55:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/EYTV6ROSLJADRN6CRFW6YYF6MU.jpg?auth=eeb9abd0caa5543ad28d62168fb62aef422ebf5b67e9dfbd53af27bea57d7eb0&smart=true&width=4480&height=2984",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mundo/internacional/china-advierte-que-restricciones-de-eeuu-a-los-chips-provocarian-caos-noticia/",
-   "sintesis": "China advirtió que responderá a las nuevas restricciones de Estados Unidos sobre las exportaciones de chips y aseguró que su aplicación podría generar fuertes alteraciones en las cadenas globales de suministro.",
-   "puntos": [
-    "China advirtió que responderá a las nuevas restricciones de Estados Unidos sobre las exportaciones de chips y aseguró que su aplicación podría generar fuertes alteraciones en las cadenas globales de suministro."
    ],
    "acceso": "restringido"
   },
@@ -2668,56 +2905,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "f1ed3f607c",
-   "sector": "economia",
-   "titulo": "Compras de último minuto: las tendencias de compra online en diciembre",
-   "resumen": "¿Quiénes gastan más? Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/",
-   "fecha": "2026-12-26T00:22:47Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/HKZOSW7UIVDNDJAM43E4UOIPS4.jpg?auth=8c9e8d6657ee77f2629524e14fa903defcaa5f018c6c9b151aab641cea23089c&smart=true&width=1500&height=1000",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/empresas/compras-de-ultimo-minuto-en-navidad-2026-las-tendencias-de-compra-online-noticia/",
-   "sintesis": "Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos. Las compras de fin de año ya dinamizan el comercio y movilizan la demanda de distintas categorías.",
-   "puntos": [
-    "Mercado Libre detalló a Gestión las formas de pago, según rango de edad y qué productos son los más pedidos.",
-    "Las compras de fin de año ya dinamizan el comercio y movilizan la demanda de distintas categorías.",
-    "Esta temporada se desarrolla en un contexto extraordinario en el que las familias prestan atención a sus presupuestos y consideran distintos factores al planificar sus gastos, entre ellos al Fenómeno de El Niño."
-   ],
-   "datos": [
-    {
-     "v": "S/ 400",
-     "t": "monto",
-     "c": "El ticket promedio alcanza los S/ 400, una cifra superior a la registrada en otros meses del año."
-    },
-    {
-     "v": "80%",
-     "t": "porcentaje",
-     "c": "Según datos de Mercado Libre, el 80% de las ventas navideñas se concentra a lo largo de…"
-    },
-    {
-     "v": "6%",
-     "t": "porcentaje",
-     "c": "…diciembre y los días 23 y 24 representan, por sí solos, el 6% del total de las ventas de la campaña, una muestra del…"
-    },
-    {
-     "v": "20%",
-     "t": "porcentaje",
-     "c": "No obstante, frente al año anterior, el gasto por usuario se redujo 20%.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "71453bf1ea",
    "sector": "mundo",
    "titulo": "Explosiones en Ucrania tras fin de la tregua por Navidad con Rusia",
@@ -2856,68 +3043,6 @@
    "acceso": "sin_verificar"
   },
   {
-   "id": "9c1bc9c887",
-   "sector": "economia",
-   "titulo": "Callao y el plan que le cambiará el rostro: nuevas zonificaciones y más de 20 proyectos",
-   "resumen": "Desde hace varios años, el Callao experimenta una serie de transformaciones en sus dinámicas urbanas, logísticas y de transporte, derivadas de las megainversiones que viene recibiendo en el sector aeroportuario (nuevo Aeropuerto Internacional Jorge Chávez y los proyectos de…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/callao-alista-nueva-zonificacion-integral-y-atrae-mas-de-20-proyectos-industriales-y-logisticos-noticia/",
-   "fecha": "2026-12-25T23:46:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/L3PSGL7YEVFQ5A637XC7PSKW7Q.jpg?auth=700f8b92df483b0ce9e570be6a291f6b6fa229f2d94c4f4dafad140761099d20&smart=true&width=900&height=504",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/empresas/callao-alista-nueva-zonificacion-integral-y-atrae-mas-de-20-proyectos-industriales-y-logisticos-noticia/",
-   "sintesis": "Desde hace varios años, el Callao experimenta una serie de transformaciones en sus dinámicas urbanas, logísticas y de transporte, derivadas de las megainversiones que viene recibiendo en el sector aeroportuario (nuevo Aeropuerto Internacional Jorge Chávez y los proyectos de ampliación portuaria) y de su ubicación estratégica de cara al mar. En ese contexto, la Municipalidad Provincial del Callao impulsa cambios urbanísticos para ordenar el uso del suelo y activar una serie de oportunidades económicas, en una visión al 2040 que el alcalde César Pérez comparte con Gestión.",
-   "puntos": [
-    "Desde hace varios años, el Callao experimenta una serie de transformaciones en sus dinámicas urbanas, logísticas y de transporte, derivadas de las megainversiones que viene recibiendo en el sector aeroportuario (nuevo Aeropuerto Internacional Jorge Chávez y los proyectos de ampliación portuaria) y de su ubicación estratégica de cara al mar.",
-    "En ese contexto, la Municipalidad Provincial del Callao impulsa cambios urbanísticos para ordenar el uso del suelo y activar una serie de oportunidades económicas, en una visión al 2040 que el alcalde César Pérez comparte con Gestión."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "28dab3aa19",
-   "sector": "economia",
-   "titulo": "¿Redes sociales en alerta? SBS alista acciones legales contra los que creen pánico financiero",
-   "resumen": "El auge de los ciberataques a nivel mundial puede generar un clima de zozobra y llevar a un gran número de usuarios del sistema financiero a decidir retirar su dinero del banco.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/tu-dinero/redes-sociales-en-alerta-sbs-alista-acciones-legales-contra-los-que-creen-panico-financiero-noticia/",
-   "fecha": "2026-12-25T23:45:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/53ZBIHDMOBCK7DTDGAOAZDIQBI.png?auth=8f6302aef38f0e9ad38f352b4398be8d9ef3f35904ca7a8f1d99d010a314cabb&smart=true&width=1672&height=941",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/tu-dinero/redes-sociales-en-alerta-sbs-alista-acciones-legales-contra-los-que-creen-panico-financiero-noticia/",
-   "sintesis": "El auge de los ciberataques a nivel mundial puede generar un clima de zozobra y llevar a un gran número de usuarios del sistema financiero a decidir retirar su dinero del banco. A ello se suman hechos locales, pues el último 20 de diciembre Interbank fue víctima de la amenaza de un ataque potenciado con inteligencia artificial .",
-   "puntos": [
-    "El auge de los ciberataques a nivel mundial puede generar un clima de zozobra y llevar a un gran número de usuarios del sistema financiero a decidir retirar su dinero del banco.",
-    "A ello se suman hechos locales, pues el último 20 de diciembre Interbank fue víctima de la amenaza de un ataque potenciado con inteligencia artificial .",
-    "A propósito de ese hecho, la Comisión de Banca, Finanzas e Inteligencia Financiera de la Cámara de Diputados citó a los representantes de la Superintendencia de Banca, Seguros y AFP (SBS), del Banco Central de Reserva del Perú (BCRP) y de Indecopi."
-   ],
-   "datos": [
-    {
-     "v": "20 de diciembre",
-     "t": "fecha",
-     "c": "A ello se suman hechos locales, pues el último 20 de diciembre Interbank fue víctima de la amenaza de un ataque…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "95cb2c1271",
    "sector": "investigacion",
    "titulo": "PNP emite comunicado sobre ataque a puesto de vigilancia fronteriza San Fernando en Loreto",
@@ -2942,61 +3067,6 @@
     "La Policía Nacional del Perú (PNP) dispuso el inicio de investigaciones y operaciones de inteligencia y patrullaje para identificar, ubicar y capturar a los responsables del ataque registrado en la noche del jueves 24 contra el Puesto de Vigilancia de Frontera (PVF) San…"
    ],
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "2620adf18b",
-   "sector": "economia",
-   "titulo": "Bono FEN de S/500: cómo saber si tu hogar fue incluido en la lista de beneficiarios y dónde consultar",
-   "resumen": "Conoce cómo verificar si tu hogar recibirá el Bono FEN de S/500, cuáles son los requisitos, dónde consultar con DNI y cuándo se realizarán los dos pagos.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/bono-fen-de-s500-como-saber-si-tu-hogar-fue-incluido-en-la-lista-de-beneficiarios-y-donde-consultar-nnda-nnrt-noticia/",
-   "fecha": "2026-12-25T23:30:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/4BP5YUJEZ5FKBJ7O3BNDOD5PJE.jpg?auth=739fcd64f723b705b7e1178847d095bb8f2cb0292745f48a2e625f5423445777&smart=true&width=1200&height=750",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/respuestas/bono-fen-de-s500-como-saber-si-tu-hogar-fue-incluido-en-la-lista-de-beneficiarios-y-donde-consultar-nnda-nnrt-noticia/",
-   "sintesis": "Conoce cómo verificar si tu hogar recibirá el Bono FEN de S/500, cuáles son los requisitos, dónde consultar con DNI y cuándo se realizarán los dos pagos. El Gobierno peruano aprobó el Bono Extraordinario de Atención a Familias Damnificadas de S/500 , destinado a los hogares que sufrieron daños por las intensas lluvias, inundaciones y movimientos en masa relacionados con el fenómeno El Niño 2026-2027 .",
-   "puntos": [
-    "Conoce cómo verificar si tu hogar recibirá el Bono FEN de S/500, cuáles son los requisitos, dónde consultar con DNI y cuándo se realizarán los dos pagos.",
-    "El Gobierno peruano aprobó el Bono Extraordinario de Atención a Familias Damnificadas de S/500 , destinado a los hogares que sufrieron daños por las intensas lluvias, inundaciones y movimientos en masa relacionados con el fenómeno El Niño 2026-2027 .",
-    "El subsidio será entregado por única vez al jefe o jefa de cada familia que cumpla las condiciones establecidas en la normativa."
-   ],
-   "datos": [
-    {
-     "v": "S/500",
-     "t": "monto",
-     "c": "Bono FEN de S/500: cómo saber si tu hogar fue incluido en la lista de beneficiarios y dónde consultar."
-    },
-    {
-     "v": "S/300",
-     "t": "monto",
-     "c": "El primero será de S/300, una vez aprobado el padrón de beneficiarios y dentro de…"
-    },
-    {
-     "v": "S/200",
-     "t": "monto",
-     "c": "…hábiles establecidos por el Gobierno; el segundo será de S/200 y deberá entregarse dentro de los 30 días calendario…"
-    },
-    {
-     "v": "10 días",
-     "t": "cantidad",
-     "c": "…vez aprobado el padrón de beneficiarios y dentro de los 10 días hábiles establecidos por el Gobierno; el segundo será de…"
-    },
-    {
-     "v": "30 días",
-     "t": "cantidad",
-     "c": "…el segundo será de S/200 y deberá entregarse dentro de los 30 días calendario posteriores al primer pago."
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "2622ef2e30",
@@ -3174,93 +3244,6 @@
    "acceso": "sin_verificar"
   },
   {
-   "id": "f73230c718",
-   "sector": "economia",
-   "titulo": "¿Ya salió el padrón del Bono FEN 2026? Así puedes consultar la lista de beneficiarios con tu DNI y verificar si recibirás el pago",
-   "resumen": "Conozca si ya salió el padrón del Bono FEN 2026 y cómo consultar la lista de beneficiarios con su DNI. Revise el estado del subsidio y las fechas confirmadas de pago.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/ya-salio-el-padron-del-bono-fen-2026-asi-puedes-consultar-la-lista-de-beneficiarios-con-tu-dni-y-verificar-si-recibiras-el-pago-nnda-nnrt-noticia/",
-   "fecha": "2026-12-25T23:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/OOCUT3BJHJBM5A2NR64YB555UY.png?auth=6091441e626475b76037de3b2b4a2b37c6cca952d403e242873a9fa643477316&smart=true&width=2320&height=1320",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/respuestas/ya-salio-el-padron-del-bono-fen-2026-asi-puedes-consultar-la-lista-de-beneficiarios-con-tu-dni-y-verificar-si-recibiras-el-pago-nnda-nnrt-noticia/",
-   "sintesis": "Conozca si ya salió el padrón del Bono FEN 2026 y cómo consultar la lista de beneficiarios con su DNI. Revise el estado del subsidio y las fechas confirmadas de pago.",
-   "puntos": [
-    "Conozca si ya salió el padrón del Bono FEN 2026 y cómo consultar la lista de beneficiarios con su DNI.",
-    "Revise el estado del subsidio y las fechas confirmadas de pago."
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "80758f12da",
-   "sector": "economia",
-   "titulo": "Gobierno prepara puente aéreo para evacuar a pasajeros varados en Arequipa",
-   "resumen": "El Gobierno prepara un puente aéreo con dos helicópteros para evacuar a las personas que permanecen varadas en la Panamericana Sur, entre los sectores de Ático y Ocoña, en Arequipa.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/peru/mindef-gobierno-prepara-puente-aereo-para-evacuar-a-pasajeros-varados-en-arequipa-noticia/",
-   "fecha": "2026-12-25T22:56:27Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/G2S7L24T4ZHH3GEEQNYOKNBCM4.jpg?auth=d8dbf89798ee4c7fc6ac8bada251c89dad8ba4d4c000fc2ca6ed50949b1f020a&smart=true&width=1600&height=1007",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/peru/mindef-gobierno-prepara-puente-aereo-para-evacuar-a-pasajeros-varados-en-arequipa-noticia/",
-   "sintesis": "El Gobierno prepara un puente aéreo con dos helicópteros para evacuar a las personas que permanecen varadas en la Panamericana Sur, entre los sectores de Ático y Ocoña, en Arequipa.",
-   "puntos": [
-    "El Gobierno prepara un puente aéreo con dos helicópteros para evacuar a las personas que permanecen varadas en la Panamericana Sur, entre los sectores de Ático y Ocoña, en Arequipa."
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "ba2265bd11",
-   "sector": "economia",
-   "titulo": "En medio de ampliaciones, estos son los nuevos malls que Lima recibirá al 2030",
-   "resumen": "JLL afirmó que en el corto plazo, entre el 2027 y el 2028, la mayoría de operadores de centros comerciales visualizan la ampliación de estos establecimientos, estimando que en construcción bajo esta modalidad se generarán 80,400 m2 de área arrendable.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/empresas/san-isidro-y-sjl-se-alistan-para-recibir-nuevos-malls-en-los-proximos-cinco-anos-nuevas-ampliaciones-tambien-se-avecinan-noticia/",
-   "fecha": "2026-12-25T22:56:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/WTMHWCROO5HY7MJ5LAMT7HKPJI.jpg?auth=a44ccf9db00b3e16559283f3d462da8541836ead4caa2ae286e8b2429b6f23bd&smart=true&width=1200&height=826",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/empresas/san-isidro-y-sjl-se-alistan-para-recibir-nuevos-malls-en-los-proximos-cinco-anos-nuevas-ampliaciones-tambien-se-avecinan-noticia/",
-   "sintesis": "JLL afirmó que en el corto plazo, entre el 2027 y el 2028, la mayoría de operadores de centros comerciales visualizan la ampliación de estos establecimientos, estimando que en construcción bajo esta modalidad se generarán 80,400 m2 de área arrendable. La oferta de centros comerciales en Lima atraviesa una etapa de reconfiguración, marcada por la incorporación de nuevos formatos, la concentración de activos en los principales operadores y una menor disponibilidad de espacios comerciales que obliga a la reconversión de áreas.",
-   "puntos": [
-    "JLL afirmó que en el corto plazo, entre el 2027 y el 2028, la mayoría de operadores de centros comerciales visualizan la ampliación de estos establecimientos, estimando que en construcción bajo esta modalidad se generarán 80,400 m2 de área arrendable.",
-    "La oferta de centros comerciales en Lima atraviesa una etapa de reconfiguración, marcada por la incorporación de nuevos formatos, la concentración de activos en los principales operadores y una menor disponibilidad de espacios comerciales que obliga a la reconversión de áreas."
-   ],
-   "datos": [
-    {
-     "v": "51%",
-     "t": "porcentaje",
-     "c": "…(Grupo Intercorp) concentran en conjunto la operación del 51% del GLA (área arrendable) total de la capital, con 26…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "2035ab43b5",
    "sector": "mundo",
    "titulo": "La historia sobre un acto de bondad que se hizo viral la Navidad pasada (y cómo siguieron sus vidas)",
@@ -3382,6 +3365,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/mundo/actualidad/donald-trump-envio-un-saludo-navideno-y-critico-a-estados-democratas-por-la-criminalidad-y-la-inmigracion-ilegal-noticia-1724398",
    "sintesis": "Donald Trump difundió un mensaje navideño en el que felicitó a los estadounidenses, pero excluyó a quienes cometen delitos. El presidente de Estados Unidos, Donald Trump , felicitó este viernes a los estadounidenses, con algunas excepciones, con motivo de la Navidad, y criticó a estados demócratas por el nivel de \"delincuencia \" en sus calles y por los \"inmigrantes ilegales fuera de control\".",
    "puntos": [
     "Donald Trump difundió un mensaje navideño en el que felicitó a los estadounidenses, pero excluyó a quienes cometen delitos.",
@@ -3395,8 +3379,7 @@
      "c": "Atribuyó además la derrota de los republicanos en las elecciones legislativas del 3 de noviembre a que su nombre no estaba en la papeleta."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/donald-trump-envio-un-saludo-navideno-y-critico-a-estados-democratas-por-la-criminalidad-y-la-inmigracion-ilegal-noticia-1724398"
+   "acceso": "abierto"
   },
   {
    "id": "c178f5cf2c",
@@ -4279,7 +4262,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/25/espanol/mundo/papa-leon-mensaje-navideno.html",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "acceso": "sin_verificar"
   },
   {
@@ -4931,6 +4914,43 @@
    "acceso": "abierto"
   },
   {
+   "id": "ea312a889d",
+   "sector": "mundo",
+   "titulo": "Caricatura diaria: viernes 25 de diciembre",
+   "resumen": "Un dibujo que habla de las últimas noticias y acontecimientos.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/cartoons/daily-cartoon/friday-december-25th-partridge-in-a-pear-tree",
+   "fecha": "2026-12-25T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/cartoons/6b284830fd98f20819a4d1de/master/pass/A62467.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Daily Cartoon: Friday, December 25th",
+   "traducido": true,
+   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/friday-december-25th-partridge-in-a-pear-tree",
+   "sintesis": "Glenn and Colin Nissan’s Daily Cartoon riffs on the length of the song “The Twelve Days of Christmas.” Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Friday, December 25th By E.",
+   "puntos": [
+    "Glenn and Colin Nissan’s Daily Cartoon riffs on the length of the song “The Twelve Days of Christmas.”",
+    "Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Friday, December 25th By E.",
+    "Glenn and Colin Nissan December 25, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared)."
+   ],
+   "datos": [
+    {
+     "v": "25 de diciembre",
+     "t": "fecha",
+     "c": "Caricatura diaria: viernes 25 de diciembre."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "b6ba95788c",
    "sector": "mundo",
    "titulo": "Nuevo baile, de TikTok a Primordial, en el Lincoln Center",
@@ -4987,43 +5007,6 @@
     "At forty-one, he is still an élite player with an unmatched understanding of the game.",
     "Can he help the Philadelphia 76ers win a championship?",
     "By Reeves Wiedeman December 25, 2026 “It’s the best-value contract of all time,” Mike Gansey, the Sixers’ president of basketball operations, said of James agreeing to play for a minimum salary."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "ea312a889d",
-   "sector": "mundo",
-   "titulo": "Caricatura diaria: viernes 25 de diciembre",
-   "resumen": "Un dibujo que habla de las últimas noticias y acontecimientos.",
-   "fuente": "The New Yorker",
-   "url": "https://www.newyorker.com/cartoons/daily-cartoon/friday-december-25th-partridge-in-a-pear-tree",
-   "fecha": "2026-12-25T11:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://media.newyorker.com/cartoons/6b284830fd98f20819a4d1de/master/pass/A62467.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "titulo_original": "Daily Cartoon: Friday, December 25th",
-   "traducido": true,
-   "url_medio": "https://www.newyorker.com/cartoons/daily-cartoon/friday-december-25th-partridge-in-a-pear-tree",
-   "sintesis": "Glenn and Colin Nissan’s Daily Cartoon riffs on the length of the song “The Twelve Days of Christmas.” Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Friday, December 25th By E.",
-   "puntos": [
-    "Glenn and Colin Nissan’s Daily Cartoon riffs on the length of the song “The Twelve Days of Christmas.”",
-    "Search Search Open Navigation Menu Menu The New Yorker Daily Cartoon Daily Cartoon: Friday, December 25th By E.",
-    "Glenn and Colin Nissan December 25, 2026 Save this story Save this story Save this story Save this story More Humor and Cartoons A word from the next President (self-declared)."
-   ],
-   "datos": [
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "Caricatura diaria: viernes 25 de diciembre."
-    }
    ],
    "acceso": "abierto"
   },
@@ -5115,7 +5098,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/25/espanol/negocios/chobani-cero-azucar-demanda.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "sintesis": "Cómo un yogur muy dulce generó una oleada de demandas The New York Times",
    "puntos": [
     "Cómo un yogur muy dulce generó una oleada de demandas The New York Times"
@@ -5391,7 +5374,7 @@
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/25/espanol/cultura/mejores-libros-2026.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "sintesis": "100 libros destacados de 2026 The New York Times",
    "puntos": [
     "100 libros destacados de 2026 The New York Times"
@@ -5686,12 +5669,12 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/videos/2026-12-25/de-las-50000-bombillas-del-arbol-del-rockefeller-center-a-las-fiestas-en-guerra-de-ucrania-las-luces-de-navidad-por-el-mundo.html",
    "sintesis": "Un recorrido por las calles de distintos países que se iluminan con motivo de las celebraciones navideñas para despedir 2026",
    "puntos": [
     "Un recorrido por las calles de distintos países que se iluminan con motivo de las celebraciones navideñas para despedir 2026"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://elpais.com/videos/2026-12-25/de-las-50000-bombillas-del-arbol-del-rockefeller-center-a-las-fiestas-en-guerra-de-ucrania-las-luces-de-navidad-por-el-mundo.html"
+   "acceso": "sin_verificar"
   },
   {
    "id": "4316d6e193",
@@ -5936,46 +5919,6 @@
    ],
    "acceso": "abierto",
    "url_medio": "https://rpp.pe/futbol/mundial-2026/cristiano-ronaldo-kylian-mbappe-va-por-el-registro-goleador-de-cristiano-noticia-1724319"
-  },
-  {
-   "id": "9f5602a73d",
-   "sector": "mundo",
-   "titulo": "Ucrania y Rusia: la tregua navideña se mantiene pese a incidentes",
-   "resumen": "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navideña-se-mantiene-pese-a-incidentes/a-80293706?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-25T00:35:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80293094_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/ucrania-y-rusia-la-tregua-navide%C3%B1a-se-mantiene-pese-a-incidentes/a-80293706",
-   "sintesis": "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa. La tregua comenzó a las 21H01 GMT del miércoles y debe durar hasta la misma hora del viernes 25 de diciembre.",
-   "puntos": [
-    "Es la primera de tres treguas acordadas entre Moscú, Kiev y Washington con motivo de las fiestas de fin de año, casi cinco años después del inicio de la invasión rusa.",
-    "La tregua comenzó a las 21H01 GMT del miércoles y debe durar hasta la misma hora del viernes 25 de diciembre.",
-    "El presidente ucraniano, Volodimir Zelenski, afirmó que globalmente la situación se mantuvo tranquila, aunque señaló algunas violaciones de la tregua por parte rusa."
-   ],
-   "datos": [
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "La tregua comenzó a las 21H01 GMT del miércoles y debe durar hasta la misma hora del viernes 25 de diciembre."
-    },
-    {
-     "v": "7 de enero",
-     "t": "fecha",
-     "c": "Zelenski propuso este jueves extender \"sin interrupción\" hasta el 7 de enero incluido la actual tregua de 48 horas con Rusia.."
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "8df6a977a8",
@@ -6621,6 +6564,33 @@
    "url_medio": "https://www.infobae.com/peru/deportes/2026/12/24/universitario-ficho-a-joven-delantero-de-la-liga-1-este-sera-su-plan-para-el-2027/"
   },
   {
+   "id": "ba15c2e57f",
+   "sector": "mundo",
+   "titulo": "Deberíamos tratar el divorcio como la tragedia que es - The New York Times",
+   "resumen": "Deberíamos tratar el divorcio como la tragedia que es The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQOHgxaEM5MFRQdmdxZXZxOEdSSnNwV3dkX1k5ME5XSnZZRERBWjdUeTJ2Z1RlcmRwbTN6cWJ4S1FXdVFEQ0hiT2VncXpmX0ttU1I4bmc3dU9Jc2hkMEdWREx4VlEteGY2bDdaWURZLVpzckpMZVVIemRCZnMtczlyT0hpR1E0R1pjekJsVmhMQzVJM0piZUZocFVCZDdLQQ?oc=5",
+   "fecha": "2026-12-24T17:38:14Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/opinion/divorcio-matrimonio-fiestas-separacion.html",
+   "sintesis": "Deberíamos tratar el divorcio como la tragedia que es The New York Times",
+   "puntos": [
+    "Deberíamos tratar el divorcio como la tragedia que es The New York Times"
+   ],
+   "acceso": "sin_verificar"
+  },
+  {
    "id": "db5096a43f",
    "sector": "salud",
    "titulo": "Mientras el hospital de Puerto Maldonado se desborda, en Brasil alertan del aumento de pacientes peruanos",
@@ -7043,33 +7013,6 @@
     "The workers had been trapped since early on Tuesday at the San Lorenzo de Luriacani mine in Sorata, 92 miles (150km) north of the country’s administrative capital, La Paz."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "11944efeb7",
-   "sector": "deporte",
-   "titulo": "¡Orgullo peruano! Cuatro paradeportistas nacionales terminan el 2026 en la cima del mundo",
-   "resumen": "El deporte peruano vuelve a destacar en la élite internacional. Daniela Campos, Pilar Jáuregui, Jaquelin Burgos y Giuliana Poveda cerrarán el 2026… The post ¡Orgullo peruano! Cuatro paradeportistas nacionales terminan el 2026 en la cima del mundo appeared first on Caretas .",
-   "fuente": "Caretas",
-   "url": "https://caretas.pe/deportes/orgullo-peruano-cuatro-paradeportistas-nacionales-terminan-el-2026-en-la-cima-del-mundo/",
-   "fecha": "2026-12-24T14:50:29Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/Foto-4-8-1280x720.jpeg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://caretas.pe/deportes/orgullo-peruano-cuatro-paradeportistas-nacionales-terminan-el-2026-en-la-cima-del-mundo/",
-   "sintesis": "El deporte peruano vuelve a destacar en la élite internacional. Cuatro paradeportistas nacionales terminan el 2026 en la cima del mundo appeared first on Caretas .",
-   "puntos": [
-    "El deporte peruano vuelve a destacar en la élite internacional.",
-    "Cuatro paradeportistas nacionales terminan el 2026 en la cima del mundo appeared first on Caretas ."
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "5e53cf9678",
@@ -7589,8 +7532,8 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/mundo/trump-apoyo-onu-deportacion.html",
+   "imagen_intentos": 2,
    "acceso": "sin_verificar"
   },
   {
@@ -7741,33 +7684,6 @@
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "60615bf790",
-   "sector": "mundo",
-   "titulo": "¿Juguetes sexuales? ¿Cerveza? ¿Sardina en lata? Hay un calendario de Adviento para todo - The New York Times",
-   "resumen": "¿Juguetes sexuales? ¿Cerveza? ¿Sardina en lata? Hay un calendario de Adviento para todo The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMGtZME5mSDN2MnpwWGRYb2ZxSkJINkZuZ3RURnBPTVdnS0ROd0ZGVXg0aEM2T0RldFk5elhwSDFMMFktWUI4eHV4OUg4RDVQM2c1dVlVRzJlOVUyMm5HS1o3UXc3NlM0bDhqQWJxOXJPWUI2aElBSVlNNDkxYkg0eGVya0ZaZ3FM?oc=5",
-   "fecha": "2026-12-24T06:00:12Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/estados-unidos/regalos-navidad.html",
-   "imagen_intentos": 5,
-   "sintesis": "Hay un calendario de Adviento para todo The New York Times",
-   "puntos": [
-    "Hay un calendario de Adviento para todo The New York Times"
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "09aae3943c",
@@ -7981,32 +7897,6 @@
     "Samsung Electronics Perú S.A.C. informó a sus usuarios sobre un incidente de seguridad informática que permitió a un tercero no autorizado acceder a una plataforma de trabajo utilizada por la compañía y descargar archivos que contenían información personal de algunos clientes."
    ],
    "acceso": "restringido"
-  },
-  {
-   "id": "2a4f2df2e5",
-   "sector": "investigacion",
-   "titulo": "Mincetur fiscaliza taxis en el aeropuerto Jorge Chávez para proteger a turistas",
-   "resumen": "El Ministerio de Comercio Exterior y Turismo (Mincetur), en coordinación con la Autoridad de Transporte Urbano para Lima y Callao (ATU), la Policía Nacional del Perú (PNP) y el Ministerio Público, realizó un operativo de fiscalización del servicio de taxi en el Aeropuerto…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-mincetur-fiscaliza-taxis-el-aeropuerto-jorge-chavez-para-proteger-a-turistas-1104919.aspx",
-   "fecha": "2026-12-24T03:00:12Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/23/001342379W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El Ministerio de Comercio Exterior y Turismo (Mincetur), en coordinación con la Autoridad de Transporte Urbano para Lima y Callao (ATU), la Policía Nacional del Perú (PNP) y el Ministerio Público, realizó un operativo de fiscalización del servicio de taxi en el Aeropuerto…",
-   "puntos": [
-    "El Ministerio de Comercio Exterior y Turismo (Mincetur), en coordinación con la Autoridad de Transporte Urbano para Lima y Callao (ATU), la Policía Nacional del Perú (PNP) y el Ministerio Público, realizó un operativo de fiscalización del servicio de taxi en el Aeropuerto…"
-   ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-mincetur-fiscaliza-taxis-el-aeropuerto-jorge-chavez-para-proteger-a-turistas-1104919.aspx"
   },
   {
    "id": "b3d869525d",
@@ -8679,46 +8569,6 @@
    "acceso": "abierto"
   },
   {
-   "id": "91e0219dec",
-   "sector": "salud",
-   "titulo": "Volver a empezar después de cada inundación",
-   "resumen": "Las inundaciones por El Niño han puesto en riesgo el sustento de muchas familias que dependen de sus pequeños negocios. Una vendedora de tamales y una panadera cuentan cómo intentan recuperar sus ingresos en medio de las deudas y la caída de las ventas. Pese a las pérdidas,…",
-   "fuente": "Salud con Lupa",
-   "url": "https://saludconlupa.com/noticias/volver-a-empezar-despues-de-cada-inundacion/",
-   "fecha": "2026-12-23T17:14:00Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://saludconlupa.com/media/images/scl_negocios_piura_00_portada_mar.6064c2ac.fill-1800x945.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://saludconlupa.com/noticias/volver-a-empezar-despues-de-cada-inundacion/",
-   "sintesis": "Las inundaciones por El Niño han puesto en riesgo el sustento de muchas familias que dependen de sus pequeños negocios. Una vendedora de tamales y una panadera cuentan cómo intentan recuperar sus ingresos en medio de las deudas y la caída de las ventas.",
-   "puntos": [
-    "Las inundaciones por El Niño han puesto en riesgo el sustento de muchas familias que dependen de sus pequeños negocios.",
-    "Una vendedora de tamales y una panadera cuentan cómo intentan recuperar sus ingresos en medio de las deudas y la caída de las ventas.",
-    "Pese a las pérdidas, ninguna ha sido empadronada como afectada."
-   ],
-   "datos": [
-    {
-     "v": "16 años",
-     "t": "cantidad",
-     "c": "Durante 16 años, María sostuvo su negocio con las ventas en la calle y los…"
-    },
-    {
-     "v": "1.500 soles",
-     "t": "cantidad",
-     "c": "Antes ganaba alrededor de 1.500 soles al mes."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "d2883e852c",
    "sector": "salud",
    "titulo": "Vivir con diabetes entre el lodo de Piura",
@@ -8759,6 +8609,46 @@
      "v": "29.519 casos",
      "t": "cantidad",
      "c": "En septiembre de 2026, la Dirección Regional de Salud de Piura reportó 29.519 casos de diabetes en la región."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "91e0219dec",
+   "sector": "salud",
+   "titulo": "Volver a empezar después de cada inundación",
+   "resumen": "Las inundaciones por El Niño han puesto en riesgo el sustento de muchas familias que dependen de sus pequeños negocios. Una vendedora de tamales y una panadera cuentan cómo intentan recuperar sus ingresos en medio de las deudas y la caída de las ventas. Pese a las pérdidas,…",
+   "fuente": "Salud con Lupa",
+   "url": "https://saludconlupa.com/noticias/volver-a-empezar-despues-de-cada-inundacion/",
+   "fecha": "2026-12-23T17:14:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://saludconlupa.com/media/images/scl_negocios_piura_00_portada_mar.6064c2ac.fill-1800x945.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/volver-a-empezar-despues-de-cada-inundacion/",
+   "sintesis": "Las inundaciones por El Niño han puesto en riesgo el sustento de muchas familias que dependen de sus pequeños negocios. Una vendedora de tamales y una panadera cuentan cómo intentan recuperar sus ingresos en medio de las deudas y la caída de las ventas.",
+   "puntos": [
+    "Las inundaciones por El Niño han puesto en riesgo el sustento de muchas familias que dependen de sus pequeños negocios.",
+    "Una vendedora de tamales y una panadera cuentan cómo intentan recuperar sus ingresos en medio de las deudas y la caída de las ventas.",
+    "Pese a las pérdidas, ninguna ha sido empadronada como afectada."
+   ],
+   "datos": [
+    {
+     "v": "16 años",
+     "t": "cantidad",
+     "c": "Durante 16 años, María sostuvo su negocio con las ventas en la calle y los…"
+    },
+    {
+     "v": "1.500 soles",
+     "t": "cantidad",
+     "c": "Antes ganaba alrededor de 1.500 soles al mes."
     }
    ],
    "acceso": "abierto"
@@ -9990,7 +9880,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-/1796766378075408/",
+   "url_medio": "https://www.facebook.com/reel/1796766378075408/",
    "acceso": "sin_verificar"
   },
   {
@@ -10067,7 +9957,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/reel/29977288385224113/",
+   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-advirti/29977288385224113/",
    "acceso": "sin_verificar"
   },
   {
@@ -11177,6 +11067,7 @@
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/iquitos-una-de-las-ciudades-donde-el-calor-cobra-mas-vidas-en-el-peru-afronta-el-nino-sin-estar-preparada/",
    "sintesis": "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta… 908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?",
    "puntos": [
     "En las últimas semanas, la sensación térmica en Iquitos ha alcanzado los 44 °C en medio de un episodio extraordinario de El Niño que se prolongaría hasta…",
@@ -11210,8 +11101,7 @@
      "c": "En Lima, la proporción fue del 0,5 %, mientras que en el conjunto de las ciudades latinoamericanas estudiadas fue de alrededor del 0,67 %."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/iquitos-una-de-las-ciudades-donde-el-calor-cobra-mas-vidas-en-el-peru-afronta-el-nino-sin-estar-preparada/"
+   "acceso": "abierto"
   },
   {
    "id": "ae967d12b7",
@@ -11334,6 +11224,61 @@
    "acceso": "abierto"
   },
   {
+   "id": "bb64d4e174",
+   "sector": "economia",
+   "titulo": "¿Quién manda sobre la riqueza natural de América Latina?",
+   "resumen": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...",
+   "fuente": "Wayka",
+   "url": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/",
+   "fecha": "2026-12-04T21:41:15Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://wayka.pe/wp-content/uploads/2026/12/portadarecursos.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones... Así lo muestra el informe que el Departamento de Estado de Estados Unidos publicó sobre la administración de esos fondos.",
+   "puntos": [
+    "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...",
+    "Así lo muestra el informe que el Departamento de Estado de Estados Unidos publicó sobre la administración de esos fondos.",
+    "El informe guarda un silencio elocuente: no nombra a sus 20 depositantes."
+   ],
+   "datos": [
+    {
+     "v": "61%",
+     "t": "porcentaje",
+     "c": "Según The New York Times , dos comercializadoras, Trafigura y Vitol, aportaron el 61% de los ingresos ."
+    },
+    {
+     "v": "12,260 millones",
+     "t": "escala",
+     "c": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...."
+    },
+    {
+     "v": "111.4 millones de dólares",
+     "t": "escala",
+     "c": "…Cotopaxi, financiada por Trafigura mediante un acuerdo de 111.4 millones de dólares: una línea de crédito de 95 millones para construir y…"
+    },
+    {
+     "v": "95 millones",
+     "t": "escala",
+     "c": "…de 111.4 millones de dólares: una línea de crédito de 95 millones para construir y desarrollar la mina, y 16.4 millones en…"
+    },
+    {
+     "v": "16.4 millones",
+     "t": "escala",
+     "c": "…de 95 millones para construir y desarrollar la mina, y 16.4 millones en deuda convertible en acciones.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/"
+  },
+  {
    "id": "ac46cee8aa",
    "sector": "economia",
    "titulo": "«Al menos el banco ganó dinero»: una filtración revela los entresijos de Deutsche Bank en Brasil",
@@ -11434,6 +11379,34 @@
    "acceso": "abierto"
   },
   {
+   "id": "3bba1baaa2",
+   "sector": "investigacion",
+   "titulo": "Investigación global advierte precariedad, estigma y falta de atención intercultural para mujeres indígenas con VIH en el Perú",
+   "resumen": "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a...",
+   "fuente": "Wayka",
+   "url": "https://wayka.pe/investigacion-global-advierte-precariedad-estigma-y-falta-de-atencion-intercultural-para-mujeres-indigenas-con-vih-en-el-peru/",
+   "fecha": "2026-12-02T21:53:39Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://wayka.pe/wp-content/uploads/2026/12/portadafemucarinap-1024x576.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a... En el Perú, el VIH afecta de manera creciente a jóvenes de pueblos quechuas, aymaras y amazónicos; sin embargo, las mujeres, niñas y diversidades sexuales indígenas continúan invisibilizadas dentro de las políticas públicas de salud.",
+   "puntos": [
+    "El estudio, impulsado en el país por Social Corporation, FENMUCARINAP y Diversidad Wanka junto a...",
+    "En el Perú, el VIH afecta de manera creciente a jóvenes de pueblos quechuas, aymaras y amazónicos; sin embargo, las mujeres, niñas y diversidades sexuales indígenas continúan invisibilizadas dentro de las políticas públicas de salud.",
+    "Así lo advierte el proyecto de investigación participativa “Midiendo los Derechos a la Salud Sexual y Reproductiva (DSSR): respondiendo a las necesidades de las mujeres y niñas indígenas en el Perú” , cuyos hallazgos revelan barreras estructurales, ausencia de confidencialidad y carencia de atención en salud mental en los establecimientos estatales."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://wayka.pe/investigacion-global-advierte-precariedad-estigma-y-falta-de-atencion-intercultural-para-mujeres-indigenas-con-vih-en-el-peru/"
+  },
+  {
    "id": "1f91480382",
    "sector": "salud",
    "titulo": "Metástasis",
@@ -11455,6 +11428,61 @@
    "via": "Google Noticias",
    "url_medio": "https://www.hildebrandtensustrece.com/reportaje/articulo/3157",
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "10acd7e19f",
+   "sector": "salud",
+   "titulo": "Dengue en Perú: aumento de contagios desborda hospitales regionales ya deja 184 víctimas mortales",
+   "resumen": "Por: Silvia Bardales Q. El avance sostenido del dengue en diversas regiones del Perú y...",
+   "fuente": "Wayka",
+   "url": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/",
+   "fecha": "2026-11-26T20:42:55Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://wayka.pe/wp-content/uploads/2026/11/portada-1.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El avance sostenido del dengue en diversas regiones del Perú y... Lejos de tratarse de brotes aislados, los especialistas en salud pública señalan que el virus transmitido por el zancudo Aedes aegypti está poniendo a prueba la capacidad de respuesta del primer nivel de atención y de los hospitales de referencia en el norte y la costa del país, donde la demanda de camas y personal médico supera…",
+   "puntos": [
+    "El avance sostenido del dengue en diversas regiones del Perú y...",
+    "Lejos de tratarse de brotes aislados, los especialistas en salud pública señalan que el virus transmitido por el zancudo Aedes aegypti está poniendo a prueba la capacidad de respuesta del primer nivel de atención y de los hospitales de referencia en el norte y la costa del país, donde la demanda de camas y personal médico supera…",
+    "De acuerdo con los reportes epidemiológicos del Centro Nacional de Epidemiología, Prevención y Control de Enfermedades (CDC Perú) del Ministerio de Salud (Minsa), la curva de contagios mantiene una tendencia ascendente en los departamentos con mayor vulnerabilidad climática e hídrica."
+   ],
+   "datos": [
+    {
+     "v": "62.0 %",
+     "t": "porcentaje",
+     "c": "…con un promedio de 3.1 decesos diarios) se concentra el 62.0 % de todas las víctimas fatales del año (114 casos)."
+    },
+    {
+     "v": "184 víctimas",
+     "t": "cantidad",
+     "c": "Dengue en Perú: aumento de contagios desborda hospitales regionales ya deja 184 víctimas mortales."
+    },
+    {
+     "v": "21.000 casos",
+     "t": "cantidad",
+     "c": "Según el reporte del Minsa, hay más de 21.000 casos registrados hasta la fecha."
+    },
+    {
+     "v": "184 fallecidos",
+     "t": "cantidad",
+     "c": "…(CDC-Minsa) al 25 de noviembre de 2026, el Perú acumula 184 fallecidos por dengue, 124 confirmados y 60 en investigación, tras…"
+    },
+    {
+     "v": "25 días",
+     "t": "cantidad",
+     "c": "…trimestre: solo entre octubre (36 muertes) y los primeros 25 días de noviembre (78 muertes, con un promedio de 3.1 decesos…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://wayka.pe/dengue-en-peru-aumento-de-contagios-desborda-hospitales-regionales-ya-deja-184-victimas-mortales/"
   },
   {
    "id": "bc63135e38",
@@ -11503,6 +11531,7 @@
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://es.mongabay.com/2026/12/dengue-avanza-latinoamerica-el-nino-muertos-millones-casos/",
    "sintesis": "La cantidad de personas contagiadas en todo el continente llega a 2 245 242, de acuerdo con la OPS. Nuevamente Brasil encabeza la lista con más de 1.5 millones de personas; Perú va en segundo lugar, con más de 155 000 según OPS –aunque el Ministerio de Salud peruano habla de casi 200 000 casos–; y Colombia, con más de 122 000.",
    "puntos": [
     "La cantidad de personas contagiadas en todo el continente llega a 2 245 242, de acuerdo con la OPS.",
@@ -11526,8 +11555,7 @@
      "c": "…OPS –aunque el Ministerio de Salud peruano habla de casi 200 000 casos–; y Colombia, con más de 122 000."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://es.mongabay.com/2026/12/dengue-avanza-latinoamerica-el-nino-muertos-millones-casos/"
+   "acceso": "abierto"
   },
   {
    "id": "4de9499586",
@@ -12269,26 +12297,10 @@
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-26T05:18:41Z",
+  "comprobado": "2026-12-26T07:19:26Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-18T19:44:33Z",
-   "fuentes_ok": 28,
-   "fuentes": 28,
-   "nuevas": 381,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": []
-  },
   {
    "t": "2026-12-19T00:26:24Z",
    "fuentes_ok": 28,
@@ -12780,6 +12792,23 @@
    "sin_datos": [
     "OjoPúblico",
     "Wayka"
+   ]
+  },
+  {
+   "t": "2026-12-26T07:17:43Z",
+   "fuentes_ok": 27,
+   "fuentes": 28,
+   "nuevas": 366,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": [
+    "OjoPúblico"
    ]
   }
  ]
