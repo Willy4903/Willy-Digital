@@ -19,9 +19,9 @@ const ql = new Float32Array(16), t3 = new Float32Array(12)
 const dif = (o, i, a, j, b, k) => { const x = -b[k], y = -b[k + 1], z = -b[k + 2], w = b[k + 3], X = a[j], Y = a[j + 1], Z = a[j + 2], W = a[j + 3]; let rx = W * x + X * w + Y * z - Z * y, ry = W * y - X * z + Y * w + Z * x, rz = W * z + X * y - Y * x + Z * w, rw = W * w - X * x - Y * y - Z * z; if (rw < 0) { rx = -rx; ry = -ry; rz = -rz; rw = -rw } const s = hypot(rx, ry, rz), k2 = s > 1e-6 ? 2 * atan2(s, rw) / s : 2; o[i] = rx * k2; o[i + 1] = ry * k2; o[i + 2] = rz * k2 }
 
 // ---------- carga y rasgos de la base ----------
-export function cargarMov(cuerpo, buf) {
+export function cargarMov(cuerpo, buf, cic) {
   J = cuerpo.joints; PA = cuerpo.parent; SUE = cuerpo.suelo; HIP = J[0][1]; YDE = min(cuerpo.tails[DEL][1], J[DEL][1]); YTO = J[PIL][1]
-  armaBase(buf); for (const k in clips) apoyosClip(clips[k])
+  armaBase(buf); if (cic) armaCiclos(cic); for (const k in clips) apoyosClip(clips[k])
 }
 export function armaBase(buf, cu) {
   if (cu) { J = cu.joints; PA = cu.parent; SUE = cu.suelo; HIP = J[0][1]; YDE = min(cu.tails[DEL][1], J[DEL][1]) }
@@ -53,9 +53,36 @@ function apoyosClip(c) {
 }
 /** Donde queda el pie en el instante del golpe respecto de la raiz en 'desde' (para ubicar al lanzador). */
 export function pateo(clip, pie = 1, desde = 0) { const c = clips[clip]; if (!c?.K) return null; const i = Math.round(desde * c.fps) * 3, x = c.K.x - c.r[i] / 1000, z = c.K.z - c.r[i + 2] / 1000; return { x: pie < 0 ? -x : x, z, ang: pie < 0 ? -c.K.ang : c.K.ang, t: c.golpe - desde } }
+// ---------- ciclos de zancada ----------
+// Correr y caminar de frente no sale de tramos sueltos sino de ciclos periodicos (caminata a sprint) mezclados por fase segun la velocidad.
+// Fase 0: el pie izquierdo pasa bajo la cadera; el derecho va medio ciclo detras.
+let CIC = null
+const b16 = s => { const b = Uint8Array.from(atob(s), c => c.charCodeAt(0)); return new Int16Array(b.buffer) }, fr1 = x => x - Math.floor(x), env5 = x => fr1(x + .5) - .5
+export function armaCiclos(j) {
+  const m = j.m, G = new Float32Array(NB * 4), P = new Float32Array(NB * 3); CIC = { m, c: j.c.map(c => {
+    const q = Float32Array.from(b16(c.q), v => v / 32767), po = Float32Array.from(b16(c.p), v => v / 10000), T = new Float32Array(m * 6); let ad = 0
+    for (let i = 0; i < m; i++) { fk(q, i * NB * 4, po, i * 3, G, P); for (let e = 0; e < 3; e++) { T[i * 6 + e] = P[DEL * 3 + e]; T[i * 6 + 3 + e] = P[DER * 3 + e] } if (T[i * 6 + 2] > T[ad * 6 + 2]) ad = i }
+    return { v: c.v, f: c.f, a0: c.ap[0], a1: c.ap[1], q, po, T, ad: ad / m }   // ad: fase en que el pie izquierdo llega mas adelante
+  }) }
+}
+/** Elige los dos ciclos vecinos y la cadencia para la velocidad vm. corta > 1: pasos mas cortos y rapidos (conduccion). */
+function ritmo(E, vm, corta) {
+  const c = CIC.c, w = lim(vm / corta, c[0].v, c.at(-1).v); let i = 0; while (i < c.length - 2 && c[i + 1].v < w) i++; let u = (w - c[i].v) / (c[i + 1].v - c[i].v); if (c[i].f < 1.1 && c[i + 1].f > 1.2) u = S(.25, .75, u)   // de caminar a trotar se pasa rapido
+  const a = c[i], b = c[i + 1], ve = a.v + (b.v - a.v) * u; E.ca = a; E.cb = b; E.cu = u; E.cf = (a.f + (b.f - a.f) * u) * vm / ve
+}
+function muestraCiclo(E, o) {
+  const m = CIC.m, x = E.fas * m, i = (x | 0) % m, j = (i + 1) % m, u = x - (x | 0); for (let b = 0; b < NB; b++) {
+    const k = b * 4, A = E.ca.q, D = E.cb.q, i4 = (i * NB + b) * 4, j4 = (j * NB + b) * 4; let l = 0, s = 0; for (let e = 0; e < 4; e++) { t3[e] = A[i4 + e] * (1 - u) + A[j4 + e] * u; t3[4 + e] = D[i4 + e] * (1 - u) + D[j4 + e] * u; s += t3[e] * t3[4 + e] } s = s < 0 ? -1 : 1; for (let e = 0; e < 4; e++) { const v = o[k + e] = t3[e] * (1 - E.cu) + s * t3[4 + e] * E.cu; l += v * v } l = 1 / sqrt(l); for (let e = 0; e < 4; e++) o[k + e] *= l }
+  for (let e = 0; e < 3; e++) { const f = c => c.po[i * 3 + e] * (1 - u) + c.po[j * 3 + e] * u; o[NB * 4 + e] = f(E.ca) * (1 - E.cu) + f(E.cb) * E.cu }
+}
+/** Fase del ciclo cuyos pies mejor continuan la pose actual. */
+function entraFase(E, v) {
+  const m = CIC.m, T = new Float32Array(6), V0 = new Float32Array(6), h = 1 / max(E.dtA || .016, .008); fk(E.ant, 0, E.ant, NB * 4, E.G, E.P); for (let e = 0; e < 3; e++) { V0[e] = E.P[DEL * 3 + e]; V0[3 + e] = E.P[DER * 3 + e] } fk(E.p, 0, E.p, NB * 4, E.G, E.P); for (let e = 0; e < 3; e++) { T[e] = E.P[DEL * 3 + e]; T[3 + e] = E.P[DER * 3 + e] } for (let e = 0; e < 6; e++) V0[e] = lim((T[e] - V0[e]) * h, -9, 9)
+  const f = (i, e) => E.ca.T[i * 6 + e] * (1 - E.cu) + E.cb.T[i * 6 + e] * E.cu; let mi = 0, mc = 1e9; for (let i = 0; i < m; i++) { let c = 0; for (const e of [1, 2, 4, 5]) { const d = f(i, e) - T[e], w = (f((i + 1) % m, e) - f((i + m - 1) % m, e)) * m * E.cf / 2 - V0[e]; c += d * d * 9 + w * w * .12 } if (c < mc) { mc = c; mi = i } } void v; return mi / m
+}
 // ---------- estado por figura ----------
 const rs = () => ({ p: new Float32Array(NB * 4 + 3), d: new Float32Array(NB * 4 + 3), ant: new Float32Array(NB * 4 + 3), ox: new Float32Array(NB * 3), ov: new Float32Array(NB * 3), px: new Float32Array(3), pv: new Float32Array(3), G: new Float32Array(NB * 4), P: new Float32Array(NB * 3) })
-export const nuevoEstado = () => ({ ...rs(), i: -1, u: 0, esp: 0, x: 0, z: 0, f: 0, tb: Math.random() * .1, ini: 0, A: null, tA: 0, sem: Math.random() * 20, t: 0, L: [pieN(), pieN()], hy: 0, hp: 0, ax: 0, az: 0, vx: 0, vz: 0, m: 0, sup: 0, g: null, par: 1 + Math.random() * 3, ex: new Float32Array(6), dx: 0, dz: 0, sj: 0 })
+export const nuevoEstado = () => ({ ...rs(), i: -1, u: 0, esp: 0, x: 0, z: 0, f: 0, tb: Math.random() * .1, ini: 0, A: null, tA: 0, sem: Math.random() * 20, t: 0, L: [pieN(), pieN()], hy: 0, hp: 0, ax: 0, az: 0, vx: 0, vz: 0, m: 0, sup: 0, g: null, par: 1 + Math.random() * 3, ex: new Float32Array(6), dx: 0, dz: 0, sj: 0, cic: 0, fas: 0, cf: 0, cu: 0, ca: null, cb: null, tc: 0, vs: 0 })
 const pieN = () => ({ on: 0, x: 0, z: 0, w: 0, ox: 0, oy: 0, oz: 0 })
 const F0 = new Float32Array(NF), cl = {}
 const muestraBase = (E, o) => { const B = base, i = E.i, j = min(B.FIN[i], i + 1), u = E.u, Q = B.Q; for (let b = 0; b < NB; b++) { const s = E.esp ? OPU[b] : b, a = (i * NB + s) * 4, d = (j * NB + s) * 4, k = b * 4, sg = Q[a] * Q[d] + Q[a + 1] * Q[d + 1] + Q[a + 2] * Q[d + 2] + Q[a + 3] * Q[d + 3] < 0 ? -1 : 1; let x = Q[a] + (sg * Q[d] - Q[a]) * u, y = Q[a + 1] + (sg * Q[d + 1] - Q[a + 1]) * u, z = Q[a + 2] + (sg * Q[d + 2] - Q[a + 2]) * u; const w = Q[a + 3] + (sg * Q[d + 3] - Q[a + 3]) * u; if (E.esp) { y = -y; z = -z } const l = 1 / hypot(x, y, z, w); o[k] = x * l; o[k + 1] = y * l; o[k + 2] = z * l; o[k + 3] = w * l } for (let e = 0; e < 3; e++) o[NB * 4 + e] = B.PO[i * 3 + e] + (B.PO[j * 3 + e] - B.PO[i * 3 + e]) * u; if (E.esp) o[NB * 4] *= -1 }
@@ -97,17 +124,26 @@ function ik(E, lado, tx, ty, tz) {   // destino del tobillo en el espacio de la 
 const SUPM = [0, .3, .6, .9, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0]
 function mezclaP(a, b, w, m) { for (let i = 0; i < NB; i++) { const v = m ? w * m[i] : w; if (v <= 0) continue; const o = i * 4, s = a[o] * b[o] + a[o + 1] * b[o + 1] + a[o + 2] * b[o + 2] + a[o + 3] * b[o + 3] < 0 ? -v : v; for (let e = 0; e < 4; e++) a[o + e] = a[o + e] * (1 - v) + b[o + e] * s; qn(a, o) } const v = m ? 0 : w; for (let e = 0; e < 3; e++) a[NB * 4 + e] += (b[NB * 4 + e] - a[NB * 4 + e]) * v }
 const tmp = new Float32Array(NB * 4 + 3), PATEA = /pase|remate|canon|colocado|penal|tiroLibre|saqueMeta/
+/** Decide entre el ciclo de zancada y la captura libre (arranques, frenadas, giros cerrados, pasos laterales y de espaldas). */
+function recto(E, q, v, F, dt) {
+  E.tc -= dt; const rumbo = v > .3 ? abs(angd(F, atan2(q.vx, q.vz))) : 9, dv = hypot((q.dvx ?? q.vx) - q.vx, (q.dvz ?? q.vz) - q.vz), si = E.cic ? v > .8 && rumbo < .75 && (dv < 4.2 || v > 5.2) : v > 1.1 && rumbo < .5 && (dv < 2.6 || v > 4.6)
+  if (!si === !E.cic) return si; if (E.tc > 0 && v > .8 && rumbo < 1.2) return !!E.cic; E.tc = .22; return si
+}
 /** Avanza y dibuja la pose de una figura. q: jugador del motor; m: { t: reloj del motor, bal: balon, mira: punto o null, modo } */
 export function anima(f, q, dt, m) {
   const E = f.est, B = base; dt = min(dt, .05); E.t += dt; const h = f.esc, F = q.f ?? q.fr ?? 0, v = hypot(q.vx, q.vz)
   // colocaciones instantaneas (cortes de camara, reinicios)
-  if (!E.ini || hypot(q.x - E.x, q.z - E.z) > 1.6 && !(E.A?.raiz)) { E.x = q.x; E.z = q.z; E.f = F; E.vx = q.vx; E.vz = q.vz; E.L[0] = pieN(); E.L[1] = pieN(); E.ox.fill(0); E.ov.fill(0); E.px.fill(0); E.pv.fill(0); E.ini || E.p.set(new Float32Array(NB * 4 + 3).map((_, i) => i % 4 === 3 && i < NB * 4 ? 1 : 0)); E.i = -1; E.sj = 1; E.hy = E.hp = 0; E.A = null; E.ini = 2 }
+  if (!E.ini || hypot(q.x - E.x, q.z - E.z) > 1.6 && !(E.A?.raiz)) { E.x = q.x; E.z = q.z; E.f = F; E.vx = q.vx; E.vz = q.vz; E.L[0] = pieN(); E.L[1] = pieN(); E.ox.fill(0); E.ov.fill(0); E.px.fill(0); E.pv.fill(0); E.ini || E.p.set(new Float32Array(NB * 4 + 3).map((_, i) => i % 4 === 3 && i < NB * 4 ? 1 : 0)); E.i = -1; E.sj = 1; E.cic = 0; E.tc = 0; E.hy = E.hp = 0; E.A = null; E.ini = 2 }
   const ax = (q.vx - E.vx) / max(dt, .008), az = (q.vz - E.vz) / max(dt, .008), ka = min(1, dt * 9); E.ax += (lim(ax, -14, 14) - E.ax) * ka; E.az += (lim(az, -14, 14) - E.az) * ka; E.vx = q.vx; E.vz = q.vz; E.dtA = dt
   const a = q.acc && clips[q.acc.clip] ? q.acc : null, D = E.d; let hl = .10, gx = 0, gz = 0, cont = 0, dir = 0
   if (a && !a.sup) {   // ---- accion de cuerpo entero
-    const c = clips[a.clip], esp = a.esp ?? (PATEA.test(a.clip) && q.pie < 0), tt = (a.desde || 0) + a.t * (a.vel || 1); muestrea(c, tt, D, esp); if (E.A !== a) { if (E.A?.raiz) { E.x = E.X; E.z = E.Z } E.A = a; E.gx = a.raiz ? D[88] : 0; E.gz = a.raiz ? D[90] : 0; const k = a.esc || 1; const n = D.slice(); n[88] = a.raiz ? 0 : D[88]; n[90] = a.raiz ? 0 : D[90]; n[89] = D[89]; if (E.ini > 1) { E.p.set(n); E.ant.set(n) } transita(E, n, dt); void k } const k = a.esc || 1; if (a.raiz) { gx = (D[88] - E.gx) * k; gz = (D[90] - E.gz) * k; D[88] = D[90] = 0 } else { D[88] *= .0; D[90] *= .0 } E.sj = 1; hl = a.raiz ? .09 : .085; const fi = min(c.n - 1, tt * c.fps | 0); cont = c.ap ? c.ap[c.loop ? fi % c.n : fi] : 0; if (esp) cont = (cont & 1) << 1 | cont >> 1; if (a.raiz && /ataja|barrida|derribo|mortal|rueda|cae|levanta/.test(a.clip)) cont = 0; dir = 1; E.i = -1
+    E.cic = 0; const c = clips[a.clip], esp = a.esp ?? (PATEA.test(a.clip) && q.pie < 0), tt = (a.desde || 0) + a.t * (a.vel || 1); muestrea(c, tt, D, esp); if (E.A !== a) { if (E.A?.raiz) { E.x = E.X; E.z = E.Z } E.A = a; E.gx = a.raiz ? D[88] : 0; E.gz = a.raiz ? D[90] : 0; const k = a.esc || 1; const n = D.slice(); n[88] = a.raiz ? 0 : D[88]; n[90] = a.raiz ? 0 : D[90]; n[89] = D[89]; if (E.ini > 1) { E.p.set(n); E.ant.set(n) } transita(E, n, dt); void k } const k = a.esc || 1; if (a.raiz) { gx = (D[88] - E.gx) * k; gz = (D[90] - E.gz) * k; D[88] = D[90] = 0 } else { D[88] *= .0; D[90] *= .0 } E.sj = 1; hl = a.raiz ? .09 : .085; const fi = min(c.n - 1, tt * c.fps | 0); cont = c.ap ? c.ap[c.loop ? fi % c.n : fi] : 0; if (esp) cont = (cont & 1) << 1 | cont >> 1; if (a.raiz && /ataja|barrida|derribo|mortal|rueda|cae|levanta/.test(a.clip)) cont = 0; dir = 1; E.i = -1
+  } else if (CIC && recto(E, q, v, F, dt)) {   // ---- carrera de frente: ciclo de zancada
+    if (E.A?.raiz) { E.x = E.X; E.z = E.Z } E.A = null; const vm = v / h; E.vs = E.cic ? E.vs + (vm - E.vs) * min(1, dt * 7) : vm; ritmo(E, max(E.vs, .9), (.96 + E.sem * .004) * (m.bal?.due === q ? 1.14 : 1)); E.cf *= vm / max(E.vs, .9)
+    if (!E.cic) { E.cic = 1; const nueva = E.ini > 1; E.fas = nueva ? E.sem % 1 : entraFase(E, v); muestraCiclo(E, D); if (nueva) { E.p.set(D); E.ant.set(D) } else transita(E, D, dt) } else E.fas = fr1(E.fas + E.cf * dt)
+    muestraCiclo(E, D); E.i = -1; E.sj = 0; E.x += q.vx * dt; E.z += q.vz * dt; hl = .11; const a0 = E.ca.a0 + (E.cb.a0 - E.ca.a0) * E.cu, a1 = E.ca.a1 + (E.cb.a1 - E.ca.a1) * E.cu; for (const k of [0, 1]) { const u = env5(E.fas - k * .5); if (u > a0 && u < a1) cont |= 1 << k }
   } else {   // ---- locomocion por motion matching
-    if (E.A?.raiz) { E.x = E.X; E.z = E.Z } E.A = null; E.tb -= dt; const dd = hypot((q.dvx ?? q.vx) - E.dx, (q.dvz ?? q.vz) - E.dz), fin = E.i >= 0 && B.FIN[E.i] - E.i <= 1
+    if (E.cic) { E.cic = 0; E.sj = 1 } if (E.A?.raiz) { E.x = E.X; E.z = E.Z } E.A = null; E.tb -= dt; const dd = hypot((q.dvx ?? q.vx) - E.dx, (q.dvz ?? q.vz) - E.dz), fin = E.i >= 0 && B.FIN[E.i] - E.i <= 1
     if (E.sj || E.i < 0 || E.tb <= 0 || fin || dd > 2.2 && E.tb < .1) { E.tb = .14 + Math.random() * .05; E.dx = q.dvx ?? q.vx; E.dz = q.dvz ?? q.vz; const n = busca(E, q, v), i = n % B.N, esp = n >= B.N ? 1 : 0, sig = E.i >= 0 && !E.sj && esp === E.esp && B.CL[i] === B.CL[E.i] && abs(i - E.i) < 5; if (!sig) { E.i = i; E.esp = esp; E.u = 0; muestraBase(E, D); if (E.ini > 1) { E.p.set(D); E.ant.set(D) } else transita(E, D, dt) } E.sj = 0 }
     const i = E.i, sg = E.esp ? -1 : 1, lx = B.LV[i * 2] * sg, lz = B.LV[i * 2 + 1], vc = hypot(lx, lz), lat = vc > .3 ? 1 - max(0, lz / vc) : 0, rt = vc > .5 && v > .5 ? lim(v / vc, .82, 1.24 + lat * .75) : v < .3 && vc > .5 ? 1.15 : 1
     E.u += dt * B.fps * rt; while (E.u >= 1 && E.i < B.FIN[E.i]) { E.u -= 1; E.i++ } if (E.u > 1) E.u = 1; muestraBase(E, D); const y = E.f; E.x += (lx * cos(y) + lz * sin(y)) * rt * dt; E.z += (-lx * sin(y) + lz * cos(y)) * rt * dt; E.f += B.WR[i] * sg * rt * dt; cont = B.AP[E.i]; if (E.esp) cont = (cont & 1) << 1 | cont >> 1; hl = .13
@@ -123,7 +159,7 @@ export function anima(f, q, dt, m) {
   { const w = 1 - S(.2, 1.2, v); if (w > .01 && !a) { const r = sin(E.t * 1.9 + E.sem) * .012 * w, s2 = sin(E.t * .37 + E.sem) * .02 * w; for (const [b, x, z] of [[1, r, s2], [3, r * 1.4, -s2 * .6], [6, -r, r], [10, -r, -r]]) { eje(ql, 0, x, 0, z, 1); const l = hypot(x, z); if (l < 1e-5) continue; eje(ql, 0, x / l, 0, z / l, l); ql.set(p.subarray(b * 4, b * 4 + 4), 4); qm(p, b * 4, ql, 0, ql, 4) } } }
   fk(p, 0, p, NB * 4, G, P)
   // inclinacion por aceleracion: rota todo el cuerpo alrededor del punto de apoyo
-  { const lx = (E.ax * cf - E.az * sf), lz = (E.ax * sf + E.az * cf), k = dir ? .1 : .22, ro = -Math.atan(lx / 9.8) * k, pi = Math.atan(lz / 9.8) * k * (lz < 0 ? .75 : 1), l = hypot(ro, pi); if (l > .004) { eje(ql, 0, pi / l, 0, ro / l, l); ql.set(p.subarray(0, 4), 4); qm(p, 0, ql, 0, ql, 4); const y = P[1] - SUE; qv(t3, 0, ql, 0, P[0], y, P[2]); p[88] = t3[0] - J[0][0]; p[89] = t3[1] + SUE - HIP; p[90] = t3[2] - J[0][2]; fk(p, 0, p, NB * 4, G, P) } }
+  { const lx = (E.ax * cf - E.az * sf), lz = (E.ax * sf + E.az * cf), k = dir ? .1 : E.cic ? .34 : .22, ro = -Math.atan(lx / 9.8) * (E.cic ? .6 : k), pi = Math.atan(lz / 9.8) * k * (lz < 0 ? .75 : 1), l = hypot(ro, pi); if (l > .004) { eje(ql, 0, pi / l, 0, ro / l, l); ql.set(p.subarray(0, 4), 4); qm(p, 0, ql, 0, ql, 4); const y = P[1] - SUE; qv(t3, 0, ql, 0, P[0], y, P[2]); p[88] = t3[0] - J[0][0]; p[89] = t3[1] + SUE - HIP; p[90] = t3[2] - J[0][2]; fk(p, 0, p, NB * 4, G, P) } }
   // ---- pies: apoyo fijo en el mundo
   const loc = (x, z) => { const dx = (x - X) / h, dz = (z - Z) / h; return [dx * cf - dz * sf, dx * sf + dz * cf] }, mun = (x, z) => [X + (x * cf + z * sf) * h, Z + (-x * sf + z * cf) * h], g = E.g = gesto(E, q, m, loc)
   for (const s of [0, 1]) {   // cada pie lleva un desplazamiento en el mundo: fijo mientras apoya, guiado al tocar el balon, disuelto en el aire
@@ -174,4 +210,4 @@ function rostro(E, f, q, m, dt, v) {
   const kq = f.uK; if (kq) { const c = cos(E.f), s = sin(E.f); kq.uVel.value.set(q.vx * c - q.vz * s, 0, q.vx * s + q.vz * c) }
 }
 /** Instantes (s) en que cada pie pasara por delante del cuerpo: el motor los usa para acompasar los toques. */
-export function zancada(f) { const E = f.est, B = base; if (E.i < 0) return null; const r = [], T = B.PIE, z = (i, s) => T[i * 6 + (E.esp ? 1 - s : s) * 3 + 2]; for (const s of [0, 1]) for (let i = E.i + 1; i < min(B.FIN[E.i], E.i + 26); i++) if (z(i, s) > .22 && z(i, s) >= z(i - 1, s) && z(i, s) > z(i + 1, s)) { r.push([(i - E.i - E.u) / B.fps, s]); break } return r }
+export function zancada(f) { const E = f.est, B = base; if (E.cic && E.cf > 0) { const ad = E.ca.ad + env5(E.cb.ad - E.ca.ad) * E.cu; return [0, 1].map(s => [fr1(ad + s * .5 - E.fas) / E.cf, s]) } if (E.i < 0) return null; const r = [], T = B.PIE, z = (i, s) => T[i * 6 + (E.esp ? 1 - s : s) * 3 + 2]; for (const s of [0, 1]) for (let i = E.i + 1; i < min(B.FIN[E.i], E.i + 26); i++) if (z(i, s) > .22 && z(i, s) >= z(i - 1, s) && z(i, s) > z(i + 1, s)) { r.push([(i - E.i - E.u) / B.fps, s]); break } return r }

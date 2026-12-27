@@ -28,22 +28,23 @@ NAT_T = {  # media, dispersion, rasgo asiatico, prob. de cabello claro
  'Morocco': (.42, .07, 0, 0), 'Algeria': (.38, .06, 0, 0), 'Tunisia': (.38, .06, 0, 0), 'Egypt': (.46, .07, 0, 0), 'Saudi Arabia': (.6, .13, 0, 0), 'Qatar': (.55, .13, 0, 0), 'Jordan': (.4, .05, 0, 0), 'Iraq': (.4, .05, 0, 0), 'Iran': (.34, .05, 0, 0), 'Uzbekistan': (.27, .05, .6, 0), 'Japan': (.24, .05, 1, .04), 'South Korea': (.22, .04, 1, .03),
  'Turkey': (.27, .05, 0, .05), 'Spain': (.2, .05, 0, .08), 'Portugal': (.25, .06, 0, .04), 'Italy': (.2, .05, 0, .08), 'France': (.24, .08, 0, .15), 'England': (.13, .05, 0, .35), 'Scotland': (.09, .04, 0, .45), 'Germany': (.13, .05, 0, .4), 'Netherlands': (.12, .05, 0, .5), 'Belgium': (.14, .05, 0, .4), 'Norway': (.08, .03, 0, .65), 'Sweden': (.09, .04, 0, .6), 'Denmark': (.09, .03, 0, .6), 'Australia': (.14, .06, 0, .4), 'New Zealand': (.14, .06, 0, .4), 'United States': (.2, .08, 0, .25), 'Canada': (.2, .09, 0, .25)}
 def num(s): return float(s)
-ST = {}
+ST = {}; ROSTROS = json.load(open('rostros.json')); CORTE = set('al la px pz si nu li en co du ri me tr rn rl rz mo cr pu'.split())
 for l in L('estrellas.txt'):
     p = l.split('|'); lk = dict(t=num(p[4])); 
-    if p[5] == 'mohicano': lk['pelo'] = 'corto2'; lk['peloE'] = [.42, 1.0, .95]
-    elif p[5]: lk['pelo'] = p[5]
+    if p[5]: lk['corte'] = p[5]
     lk['pc'] = p[6]; b = [num(x) for x in p[7].split(',')]
     if any(b): lk['barba'] = b
     m = {}
     for kv in [x for x in p[8].split(';') if x]:
         k, v = kv.split('=')
-        q = dict(ed='edad', f='fade', ce='ceja', ceF='cejaF', oj='ojo', tz='trenzas', tI='tatI', tD='tatD', v='vincha', an='ancho').get(k, k)
-        if k == 'pel': lk['peloE'] = [num(x) for x in v.split(',')]
-        elif k in ('bc', 'cc', 'v'): lk[q] = v
-        elif k in ('afr', 'asi', 'ed', 'f', 'ce', 'ceF', 'oj', 'tz', 'tI', 'tD', 'an', 'craneo', 'labio'): lk[q] = num(v)
+        q = dict(ed='edad', f='fade', cG='cejaG', cF='cejaF', oj='ojo', tI='tatI', tD='tatD', v='vincha', an='ancho').get(k, k)
+        if k in ('bc', 'cc', 'v', 'cp'): lk[q] = v
+        elif k in ('afr', 'asi', 'ed', 'f', 'cG', 'cF', 'oj', 'tI', 'tD', 'an', 'craneo', 'labio'): lk[q] = num(v)
+        elif k in CORTE: lk.setdefault('pelo', {})[k] = num(v)
         else: m['gradoEdad' if k == '_' else k] = num(v)
     if 'edad' in m: lk['edad'] = m.pop('edad')
+    r = ROSTROS.get(p[0]); m = {**(r['m'] if r else {}), **m}   # proporciones medidas (rostros.json); lo escrito en extras manda
+    if r and 'cej' in r: lk['cej'] = r['cej']
     if m: lk['m'] = m
     lk['fe'] = p[9]; ST[p[0]] = (int(p[1]), p[2], int(p[3]), lk)
 OSC = {}

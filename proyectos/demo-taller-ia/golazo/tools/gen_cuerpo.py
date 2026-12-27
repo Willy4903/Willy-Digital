@@ -1,4 +1,4 @@
-"""Genera assets/cuerpo.json: piel, detalle de boca y pestanas, uniforme, cabellos, esqueleto, rasgos, complexion y expresiones."""
+"""Genera assets/cuerpo.json: piel, detalle de boca y pestanas, uniforme, esqueleto, rasgos, complexion y expresiones."""
 from gen_kit import *
 from rostro_uv import huv, HB
 import base64, subprocess, pickle
@@ -94,18 +94,10 @@ out['morphs'] = mor; out['manos'] = dict(puno=cuanto(delta(PUNO-REL, S, us)), ab
 out['expr'] = {n: dict(piel=cuanto(delta(d, S, us)), detalle=cuanto(delta(d, O, uo))) for n, d in EXPR.items()}
 kd = cKDTree(X0[np.unique(TB)]); dd, ii = kd.query(K['P'][uk], k=6); ii = np.unique(TB)[ii]; ww = 1/(dd+.05)**2; ww /= ww.sum(1, keepdims=True); out['kitMorf'] = {n: cuanto((d[ii]*ww[..., None]).sum(1)) for n, d in (('fuerte', FUE), ('delgado', DEL))}
 print(len(mor), 'rasgos', sum(len(x['i'])+len(x['d']) for x in mor.values())//1024, 'KB', len(EXPR), 'expresiones')
-# ---------- union del detalle y los cabellos a la cabeza
+# ---------- union del detalle a la cabeza
 hid = np.nonzero((np.array(S.z)[us] == 0) | (np.array(S.z)[us] == 3))[0]; hv = Ps[hid]
 def liga(P2): DD, nn = cKDTree(hv).query(P2, k=3); dw = 1/(DD**2+1e-3); dw /= dw.sum(1, keepdims=True); return b64(hid[nn].astype('<u2')), b64(np.round(dw*255).astype('u1'))
 out['detalle']['bi'], out['detalle']['bw'] = liga(np.array(O.P)[uo])
-H1 = f'{W}/packs/hair01/hair'; HAIR = dict(corto1=f'{SYS}/hair/short01/short01.mhclo', corto2=f'{SYS}/hair/short02/short02.mhclo', corto3=f'{SYS}/hair/short03/short03.mhclo', corto4=f'{SYS}/hair/short04/short04.mhclo', afro=f'{SYS}/hair/afro01/afro01.mhclo', medio=f'{H1}/culturalibre_hair_05/culturalibre_hair_05.mhclo', largo=f'{H1}/sonntag78_junglebook_hair/sonntag78_junglebook_hair.mhclo', cola=f'{SYS}/hair/ponytail01/ponytail01.mhclo', mono=f'{H1}/rehmanpolanski_hair_bun_brown/rehmanpolanski_hair_bun_brown.mhclo', clasico=f'{H1}/culturalibre_hair_02/culturalibre_hair_02.mhclo', revuelto=f'{H1}/cortu_short_messy_hair/cortu_short_messy_hair.mhclo')
-out['pelo'] = {}
-for n, p in HAIR.items():
-    P, idx, w, o = mhclo(p, X0); v, vt, f, _ = load_obj(o); pt = Part()
-    for q in f: pt.T += tri([pt.add(a, P[a], tuple(vt[u]), np.zeros(1), a, None, 1) for a, u in q])
-    P2 = np.array(pt.P); bi, bw = liga(P2); prof = cKDTree(X0[hh]).query(P2)[0]; we = {}; raiz = np.clip(prof/min(np.percentile(prof, 92), .16), 0, 1); print('  ', n, len(P2), len(pt.T)); uvh = np.array(pt.UV); uvh = uvh-np.floor(uvh.min(0)) if uvh.min() < 0 or uvh.max() > 1 else uvh; esc = max(1., uvh.max())
-    _, lo_ = simp(P2, np.array(pt.T), uvh/esc, np.zeros(len(P2), int), {'0': 1}, .26)
-    out['pelo'][n] = dict(n=len(P2), pos=b64(Q(P2)), uv=b64(np.round(np.clip(uvh/esc, 0, 1)*65535).astype('<u2')), uvE=float(esc), weld=b64(np.array([we.setdefault(a, len(we)) for a in pt.weld], '<u2')), idx=b64(np.array(pt.T).astype('<u2')), lod=b64(np.array(lo_).astype('<u2')), raiz=b64(u8(raiz).astype('u1')), bi=bi, bw=bw)
 json.dump(out, open(f'{OUT}/cuerpo.json', 'w'), separators=(',', ':')); print(os.path.getsize(f'{OUT}/cuerpo.json')//1024, 'KB')
 pickle.dump(dict(P=np.array(S.P), Wt=np.array(S.Wt), T=np.array(S.T), z=np.array(S.z), AO=AO), open(f'{W}/piel.pkl', 'wb'))
 if __name__ == '__main__':

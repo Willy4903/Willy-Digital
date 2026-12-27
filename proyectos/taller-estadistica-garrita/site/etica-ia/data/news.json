@@ -1,36 +1,73 @@
 {
- "checked": "2026-12-27T08:19:56.367146+00:00",
+ "checked": "2026-12-27T10:20:19.504639+00:00",
  "changes": {
-  "checked": "2026-12-27T08:19:56.367146+00:00",
-  "baseline": "2026-12-27T08:07:21.829379+00:00",
-  "comparable": true,
-  "added_count": 0,
-  "revised_count": 0,
-  "items": []
- },
- "last_changes": {
-  "checked": "2026-12-27T05:30:17.325636+00:00",
-  "baseline": "2026-12-27T04:19:46.851838+00:00",
+  "checked": "2026-12-27T10:20:19.504639+00:00",
+  "baseline": "2026-12-27T10:07:14.612408+00:00",
   "comparable": true,
   "added_count": 1,
-  "revised_count": 0,
+  "revised_count": 1,
   "items": [
    {
-    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
-    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
-    "d": "2026-12-27T05:05:00+00:00",
-    "f": "El Comercio",
+    "t": "Los temas que marcarán la educación en 2027: aprendizajes básicos, reforma de secundaria, IA y caída de la natalidad",
+    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk9WVURHY0V2c1M1ZS1MdE1GNmZCSXlGSU5YSkJKOV94T0w1Y0hsU1M0V1BmbGF4LU1QTTJKT3QybGZKU1MwVUZVZnR1Qk1KREFjUV9pd3k1QTNCV2QtVjZ5M0QxaTVwd2JFRExBandKUXRHQlhYU09nenNobDM5N2g0OFhKbVdoTTdycHJOMkhFZGFLMU5RQnlRclJhM3F5bDA1ZVI3cXU0UkFRb0paYk9IYjFwaHJnOUdrSlkyZlFSejNkdzF4RndxX1BoTXQyd2NDZkFKakZOVGFsV010SU5jOGZ0VXhyLTEyWmFmcVnSAYsCQVVfeXFMTXdydlJGVkdORTBBbUlXVXBWMVRZSFhxOXhUQ0JlUFgyNml2eTVNbWZFWW5scFVPLXVzZEpCMm9xUThSWUZaSmdEUjhnYkRXLU8zaFdPTjE5QkpNWjdSajRPeG0zd3BwNnhFU2sxZ0kwUWdOQmhuUzhiVzFuVVh4ejhpM1g5NDVWZ3BjcTd5ZjZ6cjlWM1JlOHRUaWNHNzhZZlZheUhMOVcyeEJpRGtLS2Rfay1meHc3R0FsM28zNFFwMUphbHFZNXBGS00xUFZibzdONFdUaWZkM1B0bWdxcWQxMnJIRDJxUHVMc1FkczdmTmFoSWFPZ0tmUE1Fd19DSkZRdzI0SDd1aFFn?oc=5",
+    "d": "2026-12-27T05:19:00+00:00",
+    "f": "Infobae",
     "r": "Perú",
-    "s": "Cada consulta a la inteligencia artificial implica un consumo de electricidad y agua. ¿Cuántos recursos requiere generar una respuesta y qué impacto tiene el uso masivo de estas herramientas?",
-    "src": "elcomercio",
+    "s": "",
+    "src": "infobae",
     "c": "uso",
     "topic": "uso",
     "change": "new"
+   },
+   {
+    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
+    "d": "2026-12-10T05:01:18+00:00",
+    "f": "ALICIA (Concytec)",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
    }
   ]
  },
- "updated": "2026-12-27T08:19:56.367146+00:00",
- "updated_lima": "27/12/2026 03:19",
+ "last_changes": {
+  "checked": "2026-12-27T10:20:19.504639+00:00",
+  "baseline": "2026-12-27T10:07:14.612408+00:00",
+  "comparable": true,
+  "added_count": 1,
+  "revised_count": 1,
+  "items": [
+   {
+    "t": "Los temas que marcarán la educación en 2027: aprendizajes básicos, reforma de secundaria, IA y caída de la natalidad",
+    "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk9WVURHY0V2c1M1ZS1MdE1GNmZCSXlGSU5YSkJKOV94T0w1Y0hsU1M0V1BmbGF4LU1QTTJKT3QybGZKU1MwVUZVZnR1Qk1KREFjUV9pd3k1QTNCV2QtVjZ5M0QxaTVwd2JFRExBandKUXRHQlhYU09nenNobDM5N2g0OFhKbVdoTTdycHJOMkhFZGFLMU5RQnlRclJhM3F5bDA1ZVI3cXU0UkFRb0paYk9IYjFwaHJnOUdrSlkyZlFSejNkdzF4RndxX1BoTXQyd2NDZkFKakZOVGFsV010SU5jOGZ0VXhyLTEyWmFmcVnSAYsCQVVfeXFMTXdydlJGVkdORTBBbUlXVXBWMVRZSFhxOXhUQ0JlUFgyNml2eTVNbWZFWW5scFVPLXVzZEpCMm9xUThSWUZaSmdEUjhnYkRXLU8zaFdPTjE5QkpNWjdSajRPeG0zd3BwNnhFU2sxZ0kwUWdOQmhuUzhiVzFuVVh4ejhpM1g5NDVWZ3BjcTd5ZjZ6cjlWM1JlOHRUaWNHNzhZZlZheUhMOVcyeEJpRGtLS2Rfay1meHc3R0FsM28zNFFwMUphbHFZNXBGS00xUFZibzdONFdUaWZkM1B0bWdxcWQxMnJIRDJxUHVMc1FkczdmTmFoSWFPZ0tmUE1Fd19DSkZRdzI0SDd1aFFn?oc=5",
+    "d": "2026-12-27T05:19:00+00:00",
+    "f": "Infobae",
+    "r": "Perú",
+    "s": "",
+    "src": "infobae",
+    "c": "uso",
+    "topic": "uso",
+    "change": "new"
+   },
+   {
+    "t": "Descripción: Responsabilidad civil por el uso de sistemas de inteligencia artificial: Análisis jurídico para su regulación en el sistema legal peruano :: ALICIA",
+    "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNWDQ1ZzNsSTFOeEpITDFVN3F0NGpNR0lidEpndWIxMTNSYVE2ZXVMalBvVE1qU3JxVjZfR0VnRWtfbmpNSlNTUzRWelRQem4tM2RmN1B2aURDWHhEVlZlaDA2UFZRM3BldnQzSUdGM2VScFdQRVZRSVM1cUNlR3FIaFpyeFpIeVRkTkE?oc=5",
+    "d": "2026-12-10T05:01:18+00:00",
+    "f": "ALICIA (Concytec)",
+    "r": "Perú",
+    "s": "",
+    "src": "gobpe",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "revised"
+   }
+  ]
+ },
+ "updated": "2026-12-27T10:20:19.504639+00:00",
+ "updated_lima": "27/12/2026 05:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -96,7 +133,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aandina.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "id": "elperuano",
@@ -106,7 +143,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 30
+   "count": 29
   },
   {
    "id": "gobpe",
@@ -116,7 +153,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "id": "infobae",
@@ -126,7 +163,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 4
+   "count": 5
   },
   {
    "id": "cepal",
@@ -156,7 +193,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 56
+   "count": 55
   },
   {
    "id": "uso-pe",
@@ -200,6 +237,17 @@
   }
  ],
  "items": [
+  {
+   "t": "Los temas que marcarán la educación en 2027: aprendizajes básicos, reforma de secundaria, IA y caída de la natalidad",
+   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWk9WVURHY0V2c1M1ZS1MdE1GNmZCSXlGSU5YSkJKOV94T0w1Y0hsU1M0V1BmbGF4LU1QTTJKT3QybGZKU1MwVUZVZnR1Qk1KREFjUV9pd3k1QTNCV2QtVjZ5M0QxaTVwd2JFRExBandKUXRHQlhYU09nenNobDM5N2g0OFhKbVdoTTdycHJOMkhFZGFLMU5RQnlRclJhM3F5bDA1ZVI3cXU0UkFRb0paYk9IYjFwaHJnOUdrSlkyZlFSejNkdzF4RndxX1BoTXQyd2NDZkFKakZOVGFsV010SU5jOGZ0VXhyLTEyWmFmcVnSAYsCQVVfeXFMTXdydlJGVkdORTBBbUlXVXBWMVRZSFhxOXhUQ0JlUFgyNml2eTVNbWZFWW5scFVPLXVzZEpCMm9xUThSWUZaSmdEUjhnYkRXLU8zaFdPTjE5QkpNWjdSajRPeG0zd3BwNnhFU2sxZ0kwUWdOQmhuUzhiVzFuVVh4ejhpM1g5NDVWZ3BjcTd5ZjZ6cjlWM1JlOHRUaWNHNzhZZlZheUhMOVcyeEJpRGtLS2Rfay1meHc3R0FsM28zNFFwMUphbHFZNXBGS00xUFZibzdONFdUaWZkM1B0bWdxcWQxMnJIRDJxUHVMc1FkczdmTmFoSWFPZ0tmUE1Fd19DSkZRdzI0SDd1aFFn?oc=5",
+   "d": "2026-12-27T05:19:00+00:00",
+   "f": "Infobae",
+   "r": "Perú",
+   "s": "",
+   "src": "infobae",
+   "c": "uso",
+   "topic": "uso"
+  },
   {
    "t": "¿Cuánto le cuesta al planeta una pregunta a la Inteligencia Artificial?",
    "u": "https://elcomercio.pe/eldominical/cuanto-le-cuesta-al-planeta-una-pregunta-a-la-inteligencia-artificial-noticia/",
@@ -2971,17 +3019,6 @@
    "src": "normas-latam",
    "c": "etica",
    "topic": "gobernanza"
-  },
-  {
-   "t": "Urgente, regular el uso de IA frente al vacío que existe en la legislación",
-   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV2ZrWmdFNnE1VzVtaHpmZEJramllaGZjMnNoQVN4Z1laWmpoOHcybndFRWJuNGgxTUNjSWVKcDRWbVptMms5cjJCdktTeWlvdFl1cWV3WG8zcTVVdHZLR0RCbms3LV9fYWY0OVp1OEJuaDlBMlJITHVqZ0hpTHlyUlBMOGw2Y0pxRVpDY1NnM2RpNmxIV2FkV0hTczlTV3RCemFoSmI4aWh6QXY1SDFZS1JXYlBSemlPWjNBRXMxcmZxdzVQ?oc=5",
-   "d": "2026-11-27T08:31:14+00:00",
-   "f": "El Financiero",
-   "r": "Latam",
-   "s": "",
-   "src": "normas-latam",
-   "c": "etica",
-   "topic": "normativa"
   }
  ]
 }

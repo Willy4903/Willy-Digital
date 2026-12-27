@@ -1,5 +1,6 @@
 // Materiales de los personajes: piel con dispersion, ojos, tela deportiva, chimpunes y cabello. Tambien compone en GPU la textura de cada rostro.
 import * as THREE from '../vendor/three.module.min.js'
+import { uCorte, corteDe, BASE, GLSL_CORTE } from './pelo.js'
 import { textura, hex } from './recursos.js'
 const C = THREE.ShaderChunk
 export const uBorde = { value: .35 }, uTiempo = { value: 0 }
@@ -23,41 +24,46 @@ const conDifusa = s => { const i = s.indexOf('void RE_Direct_Physical'), j = s.i
 const SOMBRA = C.lights_fragment_begin.replace(/(directionalLightShadow = directionalLightShadows\[ i \];\s*directLight\.color \*= \( directLight\.visible && receiveShadow \) \? )(getShadow\([\s\S]*?\)) : 1\.0;/, '$1sombraC( $2 ) : vec3( 1.0 );')
 if (!SOMBRA.includes('sombraC') || !REPIEL.includes('irrPiel')) console.warn('materiales: cambio la version de three')
 // ---------- composicion del rostro ----------
-const RAMPA = [[0, 238, 196, 172], [.18, 228, 180, 150], [.35, 211, 160, 126], [.5, 184, 132, 98], [.65, 148, 100, 70], [.8, 110, 72, 50], [.92, 82, 54, 39], [1, 62, 42, 33]]
-export function tonoPiel(t) { let i = 1; while (i < RAMPA.length - 1 && RAMPA[i][0] < t) i++; const a = RAMPA[i - 1], b = RAMPA[i], u = Math.min(1, Math.max(0, (t - a[0]) / (b[0] - a[0]))); return [1, 2, 3].map(k => a[k] + (b[k] - a[k]) * u) }
-const CEJAS = [[0, 0], [0, 1], [0, 2], [1, 0], [1, 1], [1, 2]]
+const RAMPA = [[0, 238, 196, 172], [.18, 228, 180, 150], [.35, 211, 160, 126], [.5, 184, 132, 98], [.65, 156, 107, 76], [.8, 126, 84, 60], [.92, 97, 65, 47], [1, 74, 50, 38]]
+export function tonoPiel(t) { let i = 1; while (i < RAMPA.length - 1 && RAMPA[i][0] < t) i++; const a = RAMPA[i - 1], b = RAMPA[i], u = Math.min(1, Math.max(0, (t - a[0]) / (b[0] - a[0]))); const c = [1, 2, 3].map(k => a[k] + (b[k] - a[k]) * u), g = c[0] * .3 + c[1] * .59 + c[2] * .11; return c.map(x => x + (g - x) * .16) }
 let comp = null, R = null, tam = 1024
 export const usaRenderer = (r, t = 1024) => { R = r; tam = t; comp = null }
 function compositor() {
   const T = n => ({ value: textura(n) }), m = new THREE.ShaderMaterial({
-    uniforms: { a: T('piel_clara'), b: T('piel_oscura'), c: T('piel_asia'), d: T('piel_mayor'), mBar: T('m_barba'), mCra: T('m_craneo'), mCe: { value: null }, tes: { value: textura('tesela', { rep: 1, an: 1 }) }, W: { value: new THREE.Vector4() }, T: { value: new THREE.Vector3() }, pc: { value: new THREE.Vector3() }, bc: { value: new THREE.Vector3() }, cc: { value: new THREE.Vector3() }, lab: { value: new THREE.Vector4() }, bar: { value: new THREE.Vector4() }, cra: { value: new THREE.Vector4() }, cej: { value: new THREE.Vector4() }, sem: { value: new THREE.Vector4() } },
+    uniforms: { a: T('piel_clara'), b: T('piel_oscura'), c: T('piel_asia'), d: T('piel_mayor'), mBar: T('m_barba'), mCra: T('m_craneo'), mCab: T('m_cab'), ...uCorte(BASE), tes: { value: textura('tesela', { rep: 1, an: 1 }) }, W: { value: new THREE.Vector4() }, T: { value: new THREE.Vector3() }, pc: { value: new THREE.Vector3() }, bc: { value: new THREE.Vector3() }, cc: { value: new THREE.Vector3() }, lab: { value: new THREE.Vector4() }, bar: { value: new THREE.Vector4() }, cra: { value: new THREE.Vector4() }, cej: { value: new THREE.Vector4() }, sem: { value: new THREE.Vector4() }, cej2: { value: new THREE.Vector4() } },
     vertexShader: 'varying vec2 u; void main() { u = uv; gl_Position = vec4( position.xy, 0., 1. ); }', depthTest: false, depthWrite: false,
-    fragmentShader: `varying vec2 u; uniform sampler2D a, b, c, d, mBar, mCra, mCe, tes; uniform vec4 W, lab, bar, cra, cej, sem; uniform vec3 T, pc, bc, cc;
+    fragmentShader: `varying vec2 u; uniform sampler2D a, b, c, d, mBar, mCra, mCab, tes; uniform vec4 W, lab, bar, cra, cej, sem; uniform vec3 T, pc, bc, cc; uniform vec4 cej2;${GLSL_CORTE}
     float h1( float n ) { return fract( sin( n * 127.1 ) * 43758.5453 ); }
     void main() {
       vec3 q = ( texture2D( a, u ).rgb * W.x + texture2D( b, u ).rgb * W.y + texture2D( c, u ).rgb * W.z + texture2D( d, u ).rgb * W.w ) * 2.;
       q = 1. + ( q - 1. ) * 1.25; float rub = exp( -dot( ( u - vec2( .64, .28 ) ) * 5.5, ( u - vec2( .64, .28 ) ) * 5.5 ) ) + exp( -dot( ( u - vec2( .64, .72 ) ) * 5.5, ( u - vec2( .64, .72 ) ) * 5.5 ) ) + .8 * exp( -dot( ( u - vec2( .57, .5 ) ) * vec2( 8., 13. ), ( u - vec2( .57, .5 ) ) * vec2( 8., 13. ) ) );
-      q *= mix( vec3( 1. ), vec3( 1.05, .93, .92 ), rub * .75 ); vec3 col = q * T;
-      vec3 cr = texture2D( mCra, u ).rgb, ba = texture2D( mBar, u ).rgb; vec2 v = u.yx; vec3 t1 = texture2D( tes, v * 5.3 + sem.x ).rgb, t2 = texture2D( tes, v * 9.7 + sem.y ).rgb, t3 = texture2D( tes, v * 2.1 ).rgb;
+      q *= mix( vec3( 1. ), vec3( 1.05, .93, .92 ), rub * .38 ); vec3 col = q * T;
+      vec3 cr = texture2D( mCra, u ).rgb, ba = ( texture2D( mBar, u, 2.5 ).rgb + texture2D( mBar, u, 4. ).rgb ) * .62; vec2 v = u.yx; vec3 t1 = texture2D( tes, v * 5.3 + sem.x ).rgb, t2 = texture2D( tes, v * 9.7 + sem.y ).rgb, t3 = texture2D( tes, v * 2.1 ).rgb;
       col *= .955 + .09 * t3.b * t1.b;                                                             // moteado fino
       for ( int i = 0; i < 5; i ++ ) { float f = float( i ) + sem.z * 31.; vec2 p = vec2( .4 + h1( f ) * .5, .2 + h1( f + 9. ) * .6 ); col *= 1. - .5 * step( h1( f + 3. ), .55 ) * smoothstep( .0042, .0016, length( ( u - p ) * vec2( 1., 1.1 ) ) ); }   // lunares
       float lb = cr.b * lab.x; vec3 lc = vec3( T.r * .80 + .05, T.g * .60, T.b * .62 ); col = mix( col, lc * dot( col, vec3( .3333 ) ) / dot( T, vec3( .3333 ) ), lb );
       // cuero cabelludo rapado y degradado
-      float pelo = 0., s = cr.r * cra.x; if ( s > 0. ) { float alt = cr.g; if ( cra.y > 0. ) s *= clamp( ( alt - .3 - cra.y * .12 ) / .3, .1 * ( 1. - cra.y ) + .04, 1. );
-        float pl = max( t1.r, t2.g ); float k = .55 + .75 * t2.r; if ( cra.z > 0. ) { float y = abs( fract( u.y * cra.z * 1.7 ) - .5 ) * 2.; if ( y > .8 ) s *= .3; else k *= .8 + .5 * ( 1. - y ) * ( .6 + .4 * sin( u.x * 900. ) ); }
-        float al = clamp( s * ( .52 + .62 * pl ), 0., 1. ); col = mix( col, pc * k, al ); pelo = max( pelo, s ); }
+      float pelo = 0.; vec3 ka = texture2D( mCab, u ).rgb; if ( cra.x > 0. && ka.x > .15 ) { vec3 kc = corte( ka, abs( u.y - .4705 ) * 42. );
+        float gr = ( .5 - t1.r * .5 - t2.g * .3 ) * .55, s = smoothstep( -.10, .34, kc.y + gr ) * cra.x; s *= smoothstep( .02, .55, kc.x ) * .62 + .38 * smoothstep( .3, 1.3, kc.x );   // cuanto mas corto, mas piel se ve
+        s *= mix( 1., smoothstep( .28, .62, ka.y ), cra.y * ( 1. - kc.z ) ); float k = .6 + .7 * t2.r;
+        if ( uDir.w > .5 ) { float y = abs( fract( ( u.y - .4705 ) * 42. / 15. * uDir.w + .5 ) - .5 ) * 2.; s *= mix( 1., .35, smoothstep( .66, .9, y ) ); }
+        float al = clamp( s * ( .55 + .75 * max( t1.r, t2.g ) ), 0., 1. ); col = mix( col, pc * k * .85, al ); pelo = max( pelo, s ); }
       // barba: sombra + hebras
-      float B = clamp( ba.r * bar.x + ba.g * bar.y + ba.b * bar.z, 0., 1. ); if ( B > .01 ) { float he = max( t1.r, t2.r * .9 ), den = smoothstep( .9 - B * .95, 1.12 - B * .8, he * .75 + .25 * t1.g ); float al = clamp( B * B * .62 + den * ( .3 + .65 * B ), 0., .96 ); col = mix( col, bc * ( .55 + .8 * t2.g * t1.r + .25 * he ), al ); pelo = max( pelo, al ); }
+      float B = clamp( ba.r * bar.x + ba.g * bar.y + ba.b * bar.z, 0., 1. ); if ( B > .01 ) { float he = max( t1.r, t2.r * .9 ), den = smoothstep( .9 - B * .95, 1.12 - B * .8, he * .75 + .25 * t1.g ); float al = clamp( B * .60 + den * ( .25 + .35 * B ), 0., .93 ); col = mix( col, bc * ( .55 + .8 * t2.g * t1.r + .25 * he ), al ); pelo = max( pelo, al ); }
       // cejas
-      vec3 ce = texture2D( mCe, u ).rgb; float e = clamp( dot( ce, cej.xyz ) * 1.2 * cej.w, 0., 1. ); col = mix( col, mix( cc, col * .55, .22 ) * ( .75 + .6 * t2.g ), smoothstep( .05, .95, e ) * .80 ); pelo = max( pelo, e );
+      if ( abs( u.x - .377 ) < .055 && abs( u.y - .4705 ) < .195 ) { float dv = abs( u.y - .4705 ), x = clamp( ( dv - .033 ) / .143, 0., 1. ), arco = mix( mix( .3835, .3625, smoothstep( 0., .5, x ) ), .389, smoothstep( .55, 1., x ) * .95 );   // eje de la ceja, de la nariz hacia la sien
+        float des = mix( mix( cej.x, cej.y, smoothstep( 0., .5, x ) ), cej.z, smoothstep( .5, 1., x ) ) * .0021, gro = cej2.x * .0105 * mix( .80, 1., smoothstep( 0., .25, x ) ) * mix( 1., .30, smoothstep( .45, 1., x ) );
+        vec2 hp = vec2( u.x * 3. + dv * ( 1.2 + x * 2. ), u.y ); float hs = textureLod( tes, vec2( ( u.x + dv * mix( -.6, 1.6, smoothstep( 0., .4, x ) ) ) * 16., dv * 9. + sem.x ), 2.2 ).r, hf = textureLod( tes, hp * 7. + sem.y, 1.6 ).g, y = ( u.x - arco + des ) / gro;
+        float e = smoothstep( 1.15, .45, abs( y ) + ( hf - .4 ) * .5 ) * smoothstep( .024, .040, dv + ( hs - .5 ) * .006 ) * smoothstep( .184, .165, dv ) * cej2.y; e *= .60 + .55 * max( hs, hf ); e = clamp( e, 0., 1. );
+        e = max( e, cej2.z * smoothstep( .034, .0, dv ) * smoothstep( .022, .004, abs( u.x - .385 ) ) * hf ); col = mix( col, mix( cc, col * .5, .18 ) * ( .75 + .5 * hf ), e * .93 ); pelo = max( pelo, e ); }
       col = clamp( col, 0., 1. ); gl_FragColor = vec4( mix( col / 12.92, pow( ( col + .055 ) / 1.055, vec3( 2.4 ) ), step( .04045, col ) ), 1. - pelo ); }` })
   const e = new THREE.Scene(), mq = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), m); mq.frustumCulled = false; e.add(mq); return { m, e, cam: new THREE.Camera() }
 }
 /** Compone el rostro de un jugador (tono, rasgos, barba, cejas, rapado) en una textura propia. */
-export function componeRostro(L) {
-  const tam_ = L.estrella || tam < 1024 ? tam : 768; comp ??= compositor(); const u = comp.m.uniforms, T = tonoPiel(L.t), osc = Math.min(1, Math.max(0, (L.t - .5) / .25)), asi = Math.min(1, L.asi || 0), edad = Math.min(1, L.edad || 0), v3 = a => a.map(x => x / 255), pc = L.pc || '#1d1512', bc = L.bc || pc, [bm, bch, bj] = L.barba || [0, 0, 0], ci = CEJAS[(L.ceja ?? 2) % 6]
+export function componeRostro(L, detalle = true) {
+  const tam_ = L.estrella && detalle || tam < 1024 ? tam : 768; comp ??= compositor(); const u = comp.m.uniforms, T = tonoPiel(L.t), osc = Math.min(1, Math.max(0, (L.t - .5) / .25)), asi = Math.min(1, L.asi || 0), edad = Math.min(1, L.edad || 0), v3 = a => a.map(x => x / 255), pc = L.pc || '#1d1512', bc = L.bc || pc, [bm, bch, bj] = L.barba || [0, 0, 0]
   u.W.value.set((1 - osc) * (1 - asi) * (1 - edad), osc, (1 - osc) * asi, (1 - osc) * (1 - asi) * edad); u.T.value.fromArray(v3(T)); u.pc.value.fromArray(v3(hex(pc))); u.bc.value.fromArray(v3(hex(bc))); u.cc.value.fromArray(v3(hex(L.cc || pc)))
-  u.lab.value.set(L.labio ?? .35, 0, 0, 0); u.bar.value.set(bj, bch, bm, 0); u.cra.value.set(L.craneo ?? 1, L.fade || 0, L.trenzas || 0, 0); u.mCe.value = textura(ci[0] ? 'm_cejas2' : 'm_cejas1'); const w = [0, 0, 0]; w[ci[1]] = 1; u.cej.value.set(...w, L.cejaF ?? 1); let h = 0; for (const c of JSON.stringify(L.m || {})) h = (h * 31 + c.charCodeAt(0)) >>> 0; u.sem.value.set(h % 97 / 97, h % 89 / 89, h % 83 / 83, 0)
+  u.lab.value.set(L.labio ?? .35, 0, 0, 0); u.bar.value.set(bj, bch, bm, 0); u.cra.value.set(L.craneo ?? 1, L.fade || 0, L.trenzas || 0, 0); const ct = uCorte(corteDe(L)); for (const k in ct) u[k].value.copy(ct[k].value); const cj = L.cej || [0, -1.2, 1]; u.cej.value.set(...cj, 0); u.cej2.value.set(L.cejaG ?? 1, L.cejaF ?? 1, L.entre || 0, 0); let h = 0; for (const c of JSON.stringify(L.m || {})) h = (h * 31 + c.charCodeAt(0)) >>> 0; u.sem.value.set(h % 97 / 97, h % 89 / 89, h % 83 / 83, 0)
   const rt = new THREE.WebGLRenderTarget(tam_, tam_, { colorSpace: THREE.SRGBColorSpace, generateMipmaps: true, minFilter: THREE.LinearMipmapLinearFilter, depthBuffer: false, anisotropy: 4 }), pr = R.getRenderTarget(), tm = R.toneMapping, xs = R.shadowMap.autoUpdate; R.shadowMap.autoUpdate = false; R.toneMapping = THREE.NoToneMapping; R.setRenderTarget(rt); R.render(comp.e, comp.cam); R.setRenderTarget(pr); R.toneMapping = tm; R.shadowMap.autoUpdate = xs; return rt
 }
 // ---------- piel ----------
@@ -126,21 +132,4 @@ export function matKit(mapa, dorsal, def, o = {}) {
 // ---------- boca y pestanas ----------
 export function matDetalle(def, uPiel) {
   const m = new THREE.MeshStandardMaterial({ map: textura('boca', { srgb: 1 }), roughness: .3, alphaTest: .35, side: THREE.DoubleSide }); m.onBeforeCompile = s => { Object.assign(s.uniforms, { uDef: { value: def }, uE: uPiel.uE }); s.vertexShader = `uniform float uE[ 6 ]; varying float vPr;${DEF(def.userData.filas)}\n` + s.vertexShader.replace('#include <begin_vertex>', '#include <begin_vertex>\n for ( int i = 0; i < 6; i ++ ) if ( uE[ i ] > .002 ) transformed += defo( i ) * uE[ i ]; vPr = smoothstep( .085, .128, position.z );'); s.fragmentShader = 'varying float vPr;\n' + s.fragmentShader.replace('#include <map_fragment>', '#include <map_fragment>\n if ( vMapUv.y > .5 ) diffuseColor = vec4( diffuseColor.rgb * mix( .10, .85, vPr ), 1. );') }; m.customProgramCacheKey = () => 'boca'; return m
-}
-// ---------- cabello ----------
-const REPELO = (() => { const s = C.lights_physical_pars_fragment, i = s.indexOf('void RE_Direct_Physical'), j = s.indexOf('void RE_IndirectDiffuse_Physical'); return s.slice(0, i) + s.slice(i, j).replace(/reflectedLight\.directSpecular \+= irradiance \* BRDF_GGX[^;]*;/, `{ vec3 H = normalize( directLight.direction + geometryViewDir ); float a = dot( gT, H ), sa = sqrt( max( 0., 1. - a * a ) ), b = dot( normalize( gT + geometryNormal * .16 ), H ), sb = sqrt( max( 0., 1. - b * b ) ); reflectedLight.directSpecular += directLight.color * smoothstep( -.25, .5, dot( geometryNormal, directLight.direction ) ) * ( .040 * pow( sa, 90. ) + ( material.diffuseColor * .95 + .006 ) * pow( sb, 20. ) ) * gMec; }`) + s.slice(j) })()
-export function matPelo(n, color, esc = 1, fade = 0) {
-  const atras = /cola|mono/.test(n), corto = atras || /corto|clasico|revuelto/.test(n) ? 1 : 0   // direccion del peinado: desde la coronilla o recogido hacia la nuca
-  const c = new THREE.Color(color), kl = 3.1 - 1.95 * Math.min(1, (c.r + c.g + c.b) / .6); c.setRGB(Math.max(c.r, .011) * kl, Math.max(c.g, .008) * kl, Math.max(c.b, .0065) * kl); const m = new THREE.MeshStandardMaterial({ map: textura('pelo_' + n, { srgb: 1, rep: esc > 1 }), color: c, roughness: .62, alphaTest: .32, alphaToCoverage: true, side: THREE.DoubleSide })
-  m.onBeforeCompile = s => {
-    s.uniforms.uBorde = uBorde; s.uniforms.uEsc = { value: esc }; s.uniforms.uFade = { value: fade }; s.uniforms.uCor = { value: corto }; s.uniforms.uPolo = { value: atras ? new THREE.Vector3(0, .42, -.907) : new THREE.Vector3(0, .906, -.423) }; s.uniforms.uTes = { value: textura('tesela', { rep: 1, an: 1 }) }; s.vertexShader = 'attribute float raiz; varying float vR; varying vec3 vPosO; uniform float uEsc;\n' + s.vertexShader.replace('#include <uv_vertex>', '#include <uv_vertex>\n vMapUv *= uEsc; vR = raiz; vPosO = position;')
-    s.fragmentShader = `varying float vR; varying vec3 vPosO; uniform sampler2D uTes; uniform vec3 uPolo; uniform float uBorde, uFade, uCor; vec3 gT = vec3( 0., 1., 0. ); float gMec = 1.;${MARCO}\n` + s.fragmentShader.replace('#include <lights_physical_pars_fragment>', REPELO)
-      .replace('#include <map_fragment>', `#include <map_fragment>\n float lm = texture2D( map, vMapUv ).g, hb = texture2D( uTes, vec2( vMapUv.y * 1.3, vMapUv.x * 9. ).yx ).g; vec3 hd = normalize( vPosO - vec3( 0., .055, .012 ) ), hk = uPolo; float hp = acos( clamp( dot( hd, hk ), -1., 1. ) );
-      if ( uCor > .5 ) { float az = atan( hd.x, dot( hd, vec3( 0., -hk.z, hk.y ) ) ), lo = log2( max( length( fwidth( vPosO ) ) * 5200., 1. ) ); az += .10 * sin( hp * 9. + az * 3. ); vec2 hu = vec2( az * ( .55 + sin( min( hp, 1.57 ) ) * 1.1 ), hp * 1.15 ); hb = max( textureLod( uTes, hu * vec2( 2.2, 1. ), lo ).g, .75 * textureLod( uTes, hu * vec2( 4.6, 1.7 ) + .37, lo + 1. ).g ); float me = textureLod( uTes, hu * vec2( .42, .30 ), lo * .5 ).b; lm = .30 + .75 * me; }
-      gMec = ( .18 + 1.5 * lm * lm ) * ( .25 + 1.5 * hb * hb ); diffuseColor.rgb *= mix( .74, 1.06, vR ) * ( .42 + 1.05 * hb ) * ( .55 + .75 * lm ); diffuseColor.a *= smoothstep( .0, .30, vR + ( hb - .5 ) * .30 ); if ( uFade > .02 ) { float h0 = mix( -.045, .072, uFade ); diffuseColor.a *= smoothstep( h0 - .010, h0 + .020, vPosO.y + ( hb - .5 ) * .022 + .02 * smoothstep( .0, .07, vPosO.z ) ); }`)
-      .replace('#include <normal_fragment_maps>', `gT = normalize( marcoUV( - vViewPosition, normal, vMapUv )[ 1 ] ); if ( uCor > .5 ) { vec3 dx = dFdx( hd ), dy = dFdy( hd ), px = dFdx( - vViewPosition ), py = dFdy( - vViewPosition ); float gx = dFdx( hp ), gy = dFdy( hp ); vec3 n1 = normal, r1 = cross( py, n1 ), r2 = cross( n1, px ); vec3 gt = r1 * gx + r2 * gy; gT = normalize( gt + 1e-6 ); vec3 bt = normalize( cross( gT, normal ) ); normal = normalize( normal + bt * ( hb - .4 ) * .55 ); }`)
-      .replace('#include <aomap_fragment>', 'reflectedLight.indirectDiffuse *= mix( .62, 1., vR ); reflectedLight.indirectSpecular *= .25 * vR;')
-      .replace('#include <opaque_fragment>', 'float fr = pow( 1. - saturate( abs( dot( normalize( vViewPosition ), normal ) ) ), 3. ); outgoingLight += diffuseColor.rgb * fr * uBorde * vR * .5;\n#include <opaque_fragment>')
-  }
-  m.customProgramCacheKey = () => 'pelo2'; return m
 }

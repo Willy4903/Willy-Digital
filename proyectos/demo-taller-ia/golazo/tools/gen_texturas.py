@@ -1,4 +1,4 @@
-"""Texturas compartidas: piel (CC0 de MakeHuman) normalizada en el atlas del rostro, mascaras de barba, cejas y cabello, piel del cuerpo, tatuajes, tejido y relieve de la ropa."""
+"""Texturas compartidas: piel (CC0 de MakeHuman) normalizada en el atlas del rostro, mascaras de barba y cabello, piel del cuerpo, tatuajes, tejido y relieve de la ropa."""
 from gen_kit import *
 from rostro_uv import huv, inversa, HB
 from PIL import Image, ImageDraw
@@ -10,7 +10,7 @@ blur = lambda m, k: cv2.GaussianBlur(np.asarray(m, np.float32), (0, 0), k)
 q8 = lambda *c: (np.clip(np.stack(c, -1), 0, 1)*255+.5).astype(np.uint8)
 def save(a, n, **k): Image.fromarray(a).save(f'{OUT}/{n}', **k); print('  ', n, a.shape, os.path.getsize(f'{OUT}/{n}')//1024, 'KB')
 rng = np.random.default_rng(4); nz = lambda n, k: (lambda q: (q-q.min())/(q.max()-q.min()))(blur(rng.standard_normal((n, n)), k))
-QUE = sys.argv[1:] or ['rostro', 'cuerpo', 'teselas', 'ropa', 'pelo']   # partes independientes: se pueden generar en paralelo
+QUE = sys.argv[1:] or ['rostro', 'cuerpo', 'teselas', 'ropa']   # partes independientes: se pueden generar en paralelo
 if 'rostro' in QUE:
     # ---------- posicion 3D por texel del atlas del rostro
     UVh, Ph = [], []
@@ -40,20 +40,6 @@ if 'rostro' in QUE:
     base = {}
     for n, p in dict(clara='young_caucasian_male/young_lightskinned_male_diffuse.png', oscura='young_african_male/young_darkskinned_male_diffuse.png', asia='young_asian_male/young_lightskinned_male_diffuse3.png', mayor='middleage_caucasian_male/middleage_lightskinned_male_diffuse.png').items(): base[n] = rostro(f'{SK}/{p}', n)
     save(q8(cheek, chin, mus), 'm_barba.webp', quality=88, method=6); save(q8(scalp, fade, lips), 'm_craneo.webp', quality=90, method=6)
-    # ---------- cejas: cada juego CC0 proyectado sobre la cara
-    def ceja(sem, grosor, dens, arco, largo=.41, corte=False, larga=1.):
-        """Ceja pelo a pelo en proyeccion frontal: nace hacia arriba, se acuesta en el arco y cae en la cola."""
-        r = np.random.default_rng(sem); K = 1500; x0, y0 = .06, 8.18; w_, h_ = int(.86*K), int(.52*K); im = np.zeros((h_*2, w_*2), np.uint8); so = np.zeros((h_, w_), np.float32)
-        def eje(t): return .155+t*largo, 8.372+.092*arco*np.sin(np.clip(t*1.25, 0, 1)*np.pi/2)-.15*arco*np.clip(t-.62, 0, 1)**1.35-.012
-        gr = lambda t: grosor*np.interp(t, [0, .08, .3, .62, .85, 1], [.55, .95, 1, .8, .42, .12])
-        for i in range(int(dens*620)):
-            t = r.random()**.92; cx, cy = eje(t); u = r.uniform(-1, 1); g = gr(t); y = cy+u*g*.5; an = np.interp(t, [0, .15, .45, .75, 1], [1.35, .95, .42, .02, -.38])+r.normal()*.13-u*.28*(t > .15); L_ = larga*np.interp(t, [0, .3, 1], [.055, .075, .055])*r.uniform(.7, 1.2)
-            if corte and .60 < t < .645: continue
-            c_ = int(r.uniform(120, 255)); px = lambda a, b_: (int((a-x0)*K*2*8), int((h_-(b_-y0)*K)*2*8)); cv2.line(im, px(cx-np.cos(an)*L_*.35, y-np.sin(an)*L_*.35), px(cx+np.cos(an)*L_*.65, y+np.sin(an)*L_*.65), c_, 3 if r.random() < .5 else 2, cv2.LINE_AA, 3)
-        yy, xx = np.mgrid[0:h_, 0:w_]; X_ = x0+xx/K; Y_ = y0+(h_-yy)/K; tt = (X_-.155)/largo; cx, cy = eje(np.clip(tt, 0, 1)); so = np.exp(-((Y_-cy)/(gr(np.clip(tt, 0, 1))*.5+.004))**2*1.2)*S(tt, -.02, .1)*S(tt, 1.02, .85); im = cv2.resize(im, (w_, h_), interpolation=cv2.INTER_AREA).astype(np.float32)/255
-        v = np.clip(im*1.05+so*.34*min(dens, 1.2), 0, 1); mx = ((ax-x0)*K).astype(np.float32); my = (h_-(Y-y0)*K).astype(np.float32); return np.where(ok & (Z > .8), cv2.remap(cv2.GaussianBlur(v, (0, 0), 1.6), mx, my, cv2.INTER_LINEAR, borderValue=0), 0).astype(np.float32)
-    ch = [ceja(1, .046, .50, .9), ceja(2, .058, .66, 1.0), ceja(3, .074, .90, .95, larga=1.05), ceja(4, .055, .64, .55, .42), ceja(5, .066, .80, 1.2, .40), ceja(6, .058, .70, 1.1, .41, True)]   # fina, media, poblada, recta, arqueada, con corte
-    save(q8(*ch[:3]), 'm_cejas1.webp', quality=90, method=6); save(q8(*ch[3:]), 'm_cejas2.webp', quality=90, method=6)
     # ---------- relieve del rostro: normal desde el detalle de la piel + brillo por zona
     def relieve(lum, k0, k1, fz, mask):
         h = blur(lum, k0)-blur(lum, k1); h = np.where(mask, h, 0); s = np.std(h[mask]); h = np.clip(h/s, -3, 3); gx = cv2.Sobel(h.astype(np.float32), cv2.CV_32F, 1, 0, ksize=3)/8; gy = cv2.Sobel(h.astype(np.float32), cv2.CV_32F, 0, 1, ksize=3)/8; n = np.stack([-gx*fz, gy*fz, np.ones_like(gx)], -1); return n/np.linalg.norm(n, axis=2, keepdims=True)
@@ -126,11 +112,4 @@ if 'ropa' in QUE:
     # ---------- boca y pestanas
     te = cv2.resize(cv2.imread(f'{SYS}/teeth/teeth_base/teeth.png')[..., [2, 1, 0]], (256, 256), interpolation=cv2.INTER_AREA); le = cv2.resize(cv2.imread(f'{SYS}/tongue/tongue01/tongue01_diffuse.png')[..., ::-1], (256, 256), interpolation=cv2.INTER_AREA); pe = cv2.resize(cv2.imread(f'{SYS}/eyelashes/eyelashes02/eyelashes02.png', -1), (512, 256), interpolation=cv2.INTER_AREA)
     bo = np.zeros((512, 512, 4), np.uint8); bo[:256, :256, :3] = te; bo[:256, 256:, :3] = le; bo[:256, :, 3] = 255; bo[256:, :, 3] = (pe[..., 3]*.72).astype(np.uint8); bo[256:, :, :3] = 26; bo[496:, :16] = [60, 14, 14, 255]; save(bo, 'boca.webp', quality=86, method=6)
-if 'pelo' in QUE:
-    # ---------- cabellos: luminancia normalizada + alfa
-    H = dict(corto1='sys/hair/short01/short01_diffuse.png', corto2='sys/hair/short02/short02_diffuse.png', corto3='sys/hair/short03/short03_diffuse.png', corto4='sys/hair/short04/short04_diffuse.png', afro='sys/hair/afro01/afro_diffuse.png', medio='hair01/hair/culturalibre_hair_05/hair_05.png', largo='hair01/hair/sonntag78_junglebook_hair/Hairblackseamless2png.png', cola='sys/hair/ponytail01/ponytail01_diffuse.png', mono='hair01/hair/rehmanpolanski_hair_bun_brown/Hair_bun_brown.png', clasico='hair01/hair/culturalibre_hair_02/male02_diffuse_black.png', revuelto='hair01/hair/cortu_short_messy_hair/short_messy_diff.png')
-    for n, p in H.items():
-        im = cv2.imread(f'{W}/packs/{p}', -1); im = cv2.resize(im, (768, 768) if im.shape[0] > 700 else (512, 512), interpolation=cv2.INTER_AREA).astype(float); a = im[..., 3]; l = im[..., :3].mean(2); m_ = a > 60; t = im.shape[0]
-        if l[m_].std() < 4 or m_.mean() > .97: st = cv2.GaussianBlur(rng.standard_normal((t, t)), (0, 0), sigmaX=1.3, sigmaY=40); l = (st-st.min())/(st.max()-st.min())*255; a[:] = 255; m_ = a > 60
-        lo, hi = np.percentile(l[m_], [2, 98]); l = np.clip((l-lo)/(hi-lo+1e-3), 0, 1)*200+40; Image.fromarray(np.stack([l, l, l, a], -1).astype(np.uint8), 'RGBA').save(f'{OUT}/pelo_{n}.webp', quality=72, alpha_quality=85, exact=True, method=5)
 print(QUE, round(time.time()-T0, 1), 's')

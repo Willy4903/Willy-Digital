@@ -17,6 +17,12 @@ def ret_st(n, a, c):
         if x in ST_NEXT: q = qmul(q, np.tile(between(rest[x], m['off'][ST_NEXT[x]]), (len(ii), 1)))
         Gl[:, b(x)] = q
     k = LEG/(np.linalg.norm(m['off']['LeftKnee'])+np.linalg.norm(m['off']['LeftAnkle'])); return Gl, m['P']['Hips'][ii]*k
+# Los sujetos 139, 141 y 143 se grabaron a 60 cuadros por segundo pero el archivo declara 120: leidos tal cual corren al doble (en vuelo caen a ~3 g).
+LENTOS = ('139_', '141_', '143_')
+def a_tiempo_real(q, o):
+    """q: n x 66 (xyz de cuaterniones), o: pelvis(3), velocidad(2), giro, apoyos. Duplica los cuadros y divide la velocidad."""
+    n = len(q); m = 2*n-1; i = np.arange(m)//2; j = np.minimum(n-1, i+np.arange(m) % 2); X = q.reshape(n, -1, 3)/32767; Q = np.concatenate([X, np.sqrt(np.maximum(0, 1-(X**2).sum(-1, keepdims=True)))], -1); B_ = Q[j]*np.where((Q[i]*Q[j]).sum(-1, keepdims=True) < 0, -1, 1); R = Q[i]+B_; R /= np.linalg.norm(R, axis=-1, keepdims=True); R *= np.where(R[..., 3:] < 0, -1, 1)
+    O = (o[i].astype(float)+o[j])/2; O[:, 3:6] /= 2; O[:, 6] = o[i, 6] & o[j, 6]; return np.round(R[..., :3]*32767).astype('<i2').reshape(m, -1), np.round(O).astype('<i2')
 def suav(x, w): w = min(w, (len(x)-1)//2*2-1); return savgol_filter(x, w, 1, axis=0, mode='interp') if w >= 3 else x
 def tramo(Gl, root, nom):
     L = local(Gl); G, P = fk(L, root); f = np.minimum.reduce([P[:, b(x), 1]+o for x, o in [('toeL', 0), ('toeR', 0), ('footL', -.07), ('footR', -.07)]]); root = root.copy(); off = np.percentile(f, 12)-GROUND; root[:, 1] -= off; P[:, :, 1] -= off
@@ -46,4 +52,10 @@ if __name__ == '__main__':
         sp = np.linalg.norm(r['lv'], axis=1); tot += len(sp); print(f"{r['n']:13s} {len(sp):4d}c vel {np.percentile(sp,5):.1f}-{np.percentile(sp,95):.1f} giro max {np.degrees(np.abs(r['w'])).max():4.0f}/s lat {np.abs(r['lv'][:,0]).max():.1f} apoyo {r['ap'].mean(0).round(2)} desliz {np.round(r['des'],2)}")
     # empaquetado: xyz de cada cuaternion (w >= 0), pelvis, velocidad de raiz, giro y apoyos en int16
     import struct, os; cab = dict(fps=FPS, nb=NB, clips=[[r['n'], len(r['L'])] for r in R], hip=float(HIP)); L = np.concatenate([r['L'] for r in R]); L = L*np.where(L[..., 3:] < 0, -1, 1); q = np.round(L[..., :3]*32767).astype('<i2').reshape(len(L), -1); o = np.concatenate([np.round(np.concatenate([r['po'] for r in R])*10000), np.round(np.concatenate([r['lv'] for r in R])*3000), np.round(np.concatenate([r['w'] for r in R])[:, None]*5000), np.concatenate([r['ap'] for r in R])@np.array([[1], [2]])], 1).astype('<i2')
+    a = 0; qs, os_ = [], []
+    for c in cab['clips']:
+        n = c[1]; qi, oi = q[a:a+n], o[a:a+n]; a += n
+        if c[0].startswith(LENTOS): qi, oi = a_tiempo_real(qi, oi); c[1] = len(qi)
+        qs.append(qi); os_.append(oi)
+    q, o = np.concatenate(qs), np.concatenate(os_)
     j = json.dumps(cab, separators=(',', ':')).encode(); j += b' '*(-(len(j)+4) % 4); json.dump(base64.b64encode(struct.pack('<I', len(j))+j+np.concatenate([q, o], 1).tobytes()).decode(), open('../assets/mov.json', 'w')); print('total', tot, 'cuadros', os.path.getsize('../assets/mov.json')//1024, 'KB')
