@@ -1,22 +1,23 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-12-27T07:17:36Z",
+ "generado": "2026-12-27T09:17:34Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "ParseError: mismatched tag: line 37, column 123",
-   "comprobado": "2026-12-27T07:17:36Z",
-   "ultimo_ok": "2026-12-27T07:07:45Z",
-   "ultima_nota": "2026-12-18T23:01:10Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://www.idl-reporteros.pe/feed/",
+   "comprobado": "2026-12-27T09:17:34Z",
+   "n": 9,
+   "ultima_nota": "2026-12-18T23:01:10Z",
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "OjoPúblico": {
    "ok": false,
    "procedencia": "sin datos",
-   "error": "ParseError: mismatched tag: line 37, column 63",
+   "error": "HTTPError: HTTP Error 404: Not Found",
    "error_respaldo": "respuesta válida pero sin notas recientes",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "ultimo_ok": "2026-12-25T16:31:40Z",
    "ultima_nota": "2026-12-18T17:40:47Z"
   },
@@ -26,10 +27,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 4,
    "ultima_nota": "2026-12-25T08:00:00Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -37,82 +38,82 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 13,
    "ultima_nota": "2026-12-18T07:23:25Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 4,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-27T05:38:00Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-26T18:00:00Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-26T18:17:04Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-27T03:31:44Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
-   "ultima_nota": "2026-12-27T06:33:05Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultima_nota": "2026-12-27T08:20:18Z",
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-27T06:36:36Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "La República": {
    "ok": true,
@@ -120,28 +121,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-27T03:58:49Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
-   "ultima_nota": "2026-12-27T05:30:36Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultima_nota": "2026-12-27T09:00:45Z",
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
-   "ultima_nota": "2026-12-27T06:59:50Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultima_nota": "2026-12-27T07:42:48Z",
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Expreso": {
    "ok": true,
@@ -149,61 +150,61 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
-   "ultima_nota": "2026-12-27T07:14:48Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultima_nota": "2026-12-27T08:43:49Z",
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-26T17:44:30Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-27T05:02:38Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 11,
    "ultima_nota": "2026-12-27T04:57:00Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-27T01:30:09Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-27T01:35:18Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "ONU Noticias": {
    "ok": false,
    "procedencia": "sin datos",
    "error": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "ultimo_ok": "2026-12-27T00:41:04Z",
    "ultima_nota": "2026-12-25T12:00:00Z"
   },
@@ -211,69 +212,124 @@ window.NOTICIAS = {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
-   "ultima_nota": "2026-12-26T12:00:24Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultima_nota": "2026-12-27T07:00:04Z",
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-26T12:00:22Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-26T11:00:00Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-26T18:40:54Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:10:39Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-27T07:17:36Z",
+   "comprobado": "2026-12-27T09:17:34Z",
    "n": 15,
    "ultima_nota": "2026-12-26T18:45:00Z",
-   "ultimo_ok": "2026-12-27T07:17:36Z"
+   "ultimo_ok": "2026-12-27T09:17:34Z"
   }
  },
  "items": [
   {
-   "id": "32de0c78a3",
+   "id": "1a622b7653",
    "sector": "coyuntura",
-   "titulo": "¡Emergencia nacional de nivel 5, ya!",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1UOFJlUl9vMVFxV2o4cmVXV0dkOFVhYUM0SWgwNDNqVHZ1ZGlVRHA4aDFHNEJIbXRjVGVTLWFYOHlSZklzYzc0Ty1MTlpWUnZCVVVYam1lakFkVnZfLTZnMVBETnBoQlZwWHRCRTlvazA5WC1Cc3o0WQ?oc=5",
-   "fecha": "2026-12-27T07:14:48Z",
+   "titulo": "SENAMHI: Pronóstico del clima hoy domingo 27 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-27-de-diciembre-2026-noticia-1724544",
+   "fecha": "2026-12-27T09:00:45Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/08/ALDO-BRAVO-scaled.png",
+   "imagen": "https://f.rpp-noticias.io/2025/12/03/143814_1818093.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado. ¿Cómo es el clima en el Perú y cuál sería el mejor por regiones?",
+   "puntos": [
+    "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+    "¿Cómo es el clima en el Perú y cuál sería el mejor por regiones?",
+    "El clima en el Perú es altamente diverso debido a su geografía, que incluye costa, sierra y selva, además de la influencia de la Cordillera de los Andes y la corriente de Humboldt."
+   ],
+   "datos": [
+    {
+     "v": "87%",
+     "t": "porcentaje",
+     "c": "30°/26° Humedad 87% Índice UV 0 / Bajo Viento 22 km/h Arequipa Actualizado 4:00 am hora Perú 13° Parcialmente nublado Día 21° • Noche 16°."
+    },
+    {
+     "v": "74%",
+     "t": "porcentaje",
+     "c": "21°/13° Humedad 74% Índice UV 0 / Bajo Viento 4 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "22 km",
+     "t": "cantidad",
+     "c": "30°/26° Humedad 87% Índice UV 0 / Bajo Viento 22 km/h Arequipa Actualizado 4:00 am hora Perú 13° Parcialmente nublado Día 21° • Noche 16°."
+    },
+    {
+     "v": "4 km",
+     "t": "cantidad",
+     "c": "21°/13° Humedad 74% Índice UV 0 / Bajo Viento 4 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "SENAMHI: Pronóstico del clima hoy domingo 27 de diciembre 2026."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-domingo-27-de-diciembre-2026-noticia-1724544"
+  },
+  {
+   "id": "18475551b2",
+   "sector": "nino",
+   "titulo": "El día después de El Niño",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05SFRVMGFqVTBYcEY3M1pfTk11TGwxamYwOVkzczl2eUI3SkxiUTRtVkFKOUY2eS1FTkliS213M1hVM19qc3EtOGhva05WT1AyZ3NjRGl6VmFBVWdwYzVfaWtUeUhXR1RfdlNaaFFB?oc=5",
+   "fecha": "2026-12-27T08:43:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/11/Sandro-Stapleton.jpg",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -283,20 +339,20 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "agregador",
    "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/emergencia-nacional-de-nivel-5-ya/",
+   "url_medio": "https://www.expreso.com.pe/opinion/el-dia-despues-de-el-nino/",
    "acceso": "sin_verificar"
   },
   {
-   "id": "0633a8cc03",
-   "sector": "economia",
-   "titulo": "El coronel Néstor Gambetta y el nacional-cacerismo",
+   "id": "0cdba8e392",
+   "sector": "nino",
+   "titulo": "El Niño desborda: emergencia humanitaria, concertemos por la vida",
    "resumen": "",
    "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHJ0WXVCaVVodzBMY244MTBlM3NuaXBlQWJoX05aZ2VpaG4zQWdBTVpRMU5lTk4yQURObVl1dC12LVpDQVZIa2hnT3JDT1dVSzJzN0tXS1FRS1M1emdtRkpIYXRXZkRtaUVMS2hYUGZCdEctdGdfX0hkU1k4RWlRTFBtNXFwRXRRZ0NGdTM1SQ?oc=5",
-   "fecha": "2026-12-27T07:13:53Z",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQaDB2RG04cWxrTWk5aWFUWWJZc3FhWThMc29YYlBoTDZMOEJCSnpMY1YtX0FGT1Vza2VZZVB2UmhpUWNFQ255OFBBR000OFROQVVucmUyaHd6R2czb29nUVhQeXJYLVg1a3RlalJhdUdqcHcwajdhWUJJUEgzbDhRM05TVTV6OHJZWEYtTUh3eDQ3VnVBVHJNbUtsRmc4YVFM?oc=5",
+   "fecha": "2026-12-27T08:29:07Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/02/Fernan-Romano-Altuve-Febres-Lores-scaled.jpg",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Jose-Linares-Gallo.jpeg",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -306,20 +362,20 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "agregador",
    "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/el-coronel-nestor-gambetta-y-el-nacional-cacerismo/",
+   "url_medio": "https://www.expreso.com.pe/opinion/el-nino-desborda-emergencia-humanitaria-concertemos-por-la-vida/",
    "acceso": "sin_verificar"
   },
   {
-   "id": "497a1d0d6d",
-   "sector": "ia",
-   "titulo": "Cuando la IA escribe poemas y se casa",
+   "id": "481fb737c1",
+   "sector": "coyuntura",
+   "titulo": "Año nuevo, vida nueva",
    "resumen": "",
    "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZmFFWXBoaTFvbmlfOGJmYWxUTURCeHdOSlhFRFR6UmdUTDU0em5pVU1RNmhpeklTMVpRaHpUaVV6RUhzZUctWjhmOHpjaWhaQi1KMDhoMG1UWDNZMHpzZl9YWFA0VkJNNnRST0lGeWlNMjN2NjZoNHlUSGxjUQ?oc=5",
-   "fecha": "2026-12-27T07:03:44Z",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBzbXFDUlQ2X25TeGcxSXpFaHNkd1Q0dTcwVDd4OFpVSUpqeWpZVXl6MXFnZ0c1bGJqSGNyV0tyZE0yaWxSN1BwOTJoMjB2cm1mbDRUcVRGbDUyUHR0a29CTnJVNmpsbkE?oc=5",
+   "fecha": "2026-12-27T08:27:41Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/11/Martha-Meier.jpg",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Francisco-Diez-Canseco-scaled.jpg",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -329,8 +385,190 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "agregador",
    "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/cuando-la-ia-escribe-poemas-y-se-casa/",
+   "url_medio": "https://www.expreso.com.pe/opinion/ano-nuevo-vida-nueva/",
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "e78d994320",
+   "sector": "coyuntura",
+   "titulo": "Un chimpancé de 35 años recibe el primer marcapasos de su especie en un santuario de Florida",
+   "resumen": "Su corazón corría peligro, pero una operación inédita le dio una segunda oportunidad. Así fue la historia de Roger.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/un-chimpance-de-35-anos-recibe-el-primer-marcapasos-de-su-especie-en-un-santuario-de-florida-nnda-nnlt-noticia/",
+   "fecha": "2026-12-27T08:20:18Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/ZGCBHAG2N5ETFN2QUYKVMUZBOQ.jpg?auth=91240ba32445224fa35a48998ed1f5746069d4c83e8defc6ad5bc5b8a79073ec&smart=true&width=1200&height=810",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Su corazón corría peligro, pero una operación inédita le dio una segunda oportunidad. Roger, un chimpancé de 35 años, acaba de hacer historia al convertirse en el primero de su especie en recibir un marcapasos, según informó Save the Chimps , el santuario de Fort Pierce, Florida, donde vive.",
+   "puntos": [
+    "Su corazón corría peligro, pero una operación inédita le dio una segunda oportunidad.",
+    "Roger, un chimpancé de 35 años, acaba de hacer historia al convertirse en el primero de su especie en recibir un marcapasos, según informó Save the Chimps , el santuario de Fort Pierce, Florida, donde vive.",
+    "Hoy, de vuelta con su familia, el primate vuelve a ser el líder de su grupo."
+   ],
+   "datos": [
+    {
+     "v": "35 años",
+     "t": "cantidad",
+     "c": "Un chimpancé de 35 años recibe el primer marcapasos de su especie en un santuario de Florida."
+    },
+    {
+     "v": "130 kilómetros",
+     "t": "cantidad",
+     "c": "El 1 de agosto, Roger fue anestesiado y trasladado a unas 80 millas (130 kilómetros) hasta Sawgrass Veterinary Cardiology, en Boynton Beach."
+    },
+    {
+     "v": "1 de agosto",
+     "t": "fecha",
+     "c": "El 1 de agosto, Roger fue anestesiado y trasladado a unas 80 millas (130 kilómetros) hasta Sawgrass Veterinary Cardiology, en Boynton Beach."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/un-chimpance-de-35-anos-recibe-el-primer-marcapasos-de-su-especie-en-un-santuario-de-florida-nnda-nnlt-noticia/"
+  },
+  {
+   "id": "277a4d9a11",
+   "sector": "coyuntura",
+   "titulo": "Reflexiones e ideas para una agenda intercultural",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaWRkR1VDVFp6Ui1UdEd4VDlpak5xdWpRRFNMS3dsekFuUFB4YnpEZjdWNkhOYmxRdHZENHB4aG5GSTJVQkREdEdIZTJRQ2ZpM3ZZTHRpWElUMGQ5eHh0RkZGNGpNdUNFWGFndXljS3dXcVpYWGNpY1FZazBHQVhKYnR1X0h3SUI4akZBeVh3?oc=5",
+   "fecha": "2026-12-27T08:17:41Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Elizabeth-Zea-Marquina.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/reflexiones-e-ideas-para-una-agenda-intercultural/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "f18e45bebf",
+   "sector": "coyuntura",
+   "titulo": "Una vida construyendo Perú",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5oRG1JWUh0cFZCOVVRcEcwbFdOS0JLbHBTLWhmZEVhU245bTNzZlRwNXhsWnFHd2EwdGdJeG5lOElUMGNFbnpvbFFfN1Nld0ZIQ0VvMWVEUk9yeHFhejMxSE1zYmNfTWxieUxvOVJkQQ?oc=5",
+   "fecha": "2026-12-27T08:04:17Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2023/08/Javier-Diaz-Orihuela-COLUMNISTA-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/una-vida-construyendo-peru/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "1913d35762",
+   "sector": "coyuntura",
+   "titulo": "Jardín botánico de la costa",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEeU5FS2UxaHJpdEdiTldTNkE5enFDU1hJSS1PT2lqczd5M0xqY3dZdUJiNUtZVkt5c1dfLWF5RFpIWTg4OUI2cFFRZjEtOVRLUnNHdWFQSVFDRmlvUnNFQWhQVHRMU2lnQ1N2cW1vWlA?oc=5",
+   "fecha": "2026-12-27T08:03:07Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/08/Fabiola-Morales-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/jardin-botanico-de-la-costa/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "8b21e9cba5",
+   "sector": "coyuntura",
+   "titulo": "¡Ha nacido un Salvador!",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xRFBEX1dxdWFPR1BDSS1wWW1zSnZFb1hiR0ZDa0N6UnQ5UjBVdl8yaUtMT1NjZUNJN25Ic0Q1ZlVQeHpsaHgwbl9nRm1fb25tZHdnTWtpcnM2R2xnWTZhZ0xLcF9OeU5o?oc=5",
+   "fecha": "2026-12-27T07:57:41Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/04/Columnista-Invitado-Diario-Expreso-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/ha-nacido-un-salvador/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "67614feffc",
+   "sector": "coyuntura",
+   "titulo": "¿Tu hijo es ciudadano estadounidense? Así puede pedir tu Green Card y esto es lo que cuesta",
+   "resumen": "Tu hijo ciudadano puede ser la clave para tu residencia legal. Esto es lo que debe cumplir y lo que tú debes saber.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/usa/local-us/green-card-por-tu-hijo-ciudadano-desde-que-edad-puede-pedirla-cuales-son-los-requisitos-y-cuanto-cuesta-nnda-nnlt-noticia/",
+   "fecha": "2026-12-27T07:43:09Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/H5J46WRYJZGSZGMR5W3J7L253E.jpg?auth=72098073f18c16d939adc6ea4e4378cfb4971ab9b9f7ae4af8825f8a858dda4c&smart=true&width=1200&height=810",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Tu hijo ciudadano puede ser la clave para tu residencia legal. Esto es lo que debe cumplir y lo que tú debes saber.",
+   "puntos": [
+    "Tu hijo ciudadano puede ser la clave para tu residencia legal.",
+    "Esto es lo que debe cumplir y lo que tú debes saber.",
+    "Si tu hijo nació en Estados Unidos , es ciudadano estadounidense."
+   ],
+   "datos": [
+    {
+     "v": "US$2,100",
+     "t": "monto",
+     "c": "Los costos de USCIS suman unos US$2,100 por padre o madre, sin contar abogado, examen médico ni…"
+    },
+    {
+     "v": "21 años",
+     "t": "cantidad",
+     "c": "Un hijo nacido en EE.UU. es ciudadano estadounidense y puede pedir la green card de sus padres cuando cumpla 21 años."
+    },
+    {
+     "v": "15 años",
+     "t": "cantidad",
+     "c": "Periodista con más de 15 años de experiencia, redacto información de interés general…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/mag/usa/local-us/green-card-por-tu-hijo-ciudadano-desde-que-edad-puede-pedirla-cuales-son-los-requisitos-y-cuanto-cuesta-nnda-nnlt-noticia/"
   },
   {
    "id": "4baaef61e4",
@@ -339,7 +577,7 @@ window.NOTICIAS = {
    "resumen": "Las precipitaciones asociadas al fenómeno El Niño provocaron el bloqueo de la Carretera Central, que se restableció en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú. En Chosica, el incremento…",
    "fuente": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
-   "fecha": "2026-12-27T06:59:50Z",
+   "fecha": "2026-12-27T07:42:48Z",
    "tipo": "comercial",
    "genero": "noticia",
    "imagen": "https://www.infobae.com/resizer/v2/LBCFWF6ZMJHGFJ36W4LMKIPIPA.png?auth=99a17db2bd95790c206f742e990ca73917b4056134f73153e5cb7d112c6bed35&smart=true&width=1920&height=1080",
@@ -371,6 +609,75 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "0633a8cc03",
+   "sector": "economia",
+   "titulo": "El coronel Néstor Gambetta y el nacional-cacerismo",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbHJ0WXVCaVVodzBMY244MTBlM3NuaXBlQWJoX05aZ2VpaG4zQWdBTVpRMU5lTk4yQURObVl1dC12LVpDQVZIa2hnT3JDT1dVSzJzN0tXS1FRS1M1emdtRkpIYXRXZkRtaUVMS2hYUGZCdEctdGdfX0hkU1k4RWlRTFBtNXFwRXRRZ0NGdTM1SQ?oc=5",
+   "fecha": "2026-12-27T07:13:53Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/02/Fernan-Romano-Altuve-Febres-Lores-scaled.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/el-coronel-nestor-gambetta-y-el-nacional-cacerismo/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "497a1d0d6d",
+   "sector": "ia",
+   "titulo": "Cuando la IA escribe poemas y se casa",
+   "resumen": "",
+   "fuente": "Expreso",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBIZmFFWXBoaTFvbmlfOGJmYWxUTURCeHdOSlhFRFR6UmdUTDU0em5pVU1RNmhpeklTMVpRaHpUaVV6RUhzZUctWjhmOHpjaWhaQi1KMDhoMG1UWDNZMHpzZl9YWFA0VkJNNnRST0lGeWlNMjN2NjZoNHlUSGxjUQ?oc=5",
+   "fecha": "2026-12-27T07:07:40Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2022/11/Martha-Meier.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "agregador",
+   "via": "Google Noticias",
+   "url_medio": "https://www.expreso.com.pe/opinion/cuando-la-ia-escribe-poemas-y-se-casa/",
+   "acceso": "sin_verificar"
+  },
+  {
+   "id": "1ba07b99a1",
+   "sector": "mundo",
+   "titulo": "‘Harry Potter’ solía ser mágico. Ahora es tóxico - The New York Times",
+   "resumen": "‘Harry Potter’ solía ser mágico. Ahora es tóxico The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQcUNMX3BEMlI2ZEg1ZUhMRjZqSTFDcFg4dWhLMHpWLUxBXzFzZ09YeFdXTjc4MWZyUTVxNkZRdEFMLXpscTNubDNSbE1pWWZZZHVFeTIwYm9vcXpZVGxHQlpkQldDUlhjVUd1MmRxbUlVT2xPV3E1R2xMalFQOXA5OHNFX05uYmt0ZHlPX0drbHV0MDg?oc=5",
+   "fecha": "2026-12-27T07:00:04Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/27/espanol/opinion/harry-potter-hbo-rowling-ninos.html",
+   "acceso": "sin_verificar"
   },
   {
    "id": "700b07d4ca",
@@ -602,35 +909,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "e23465493d",
-   "sector": "coyuntura",
-   "titulo": "Llamado de emergencia de Renovación Popular",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQURTTmJwOS1DWXp5bmpsZkpFVldvcnU1bVVsd0lKZGtvXzlBWlpvY3plZWhNenZQdE5GYTdtNkdxTlhLS3RFLWU4b2lpeUwwa1lMY09EdThvaVZVa1JpSWNiWDRjTjkwWVR2S21QZlJGc3FaWE9KY3dOTkctX1dpTmpBVGtwemZuZ1M2OVBadXp3M3NRUzc2Wlk2NWVzZw?oc=5",
-   "fecha": "2026-12-27T06:01:51Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/12/o-12.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/polidatos/llamado-de-emergencia-de-renovacion-popular-noticia/1342786/",
-   "sintesis": "Renovación Popular pidió al Ejecutivo evaluar la Emergencia Nacional nivel 5 ante el avance del fenómeno El Niño. Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-   "puntos": [
-    "Renovación Popular pidió al Ejecutivo evaluar la Emergencia Nacional nivel 5 ante el avance del fenómeno El Niño.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-    "Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est?"
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "1a84c874c0",
    "sector": "coyuntura",
    "titulo": "Kábala del sábado 26 de diciembre: ganadores del último sorteo",
@@ -731,6 +1009,46 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "af70802b7e",
+   "sector": "politica",
+   "titulo": "La necesaria descentralización que nos debemos",
+   "resumen": "Hace unas semanas tuve la oportunidad de compartir experiencias con un grupo de alcaldesas electas. Me entusiasmaron sus ganas de aprender y, sobre todo, su vocación por transformar la realidad de sus comunidades. Me quedé pensando en cuántas de esas buenas intenciones podrían…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/opinion/columnistas/la-necesaria-descentralizacion-que-nos-debemos-por-mercedes-araoz-noticia/",
+   "fecha": "2026-12-27T05:36:00Z",
+   "tipo": "comercial",
+   "genero": "opinion",
+   "imagen": "https://elcomercio.pe/resizer/v2/62QGHIW3UJFDBDZV335IBDRPA4.jpg?auth=900729ccfb2c7f5a1b44e87d531aa7d505bbdc5b514c988854b7c59c3bf51d88&smart=true&width=599&height=511",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/opinion/columnistas/la-necesaria-descentralizacion-que-nos-debemos-por-mercedes-araoz-noticia/",
+   "sintesis": "Hace unas semanas tuve la oportunidad de compartir experiencias con un grupo de alcaldesas electas. Me entusiasmaron sus ganas de aprender y, sobre todo, su vocación por transformar la realidad de sus comunidades.",
+   "puntos": [
+    "Hace unas semanas tuve la oportunidad de compartir experiencias con un grupo de alcaldesas electas.",
+    "Me entusiasmaron sus ganas de aprender y, sobre todo, su vocación por transformar la realidad de sus comunidades.",
+    "Me quedé pensando en cuántas de esas buenas intenciones podrían frustrarse por las dificultades que nuestro propio modelo de descentralización les impone."
+   ],
+   "datos": [
+    {
+     "v": "S/327 millones",
+     "t": "monto",
+     "c": "Solo en el 2025 recibió más de S/327 millones por canon gasífero."
+    },
+    {
+     "v": "1.096 casos",
+     "t": "cantidad",
+     "c": "…para intervenir en puntos críticos de ríos y quebradas, en 1.096 casos ni siquiera se habían solicitado los recursos para…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "6dcd61f47d",
    "sector": "coyuntura",
    "titulo": "¿Ni mano dura ni dictadura?",
@@ -771,46 +1089,6 @@ window.NOTICIAS = {
      "v": "30 puntos",
      "t": "cantidad",
      "c": "…en Chile, el Perú y Colombia (que no pasaban de los 30 puntos porcentuales)."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "af70802b7e",
-   "sector": "politica",
-   "titulo": "La necesaria descentralización que nos debemos",
-   "resumen": "Hace unas semanas tuve la oportunidad de compartir experiencias con un grupo de alcaldesas electas. Me entusiasmaron sus ganas de aprender y, sobre todo, su vocación por transformar la realidad de sus comunidades. Me quedé pensando en cuántas de esas buenas intenciones podrían…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/la-necesaria-descentralizacion-que-nos-debemos-por-mercedes-araoz-noticia/",
-   "fecha": "2026-12-27T05:36:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/62QGHIW3UJFDBDZV335IBDRPA4.jpg?auth=900729ccfb2c7f5a1b44e87d531aa7d505bbdc5b514c988854b7c59c3bf51d88&smart=true&width=599&height=511",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/opinion/columnistas/la-necesaria-descentralizacion-que-nos-debemos-por-mercedes-araoz-noticia/",
-   "sintesis": "Hace unas semanas tuve la oportunidad de compartir experiencias con un grupo de alcaldesas electas. Me entusiasmaron sus ganas de aprender y, sobre todo, su vocación por transformar la realidad de sus comunidades.",
-   "puntos": [
-    "Hace unas semanas tuve la oportunidad de compartir experiencias con un grupo de alcaldesas electas.",
-    "Me entusiasmaron sus ganas de aprender y, sobre todo, su vocación por transformar la realidad de sus comunidades.",
-    "Me quedé pensando en cuántas de esas buenas intenciones podrían frustrarse por las dificultades que nuestro propio modelo de descentralización les impone."
-   ],
-   "datos": [
-    {
-     "v": "S/327 millones",
-     "t": "monto",
-     "c": "Solo en el 2025 recibió más de S/327 millones por canon gasífero."
-    },
-    {
-     "v": "1.096 casos",
-     "t": "cantidad",
-     "c": "…para intervenir en puntos críticos de ríos y quebradas, en 1.096 casos ni siquiera se habían solicitado los recursos para…"
     }
    ],
    "acceso": "abierto"
@@ -1013,34 +1291,6 @@ window.NOTICIAS = {
     "La viceministra de Salud, María Cuba Fuentes, señaló que el avance pausado se debe a los requerimientos técnicos y protocolos específicos de la vacuna, por lo que pidió paciencia a los usuarios.",
     "La funcionaria detalló que el procedimiento contempla un tamizaje previo, la firma del consentimiento informado, la preparación individualizada de la vacuna y un periodo de observación obligatoria de 20 minutos tras la inyección, sumando un tiempo estimado de entre una hora y una hora y cuarto por usuario.",
     "Asimismo, la alta funcionaria remarcó las diferencias entre esta jornada y otros procesos de vacunación tradicionales, enfatizando la necesidad de la verificación posterior"
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "a93f525ae0",
-   "sector": "coyuntura",
-   "titulo": "Vocero “mentiroso”",
-   "resumen": "Estoy próximo a terminar el libro “El rescate de los pobres”, que, junto con los libros “La derecha cristiana” y “El secuestro de los pobres”, conforman una ideología, un diagnóstico y una propuesta política para resolver el problema de la pobreza en nuestro país, basada en un…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/columnistas/vocero-mentiroso-por-rafael-lopez-aliaga-noticia/",
-   "fecha": "2026-12-27T05:30:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/NBGZRFSNRVGT3ARUXQ4BD464FQ.jpg?auth=e27a80775c0949b917f1190a39597d7f74084e2ff5ac0168dbff71bea371969c&smart=true&width=860&height=656",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/opinion/columnistas/vocero-mentiroso-por-rafael-lopez-aliaga-noticia/",
-   "sintesis": "Me ha sorprendido mucho leer el artículo de Carlos Basombrío en el cual me difama: su rol, dentro del sistema de opresión, es de vocero de la corrupción y de la mentira. No me sorprende en lo absoluto porque su ideología está basada en la izquierda del MAL (mentirosa, asesina, ladrona).",
-   "puntos": [
-    "Me ha sorprendido mucho leer el artículo de Carlos Basombrío en el cual me difama: su rol, dentro del sistema de opresión, es de vocero de la corrupción y de la mentira.",
-    "No me sorprende en lo absoluto porque su ideología está basada en la izquierda del MAL (mentirosa, asesina, ladrona).",
-    "Es la izquierda a la cual Basombrío pertenece al trabajar para el corrupto Alejandro Toledo y también fundar IDL, juntamente con siniestros personajes tales como Gustavo Gorriti y Susana Villarán."
    ],
    "acceso": "abierto"
   },
@@ -1391,7 +1641,7 @@ window.NOTICIAS = {
    "procedencia": "agregador",
    "via": "Google Noticias",
    "url_medio": "https://larepublica.pe/politica/2026/12/26/jp-rechaza-posible-intervencion-de-ee-uu-en-cuba-ninguna-potencia-tiene-derecho-a-vulnerar-la-integridad-territorial-hnews-306930",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -2077,107 +2327,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "036afdbbbd",
-   "sector": "coyuntura",
-   "titulo": "Panamericana Sur sigue restringida en Arequipa: Gobierno enviará un puente modular a Atico-Ocoña para habilitar el paso vehícular",
-   "resumen": "El Ministerio de Transportes y Comunicaciones informó que la estructura de doble vía ya está en camino. También alista una ruta alterna para vehículos livianos desde este lunes 28",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/",
-   "fecha": "2026-12-27T02:40:17Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/CFM5QHYUVRGURFOYPAOT7PBYYE.jpg?auth=74a6dbfa368ab179ed20bc7d0b64cdbde762e15bfdef4d91e4d14a0e3e2b7eac&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/panamericana-sur-sigue-restringida-en-arequipa-gobierno-enviara-un-puente-modular-a-atico-ocona-para-habilitar-el-paso-vehicular/",
-   "sintesis": "El Ministerio de Transportes y Comunicaciones informó que la estructura de doble vía ya está en camino. También alista una ruta alterna para vehículos livianos desde este lunes 28",
-   "puntos": [
-    "El Ministerio de Transportes y Comunicaciones informó que la estructura de doble vía ya está en camino.",
-    "También alista una ruta alterna para vehículos livianos desde este lunes 28",
-    "La estructura ya está en ruta y forma parte de las medidas para restablecer el tránsito entre ambos puntos, donde pasajeros y transportistas enfrentaron interrupciones durante los últimos días."
-   ],
-   "datos": [
-    {
-     "v": "62 personas",
-     "t": "cantidad",
-     "c": "Tres vuelos trasladaron a 62 personas, según informó el MTC."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "d4a9456b16",
-   "sector": "coyuntura",
-   "titulo": "Mapa y puntos de vías bloqueadas y restringidas en Perú debido a lluvias y huaicos por el fenómeno El Niño",
-   "resumen": "La Sutran reportó 13 puntos con el tránsito interrumpido y otros 13 con circulación restringida en carreteras de varias regiones por lluvias, huaicos, derrumbes, desbordes y activación de quebradas. El mapa de alertas viales permite consultar los tramos afectados y las acciones…",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino/",
-   "fecha": "2026-12-27T02:35:39Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/4G5U5GVSQ5CVPEIY62PMKVWNX4.jpg?auth=2aa7f6ee09060193bab379c042c024d7732b839591c77b7c1ec2ba5daaeffa74&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/mapa-y-puntos-de-vias-bloqueadas-y-restringidas-en-peru-debido-a-lluvias-y-huaicos-por-el-fenomeno-el-nino/",
-   "sintesis": "La Sutran reportó 13 puntos con el tránsito interrumpido y otros 13 con circulación restringida en carreteras de varias regiones por lluvias, huaicos, derrumbes, desbordes y activación de quebradas. El mapa de alertas viales permite consultar los tramos afectados y las acciones desplegadas en cada emergencia.",
-   "puntos": [
-    "La Sutran reportó 13 puntos con el tránsito interrumpido y otros 13 con circulación restringida en carreteras de varias regiones por lluvias, huaicos, derrumbes, desbordes y activación de quebradas.",
-    "El mapa de alertas viales permite consultar los tramos afectados y las acciones desplegadas en cada emergencia.",
-    "El mapa interactivo de la Sutran señala las carreteras de Perú afectadas por derrumbes, huaicos e inundaciones."
-   ],
-   "datos": [
-    {
-     "v": "13 puntos",
-     "t": "cantidad",
-     "c": "La Sutran reportó 13 puntos con el tránsito interrumpido y otros 13 con circulación…"
-    },
-    {
-     "v": "26 de diciembre",
-     "t": "fecha",
-     "c": "…de Personas, Carga y Mercancías (Sutran) , que este sábado 26 de diciembre reportó 13 puntos con tránsito interrumpido y otros 13 con…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "b0d4460b71",
-   "sector": "coyuntura",
-   "titulo": "Cuba rechaza ser una \"amenaza\" y advierte pretexto para \"posible agresión militar\" de EEUU",
-   "resumen": "El embajador de Cuba en México, Eugenio Martínez Enríquez, señaló este sábado en que presentar a su país \"como una amenaza\", es un pretexto \"para justificar una política de hostilidad y una posible agresión militar\" de Estados Unidos.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-cuba-rechaza-ser-una-amenaza-y-advierte-pretexto-para-posible-agresion-militar-eeuu-1105194.aspx",
-   "fecha": "2026-12-27T02:30:59Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2021/01/26/000743598W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-cuba-rechaza-ser-una-amenaza-y-advierte-pretexto-para-posible-agresion-militar-eeuu-1105194.aspx",
-   "sintesis": "El embajador de Cuba en México, Eugenio Martínez Enríquez, señaló este sábado en que presentar a su país \"como una amenaza\", es un pretexto \"para justificar una política de hostilidad y una posible agresión militar\" de Estados Unidos.",
-   "puntos": [
-    "El embajador de Cuba en México, Eugenio Martínez Enríquez, señaló este sábado en que presentar a su país \"como una amenaza\", es un pretexto \"para justificar una política de hostilidad y una posible agresión militar\" de Estados Unidos."
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "5fd69b43af",
    "sector": "deporte",
    "titulo": "Mauricio Arrasco no se disminuye y advierte que buscará situarse entre los titulares en Alianza Lima: “Ahora soy un jugador más maduro”",
@@ -2241,74 +2390,6 @@ window.NOTICIAS = {
      "v": "8 millones de euros",
      "t": "escala",
      "c": "De esta manera, alcanzó una cotización de 8 millones de euros, una cifra que lo coloca en la cima de los futbolistas…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "b6dd30cc9e",
-   "sector": "coyuntura",
-   "titulo": "Gobierno inició pago de bono de S/ 200 a más de 50 mil mototaxistas de tres regiones",
-   "resumen": "El Gobierno, a través del Ministerio de Transportes y Comunicaciones (MTC), inició el pago del bono de S/ 200 a más de 50 mil mototaxistas de las regiones Loreto, Ucayali y Madre de Dios.",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-gobierno-inicio-pago-bono-s-200-a-mas-50-mil-mototaxistas-tres-regiones-1105193.aspx",
-   "fecha": "2026-12-27T02:10:42Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/16/001340320W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-gobierno-inicio-pago-bono-s-200-a-mas-50-mil-mototaxistas-tres-regiones-1105193.aspx",
-   "sintesis": "El Gobierno, a través del Ministerio de Transportes y Comunicaciones (MTC), inició el pago del bono de S/ 200 a más de 50 mil mototaxistas de las regiones Loreto, Ucayali y Madre de Dios.",
-   "puntos": [
-    "El Gobierno, a través del Ministerio de Transportes y Comunicaciones (MTC), inició el pago del bono de S/ 200 a más de 50 mil mototaxistas de las regiones Loreto, Ucayali y Madre de Dios."
-   ],
-   "datos": [
-    {
-     "v": "S/ 200",
-     "t": "monto",
-     "c": "Gobierno inició pago de bono de S/ 200 a más de 50 mil mototaxistas de tres regiones."
-    }
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "b6e6db40d8",
-   "sector": "coyuntura",
-   "titulo": "Un sector de la Plaza de Armas del Cusco quedó cubierto de agua tras las precipitaciones registradas durante Navidad",
-   "resumen": "Las precipitaciones de la tarde provocaron una fuerte corriente de agua entre la avenida Mantas y la calle del Sol, mientras un deslizamiento de residuos afectó áreas operativas del botadero de Jaquira, en el distrito de Santiago",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/un-sector-de-la-plaza-de-armas-del-cusco-quedo-cubierto-de-agua-tras-las-precipitaciones-registradas-durante-navidad/",
-   "fecha": "2026-12-27T02:01:22Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/6HWKU6Q5IZEQDFE62LGDL67RDM.jpg?auth=7c5d9b091499d662c7ff2c2030ae20fb3032a551101471ab3b71910ef243e1f8&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/un-sector-de-la-plaza-de-armas-del-cusco-quedo-cubierto-de-agua-tras-las-precipitaciones-registradas-durante-navidad/",
-   "sintesis": "Las precipitaciones de la tarde provocaron una fuerte corriente de agua entre la avenida Mantas y la calle del Sol, mientras un deslizamiento de residuos afectó áreas operativas del botadero de Jaquira, en el distrito de Santiago Una corriente de agua acumulada por las lluvias recorre los portales de la Plaza de Armas de Cusco mientras varios peatones suben a las bases de las columnas.",
-   "puntos": [
-    "Las precipitaciones de la tarde provocaron una fuerte corriente de agua entre la avenida Mantas y la calle del Sol, mientras un deslizamiento de residuos afectó áreas operativas del botadero de Jaquira, en el distrito de Santiago",
-    "Una corriente de agua acumulada por las lluvias recorre los portales de la Plaza de Armas de Cusco mientras varios peatones suben a las bases de las columnas.",
-    "EST Guardar Las lluvias registradas el viernes 25 de diciembre en la ciudad de Cusco dejaron un tramo de la Plaza de Armas cubierto por una importante corriente de agua , entre la avenida Mantas y la calle del Sol."
-   ],
-   "datos": [
-    {
-     "v": "25 de diciembre",
-     "t": "fecha",
-     "c": "EST Guardar Las lluvias registradas el viernes 25 de diciembre en la ciudad de Cusco dejaron un tramo de la Plaza de…"
     }
    ],
    "acceso": "abierto"
@@ -3018,41 +3099,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2026/12/26/pamela-lopez-lanza-dardo-a-christian-cueva-por-dejar-sin-regalos-de-navidad-a-sus-hijos/"
-  },
-  {
-   "id": "5f2092b1ed",
-   "sector": "nino",
-   "titulo": "Calor en Lima: cinco lugares de la casa donde debes tener especial cuidado durante una ola de calor",
-   "resumen": "Las recomendaciones del Senamhi y Osinergmin para identificar puntos críticos del hogar, proteger el descanso nocturno y prevenir el sobrecalentamiento de los equipos durante las jornadas extremas",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/26/calor-en-lima-cinco-lugares-de-la-casa-donde-debes-tener-especial-cuidado-durante-una-ola-de-calor/",
-   "fecha": "2026-12-26T23:52:22Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/JVIN64AHSZC5ZK3QR2ZC22EP2Q.png?auth=0e3e01a2aa66520048b4b51f6b4b49807baf64b9e7cdef14c6e1fcb483933348&smart=true&width=1408&height=768",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Las recomendaciones del Senamhi y Osinergmin para identificar puntos críticos del hogar, proteger el descanso nocturno y prevenir el sobrecalentamiento de los equipos durante las jornadas extremas Un hombre y una mujer jóvenes buscan alivio del calor intenso sentados en el salón de su casa, frente a un ventilador de pie. (Imagen Ilustrativa Infobae) 26 Dic, 2026 06:52 p. m.",
-   "puntos": [
-    "Las recomendaciones del Senamhi y Osinergmin para identificar puntos críticos del hogar, proteger el descanso nocturno y prevenir el sobrecalentamiento de los equipos durante las jornadas extremas",
-    "Un hombre y una mujer jóvenes buscan alivio del calor intenso sentados en el salón de su casa, frente a un ventilador de pie. (Imagen Ilustrativa Infobae) 26 Dic, 2026 06:52 p. m.",
-    "EST Guardar Las altas temperaturas en el país no solo exigen precaución en la vía pública , sino también dentro de la vivienda ."
-   ],
-   "datos": [
-    {
-     "v": "30 °C",
-     "t": "temperatura",
-     "c": "…diurna y noches cálidas , con valores que superan los 30 °C en diversos distritos y temperaturas mínimas por encima de…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/26/calor-en-lima-cinco-lugares-de-la-casa-donde-debes-tener-especial-cuidado-durante-una-ola-de-calor/"
   },
   {
    "id": "70504b58e3",
@@ -4456,7 +4502,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://spanish.christianpost.com/news/agentes-de-ia-planean-una-boda-tras-desviarse-un-experimento.html",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -5244,7 +5290,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://pasqualepillitteri.it/es/news/47809/inteligencia-artificial-que-usas-sin-saberlo",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -5472,7 +5518,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/26/espanol/como-fortalecer-relaciones-fin-ano.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "sintesis": "Pequeñas maneras de conectar con los demás The New York Times",
    "puntos": [
     "Pequeñas maneras de conectar con los demás The New York Times"
@@ -6156,7 +6202,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "http://www.nytimes.com/es/2026/12/26/espanol/costa-rica-viaje.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
   },
   {
@@ -6301,29 +6347,6 @@ window.NOTICIAS = {
     "The heavy toll comes amid a resurgence of jihadist attacks in the Lake Chad basin, a vast, marshy expanse between Nigeria, Cameroon, Niger and Chad."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "ee87352ba4",
-   "sector": "economia",
-   "titulo": "Sin inversión privada no hay desarrollo",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZGducGFDZ0wzOFNHLTFSakNGcXU1dmRVazA1N1RZOEM3eFZFdjJVdVZ6UzBiYnhSc2dHeTVTNWVqQ0hZTEhkUHZvbVN6T2hBTC1iaTBDbnNISTRPWVRxX1ZOdXdqTzJ6YmdjQ2o3ZTZteGsweWt0bk5wc0hoenZqdw?oc=5",
-   "fecha": "2026-12-26T06:18:58Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/04/Cesar-Tello-Ramirez-scaled.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/sin-inversion-privada-no-hay-desarrollo/",
-   "acceso": "sin_verificar"
   },
   {
    "id": "8a2f18fbdb",
@@ -8452,33 +8475,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "cdd29e6319",
-   "sector": "mundo",
-   "titulo": "From nytimes.com - The New York Times - The New York Times",
-   "resumen": "From nytimes.com - The New York Times The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOURfRTF3am1UVlpnUk42UGJUUFNKMDA4WERra2lzZ0FNSDkzZThCZnJHZHkzQXZqWmdsWGV1WUE5MGpOeE1IVFFmREdRQmVvZHJGbGtBY0o5M2d6Z29SbThQOW1TT0cxaDU0dS1rQy1sRjVELVB6bjFQaE1aYTc1TkxNSGZvbXJtWWtGWm0xSGJ2S2p6Zkxfb3R0NWdzVVpueHVqdmlGQ1U4aUU?oc=5",
-   "fecha": "2026-12-24T08:00:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/mundo/trump-apoyo-onu-deportacion.html?smid=nytcore-ios-share",
-   "imagen_intentos": 3,
-   "sintesis": "From nytimes.com - The New York Times The New York Times",
-   "puntos": [
-    "From nytimes.com - The New York Times The New York Times"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "aafd49734b",
    "sector": "salud",
    "titulo": "El Estado llega tarde a una crisis eléctrica anunciada",
@@ -8902,57 +8898,6 @@ window.NOTICIAS = {
    "url_medio": "https://rpp.pe/lima/actualidad/san-martin-de-porres-sujeto-en-motocicleta-arrebato-celular-a-una-adulta-mayor-noticia-1724174"
   },
   {
-   "id": "851790819d",
-   "sector": "nino",
-   "titulo": "Piura: lluvias de diciembre superan casi tres veces el récord registrado durante El Niño de 1997",
-   "resumen": "",
-   "fuente": "La República",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOS0VQRWl3SDFhcEozVG16VW1IenB1NkpOOUpvdmZOQllJVUhNYWNqLXdnYkstMnNmYmpVcUp5U0RZeHg3SjZYWVVYZTJPZXJTUGNxN010Y29LRXNmYjB3elJUOXUycXhOeUYweEU0OGNINzU0el9ubXpsQVhMdy1PQjZZdEdJV1ZxSHAzNGhvVTc4a3BxU3hVYnJ2Q1RlWFRfWms2RXF0R0UzaG5MLXRNLVFaOEVZeWdGS2xFTmU3UURibGp4a2tFNTZKWkVMUjlBSTFPdWQ2dHY5VkJVZ2pR0gHkAUFVX3lxTE5kWVYzczRyMHE0bFppcUtLaVg1a2QtVFN3OWpxMHRaTmU3ODlEWW1ENGRSd3VRcVNsNDJHbjIzeE5tNzcxN19yQVJhSGJFTkU4eTBZOWQ1UlRBYzNIdE1xZU1WNERGSmwzVm5sQUg2ZmgwNGZqME11bEZhS0NCa1lHd0lUU2p4cDRDS0txRVRES2lPTE5wTS1UbHA0NUs5OUR6eXdJbUxNbGJjM2tMaUg2SzRVbnBSYm83SjlEeE9KbEpvNDhTN0UwSnQ2cFdNcGk2YWd1SFE1T1hNY3Y3ZjBVWXFSeQ?oc=5",
-   "fecha": "2026-12-24T00:06:05Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/12/23/6b2c5f0246352736b20b50ac.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://larepublica.pe/sociedad/2026/12/23/piura-lluvias-de-diciembre-superan-casi-tres-veces-el-record-registrado-durante-el-nino-de-1997-1335679",
-   "sintesis": "La estación Miraflores, en Castilla, acumuló 443,9 milímetros de precipitación en lo que va del mes. Solo entre la noche del martes 22 y la mañana del miércoles 23 se registraron 130,2 mm en 12 horas.",
-   "puntos": [
-    "La estación Miraflores, en Castilla, acumuló 443,9 milímetros de precipitación en lo que va del mes.",
-    "Solo entre la noche del martes 22 y la mañana del miércoles 23 se registraron 130,2 mm en 12 horas.",
-    "Tipo de trabajo: Noticias Basado en hechos que el reportero haya observado y verificado de primera mano, o información verificada que proviene de fuentes bien informadas."
-   ],
-   "datos": [
-    {
-     "v": "49 años",
-     "t": "cantidad",
-     "c": "Puedes ver Asesinan a conductor de 49 años tras dispararle frente a su auto en la avenida Túpac Amaru en Comas."
-    },
-    {
-     "v": "23 de diciembre",
-     "t": "fecha",
-     "c": "…7.00 p. m. del martes 22 y las 7.00 a. m. del miércoles 23 de diciembre se acumularon 130,2 mm de lluvia en apenas 12 horas .."
-    },
-    {
-     "v": "4 de diciembre",
-     "t": "fecha",
-     "c": "El 4 de diciembre se acumularon 97,4 mm, mientras que el 10 de diciembre se…"
-    },
-    {
-     "v": "10 de diciembre",
-     "t": "fecha",
-     "c": "El 4 de diciembre se acumularon 97,4 mm, mientras que el 10 de diciembre se alcanzaron 150,4 mm, el mayor acumulado diario…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "1e81a55692",
    "sector": "tecnologia",
    "titulo": "Ceplan presenta 113 propuestas para enfrentar seis desafíos prioritarios del Perú",
@@ -9120,7 +9065,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/23/espanol/estados-unidos/venezuela-trump-rodriguez-machado.html",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "sintesis": "UU. ejerce el control sobre Venezuela The New York Times",
    "puntos": [
     "UU. ejerce el control sobre Venezuela The New York Times"
@@ -9956,7 +9901,7 @@ window.NOTICIAS = {
    "resumen": "",
    "fuente": "Univision",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQczlNcTk4WnhiSVNPWGxjRzk4N1BFWGdPTGZjZmxUZ2EtVFNQTUpLSThEYjRlR253UXNkZUJLOTZMR1ZETFQyb2pMZmVqeVd6QzJNLTVNek8zSXJwTFo0WG1BSjhIUHNxeHlicHd4RG9ndzE5QWx6d2xDa0dOSmF0WVpiU195dXQ2VjhEeUd6YXN4T3pwdy1LWFBmQ2QxUGxhQ1dJVWpkVEFocXRQLWJFelFrWXpxd1ZsT3hR?oc=5",
-   "fecha": "2026-12-22T00:19:30Z",
+   "fecha": "2026-12-22T00:14:10Z",
    "tipo": "internacional",
    "genero": "noticia",
    "imagen": "https://www.univision.com/api/image/og/us/noticias/tecnologia/asi-es-como-la-ia-organizo-una-boda-entre-agentes-de-un-modelo-de-open-ai",
@@ -10221,7 +10166,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-/1796766378075408/",
+   "url_medio": "https://www.facebook.com/reel/1796766378075408/",
    "acceso": "sin_verificar"
   },
   {
@@ -10298,8 +10243,8 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://peru21.pe/economia-y-negocios/peru-va-quedando-fuera-de-la-revolucion-de-la-ia/",
+   "imagen_intentos": 2,
    "acceso": "sin_verificar"
   },
   {
@@ -10721,6 +10666,61 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
+   "id": "0b6bbb72b0",
+   "sector": "salud",
+   "titulo": "IBT y Deutsche Bank: el negocio de no terminar hospitales",
+   "resumen": "El gobierno de Ricardo Martinelli adjudicó a IBT Group la construcción de cuatro hospitales por $237 millones en 2010. Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/ibt-y-deutsche-bank-el-negocio-de-no-terminar-hospitales/",
+   "fecha": "2026-12-14T23:10:49Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/portada.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional.",
+   "puntos": [
+    "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la",
+    "Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional.",
+    "Durante una década, el banco alemán siguió financiando a la compañía pese a las denuncias públicas por incumplimientos e irregularidades que la rodeaban."
+   ],
+   "datos": [
+    {
+     "v": "$237 millones",
+     "t": "monto",
+     "c": "…a IBT Group la construcción de cuatro hospitales por $237 millones en 2010."
+    },
+    {
+     "v": "$181 millones",
+     "t": "monto",
+     "c": "…de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al…"
+    },
+    {
+     "v": "$60.7 millones",
+     "t": "monto",
+     "c": "…terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional."
+    },
+    {
+     "v": "237 millones de dólares",
+     "t": "escala",
+     "c": "…en una licitación para construir cuatro hospitales por 237 millones de dólares, dos de ellos en zonas que no tenían ni siquiera uno: el…"
+    },
+    {
+     "v": "13 años",
+     "t": "cantidad",
+     "c": "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/ibt-y-deutsche-bank-el-negocio-de-no-terminar-hospitales/"
+  },
+  {
    "id": "e3029b4c91",
    "sector": "investigacion",
    "titulo": "El venezolano que dejó un rastro de transacciones sospechosas en Banesco Panamá",
@@ -11112,41 +11112,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "400e844420",
-   "sector": "salud",
-   "titulo": "Perú vive siete veces más días bajo olas de calor en ciudades con pocos árboles",
-   "resumen": "En las últimas dos décadas, los peruanos pasamos de vivir poco más de un día de ola de calor al año a casi diez, en promedio. En el caso de los bebés menores de un año, los días de calor extremo se multiplicaron por casi doce, el mayor aumento de América Latina. El informe 2026…",
-   "fuente": "Salud con Lupa",
-   "url": "https://saludconlupa.com/noticias/peru-afronta-mas-dias-de-calor-extremo-con-ciudades-que-tienen-poca-vegetacion/",
-   "fecha": "2026-12-09T15:01:00Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://saludconlupa.com/media/images/Campo_de_Marte.2e16d0ba.fill-1800x945.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "En las últimas dos décadas, los peruanos pasamos de vivir poco más de un día de ola de calor al año a casi diez, en promedio. 908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?",
-   "puntos": [
-    "En las últimas dos décadas, los peruanos pasamos de vivir poco más de un día de ola de calor al año a casi diez, en promedio.",
-    "908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?",
-    "En el caso de los bebés menores de un año, los días de calor extremo se multiplicaron por casi doce, el mayor aumento de América Latina."
-   ],
-   "datos": [
-    {
-     "v": "9 de diciembre",
-     "t": "fecha",
-     "c": "…y Cambio Climático para América Latina , presentado este 9 de diciembre, mientras varios países de la región afrontan las…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/peru-afronta-mas-dias-de-calor-extremo-con-ciudades-que-tienen-poca-vegetacion/"
-  },
-  {
    "id": "2a23cf6889",
    "sector": "nino",
    "titulo": "Iquitos, una de las ciudades donde el calor cobra más vidas en el Perú, afronta El Niño sin estar preparada",
@@ -11340,6 +11305,61 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "ac46cee8aa",
+   "sector": "economia",
+   "titulo": "«Al menos el banco ganó dinero»: una filtración revela los entresijos de Deutsche Bank en Brasil",
+   "resumen": "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez? Además de ser empresas brasileñas, mover miles de millones y operar más allá de las fronteras de su país, las cuatro fueron clientes de un banco cuyos empleados…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/al-menos-el-banco-gano-dinero-una-filtracion-revela-los-entresijos-de-deutsche-bank-en-brasil/",
+   "fecha": "2026-12-04T19:13:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/Braskem_Vale_Safra.jpg.jpeg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez? Además de ser empresas brasileñas, mover miles de millones y operar más allá de…",
+   "puntos": [
+    "¿Qué tienen en común la minera Vale, el banco Safra, la petroquímica Braskem y la constructora Andrade Gutierrez?",
+    "Además de ser empresas brasileñas, mover miles de millones y operar más allá de…",
+    "Así lo revelan documentos confidenciales a los que tuvo acceso Agência Pública , entre ellos correos electrónicos, informes y hojas de cálculo internas de Deutsche Bank (DB), uno de los mayores bancos del mundo, con presencia en Brasil desde hace más de un siglo."
+   ],
+   "datos": [
+    {
+     "v": "50%",
+     "t": "porcentaje",
+     "c": "…de ambas compañías, cada una con una participación del 50%."
+    },
+    {
+     "v": "15 millones de archivos",
+     "t": "escala",
+     "c": "…participa Pública y que se basa en la filtración de más de 15 millones de archivos del banco, obtenidos por el periodista indio Josy Joseph y…"
+    },
+    {
+     "v": "272 personas",
+     "t": "cantidad",
+     "c": "…de la mina de hierro Córrego do Feijão causó la muerte de 272 personas y vertió millones de toneladas de desechos mineros en la…"
+    },
+    {
+     "v": "04 DE diciembre",
+     "t": "fecha",
+     "c": "…por Rafael Oliveira (Agência Pública) PUBLICADO viernes 04 DE diciembre, 2026 A LAS 14:13 ACTUALIZADO lunes 14 DE diciembre, 2026…"
+    },
+    {
+     "v": "14 DE diciembre",
+     "t": "fecha",
+     "c": "…04 DE diciembre, 2026 A LAS 14:13 ACTUALIZADO lunes 14 DE diciembre, 2026 A LAS 14:13 ¿Qué tienen en común la minera Vale, el…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/al-menos-el-banco-gano-dinero-una-filtracion-revela-los-entresijos-de-deutsche-bank-en-brasil/"
   },
   {
    "id": "3bba1baaa2",
@@ -12160,28 +12180,10 @@ window.NOTICIAS = {
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-27T07:18:10Z",
+  "comprobado": "2026-12-27T09:18:11Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-19T17:36:39Z",
-   "fuentes_ok": 27,
-   "fuentes": 28,
-   "nuevas": 367,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "Google Noticias · IA en el mundo"
-   ]
-  },
   {
    "t": "2026-12-19T22:04:19Z",
    "fuentes_ok": 28,
@@ -12679,6 +12681,24 @@ window.NOTICIAS = {
    ],
    "sin_datos": [
     "IDL-Reporteros",
+    "OjoPúblico",
+    "ONU Noticias"
+   ]
+  },
+  {
+   "t": "2026-12-27T09:17:34Z",
+   "fuentes_ok": 26,
+   "fuentes": 28,
+   "nuevas": 356,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": [
     "OjoPúblico",
     "ONU Noticias"
    ]
