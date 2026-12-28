@@ -1,23 +1,23 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-12-28T05:17:41Z",
+ "generado": "2026-12-28T07:17:38Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 9,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "OjoPúblico": {
    "ok": false,
    "procedencia": "sin datos",
    "error": "HTTPError: HTTP Error 404: Not Found",
    "error_respaldo": "respuesta válida pero sin notas recientes",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "ultimo_ok": "2026-12-25T16:31:40Z",
    "ultima_nota": "2026-12-18T17:40:47Z"
   },
@@ -27,10 +27,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 3,
    "ultima_nota": "2026-12-25T08:00:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -38,82 +38,82 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 13,
    "ultima_nota": "2026-12-18T07:23:25Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 4,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T22:24:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-26T18:00:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-28T03:47:53Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-28T04:55:32Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T05:10:37Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultima_nota": "2026-12-28T06:32:45Z",
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T04:50:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultima_nota": "2026-12-28T05:47:07Z",
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "La República": {
    "ok": true,
@@ -121,28 +121,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T18:20:34Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T04:45:07Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultima_nota": "2026-12-28T07:09:45Z",
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T05:04:45Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultima_nota": "2026-12-28T06:04:55Z",
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Expreso": {
    "ok": true,
@@ -150,132 +150,132 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T13:43:23Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-28T01:25:11Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-28T04:56:02Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 11,
    "ultima_nota": "2026-12-28T04:36:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T22:15:19Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-28T02:13:50Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T12:00:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-27T22:56:33Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultima_nota": "2026-12-27T09:00:22Z",
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-28T05:00:10Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T23:38:02Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T10:00:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:10:39Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-28T05:17:41Z",
+   "comprobado": "2026-12-28T07:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T15:15:00Z",
-   "ultimo_ok": "2026-12-28T05:17:41Z"
+   "ultimo_ok": "2026-12-28T07:17:38Z"
   }
  },
  "items": [
   {
-   "id": "90a538ee08",
+   "id": "b72cb10cc0",
    "sector": "coyuntura",
-   "titulo": "Temblor en Venezuela hoy, domingo 27 de diciembre: epicentro y magnitud según reporte FUNVISIS",
-   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-funvisis-cual-fue-la-magnitud-epicentro-y-hora-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
-   "fecha": "2026-12-28T05:10:37Z",
+   "titulo": "Temblor en Chile hoy 28 de diciembre: Epicentro del sismo según CSN",
+   "resumen": "¿Cuál fue el último Temblor en Chile hoy 28 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-28-de-diciembre-epicentro-del-sismo-segun-csn-live-3777",
+   "fecha": "2026-12-28T07:09:45Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/PBZ4FH3CBFB4ZFOBDGYFGNJFP4.webp?auth=949966efaad3b97bf980b6d116a61bfbc47e6b60c661dfa5579372f0ddfdf126&smart=true&width=1200&height=700",
+   "imagen": "https://f.rpp-noticias.io/2024/11/07/363236_1666477.jpg?imgdimension=look",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
@@ -284,123 +284,32 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS). Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+   "sintesis": "¿Cuál fue el último Temblor en Chile hoy 28 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)? Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico.",
    "puntos": [
-    "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
-    "Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
-    "Momentos clave 2026-12-27 07:11:35 | En esta nota podrás revisar los últimos sismos en Venezuela con información de los reportes oficiales de la Fundación Venezolana de Investigaciones Sismológicas (Funvisis)."
+    "¿Cuál fue el último Temblor en Chile hoy 28 de diciembre y registrado por el servicio Sismológico Nacional de Chile (CSN)?",
+    "Consulta los últimos sismos: magnitud y epicentro del movimiento sísmico."
    ],
    "datos": [
     {
-     "v": "27 de diciembre",
+     "v": "28 de diciembre",
      "t": "fecha",
-     "c": "Temblor en Venezuela hoy, domingo 27 de diciembre: epicentro y magnitud según reporte FUNVISIS."
+     "c": "Temblor en Chile hoy 28 de diciembre: Epicentro del sismo según CSN."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-funvisis-cual-fue-la-magnitud-epicentro-y-hora-proteccion-civil-caracas-la-guaira-lbposting-noticia/"
+   "acceso": "sin_verificar",
+   "url_medio": "https://rpp.pe/mundo/chile/temblor-en-chile-hoy-28-de-diciembre-epicentro-del-sismo-segun-csn-live-3777"
   },
   {
-   "id": "350e01e637",
-   "sector": "coyuntura",
-   "titulo": "Temblor en México hoy, domingo 27 de diciembre: epicentro y magnitud según reporte SSN",
-   "resumen": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
+   "id": "0336c42d94",
+   "sector": "economia",
+   "titulo": "Precio del dólar en Perú hoy, lunes 28 de diciembre: cuál es el tipo de cambio del día",
+   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, lunes 28 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
    "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-ssn-cual-fue-la-magnitud-epicentro-y-hora-alerta-sismica-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
-   "fecha": "2026-12-28T05:10:34Z",
+   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-lunes-28-de-diciembre-tipo-de-cambio-compra-y-venta-segun-bcrp-sbs-cotizacion-lbposting-noticia/",
+   "fecha": "2026-12-28T06:32:45Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/FBOBPSMWK5EPHHHD7NZSQFYLK4.png?auth=83e8ddbf2d7976537f8fbc2bf9011b1a487d488c58336e980bf70263f7549d5a&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN). Temblor en México: mira aquí la magnitud, el epicentro de los sismos reportados por el SSN. (Diseño: El Comercio) Momentos clave 2026-12-27 07:13:38 | ¿De qué magnitud y en dónde fue el último temblor en México ?",
-   "puntos": [
-    "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
-    "Temblor en México: mira aquí la magnitud, el epicentro de los sismos reportados por el SSN. (Diseño: El Comercio) Momentos clave 2026-12-27 07:13:38 | ¿De qué magnitud y en dónde fue el último temblor en México ?",
-    "Mira aquí en vivo los reportes del Servicio Sismológico Nacional ( SSN ) sobre los sismos en el país."
-   ],
-   "datos": [
-    {
-     "v": "60%",
-     "t": "porcentaje",
-     "c": "…a 4 grados en la escala de Richter, lo que equivale a un 60% de todos los movimientos telúricos que se registran en el…"
-    },
-    {
-     "v": "130 km",
-     "t": "cantidad",
-     "c": "SISMO Magnitud 4.0 Loc 130 km al SUROESTE de HUIXTLA, CHIS 27/12/26 22:21:52 Lat 14.29 Lon -93.31 Pf 10 km https://t.co/HA8UrkQsmB."
-    },
-    {
-     "v": "10 km",
-     "t": "cantidad",
-     "c": "SISMO Magnitud 4.0 Loc 130 km al SUROESTE de HUIXTLA, CHIS 27/12/26 22:21:52 Lat 14.29 Lon -93.31 Pf 10 km https://t.co/HA8UrkQsmB."
-    },
-    {
-     "v": "72 km",
-     "t": "cantidad",
-     "c": "SISMO Magnitud 4.1 Loc 72 km al SUROESTE de TECPAN, GRO 27/12/26 22:02:10 Lat 16.70 Lon -101.03 Pf 17 km https://t.co/fDH95Br1bd"
-    },
-    {
-     "v": "17 km",
-     "t": "cantidad",
-     "c": "SISMO Magnitud 4.1 Loc 72 km al SUROESTE de TECPAN, GRO 27/12/26 22:02:10 Lat 16.70 Lon -101.03 Pf 17 km https://t.co/fDH95Br1bd"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-ssn-cual-fue-la-magnitud-epicentro-y-hora-alerta-sismica-servicio-sismologico-nacional-cdmx-lbposting-noticia/"
-  },
-  {
-   "id": "de5f196a85",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Colombia hoy, domingo 27 de diciembre: epicentro y magnitud según reporte SGC",
-   "resumen": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-ultimo-sismos-27-y-28-de-diciembre-2026-reporte-de-magnitud-epicentro-y-hora-segun-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
-   "fecha": "2026-12-28T05:10:33Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/ZTCN76J63VEHFN5OACIHTDR624.png?auth=afd5aa1ef1bf944b123f02e6a7d0517064b719493b2c8a5dbd491eae7d39ef24&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC). Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-27 07:15:15 | ¿De qué magnitud y en dónde fue el último temblor ?",
-   "puntos": [
-    "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
-    "Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-27 07:15:15 | ¿De qué magnitud y en dónde fue el último temblor ?",
-    "Mira aquí los reportes del Servicio Geológico Colombiano ( SGC ) sobre los últimos sismos en el país."
-   ],
-   "datos": [
-    {
-     "v": "27 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Colombia hoy, domingo 27 de diciembre: epicentro y magnitud según reporte SGC."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-ultimo-sismos-27-y-28-de-diciembre-2026-reporte-de-magnitud-epicentro-y-hora-segun-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/"
-  },
-  {
-   "id": "ad6ccafa14",
-   "sector": "deporte",
-   "titulo": "Una columna con Gallese, Noriega, Vélez y Lapadula; y por qué cuesta encontrar el recambio: preguntas y respuestas de la era de Mano en la selección",
-   "resumen": "¿Cuántos jugadores han tenido minutos con el entrenador brasileño? ¿A quiénes ha hecho jugar más en su mandato? Las respuestas tras nueve amistosos bajo su mando.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/seleccion/seleccion-peruana-una-columna-con-pedro-gallese-erick-noriega-jairo-velez-y-gianluca-lapadula-y-por-que-cuesta-encontrar-el-recambio-preguntas-y-respuestas-de-la-era-de-mano-menezes-en-la-bicolor-noticia/",
-   "fecha": "2026-12-28T05:05:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/YYICLYQ4OFADPAWWCGWI3DYZDA.jpg?auth=abeb6cc7902ea3886de67db4a2ce1e274197a56c8ad7869178982078884a04ee&smart=true&width=594&height=396",
+   "imagen": "https://elcomercio.pe/resizer/v2/OPA7SAYS4VHRHODEVMYCEF4DRU.jpg?auth=e7afa6eba981064871aa9047031cc122a919896990cb3c456e6d08191d2b3068&smart=true&width=1200&height=700",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -409,71 +318,202 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "sintesis": "¿Cuántos jugadores han tenido minutos con el entrenador brasileño? ¿A quiénes ha hecho jugar más en su mandato?",
+   "sintesis": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, lunes 28 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
    "puntos": [
-    "¿Cuántos jugadores han tenido minutos con el entrenador brasileño?",
-    "¿A quiénes ha hecho jugar más en su mandato?",
-    "Las respuestas tras nueve amistosos bajo su mando."
+    "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, lunes 28 de diciembre.",
+    "Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
+    "• Precio del dólar en Perú: tipo de cambio del domingo 27 de diciembre"
    ],
    "datos": [
     {
-     "v": "36 años",
-     "t": "cantidad",
-     "c": "Con 36 años, el jugador de Sporting Cristal es tan irrefutable en partidos oficiales de la Blanquirroja como el mismo ‘Pulpo’."
+     "v": "28 de diciembre",
+     "t": "fecha",
+     "c": "Precio del dólar en Perú hoy, lunes 28 de diciembre: cuál es el tipo de cambio del día."
+    },
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "…• Precio del dólar en Perú: tipo de cambio del domingo 27 de diciembre."
     }
    ],
    "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/seleccion/seleccion-peruana-una-columna-con-pedro-gallese-erick-noriega-jairo-velez-y-gianluca-lapadula-y-por-que-cuesta-encontrar-el-recambio-preguntas-y-respuestas-de-la-era-de-mano-menezes-en-la-bicolor-noticia/"
+   "url_medio": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-hoy-lunes-28-de-diciembre-tipo-de-cambio-compra-y-venta-segun-bcrp-sbs-cotizacion-lbposting-noticia/"
   },
   {
-   "id": "bec0f70b72",
+   "id": "feac85270d",
    "sector": "coyuntura",
-   "titulo": "El “soy un gran admirador suyo” de LeBron como veredicto: Quién es Cooper Flagg, el nuevo rostro de la NBA que se proyecta a liderar la revolución de los más jóvenes",
-   "resumen": "El mejor básquet del mundo no tiene un MVP estadounidense desde James Harden en el 2018. El alero de los Dallas Mavericks busca ser el mejor de toda la liga.",
+   "titulo": "Temblor en Perú HOY, lunes 28 de diciembre: epicentro, magnitud y hora exacta de último sismo reportado por el IGP",
+   "resumen": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
    "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/deporte-total/polideportivo/cooper-flagg-el-nuevo-rostro-de-la-nba-que-se-proyecta-a-liderar-la-revolucion-de-los-mas-jovenes-el-soy-un-gran-admirador-suyo-de-lebron-james-como-veredicto-noticia/",
-   "fecha": "2026-12-28T05:05:00Z",
+   "url": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-en-vivo-27-al-28-de-diciembre-de-2026-y-reportes-de-los-ultimos-sismos-segun-el-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/",
+   "fecha": "2026-12-28T06:23:06Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/VD2I4576HVCEXFCUGWBIIMI3XM.jpg?auth=33581c85dcaed7187d86cd9dd7c950e745f9cbd6097fb1fc2395431bd73d1c9f&smart=true&width=594&height=396",
+   "imagen": "https://elcomercio.pe/resizer/v2/LWYYELO52NDUFMQJ2XRWI5AYFE.png?auth=3324f01e5070559a5dcd18d96f1bbeeda093ca3e127ef0fba1d2b8b744ecf729&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP). Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Perú EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Instituto Geofísico del Perú (IGP).",
+    "Temblor en Perú: mira aquí la magnitud, el epicentro y los reportes del IGP sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-12-27 01:16:04 | Consulta aquí los últimos registros del Instituto Geofísico del Perú sobre los movimientos sísmicos en el país."
+   ],
+   "datos": [
+    {
+     "v": "28 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Perú HOY, lunes 28 de diciembre: epicentro, magnitud y hora exacta de último sismo reportado por el IGP."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/temblor-en-peru-hoy-en-vivo-27-al-28-de-diciembre-de-2026-y-reportes-de-los-ultimos-sismos-segun-el-igp-instituto-geofisico-del-peru-lima-callao-lbposting-noticia/"
+  },
+  {
+   "id": "227bdd7659",
+   "sector": "coyuntura",
+   "titulo": "Temblor hoy en Chile HOY, lunes 28 de diciembre: epicentro, magnitud y hora exacta de último sismo reportado por el CSN",
+   "resumen": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-27-y-28-de-diciembre-de-2028-y-reportes-de-los-ultimos-sismos-segun-el-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/",
+   "fecha": "2026-12-28T06:21:04Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/DIU2XU3QANAFXKS3CT253MPKZM.png?auth=be6f1ec02a3708bebe156db0d240c19659df20e9e89fae7d5ea5151e280ff3bd&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN). Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Chile EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Centro Sismológico Nacional (CSN).",
+    "Temblor en Chile: mira aquí la magnitud, el epicentro y los reportes del CSN sobre los últimos sismos en el país (Diseño: El Comercio).",
+    "Momentos clave 2026-12-27 01:29:40 | Sigue en vivo los reportes de los últimos sismos en Chile registrados por el Centro Sismológico Nacional."
+   ],
+   "datos": [
+    {
+     "v": "28 de diciembre",
+     "t": "fecha",
+     "c": "Temblor hoy en Chile HOY, lunes 28 de diciembre: epicentro, magnitud y hora exacta de último sismo reportado por el CSN."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/chile/temblor-en-chile-hoy-en-vivo-27-y-28-de-diciembre-de-2028-y-reportes-de-los-ultimos-sismos-segun-el-csn-centro-sismologico-nacional-socaire-santiago-lbposting-noticia/"
+  },
+  {
+   "id": "ed5d573266",
+   "sector": "nino",
+   "titulo": "Lluvias intensas en Perú HOY: revisa qué regiones están en alerta roja según el Senamhi",
+   "resumen": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/",
+   "fecha": "2026-12-28T06:19:37Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/GQZDCNRNGEZC2MRVKQZTEORUGI.jpg?auth=ed0311671ab76d69b1aa1b5ddbacbf54a31002fef366c890bf2e3907e30a7f51&smart=true&width=2121&height=1414",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/",
+   "sintesis": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
+   "puntos": [
+    "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas"
+   ],
+   "acceso": "restringido"
+  },
+  {
+   "id": "efbc5b21af",
+   "sector": "coyuntura",
+   "titulo": "Resultados del Quini 6: números ganadores del sorteo 3438 del domingo 27 de diciembre",
+   "resumen": "Quini 6 Navidad EN VIVO hoy domingo 27 de diciembre: Controla los resultados del sorteo 3438 de la lotería de Santa Fe y descubre si te llevaste el pozo acumulado.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/argentina/quini-6-sorteo-3438-en-vivo-resultados-hoy-domingo-27-de-diciembre-2026-controlarpremios-y-numeros-ganadores-tradicional-desquite-sale-o-sale-loterias-de-argentina-lbposting-ar-noticia/",
+   "fecha": "2026-12-28T06:18:56Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/HDVEFLZT6VAZBMXBDL3SEFRGYY.jpg?auth=9940675289c807f2b5447a1a99705fa843b00c60fed5a55f778df67d33acaf57&smart=true&width=1200&height=700",
    "geografia": {
     "version": 1,
     "ambito": "mundo",
     "zona": "mundo",
-    "motivo": "contexto_internacional_resumen"
+    "motivo": "seccion_internacional_fuente"
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "El mejor básquet del mundo no tiene un MVP estadounidense desde James Harden en el 2018. El alero de los Dallas Mavericks busca ser el mejor de toda la liga.",
+   "sintesis": "Quini 6 Navidad EN VIVO hoy domingo 27 de diciembre: Controla los resultados del sorteo 3438 de la lotería de Santa Fe y descubre si te llevaste el pozo acumulado. Soy Merlín , el agente de IA de El Comercio.",
    "puntos": [
-    "El mejor básquet del mundo no tiene un MVP estadounidense desde James Harden en el 2018.",
-    "El alero de los Dallas Mavericks busca ser el mejor de toda la liga.",
-    "A inicios de siglo, Dallas construyó los cimientos de su franquicia bajo el soporte de un alemán (Dirk Nowitzki) para hacerle frente a Kobe Bryant, Tim Duncan, Kevin Garnett y LeBron James, entre otros."
+    "Quini 6 Navidad EN VIVO hoy domingo 27 de diciembre: Controla los resultados del sorteo 3438 de la lotería de Santa Fe y descubre si te llevaste el pozo acumulado.",
+    "Soy Merlín , el agente de IA de El Comercio.",
+    "Puedes preguntarme sobre el contenido del diario: noticias, columnas de opinión, economía, elecciones, deporte y más."
    ],
    "datos": [
     {
-     "v": "50 puntos",
-     "t": "cantidad",
-     "c": "…es el único basquetbolista en lograr un juego de más de 50 puntos con menos de 20 años en la NBA , ha registrado seis…"
+     "v": "$9.400 millones",
+     "t": "monto",
+     "c": "15:36 Controla tus resultados del sorteo 3438 del Quini 6 del domingo y descubre si te llevarás el pozo acumulado de $9.400 millones.."
     },
     {
-     "v": "20 años",
-     "t": "cantidad",
-     "c": "…en lograr un juego de más de 50 puntos con menos de 20 años en la NBA , ha registrado seis partidos con más de 40…"
-    },
-    {
-     "v": "30 puntos",
-     "t": "cantidad",
-     "c": "…también la cifra de LeBron de 20 encuentros con más de 30 puntos."
-    },
-    {
-     "v": "48 puntos",
-     "t": "cantidad",
-     "c": "…la cancha al encontrarse la victoria garantizada: tenía 48 puntos."
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "Resultados del Quini 6: números ganadores del sorteo 3438 del domingo 27 de diciembre."
     }
    ],
    "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/polideportivo/cooper-flagg-el-nuevo-rostro-de-la-nba-que-se-proyecta-a-liderar-la-revolucion-de-los-mas-jovenes-el-soy-un-gran-admirador-suyo-de-lebron-james-como-veredicto-noticia/"
+   "url_medio": "https://elcomercio.pe/respuestas/argentina/quini-6-sorteo-3438-en-vivo-resultados-hoy-domingo-27-de-diciembre-2026-controlarpremios-y-numeros-ganadores-tradicional-desquite-sale-o-sale-loterias-de-argentina-lbposting-ar-noticia/"
+  },
+  {
+   "id": "4107d2630d",
+   "sector": "coyuntura",
+   "titulo": "Resultados de la Lotería Nacional de Panamá: números ganadores del Sorteo Dominical del 27 de diciembre de 2026",
+   "resumen": "Lotería Nacional de Panamá EN VIVO: Conoce los resultados y números ganadores del Sorteo Extraordinario de la Lotería Nacional de Beneficencia de Panamá y descubre si eres uno de los ganadores.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/loteria-nacional-de-panama-en-vivo-resultados-hoy-domingo-27-de-diciembre-2026-numeros-ganadores-del-primer-premio-numeros-ganadores-chances-lnbpma-pa-lbposting-noticia/",
+   "fecha": "2026-12-28T06:17:33Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/4EBKEKUC2RBBNIKJK5JCJPI27A.jpg?auth=45aecc0c24498e1bb95bc62aaea40ef01ce75a478e8c7992e4fdb64e7942d264&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Lotería Nacional de Panamá EN VIVO: Conoce los resultados y números ganadores del Sorteo Extraordinario de la Lotería Nacional de Beneficencia de Panamá y descubre si eres uno de los ganadores. Resultados Sorteo Extraordinario de Lotería Nacional: primer premio del domingo 20 de diciembre",
+   "puntos": [
+    "Lotería Nacional de Panamá EN VIVO: Conoce los resultados y números ganadores del Sorteo Extraordinario de la Lotería Nacional de Beneficencia de Panamá y descubre si eres uno de los ganadores.",
+    "Resultados Sorteo Extraordinario de Lotería Nacional: primer premio del domingo 20 de diciembre",
+    "También puedes consultar en esta nota los números ganadores de las ediciones anteriores."
+   ],
+   "datos": [
+    {
+     "v": "27 de diciembre de 2026",
+     "t": "fecha",
+     "c": "Resultados de la Lotería Nacional de Panamá: números ganadores del Sorteo Dominical del 27 de diciembre de 2026."
+    },
+    {
+     "v": "20 de diciembre",
+     "t": "fecha",
+     "c": "Resultados Sorteo Extraordinario de Lotería Nacional: primer premio del domingo 20 de diciembre."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/respuestas/loteria-nacional-de-panama-en-vivo-resultados-hoy-domingo-27-de-diciembre-2026-numeros-ganadores-del-primer-premio-numeros-ganadores-chances-lnbpma-pa-lbposting-noticia/"
   },
   {
    "id": "4c6deb2fa7",
@@ -482,7 +522,7 @@ window.NOTICIAS = {
    "resumen": "El Senamhi mantiene alertas por lluvias de moderada a extrema intensidad en la costa, sierra y selva. Chosica reportó huaicos y el río Rímac elevó su caudal, mientras el calor extremo golpea Lima y el alud de San Gabán deja 79 fallecidos en Puno",
    "fuente": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/28/lluvias-y-huaicos-por-el-fenomeno-el-nino-en-vivo-chosica-tacna-tumbes-piura-y-lambayeque-soportaran-precipitaciones-este-lunes-28-de-diciembre/",
-   "fecha": "2026-12-28T05:04:45Z",
+   "fecha": "2026-12-28T06:04:55Z",
    "tipo": "comercial",
    "genero": "noticia",
    "imagen": "https://www.infobae.com/resizer/v2/JD3NXL467BA4XJGUBYODKJCFIQ.png?auth=22ec310d7978f6ce9e447ce9eb68b2f7e3f304ca25e1380e046582f918fcbb52&smart=true&width=1318&height=820",
@@ -494,6 +534,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/lluvias-y-huaicos-por-el-fenomeno-el-nino-en-vivo-chosica-tacna-tumbes-piura-y-lambayeque-soportaran-precipitaciones-este-lunes-28-de-diciembre/",
    "sintesis": "El Senamhi mantiene alertas por lluvias de moderada a extrema intensidad en la costa, sierra y selva. Chosica reportó huaicos y el río Rímac elevó su caudal, mientras el calor extremo golpea Lima y el alud de San Gabán deja 79 fallecidos en Puno",
    "puntos": [
     "El Senamhi mantiene alertas por lluvias de moderada a extrema intensidad en la costa, sierra y selva.",
@@ -522,60 +563,19 @@ window.NOTICIAS = {
      "c": "Una calle residencial de Lima permanece con el asfalto mojado tras las lluvias registradas durante la madrugada del 25 de diciembre."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/lluvias-y-huaicos-por-el-fenomeno-el-nino-en-vivo-chosica-tacna-tumbes-piura-y-lambayeque-soportaran-precipitaciones-este-lunes-28-de-diciembre/"
-  },
-  {
-   "id": "66b407c8f0",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Chile EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
-   "resumen": "Consulta el reporte oficial del Centro Sismológico Nacional (CSN) sobre los últimos temblores registrados en Chile EN VIVO hoy, lunes 28 de diciembre, en los estados de Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia/",
-   "fecha": "2026-12-28T05:04:01Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/NGOFTWJ3BZFFDKDUFG4HI3QHLM.jpg?auth=2829ea75220e6592929d70ec76de1c03da49ed962ad51c10cb229bcacf7826ef&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Consulta el reporte oficial del Centro Sismológico Nacional (CSN) sobre los últimos temblores registrados en Chile EN VIVO hoy, lunes 28 de diciembre, en los estados de Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país. Chile se encuentra entre los países con mayor actividad sísmica del mundo debido a su ubicación en el límite convergente de las placas tectónicas de Nazca y Sudamericana.",
-   "puntos": [
-    "Consulta el reporte oficial del Centro Sismológico Nacional (CSN) sobre los últimos temblores registrados en Chile EN VIVO hoy, lunes 28 de diciembre, en los estados de Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país.",
-    "Chile se encuentra entre los países con mayor actividad sísmica del mundo debido a su ubicación en el límite convergente de las placas tectónicas de Nazca y Sudamericana.",
-    "La primera se introduce debajo de la segunda mediante un proceso conocido como subducción, que acumula energía en la corteza terrestre y puede liberarla en forma de terremotos."
-   ],
-   "datos": [
-    {
-     "v": "28 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Chile EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN."
-    },
-    {
-     "v": "27 de diciembre de 2026",
-     "t": "fecha",
-     "c": "El reporte de los últimos sismos en Chile de este domingo 27 de diciembre de 2026 permite conocer los movimientos telúricos registrados a lo…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "5d6acbd852",
    "sector": "coyuntura",
-   "titulo": "La Tinka del domingo 27 de diciembre: descubre los números ganadores del último sorteo",
+   "titulo": "La Tinka del domingo 27 de diciembre: Revisa tu cartilla y descubre si eres uno de los ganadores del último sorteo",
    "resumen": "Como cada domingo, se dan a conocer los resultados ganadores del sorteo. Estos son los nuevos afortunados",
    "fuente": "Infobae Perú",
    "url": "https://www.infobae.com/peru/2026/12/28/la-tinka-del-domingo-27-de-diciembre-descubre-los-numeros-ganadores-del-ultimo-sorteo/",
-   "fecha": "2026-12-28T05:01:37Z",
+   "fecha": "2026-12-28T05:56:33Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/I5LMKZRLKJABXKYXJ564CGWTCM.png?auth=1f03b23c729686d02010063daffa394d9c71fa6e77b5c5bceecb95d48efa64b2&smart=true&width=1920&height=1080",
+   "imagen": "https://www.infobae.com/resizer/v2/NBITZJNX2VAXPOD5EF76EDMNME.jpg?auth=23364930534e9e3e911a5c4fb7d1e0ee41643ea7919f73908af463a9e43a70d1&smart=true&width=1444&height=778",
    "geografia": {
     "version": 1,
     "ambito": "pendiente",
@@ -584,6 +584,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/la-tinka-del-domingo-27-de-diciembre-descubre-los-numeros-ganadores-del-ultimo-sorteo/",
    "sintesis": "Como cada domingo, se dan a conocer los resultados ganadores del sorteo. Estos son los nuevos afortunados Por Redacción Infobae México",
    "puntos": [
     "Como cada domingo, se dan a conocer los resultados ganadores del sorteo.",
@@ -617,20 +618,19 @@ window.NOTICIAS = {
      "c": "La Tinka del domingo 27 de diciembre: descubre los números ganadores del último sorteo."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/la-tinka-del-domingo-27-de-diciembre-descubre-los-numeros-ganadores-del-ultimo-sorteo/"
+   "acceso": "abierto"
   },
   {
-   "id": "eadb4d484d",
+   "id": "155e9f4f02",
    "sector": "coyuntura",
-   "titulo": "Lluvias en Lima: ¿cómo evitar que los sótanos de los edificios se inunden? Expertos brindan recomendaciones para prevenir daños",
-   "resumen": "Especialistas consultados por este Diario señalan la importancia de instalar bombas de achique, sensores de inundación, válvulas antirretorno y aplicar otras medidas para impedir el ingreso de agua a los sótanos y proteger las instalaciones y los bienes almacenados.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-lima-como-evitar-que-los-sotanos-de-los-edificios-se-inunden-expertos-brindan-recomendaciones-para-prevenir-danos-noticia/",
-   "fecha": "2026-12-28T05:01:00Z",
+   "titulo": "Emergencia en Piura: desborde de los ríos Piura y Chipillico afecta calles e inunda zonas agrícolas en tres distritos [VIDEO]",
+   "resumen": "La incertidumbre persiste entre los residentes del distrito de Tambogrande, debido a que el caudal mantiene una tendencia ascendente y se prevé que continúe aumentando durante la madrugada de este lunes, lo que provocaría daños en más sectores.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/actualidad/emergencia-en-piura-nueva-crecida-del-rio-piura-provoca-segundo-desborde-en-tambogrande-noticia-1724635",
+   "fecha": "2026-12-28T05:55:19Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/RA4WD7OFSNCYLMGQQZ2LIJXVSA.jpg?auth=01abeb475d963db4d38aec985a77666fac9ae3d138c12f6fba9d865f708b99ca&smart=true&width=1200&height=800",
+   "imagen": "https://f.rpp-noticias.io/2026/12/28/portada_3537094.jpg?width=860&quality=80",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -639,13 +639,492 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "sintesis": "Especialistas consultados por este Diario señalan la importancia de instalar bombas de achique, sensores de inundación, válvulas antirretorno y aplicar otras medidas para impedir el ingreso de agua a los sótanos y proteger las instalaciones y los bienes almacenados. A propósito de la campaña de prevención que realiza este Diario para orientar a los vecinos sobre cómo proteger sus viviendas ante las lluvias intensas pronosticadas por el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) este verano en Lima, expertos advierten que los sótanos de los edificios residenciales están expuestos a inundaciones.",
+   "sintesis": "La incertidumbre persiste entre los residentes del distrito de Tambogrande, debido a que el caudal mantiene una tendencia ascendente y se prevé que continúe aumentando durante la madrugada de este lunes, lo que provocaría daños en más sectores. Una nueva crecida del río Piura , en la región de Piura, ha vuelto a anegar las calles del barrio sur del distrito de Tambogrande .",
    "puntos": [
-    "Especialistas consultados por este Diario señalan la importancia de instalar bombas de achique, sensores de inundación, válvulas antirretorno y aplicar otras medidas para impedir el ingreso de agua a los sótanos y proteger las instalaciones y los bienes almacenados.",
-    "A propósito de la campaña de prevención que realiza este Diario para orientar a los vecinos sobre cómo proteger sus viviendas ante las lluvias intensas pronosticadas por el Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) este verano en Lima, expertos advierten que los sótanos de los edificios residenciales están expuestos a inundaciones."
+    "La incertidumbre persiste entre los residentes del distrito de Tambogrande, debido a que el caudal mantiene una tendencia ascendente y se prevé que continúe aumentando durante la madrugada de este lunes, lo que provocaría daños en más sectores.",
+    "Una nueva crecida del río Piura , en la región de Piura, ha vuelto a anegar las calles del barrio sur del distrito de Tambogrande .",
+    "El agua ingresó a las 10:00 p. m. del domingo por la calle Tumbes, una de las primeras zonas afectadas en este tipo de eventos, y se proyecta que avance hacia los jirones Piura y Paita, amenazando con anegar el casco antiguo del distrito."
+   ],
+   "datos": [
+    {
+     "v": "26 de diciembre",
+     "t": "fecha",
+     "c": "…tras un primer evento registrado en la madrugada del 26 de diciembre.."
+    }
    ],
    "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/lluvias-en-lima-como-evitar-que-los-sotanos-de-los-edificios-se-inunden-expertos-brindan-recomendaciones-para-prevenir-danos-noticia/"
+   "url_medio": "https://rpp.pe/peru/actualidad/emergencia-en-piura-nueva-crecida-del-rio-piura-provoca-segundo-desborde-en-tambogrande-noticia-1724635"
+  },
+  {
+   "id": "90a538ee08",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Venezuela hoy, lunes 28 de diciembre: reporte de epicentro según la FUNVISIS",
+   "resumen": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-funvisis-cual-fue-la-magnitud-epicentro-y-hora-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
+   "fecha": "2026-12-28T05:47:14Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/PBZ4FH3CBFB4ZFOBDGYFGNJFP4.webp?auth=949966efaad3b97bf980b6d116a61bfbc47e6b60c661dfa5579372f0ddfdf126&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/respuestas/venezuela/temblor-en-venezuela-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-funvisis-cual-fue-la-magnitud-epicentro-y-hora-proteccion-civil-caracas-la-guaira-lbposting-noticia/",
+   "sintesis": "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS). Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+   "puntos": [
+    "Temblor en Venezuela HOY EN VIVO: último sismo de agosto, lugar del epicentro y magnitud según la Fundación Venezolana de Investigaciones Sismológicas (FUNVISIS).",
+    "Temblor en Venezuela: mira aquí la magnitud, el epicentro y los reportes de la FUNVISIS sobre los últimos sismos. (Diseño: El Comercio).",
+    "Momentos clave 2026-12-27 07:11:35 | En esta nota podrás revisar los últimos sismos en Venezuela con información de los reportes oficiales de la Fundación Venezolana de Investigaciones Sismológicas (Funvisis)."
+   ],
+   "datos": [
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Venezuela hoy, domingo 27 de diciembre: epicentro y magnitud según reporte FUNVISIS."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "350e01e637",
+   "sector": "coyuntura",
+   "titulo": "Temblor en México hoy, lunes 28 de diciembre: reporte de magnitud y epicentro según SSN",
+   "resumen": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-ssn-cual-fue-la-magnitud-epicentro-y-hora-alerta-sismica-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
+   "fecha": "2026-12-28T05:47:11Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/FBOBPSMWK5EPHHHD7NZSQFYLK4.png?auth=83e8ddbf2d7976537f8fbc2bf9011b1a487d488c58336e980bf70263f7549d5a&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/respuestas/mexico/temblor-en-mexico-hoy-en-vivo-ultimo-sismo-27-y-28-de-diciembre-2026-registrado-por-el-ssn-cual-fue-la-magnitud-epicentro-y-hora-alerta-sismica-servicio-sismologico-nacional-cdmx-lbposting-noticia/",
+   "sintesis": "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN). Temblor en México: mira aquí la magnitud, el epicentro de los sismos reportados por el SSN. (Diseño: El Comercio) Momentos clave 2026-12-27 07:13:38 | ¿De qué magnitud y en dónde fue el último temblor en México ?",
+   "puntos": [
+    "Temblor en México EN VIVO: cuál fue el epicentro y magnitud del último evento sísmico reportado HOY por el Servicio Sismológico Nacional (SSN).",
+    "Temblor en México: mira aquí la magnitud, el epicentro de los sismos reportados por el SSN. (Diseño: El Comercio) Momentos clave 2026-12-27 07:13:38 | ¿De qué magnitud y en dónde fue el último temblor en México ?",
+    "Mira aquí en vivo los reportes del Servicio Sismológico Nacional ( SSN ) sobre los sismos en el país."
+   ],
+   "datos": [
+    {
+     "v": "60%",
+     "t": "porcentaje",
+     "c": "…a 4 grados en la escala de Richter, lo que equivale a un 60% de todos los movimientos telúricos que se registran en el…"
+    },
+    {
+     "v": "130 km",
+     "t": "cantidad",
+     "c": "SISMO Magnitud 4.0 Loc 130 km al SUROESTE de HUIXTLA, CHIS 27/12/26 22:21:52 Lat 14.29 Lon -93.31 Pf 10 km https://t.co/HA8UrkQsmB."
+    },
+    {
+     "v": "10 km",
+     "t": "cantidad",
+     "c": "SISMO Magnitud 4.0 Loc 130 km al SUROESTE de HUIXTLA, CHIS 27/12/26 22:21:52 Lat 14.29 Lon -93.31 Pf 10 km https://t.co/HA8UrkQsmB."
+    },
+    {
+     "v": "72 km",
+     "t": "cantidad",
+     "c": "SISMO Magnitud 4.1 Loc 72 km al SUROESTE de TECPAN, GRO 27/12/26 22:02:10 Lat 16.70 Lon -101.03 Pf 17 km https://t.co/fDH95Br1bd"
+    },
+    {
+     "v": "17 km",
+     "t": "cantidad",
+     "c": "SISMO Magnitud 4.1 Loc 72 km al SUROESTE de TECPAN, GRO 27/12/26 22:02:10 Lat 16.70 Lon -101.03 Pf 17 km https://t.co/fDH95Br1bd"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "de5f196a85",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Colombia hoy, lunes 28 de diciembre: reporte de magnitud y epicentro según SGC",
+   "resumen": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-ultimo-sismos-27-y-28-de-diciembre-2026-reporte-de-magnitud-epicentro-y-hora-segun-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
+   "fecha": "2026-12-28T05:47:08Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/ZTCN76J63VEHFN5OACIHTDR624.png?auth=afd5aa1ef1bf944b123f02e6a7d0517064b719493b2c8a5dbd491eae7d39ef24&smart=true&width=1200&height=700",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/respuestas/colombia/temblor-en-colombia-hoy-en-vivo-ultimo-sismos-27-y-28-de-diciembre-2026-reporte-de-magnitud-epicentro-y-hora-segun-sgc-servicio-geologico-colombiano-choco-manizales-lbposting-noticia/",
+   "sintesis": "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC). Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-27 07:15:15 | ¿De qué magnitud y en dónde fue el último temblor ?",
+   "puntos": [
+    "Temblor en Colombia EN VIVO: cuál fue el epicentro y magnitud del último sismo reportado HOY por el Servicio Geológico Colombiano (SGC).",
+    "Temblor en Colombia: mira aquí la magnitud, el epicentro y los reportes sobre los últimos sismos en el país (Diseño: El Comercio) Momentos clave 2026-12-27 07:15:15 | ¿De qué magnitud y en dónde fue el último temblor ?",
+    "Mira aquí los reportes del Servicio Geológico Colombiano ( SGC ) sobre los últimos sismos en el país."
+   ],
+   "datos": [
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Colombia hoy, domingo 27 de diciembre: epicentro y magnitud según reporte SGC."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "970f08044c",
+   "sector": "economia",
+   "titulo": "TUUA subirá desde enero de 2027: estos serán los nuevos montos en el Jorge Chávez",
+   "resumen": "La TUUA del aeropuerto internacional Jorge Chávez tendrá nuevos montos desde el 1 de enero de 2027, informó Ositrán.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/tuua-nacional-e-internacional-subira-desde-enero-de-2027-estos-seran-los-nuevos-montos-en-el-aeropuerto-jorge-chavez-noticia/",
+   "fecha": "2026-12-28T05:47:07Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/DFUVLYXQCRADDFLGTZYK4OHT64.jpg?auth=d0fad31c68ab540f07f57bb16055e953e75d67dc3b30416a934e5cad0b57241f&smart=true&width=1600&height=1067",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "La TUUA del aeropuerto internacional Jorge Chávez tendrá nuevos montos desde el 1 de enero de 2027, informó Ositrán. Los pasajeros que utilicen el Aeropuerto Internacional Jorge Chávez pagarán una tarifa mayor por el uso de sus instalaciones desde el 1 de enero de 2027, así lo estableció el Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público (Ositrán).",
+   "puntos": [
+    "La TUUA del aeropuerto internacional Jorge Chávez tendrá nuevos montos desde el 1 de enero de 2027, informó Ositrán.",
+    "Los pasajeros que utilicen el Aeropuerto Internacional Jorge Chávez pagarán una tarifa mayor por el uso de sus instalaciones desde el 1 de enero de 2027, así lo estableció el Organismo Supervisor de la Inversión en Infraestructura de Transporte de Uso Público (Ositrán).",
+    "A través de la Resolución de Consejo Directivo 0064-2026-CD-OSITRAN, se informó que se aprobaron nuevos montos provisionales para la Tarifa Unificada de Uso Aeroportuario (TUUA) , tanto para vuelos nacionales como internacionales."
+   ],
+   "datos": [
+    {
+     "v": "US$ 10.68",
+     "t": "monto",
+     "c": "La TUUA nacional pasará de US$ 10.68 a US$ 11.06 por pasajero, mientras que para los vuelos…"
+    },
+    {
+     "v": "US$ 11.06",
+     "t": "monto",
+     "c": "La TUUA nacional pasará de US$ 10.68 a US$ 11.06 por pasajero, mientras que para los vuelos internacionales…"
+    },
+    {
+     "v": "US$ 25.63",
+     "t": "monto",
+     "c": "…vuelos internacionales se indica que la tarifa subirá de US$ 25.63 a US$ 26.56 por pasajero."
+    },
+    {
+     "v": "US$ 26.56",
+     "t": "monto",
+     "c": "…se indica que la tarifa subirá de US$ 25.63 a US$ 26.56 por pasajero."
+    },
+    {
+     "v": "3.6%",
+     "t": "porcentaje",
+     "c": "En ambos casos representan incrementos de aproximadamente 3.6%.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/tuua-nacional-e-internacional-subira-desde-enero-de-2027-estos-seran-los-nuevos-montos-en-el-aeropuerto-jorge-chavez-noticia/"
+  },
+  {
+   "id": "27d629ab01",
+   "sector": "coyuntura",
+   "titulo": "Ahorro de energía: Gobierno pone en la mira a 19 artefactos en “horas críticas” de demanda",
+   "resumen": "El Poder Ejecutivo declaró oficialmente en emergencia el sistema eléctrico. En este contexto, dio una lista de recomendaciones de eficiencia energética para estos artefactos o equipos. Aquí los detalles.",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/economia/ahorro-de-energia-en-el-peru-gobierno-pone-en-la-mira-a-19-artefactos-o-equipos-y-dicta-medidas-sobre-todo-para-horas-criticas-de-demanda-electrica-noticia/",
+   "fecha": "2026-12-28T05:44:40Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/EDCMNP7MKFFC7M4KQZS6JGAYLM.jpg?auth=b94541327dada4afb7ee395458cdfe916bf60699f195bcf4dcf731d58e67d2d7&smart=true&width=620&height=356",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El Poder Ejecutivo declaró oficialmente en emergencia el sistema eléctrico. En este contexto, dio una lista de recomendaciones de eficiencia energética para estos artefactos o equipos.",
+   "puntos": [
+    "El Poder Ejecutivo declaró oficialmente en emergencia el sistema eléctrico.",
+    "En este contexto, dio una lista de recomendaciones de eficiencia energética para estos artefactos o equipos."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/economia/ahorro-de-energia-en-el-peru-gobierno-pone-en-la-mira-a-19-artefactos-o-equipos-y-dicta-medidas-sobre-todo-para-horas-criticas-de-demanda-electrica-noticia/"
+  },
+  {
+   "id": "cdd45f63c0",
+   "sector": "coyuntura",
+   "titulo": "Ayacucho: Un sismo de magnitud 4.6 se sintió en Sancos este 27 de diciembre",
+   "resumen": "El Centro Sismológico Nacional (Censis) del Instituto Geofísico de Perú (IGP) registró un sismo de magnitud 4.6 el domingo 27 de diciembre con epicentro en la provincia de Huanca Sancos, del departamento de Ayacucho.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/peru/arequipa/ayacucho-un-sismo-de-magnitud-46-se-sintio-en-sancos-este-27-de-diciembre-igp-indeci-ultimas-noticia/",
+   "fecha": "2026-12-28T05:27:30Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/4ZGCXLO3O5EQLGZRWJ5IU3GLAI.jpg?auth=3c12a223f30d3fb32b59557e0017384d71df9c8f8ab22e036cdb942f301ce204&smart=true&width=786&height=491",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El Centro Sismológico Nacional (Censis) del Instituto Geofísico de Perú (IGP) registró un sismo de magnitud 4.6 el domingo 27 de diciembre con epicentro en la provincia de Huanca Sancos, del departamento de Ayacucho. El movimiento telúrico, ocurrió a las 9:10 p. m. y su epicentro se localizó a 41 kilómetros al sur de Sancos, con una profundidad de 108 kilómetros.",
+   "puntos": [
+    "El Centro Sismológico Nacional (Censis) del Instituto Geofísico de Perú (IGP) registró un sismo de magnitud 4.6 el domingo 27 de diciembre con epicentro en la provincia de Huanca Sancos, del departamento de Ayacucho.",
+    "El movimiento telúrico, ocurrió a las 9:10 p. m. y su epicentro se localizó a 41 kilómetros al sur de Sancos, con una profundidad de 108 kilómetros.",
+    "REPORTE SÍSMICO: IGP/CENSIS/RS 2026-0896 Fecha y Hora Local: 27/12/2026,21:10:38 Magnitud: 4.6 Profundidad: 108 km Latitud: -14.27 Longitud: -74.22 Intensidad: III Sancos Referencia: 41 km al S de Sancos, Huanca Sancos - Ayacucho https://t.co/HWejhX1uoJ"
+   ],
+   "datos": [
+    {
+     "v": "41 kilómetros",
+     "t": "cantidad",
+     "c": "…ocurrió a las 9:10 p. m. y su epicentro se localizó a 41 kilómetros al sur de Sancos, con una profundidad de 108 kilómetros.."
+    },
+    {
+     "v": "108 kilómetros",
+     "t": "cantidad",
+     "c": "…a 41 kilómetros al sur de Sancos, con una profundidad de 108 kilómetros.."
+    },
+    {
+     "v": "108 km",
+     "t": "cantidad",
+     "c": "…Hora Local: 27/12/2026,21:10:38 Magnitud: 4.6 Profundidad: 108 km Latitud: -14.27 Longitud: -74.22 Intensidad: III Sancos…"
+    },
+    {
+     "v": "41 km",
+     "t": "cantidad",
+     "c": "…-14.27 Longitud: -74.22 Intensidad: III Sancos Referencia: 41 km al S de Sancos, Huanca Sancos - Ayacucho…"
+    },
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "Ayacucho: Un sismo de magnitud 4.6 se sintió en Sancos este 27 de diciembre."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/peru/arequipa/ayacucho-un-sismo-de-magnitud-46-se-sintio-en-sancos-este-27-de-diciembre-igp-indeci-ultimas-noticia/"
+  },
+  {
+   "id": "9aae0e786d",
+   "sector": "coyuntura",
+   "titulo": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 28 de diciembre de 2026",
+   "resumen": "El monitoreo tectónico continúa activo en todo el país debido a su ubicación en el Cinturón de Fuego del Pacífico. Revisa aquí los movimientos sísmicos más recientes confirmados por el IGP al inicio de este lunes 28 de diciembre",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/28/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-28-de-diciembre-de-2026/",
+   "fecha": "2026-12-28T05:19:02Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/375LO5WHWBEAFJ6MMG77TSSWBU.png?auth=821612688c48a8c5df89bfdb3d9136a3c6b910059812767782b673f1c82a61aa&smart=true&width=2752&height=1536",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El monitoreo tectónico continúa activo en todo el país debido a su ubicación en el Cinturón de Fuego del Pacífico. Revisa aquí los movimientos sísmicos más recientes confirmados por el IGP al inicio de este lunes 28 de diciembre",
+   "puntos": [
+    "El monitoreo tectónico continúa activo en todo el país debido a su ubicación en el Cinturón de Fuego del Pacífico.",
+    "Revisa aquí los movimientos sísmicos más recientes confirmados por el IGP al inicio de este lunes 28 de diciembre",
+    "La red nacional del IGP vigila de forma ininterrumpida la actividad en la corteza terrestre."
+   ],
+   "datos": [
+    {
+     "v": "41 kilómetros",
+     "t": "cantidad",
+     "c": "El epicentro se ubicó a 41 kilómetros al sur de Sancos , en la provincia de Huanca Sancos (…"
+    },
+    {
+     "v": "108 kilómetros",
+     "t": "cantidad",
+     "c": "…de Huanca Sancos ( Ayacucho ), con una profundidad de 108 kilómetros , intensidad III en Sancos y coordenadas -14.27 de latitud…"
+    },
+    {
+     "v": "28 de diciembre de 2026",
+     "t": "fecha",
+     "c": "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del lunes 28 de diciembre de 2026."
+    },
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "Al cierre de este domingo 27 de diciembre (23:52 horas) y en el arranque de la jornada de hoy, lunes…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-lunes-28-de-diciembre-de-2026/"
+  },
+  {
+   "id": "392e94d8e3",
+   "sector": "politica",
+   "titulo": "Rafael López Aliaga: “Quiero que (Keiko Fujimori) se quede y termine con triunfo su gestión (…) Espero que haga caso”",
+   "resumen": "El líder de Renovación Popular y primer regidor de Lima, Rafael López Aliaga, afirmó este domingo 27 de diciembre que su deseo es que la presidenta de la república, Keiko Fujimori, se quede en el cargo hasta culminar su mandato de cinco años y que termine “con triunfo” su…",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/politica/actualidad/rafael-lopez-aliaga-quiero-que-keiko-fujimori-se-quede-y-termine-con-triunfo-su-gestion-espero-que-haga-caso-ultimas-noticia/",
+   "fecha": "2026-12-28T05:18:02Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/GW6ZCCNJIVAQTFOHWHAZIISP2M.jpg?auth=72f64ef60f523f267f497895cb37d4b83d6554d9b7d5abb33eafd5a5d33dceb2&smart=true&width=1269&height=1070",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "El líder de Renovación Popular y primer regidor de Lima, Rafael López Aliaga, afirmó este domingo 27 de diciembre que su deseo es que la presidenta de la república, Keiko Fujimori, se quede en el cargo hasta culminar su mandato de cinco años y que termine “con triunfo” su gestión. Desde Villa María del Triunfo, donde encabezó una actividad con Robert Ludeña Guerra , alcalde electo de Renovación Popular por ese distrito, señaló que a diferencia de la izquierda, su intención es que la jefa de Estado le haga caso y reduzca el gasto en el aparato estatal.",
+   "puntos": [
+    "El líder de Renovación Popular y primer regidor de Lima, Rafael López Aliaga, afirmó este domingo 27 de diciembre que su deseo es que la presidenta de la república, Keiko Fujimori, se quede en el cargo hasta culminar su mandato de cinco años y que termine “con triunfo” su gestión.",
+    "Desde Villa María del Triunfo, donde encabezó una actividad con Robert Ludeña Guerra , alcalde electo de Renovación Popular por ese distrito, señaló que a diferencia de la izquierda, su intención es que la jefa de Estado le haga caso y reduzca el gasto en el aparato estatal."
+   ],
+   "datos": [
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "…regidor de Lima, Rafael López Aliaga, afirmó este domingo 27 de diciembre que su deseo es que la presidenta de la república, Keiko…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://elcomercio.pe/politica/actualidad/rafael-lopez-aliaga-quiero-que-keiko-fujimori-se-quede-y-termine-con-triunfo-su-gestion-espero-que-haga-caso-ultimas-noticia/"
+  },
+  {
+   "id": "ad6ccafa14",
+   "sector": "deporte",
+   "titulo": "Una columna con Gallese, Noriega, Vélez y Lapadula; y por qué cuesta encontrar el recambio: preguntas y respuestas de la era de Mano en la selección",
+   "resumen": "¿Cuántos jugadores han tenido minutos con el entrenador brasileño? ¿A quiénes ha hecho jugar más en su mandato? Las respuestas tras nueve amistosos bajo su mando.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/seleccion/seleccion-peruana-una-columna-con-pedro-gallese-erick-noriega-jairo-velez-y-gianluca-lapadula-y-por-que-cuesta-encontrar-el-recambio-preguntas-y-respuestas-de-la-era-de-mano-menezes-en-la-bicolor-noticia/",
+   "fecha": "2026-12-28T05:05:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/YYICLYQ4OFADPAWWCGWI3DYZDA.jpg?auth=abeb6cc7902ea3886de67db4a2ce1e274197a56c8ad7869178982078884a04ee&smart=true&width=594&height=396",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/seleccion/seleccion-peruana-una-columna-con-pedro-gallese-erick-noriega-jairo-velez-y-gianluca-lapadula-y-por-que-cuesta-encontrar-el-recambio-preguntas-y-respuestas-de-la-era-de-mano-menezes-en-la-bicolor-noticia/",
+   "sintesis": "¿Cuántos jugadores han tenido minutos con el entrenador brasileño? ¿A quiénes ha hecho jugar más en su mandato?",
+   "puntos": [
+    "¿Cuántos jugadores han tenido minutos con el entrenador brasileño?",
+    "¿A quiénes ha hecho jugar más en su mandato?",
+    "Las respuestas tras nueve amistosos bajo su mando."
+   ],
+   "datos": [
+    {
+     "v": "36 años",
+     "t": "cantidad",
+     "c": "Con 36 años, el jugador de Sporting Cristal es tan irrefutable en partidos oficiales de la Blanquirroja como el mismo ‘Pulpo’."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "bec0f70b72",
+   "sector": "coyuntura",
+   "titulo": "El “soy un gran admirador suyo” de LeBron como veredicto: Quién es Cooper Flagg, el nuevo rostro de la NBA que se proyecta a liderar la revolución de los más jóvenes",
+   "resumen": "El mejor básquet del mundo no tiene un MVP estadounidense desde James Harden en el 2018. El alero de los Dallas Mavericks busca ser el mejor de toda la liga.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/polideportivo/cooper-flagg-el-nuevo-rostro-de-la-nba-que-se-proyecta-a-liderar-la-revolucion-de-los-mas-jovenes-el-soy-un-gran-admirador-suyo-de-lebron-james-como-veredicto-noticia/",
+   "fecha": "2026-12-28T05:05:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/VD2I4576HVCEXFCUGWBIIMI3XM.jpg?auth=33581c85dcaed7187d86cd9dd7c950e745f9cbd6097fb1fc2395431bd73d1c9f&smart=true&width=594&height=396",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/polideportivo/cooper-flagg-el-nuevo-rostro-de-la-nba-que-se-proyecta-a-liderar-la-revolucion-de-los-mas-jovenes-el-soy-un-gran-admirador-suyo-de-lebron-james-como-veredicto-noticia/",
+   "sintesis": "El mejor básquet del mundo no tiene un MVP estadounidense desde James Harden en el 2018. El alero de los Dallas Mavericks busca ser el mejor de toda la liga.",
+   "puntos": [
+    "El mejor básquet del mundo no tiene un MVP estadounidense desde James Harden en el 2018.",
+    "El alero de los Dallas Mavericks busca ser el mejor de toda la liga.",
+    "A inicios de siglo, Dallas construyó los cimientos de su franquicia bajo el soporte de un alemán (Dirk Nowitzki) para hacerle frente a Kobe Bryant, Tim Duncan, Kevin Garnett y LeBron James, entre otros."
+   ],
+   "datos": [
+    {
+     "v": "50 puntos",
+     "t": "cantidad",
+     "c": "…es el único basquetbolista en lograr un juego de más de 50 puntos con menos de 20 años en la NBA , ha registrado seis…"
+    },
+    {
+     "v": "20 años",
+     "t": "cantidad",
+     "c": "…en lograr un juego de más de 50 puntos con menos de 20 años en la NBA , ha registrado seis partidos con más de 40…"
+    },
+    {
+     "v": "30 puntos",
+     "t": "cantidad",
+     "c": "…también la cifra de LeBron de 20 encuentros con más de 30 puntos."
+    },
+    {
+     "v": "48 puntos",
+     "t": "cantidad",
+     "c": "…la cancha al encontrarse la victoria garantizada: tenía 48 puntos."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "66b407c8f0",
+   "sector": "coyuntura",
+   "titulo": "Temblor en Chile EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN",
+   "resumen": "Consulta el reporte oficial del Centro Sismológico Nacional (CSN) sobre los últimos temblores registrados en Chile EN VIVO hoy, lunes 28 de diciembre, en los estados de Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia/",
+   "fecha": "2026-12-28T05:04:01Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/NGOFTWJ3BZFFDKDUFG4HI3QHLM.jpg?auth=2829ea75220e6592929d70ec76de1c03da49ed962ad51c10cb229bcacf7826ef&smart=true&width=2400&height=1620",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-chile-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-csn-santiago-nnda-nnrt-noticia/",
+   "sintesis": "Consulta el reporte oficial del Centro Sismológico Nacional (CSN) sobre los últimos temblores registrados en Chile EN VIVO hoy, lunes 28 de diciembre, en los estados de Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país. Chile se encuentra entre los países con mayor actividad sísmica del mundo debido a su ubicación en el límite convergente de las placas tectónicas de Nazca y Sudamericana.",
+   "puntos": [
+    "Consulta el reporte oficial del Centro Sismológico Nacional (CSN) sobre los últimos temblores registrados en Chile EN VIVO hoy, lunes 28 de diciembre, en los estados de Santiago, Calama, Antofagasta, Iquique, La Serena, Concepción y otras zonas del país.",
+    "Chile se encuentra entre los países con mayor actividad sísmica del mundo debido a su ubicación en el límite convergente de las placas tectónicas de Nazca y Sudamericana.",
+    "La primera se introduce debajo de la segunda mediante un proceso conocido como subducción, que acumula energía en la corteza terrestre y puede liberarla en forma de terremotos."
+   ],
+   "datos": [
+    {
+     "v": "28 de diciembre",
+     "t": "fecha",
+     "c": "Temblor en Chile EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo, según el CSN."
+    },
+    {
+     "v": "27 de diciembre de 2026",
+     "t": "fecha",
+     "c": "El reporte de los últimos sismos en Chile de este domingo 27 de diciembre de 2026 permite conocer los movimientos telúricos registrados a lo…"
+    }
+   ],
+   "acceso": "abierto"
   },
   {
    "id": "05800fc331",
@@ -676,125 +1155,6 @@ window.NOTICIAS = {
    "url_medio": "https://elcomercio.pe/somos/estilo/de-la-meditacion-a-los-banos-de-florecimiento-como-renovar-las-energias-para-el-ano-nuevo-2027-noticia/"
   },
   {
-   "id": "dbb00d106e",
-   "sector": "nino",
-   "titulo": "Más de 2,3 millones de personas expuestas a inundaciones en Lambayeque y La Libertad: las zonas más vulnerables ante las lluvias",
-   "resumen": "El Senamhi prevé precipitaciones de hasta 110 milímetros diarios en la costa norte para este martes. La falta de sistemas integrales de drenaje pluvial, las quebradas y las intervenciones preventivas pendientes incrementan la preocupación en Chiclayo y Trujillo.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/peru/la-libertad/mas-de-23-millones-de-personas-expuestas-a-inundaciones-en-lambayeque-y-la-libertad-las-zonas-mas-vulnerables-ante-las-lluvias-noticia/",
-   "fecha": "2026-12-28T05:01:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/CHX2W64VXVETPONXARPG2MROW4.jpg?auth=9f5daa3698c244ecb5d43be97b66c379332541f6061542884296a8ac00631e2a&smart=true&width=1033&height=729",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El Senamhi prevé precipitaciones de hasta 110 milímetros diarios en la costa norte para este martes. La falta de sistemas integrales de drenaje pluvial, las quebradas y las intervenciones preventivas pendientes incrementan la preocupación en Chiclayo y Trujillo.",
-   "puntos": [
-    "El Senamhi prevé precipitaciones de hasta 110 milímetros diarios en la costa norte para este martes.",
-    "La falta de sistemas integrales de drenaje pluvial, las quebradas y las intervenciones preventivas pendientes incrementan la preocupación en Chiclayo y Trujillo.",
-    "Las inundaciones que afectaron a numerosas familias de Chiclayo durante la Navidad podrían ser el preludio de nuevos episodios de emergencia en el norte del país."
-   ],
-   "datos": [
-    {
-     "v": "2,3 millones de personas",
-     "t": "escala",
-     "c": "Más de 2,3 millones de personas expuestas a inundaciones en Lambayeque y La Libertad: las zonas más vulnerables ante las lluvias."
-    },
-    {
-     "v": "2 millones",
-     "t": "escala",
-     "c": "…del aviso meteorológico del Senamhi, identifica a 2 millones 342 mil 350 habitantes y 685 mil 489 viviendas en zonas de…"
-    },
-    {
-     "v": "28 de diciembre",
-     "t": "fecha",
-     "c": "Las p recipitaciones intensas retornarán este lunes 28 de diciembre y podrían alcanzar mayor magnitud el martes 29 , cuando la…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/peru/la-libertad/mas-de-23-millones-de-personas-expuestas-a-inundaciones-en-lambayeque-y-la-libertad-las-zonas-mas-vulnerables-ante-las-lluvias-noticia/"
-  },
-  {
-   "id": "e516a73f13",
-   "sector": "coyuntura",
-   "titulo": "La misma bomba de tiempo",
-   "resumen": "Un informe de este Diario hace evidente que no se ha tomado ninguna medida relevante para evitar que se repita la tragedia de Mesa Redonda del 2001.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/opinion/editorial/la-misma-bomba-de-tiempo-un-informe-de-este-diario-hace-evidente-que-no-se-ha-tomado-ninguna-medida-relevante-para-evitar-que-se-repita-la-tragedia-de-mesa-redonda-del-2001-noticia/",
-   "fecha": "2026-12-28T05:00:00Z",
-   "tipo": "comercial",
-   "genero": "opinion",
-   "imagen": "https://elcomercio.pe/resizer/v2/JGAZXQXN3VEMLNOAEIU26QHPI4.jpg?auth=c8b589de8030f70456318be79d6a3ed2529053fab2bf3eca9cf6baaedb0e03f7&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Un informe de este Diario hace evidente que no se ha tomado ninguna medida relevante para evitar que se repita la tragedia de Mesa Redonda del 2001. Mañana se cumplirán 25 años del terrible incendio en el emporio comercial de Mesa Redonda.",
-   "puntos": [
-    "Un informe de este Diario hace evidente que no se ha tomado ninguna medida relevante para evitar que se repita la tragedia de Mesa Redonda del 2001.",
-    "Mañana se cumplirán 25 años del terrible incendio en el emporio comercial de Mesa Redonda.",
-    "El siniestro cobró la vida de más de 400 personas y ha sido la tragedia más dramática del siglo XXI en el país después del terremoto de Pisco en el 2007."
-   ],
-   "datos": [
-    {
-     "v": "25 años",
-     "t": "cantidad",
-     "c": "Mañana se cumplirán 25 años del terrible incendio en el emporio comercial de Mesa Redonda."
-    },
-    {
-     "v": "400 personas",
-     "t": "cantidad",
-     "c": "El siniestro cobró la vida de más de 400 personas y ha sido la tragedia más dramática del siglo XXI en el…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/opinion/editorial/la-misma-bomba-de-tiempo-un-informe-de-este-diario-hace-evidente-que-no-se-ha-tomado-ninguna-medida-relevante-para-evitar-que-se-repita-la-tragedia-de-mesa-redonda-del-2001-noticia/"
-  },
-  {
-   "id": "0423b29f3b",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Colombia EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el SGC",
-   "resumen": "Consulta el reporte oficial del SGC sobre los últimos temblores registrados en Colombia este lunes 28 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Bogotá, Bucaramanga, Medellín, Cali, Popayán, Armenia y otras…",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/",
-   "fecha": "2026-12-28T04:57:51Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/3O4DO3AQD5ARTFFUIXGEMGQDH4.jpg?auth=62307dd78fa770f1cc2740ac5e4cd1f2a75c7c401bbb57c1be0845bb3b09581e&smart=true&width=2400&height=1620",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Consulta el reporte oficial del SGC sobre los últimos temblores registrados en Colombia este lunes 28 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Bogotá, Bucaramanga, Medellín, Cali, Popayán, Armenia y otras zonas del país. Colombia se encuentra en una de las regiones tectónicas más complejas de Sudamérica, donde la interacción de varias placas y la presencia de importantes sistemas de fallas geológicas generan actividad sísmica en distintas zonas del territorio.",
-   "puntos": [
-    "Consulta el reporte oficial del SGC sobre los últimos temblores registrados en Colombia este lunes 28 de diciembre, con información sobre la hora, magnitud, profundidad y ubicación del epicentro de cada sismo en Bogotá, Bucaramanga, Medellín, Cali, Popayán, Armenia y otras zonas del país.",
-    "Colombia se encuentra en una de las regiones tectónicas más complejas de Sudamérica, donde la interacción de varias placas y la presencia de importantes sistemas de fallas geológicas generan actividad sísmica en distintas zonas del territorio."
-   ],
-   "datos": [
-    {
-     "v": "28 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en Colombia EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el SGC."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/respuestas/temblor-en-colombia-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-segun-el-sgc-bogota-nnda-nnrt-noticia/"
-  },
-  {
    "id": "3eb028e532",
    "sector": "mundo",
    "titulo": "\"Quieren traumatizar a una generación\": los iraníes denuncian la escalada de torturas y ejecuciones",
@@ -813,6 +1173,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/c6vggd2gydndo",
    "sintesis": "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero. Una semana después de que miles de manifestantes iraníes fueran asesinados a tiros en enero, Azar, cuya identidad protegemos con un nombre ficticio, salió sigilosamente de su casa en plena noche.",
    "puntos": [
     "Organizaciones de derechos humanos afirman que Irán ha intensificado el uso de la tortura contra los detenidos desde la represión de enero.",
@@ -826,8 +1187,7 @@ window.NOTICIAS = {
      "c": "\"No podíamos quedarnos calladas\", dice la mujer de 36 años, que estaba estudiando una maestría cuando el…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/c6vggd2gydndo"
+   "acceso": "abierto"
   },
   {
    "id": "2f9de9f867",
@@ -848,39 +1208,13 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-presidente-del-congreso-destaca-rol-de-bicameralidad-la-aprobacion-ley-mape-1105263.aspx",
    "sintesis": "El presidente del Congreso, Miguel Ángel Torres, destacó que la bicameralidad hoy da estabilidad, predictibilidad y seguridad jurídica al país. Afirmó que se va entendiendo el rol de ambas cámaras y puso como ejemplo la aprobación de la Ley MAPE.",
    "puntos": [
     "El presidente del Congreso, Miguel Ángel Torres, destacó que la bicameralidad hoy da estabilidad, predictibilidad y seguridad jurídica al país.",
     "Afirmó que se va entendiendo el rol de ambas cámaras y puso como ejemplo la aprobación de la Ley MAPE."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-presidente-del-congreso-destaca-rol-de-bicameralidad-la-aprobacion-ley-mape-1105263.aspx"
-  },
-  {
-   "id": "ed5d573266",
-   "sector": "nino",
-   "titulo": "Lluvias intensas en Perú hoy: revisa qué regiones están en alerta roja según el Senamhi",
-   "resumen": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/",
-   "fecha": "2026-12-28T04:54:14Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/GQZDCNRNGEZC2MRVKQZTEORUGI.jpg?auth=ed0311671ab76d69b1aa1b5ddbacbf54a31002fef366c890bf2e3907e30a7f51&smart=true&width=2121&height=1414",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/",
-   "sintesis": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
-   "puntos": [
-    "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas"
-   ],
-   "acceso": "restringido"
+   "acceso": "sin_verificar"
   },
   {
    "id": "c58588f3e8",
@@ -901,48 +1235,13 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/politica/congreso/reinfo-presidente-del-congreso-sobre-ley-mape-en-tres-meses-debemos-tener-un-primer-resultado-miguel-torres-ultimas-noticia/",
    "sintesis": "El presidente del Congreso, Miguel Torres (Fuerza Popular), se refirió a la Ley de la Pequeña Minería y Minería Artesanal (MAPE), y estimó que dentro de tres meses se debe tener un primer resultado sobre su aplicación, tras la eliminación del Registro Integral de Formalización Minera (Reinfo). En entrevista con el programa “Sin Rodeos” de Panamericana TV, el titular del Senado explicó que el segundo resultado, dentro de seis meses, debería ser “mucho más importante” y que para el año se debe de haber marcado la diferencia con respecto al Reinfo .",
    "puntos": [
     "El presidente del Congreso, Miguel Torres (Fuerza Popular), se refirió a la Ley de la Pequeña Minería y Minería Artesanal (MAPE), y estimó que dentro de tres meses se debe tener un primer resultado sobre su aplicación, tras la eliminación del Registro Integral de Formalización Minera (Reinfo).",
     "En entrevista con el programa “Sin Rodeos” de Panamericana TV, el titular del Senado explicó que el segundo resultado, dentro de seis meses, debería ser “mucho más importante” y que para el año se debe de haber marcado la diferencia con respecto al Reinfo ."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/politica/congreso/reinfo-presidente-del-congreso-sobre-ley-mape-en-tres-meses-debemos-tener-un-primer-resultado-miguel-torres-ultimas-noticia/"
-  },
-  {
-   "id": "8156e2769f",
-   "sector": "coyuntura",
-   "titulo": "Temblor en California EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el USGS",
-   "resumen": "Reporte en vivo de los temblores en California hoy, lunes 28 de diciembre de 2026. Consulte la hora exacta, la magnitud y el epicentro del último sismo registrado según los datos del USGS.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/",
-   "fecha": "2026-12-28T04:51:12Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/KIHQFDYFXZF2FDS36BZ567NI5Q.png?auth=ac6589933c444a593eacefbe50fba3b19814ab2dd39d7d40f8ff502184b6ab53&smart=true&width=3600&height=2430",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "sintesis": "Reporte en vivo de los temblores en California hoy, lunes 28 de diciembre de 2026. Consulte la hora exacta, la magnitud y el epicentro del último sismo registrado según los datos del USGS.",
-   "puntos": [
-    "Reporte en vivo de los temblores en California hoy, lunes 28 de diciembre de 2026.",
-    "Consulte la hora exacta, la magnitud y el epicentro del último sismo registrado según los datos del USGS.",
-    "Los sismógrafos distribuidos en California registran de forma continua desde microsismos imperceptibles hasta movimientos sentidos por comunidades cercanas al epicentro."
-   ],
-   "datos": [
-    {
-     "v": "28 de diciembre",
-     "t": "fecha",
-     "c": "Temblor en California EN VIVO hoy, lunes 28 de diciembre 2026: hora exacta, magnitud y dónde fue el epicentro del último sismo vía el USGS."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/usa/en-vivo-us/temblor-en-california-en-vivo-hoy-lunes-28-de-diciembre-2026-hora-exacta-magnitud-y-donde-fue-el-epicentro-del-ultimo-sismo-via-el-usgs-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "7037dc4284",
@@ -997,14 +1296,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/mundo/actualidad/donald-trump-anuncio-que-no-firmara-ley-de-control-de-chips-avanzados-que-rechaza-china-noticia-1724634",
    "sintesis": "No obstante, Trump descartó vetar la ley y aseguró que permitirá que la legislación \"siga adelante\", aunque insistió en que no la firmará porque es \"muy mala y peligrosa\" para el país y su seguridad nacional. El presidente de Estados Unidos, Donald Trump , cambió de opinión y anunció este domingo que no firmará la ley de control de las exportaciones de chips avanzados , aprobada por unanimidad en el Congreso y rechazada por China , al considerar que podría perjudicar las relaciones con Pekín.",
    "puntos": [
     "No obstante, Trump descartó vetar la ley y aseguró que permitirá que la legislación \"siga adelante\", aunque insistió en que no la firmará porque es \"muy mala y peligrosa\" para el país y su seguridad nacional.",
     "El presidente de Estados Unidos, Donald Trump , cambió de opinión y anunció este domingo que no firmará la ley de control de las exportaciones de chips avanzados , aprobada por unanimidad en el Congreso y rechazada por China , al considerar que podría perjudicar las relaciones con Pekín.",
     "\"No voy a firmar la Ley de Modernización de los Controles de Exportación de 2026 porque no es necesaria y perjudica gravemente nuestra relación con China\", declaró en su red Truth Social."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/donald-trump-anuncio-que-no-firmara-ley-de-control-de-chips-avanzados-que-rechaza-china-noticia-1724634"
+   "acceso": "abierto"
   },
   {
    "id": "a53760fba6",
@@ -1025,6 +1324,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/nueva-york-emite-alerta-de-viaje-para-el-lunes-por-segunda-tormenta/a-80302571",
    "sintesis": "Meteorología advirtió una posible inundación en la ciudad desde las 01:00 del lunes, hora del este, hasta las 07:00 del martes, y una alerta de vientos fuertes. La Oficina de Gestión de Emergencias de la ciudad (NYCEM, en inglés) recordó a los neoyorquinos que se esperan condiciones de viaje difíciles entre media mañana y media tarde del lunes, cuando coincidan las lluvias más intensas, los vientos más fuertes y la marea alta.",
    "puntos": [
     "Meteorología advirtió una posible inundación en la ciudad desde las 01:00 del lunes, hora del este, hasta las 07:00 del martes, y una alerta de vientos fuertes.",
@@ -1038,8 +1338,7 @@ window.NOTICIAS = {
      "c": "…para la tormenta, que surgió tras la que azotó el pasado 24 de diciembre, afectando a millones de personas en el país con cortes de…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/nueva-york-emite-alerta-de-viaje-para-el-lunes-por-segunda-tormenta/a-80302571"
+   "acceso": "abierto"
   },
   {
    "id": "66ffaaa246",
@@ -1060,6 +1359,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/resultados-ganadores-del-gana-diario-de-este-domingo-27-de-diciembre/",
    "sintesis": "Esta lotería peruana lleva a cabo un sorteo todos los días a las 20:30 horas. Conozca si fue el afortunado ganador del premio mayor",
    "puntos": [
     "Esta lotería peruana lleva a cabo un sorteo todos los días a las 20:30 horas.",
@@ -1093,14 +1393,13 @@ window.NOTICIAS = {
      "c": "Mientras que en el caso de que tu premio sea menor a los 5.000 soles, tienes hasta 180 días para hacerte de él.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/resultados-ganadores-del-gana-diario-de-este-domingo-27-de-diciembre/"
+   "acceso": "abierto"
   },
   {
    "id": "34645d8a6d",
    "sector": "coyuntura",
-   "titulo": "Cúal fue el último temblor en México hoy 27 de diciembre según SSN",
-   "resumen": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 27 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí.",
+   "titulo": "Cúal fue el último temblor en México hoy 28 de diciembre según SSN",
+   "resumen": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 28 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí.",
    "fuente": "RPP",
    "url": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-27-de-diciembre-segun-ssn-live-3776",
    "fecha": "2026-12-28T04:30:35Z",
@@ -1115,20 +1414,21 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 27 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí.",
+   "url_medio": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-27-de-diciembre-segun-ssn-live-3776",
+   "sintesis": "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 28 de diciembre del 2026. Consulta los últimos sismos EN VIVO para México aquí.",
    "puntos": [
-    "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 27 de diciembre del 2026.",
-    "Consulta los últimos sismos EN VIVO para México aquí."
+    "Cuál es el ultimo temblor en México y CDMX registrado segun el Servicio Sismológico Nacional (SSN) hoy 28 de diciembre del 2026.",
+    "Consulta los últimos sismos EN VIVO para México aquí.",
+    "Consulta la magnitud, epicentro y recomendaciones antes, durante y después del temblor ."
    ],
    "datos": [
     {
-     "v": "27 de diciembre",
+     "v": "28 de diciembre",
      "t": "fecha",
-     "c": "Cúal fue el último temblor en México hoy 27 de diciembre según SSN."
+     "c": "Cúal fue el último temblor en México hoy 28 de diciembre según SSN."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://rpp.pe/mundo/mexico/cual-fue-el-ultimo-temblor-en-mexico-hoy-27-de-diciembre-segun-ssn-live-3776"
+   "acceso": "abierto"
   },
   {
    "id": "1f4277fd8e",
@@ -1149,6 +1449,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/jap%C3%B3n-ejecuta-al-autor-de-una-de-las-mayores-matanzas-en-el-pa%C3%ADs/a-80302570",
    "sintesis": "El ministerio de Justicia informó sobre la ejecución de dos reos, el otro es un hombre de 73 años que en 1992 mató a una mujer de 82 años. \"Como ministro de Justicia, he afrontado de frente la severidad de la ley y la atrocidad de estos crímenes y, tras realizar un examen sumamente minucioso y cauteloso, he ordenado la ejecución de estas dos personas\", afirmó Takashi Yamashita en una rueda de prensa, retransmitida por la cadena local TBS.",
    "puntos": [
     "El ministerio de Justicia informó sobre la ejecución de dos reos, el otro es un hombre de 73 años que en 1992 mató a una mujer de 82 años.",
@@ -1182,8 +1483,7 @@ window.NOTICIAS = {
      "c": "…de animación Kyoto Animation, que dejó 36 muertos y 32 heridos graves y por el que también fue condenado a muerte."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/jap%C3%B3n-ejecuta-al-autor-de-una-de-las-mayores-matanzas-en-el-pa%C3%ADs/a-80302570"
+   "acceso": "abierto"
   },
   {
    "id": "bdd044452a",
@@ -1204,6 +1504,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/piura/rio-piura-en-umbral-rojo-senamhi-alerta-a-16-centros-poblados-noticia-1724633",
    "sintesis": "La estación hidrológica Salitral registró un nivel de 4.58 metros a las 22:00 horas de este domingo. El Senamhi también advierte descargas eléctricas y acumulados mayores a 15 mm.",
    "puntos": [
     "La estación hidrológica Salitral registró un nivel de 4.58 metros a las 22:00 horas de este domingo.",
@@ -1217,8 +1518,7 @@ window.NOTICIAS = {
      "c": "…ascenso y superó el umbral rojo la noche de este domingo 27 de diciembre, tras registrar un nivel de 4.58 metros en la estación…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/piura/rio-piura-en-umbral-rojo-senamhi-alerta-a-16-centros-poblados-noticia-1724633"
+   "acceso": "abierto"
   },
   {
    "id": "55053b3775",
@@ -1239,6 +1539,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/said-palao-francho-sierralta-patricio-parodi-y-mario-irivarren-la-cronologia-completa-del-ampay-en-el-yate-de-argentina-que-sacudio-la-farandula-en-2026/",
    "sintesis": "Un viaje de amigos al Delta del Tigre desató una tormenta mediática sin precedentes en 2026. Repasamos las imágenes de Magaly Medina, las disculpas públicas, el quiebre con Onelia Molina y las tensiones entre Alejandra Baigorria y Vania Bludau",
    "puntos": [
     "Un viaje de amigos al Delta del Tigre desató una tormenta mediática sin precedentes en 2026.",
@@ -1252,8 +1553,7 @@ window.NOTICIAS = {
      "c": "La historia comenzó el viernes 13 de marzo , cuando Said Palao , Mario Irivarren y Patricio Parodi…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/said-palao-francho-sierralta-patricio-parodi-y-mario-irivarren-la-cronologia-completa-del-ampay-en-el-yate-de-argentina-que-sacudio-la-farandula-en-2026/"
+   "acceso": "abierto"
   },
   {
    "id": "3d292faab6",
@@ -1274,12 +1574,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-midagri-anuncia-bono-creditos-y-maquinaria-para-proteger-agricultura-piura-1105264.aspx",
    "sintesis": "Con el objetivo de proteger la actividad agrícola y atender las necesidades de los productores de Piura frente a las intensas lluvias asociadas al fenómeno El Niño, el ministro de Desarrollo Agrario y Riego, Marco Vinelli, sostuvo una reunión de trabajo con los presidentes de…",
    "puntos": [
     "Con el objetivo de proteger la actividad agrícola y atender las necesidades de los productores de Piura frente a las intensas lluvias asociadas al fenómeno El Niño, el ministro de Desarrollo Agrario y Riego, Marco Vinelli, sostuvo una reunión de trabajo con los presidentes de…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-midagri-anuncia-bono-creditos-y-maquinaria-para-proteger-agricultura-piura-1105264.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "145d9c9756",
@@ -1300,12 +1600,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/fuertes-lluvias-en-tacna-provocan-huaicos-en-la-via-costanera-noticia/",
    "sintesis": "Las fuertes lluvias en la región de Tacna provocaron la caída de huaicos en el kilómetro 68 de la vía Costanera, que conecta las ciudades de Tacna e Ilo, en la zona conocida como quebrada de Burros, informó el Centro de Operaciones de Emergencia Regional (COER).",
    "puntos": [
     "Las fuertes lluvias en la región de Tacna provocaron la caída de huaicos en el kilómetro 68 de la vía Costanera, que conecta las ciudades de Tacna e Ilo, en la zona conocida como quebrada de Burros, informó el Centro de Operaciones de Emergencia Regional (COER)."
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/fuertes-lluvias-en-tacna-provocan-huaicos-en-la-via-costanera-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "b59f681a67",
@@ -1326,6 +1626,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/bonos-de-transporte-en-peru-22-mil-mototaxistas-ya-tienen-subsidio-y-ahora-se-apunta-a-transporte-fluvial-noticia/",
    "sintesis": "“Al comienzo hubo trabas burocráticas, por eso vino el propio ministro de Transportes y Comunicaciones, [Angello Tangherlini], para facilitar las cosas. Así, hoy ya los mototaxistas tienen sus S/ 200″, resaltó Keiko Fujimori ante población de Loreto.",
    "puntos": [
     "“Al comienzo hubo trabas burocráticas, por eso vino el propio ministro de Transportes y Comunicaciones, [Angello Tangherlini], para facilitar las cosas.",
@@ -1338,8 +1639,7 @@ window.NOTICIAS = {
      "c": "Así, hoy ya los mototaxistas tienen sus S/ 200″, resaltó Keiko Fujimori ante población de Loreto."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/bonos-de-transporte-en-peru-22-mil-mototaxistas-ya-tienen-subsidio-y-ahora-se-apunta-a-transporte-fluvial-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "e885ece8c1",
@@ -1360,6 +1660,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mundo/internacional/china-cierra-un-2026-marcado-por-la-falta-de-demanda-y-la-dependencia-de-las-exportaciones-noticia/",
    "sintesis": "Los problemas que la segunda economía mundial, China, venía arrastrando estos últimos años, se han exacerbado en 2026: una coyuntura interna marcada por la debilidad, una crisis inmobiliaria que sigue sin tocar fondo o una dependencia de las exportaciones que genera cada vez más tensiones con Occidente. La negativa a llevar a cabo un rescate a gran escala al sector inmobiliario -fueron las propias autoridades las que ‘pincharon’ la burbuja a mediados del 2020- o a introducir paquetes de estímulo agresivos y reforzar las redes de seguridad social chocan con una narrativa oficial que reconoce la necesidad de incentivar la demanda a nivel nacional.",
    "puntos": [
     "Los problemas que la segunda economía mundial, China, venía arrastrando estos últimos años, se han exacerbado en 2026: una coyuntura interna marcada por la debilidad, una crisis inmobiliaria que sigue sin tocar fondo o una dependencia de las exportaciones que genera cada vez más tensiones con Occidente.",
@@ -1382,8 +1683,7 @@ window.NOTICIAS = {
      "c": "…gastar, ya que el ladrillo supone casi dos tercios -un 59%, según una encuesta del banco central de principios de…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mundo/internacional/china-cierra-un-2026-marcado-por-la-falta-de-demanda-y-la-dependencia-de-las-exportaciones-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "18863d5e86",
@@ -1404,6 +1704,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mundo/internacional/el-nino-deja-106-fallecidos-en-ecuador-y-caf-anuncia-paquete-de-us185-millones-noticia/",
    "sintesis": "Las intensas lluvias asociadas al fenómeno climático de El Niño provocaron el colapso de un puente en la provincia costera de Esmeraldas, en el norte de Ecuador y zona fronteriza con Colombia, lo que derivó en que 17 comunidades permanezcan incomunicadas.",
    "puntos": [
     "Las intensas lluvias asociadas al fenómeno climático de El Niño provocaron el colapso de un puente en la provincia costera de Esmeraldas, en el norte de Ecuador y zona fronteriza con Colombia, lo que derivó en que 17 comunidades permanezcan incomunicadas."
@@ -1420,8 +1721,7 @@ window.NOTICIAS = {
      "c": "El Niño deja 106 fallecidos en Ecuador y CAF anuncia paquete de US$185 millones."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mundo/internacional/el-nino-deja-106-fallecidos-en-ecuador-y-caf-anuncia-paquete-de-us185-millones-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "ad5f5f27ec",
@@ -1442,12 +1742,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-pcm-se-realizan-las-coordinaciones-autoridades-activacion-quebradas-chosica-1105261.aspx",
    "sintesis": "La Presidencia del Consejo de Ministros (PCM) informó que, ante las intentas lluvias y la activación de quebradas en Chosica, se han efectuado las medidas necesarias para proteger a la población.",
    "puntos": [
     "La Presidencia del Consejo de Ministros (PCM) informó que, ante las intentas lluvias y la activación de quebradas en Chosica, se han efectuado las medidas necesarias para proteger a la población."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-pcm-se-realizan-las-coordinaciones-autoridades-activacion-quebradas-chosica-1105261.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "c7f53a09e4",
@@ -1468,12 +1768,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/premier-luis-galarreta-participara-en-cena-de-lideres-del-escudo-de-las-americas-la-agenda-noticia/",
    "sintesis": "El presidente del Consejo de Ministros, Luis Galarreta, viajará a Estados Unidos para participar en la Cena de Líderes del Escudo de las Américas, luego de que la presidenta de la República, Keiko Fujimori, desistiera de asistir debido a la emergencia ocasionada por el Fenómeno…",
    "puntos": [
     "El presidente del Consejo de Ministros, Luis Galarreta, viajará a Estados Unidos para participar en la Cena de Líderes del Escudo de las Américas, luego de que la presidenta de la República, Keiko Fujimori, desistiera de asistir debido a la emergencia ocasionada por el Fenómeno…"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/premier-luis-galarreta-participara-en-cena-de-lideres-del-escudo-de-las-americas-la-agenda-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "60c1cd5d0d",
@@ -1498,7 +1798,8 @@ window.NOTICIAS = {
    "puntos": [
     "MADRID 27 Dic. (EUROPA PRESS) - El Gobierno de Ecuador cifró en 101 el número de fallecidos por las incidencias ocasionadas por…"
    ],
-   "acceso": "sin_verificar"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/mundo/el-nino-en-ecuador-mas-de-100-muertos-y-casi-400-000-afectados/"
   },
   {
    "id": "9d3cfc6901",
@@ -1519,6 +1820,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-luns-28-de-diciembre-en-vivo-en-directo-online-liga-de-portugal-e-donde-seguir-horarios-y-canales-de-tv-para-ver-futbol-minuto-a-minuto-noticia-1724623",
    "sintesis": "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY lunes 28 de diciembre del 2026. Revisa la programación de los partidos de este lunes 28 de diciembre , EN VIVO Y EN DIRECTO , con horarios y canales de TV, y sigue la transmisión MINUTO A MINUTO .",
    "puntos": [
     "Fútbol EN VIVO | Horarios y canales de TV para ver EN DIRECTO los partidos de HOY lunes 28 de diciembre del 2026.",
@@ -1532,8 +1834,7 @@ window.NOTICIAS = {
      "c": "Partidos de HOY, lunes 28 de diciembre: horarios y canales de TV para ver EN VIVO Liga de Portugal."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/futbol-mundial/partidos-de-hoy-luns-28-de-diciembre-en-vivo-en-directo-online-liga-de-portugal-e-donde-seguir-horarios-y-canales-de-tv-para-ver-futbol-minuto-a-minuto-noticia-1724623"
+   "acceso": "abierto"
   },
   {
    "id": "c7805a03c2",
@@ -1554,6 +1855,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/tu-dinero/finanzas-personales/tapp-nuevo-sistema-de-pagos-del-bcrp-que-oportunidades-abrira-para-los-duenos-de-negocios-noticia/",
    "sintesis": "La adopción de TAPP en Perú podría ser más gradual que la que tuvieron Pix en Brasil y Bre-B en Colombia. La nueva plataforma de pagos minoristas TAPP, impulsada por el Banco Central de Reserva del Perú (BCRP), no solo podría cambiar la forma en que las personas realizan transferencias y pagos , sino también la manera en que los negocios cobran a sus clientes.",
    "puntos": [
     "La adopción de TAPP en Perú podría ser más gradual que la que tuvieron Pix en Brasil y Bre-B en Colombia.",
@@ -1567,8 +1869,7 @@ window.NOTICIAS = {
      "c": "…participantes en el piloto controlado de TAPP, iniciado el 23 de diciembre."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/tu-dinero/finanzas-personales/tapp-nuevo-sistema-de-pagos-del-bcrp-que-oportunidades-abrira-para-los-duenos-de-negocios-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "ca416dea3d",
@@ -1589,6 +1890,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/lima/actualidad/alcalde-de-chosica-niega-huaicos-pese-a-alerta-del-coen-indeci-noticia-1724632",
    "sintesis": "El burgomaestre Osvaldo Vargas afirmó en RPP que solo se activaron cárcavas y que el distrito no recibió presupuesto de los más de S/8000 millones aprobados para El Niño Costero. En entrevista en La Rotativa del Aire de RPP , el burgomaestre calificó el episodio como un \"preaviso\" frente al fenómeno de El Niño Costero y sostuvo que las precipitaciones únicamente provocaron la activación de cárcavas, que describió como \"pequeñas quebraditas cerradas\".",
    "puntos": [
     "El burgomaestre Osvaldo Vargas afirmó en RPP que solo se activaron cárcavas y que el distrito no recibió presupuesto de los más de S/8000 millones aprobados para El Niño Costero.",
@@ -1602,8 +1904,7 @@ window.NOTICIAS = {
      "c": "…y que el distrito no recibió presupuesto de los más de S/8000 millones aprobados para El Niño Costero.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/lima/actualidad/alcalde-de-chosica-niega-huaicos-pese-a-alerta-del-coen-indeci-noticia-1724632"
+   "acceso": "abierto"
   },
   {
    "id": "e5311c3dc8",
@@ -1624,6 +1925,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/bono-fen-2026-como-consultar-el-padron-oficial-del-midis-y-verificar-si-tu-hogar-recibira-el-subsidio-de-s200-o-s500-nnda-nnrt-noticia/",
    "sintesis": "El Bono FEN de S/ 200 ya está disponible. Te explicamos cómo consultar el padrón y verificar si eres beneficiario del subsidio.",
    "puntos": [
     "El Bono FEN de S/ 200 ya está disponible.",
@@ -1641,8 +1943,7 @@ window.NOTICIAS = {
      "c": "El Bono FEN de S/ 200 ya está disponible."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mix/respuestas/bono-fen-2026-como-consultar-el-padron-oficial-del-midis-y-verificar-si-tu-hogar-recibira-el-subsidio-de-s200-o-s500-nnda-nnrt-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "241e7dd022",
@@ -1663,12 +1964,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/politica/minjus-el-fbi-ya-aporta-inteligencia-contra-grupos-nacionales-noticia/",
    "sintesis": "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que “el Perú ya está en una guerra contra el crimen organizado” y sostuvo que esta situación exige replantear el papel de los establecimientos penitenciarios en la lucha contra la delincuencia.",
    "puntos": [
     "El ministro de Justicia y Derechos Humanos, Ernesto Álvarez, afirmó que “el Perú ya está en una guerra contra el crimen organizado” y sostuvo que esta situación exige replantear el papel de los establecimientos penitenciarios en la lucha contra la delincuencia."
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/politica/minjus-el-fbi-ya-aporta-inteligencia-contra-grupos-nacionales-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "5aeb18d669",
@@ -1721,7 +2022,8 @@ window.NOTICIAS = {
    "puntos": [
     "MADRID 28 Dic. (EUROPA PRESS) - El ministro de Exteriores de Cuba, Bruno Rodríguez, acusó al Gobierno de Estados Unidos de esgrimir…"
    ],
-   "acceso": "sin_verificar"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/mundo/cuba-acusa-a-ee-uu-de-buscar-pretextos-para-una-agresion/"
   },
   {
    "id": "65525e827c",
@@ -1742,14 +2044,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/mundo/actualidad/lopez-obrador-envia-un-mensaje-a-trump-no-cometa-el-error-de-ordenar-la-invasion-a-cuba-noticia-1724629",
    "sintesis": "El expresidente de México, López Obrador, pidió al mandatario republicano tener presente que \"la política se inventó, entre otras cosas, para evitar la guerra\". \"Presidente Donald Trump: no haga caso a resentidos e insensatos\", dijo.",
    "puntos": [
     "El expresidente de México, López Obrador, pidió al mandatario republicano tener presente que \"la política se inventó, entre otras cosas, para evitar la guerra\".",
     "\"Presidente Donald Trump: no haga caso a resentidos e insensatos\", dijo.",
     "El expresidente de México, Andrés Manuel López Obrador (2018-2024), publicó este domingo un mensaje dirigido al presidente de Estados Unidos , Donald Trump , en el que le pide no cometer \"el error\" de \"ordenar la invasión a Cuba \" y le dice que \"mejor opte por el diálogo y la paz\"."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/lopez-obrador-envia-un-mensaje-a-trump-no-cometa-el-error-de-ordenar-la-invasion-a-cuba-noticia-1724629"
+   "acceso": "abierto"
   },
   {
    "id": "c0d6e5f86d",
@@ -1926,7 +2228,8 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "acceso": "sin_verificar"
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/politica/gobierno-de-keiko-fujimori-declara-en-emergencia-el-sistema-electrico-del-peru-hasta-mayo-de-2027-por-el-nino-que-medidas-regiran/"
   },
   {
    "id": "fb29166602",
@@ -1953,68 +2256,6 @@ window.NOTICIAS = {
     "Este 2027, Perú cuenta con 16 feriados nacionales que otorgan derecho a un descanso remunerado para trabajadores del sector público y privado; es decir, no se deben recuperar las horas no laboradas.",
     "Tenga en cuenta que si la actividad lo requiere, el empleador debe acordar la asistencia del trabajador el día feriado; y tendrá dos opciones para compensarlo: se le da (otro día) un descanso sustitutorio o se le paga por el feriado trabajado.",
     "En Gestión, valoramos profundamente la labor periodística que realizamos para mantenerlos informados."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "20ac006f83",
-   "sector": "coyuntura",
-   "titulo": "Sistema eléctrico en emergencia: se oficializa anuncio y estas son las medidas frente a El Niño",
-   "resumen": "Tal como se anunció hace unos días, el Gobierno de Keiko Fujimori acaba de publicar el Decreto Supremo (DS) N° 034-2026-EM con el que declara en emergencia el Sistema Eléctrico Nacional y establece medidas excepcionales y temporales ante las altas temperaturas asociadas a El…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/",
-   "fecha": "2026-12-28T03:03:51Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/2UQZ5563ZRH5XHXL7YL6OZEOFY.jpg?auth=ecdea26fcb031c7d6401581c0b947d8d5f74bc1a2e4a1009082532cc1542bb4b&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/",
-   "sintesis": "Precio del diésel de uso vehicular e industrial se redujo, ¿podrá mantener tendencia? Tal como se anunció hace unos días, el Gobierno de Keiko Fujimori acaba de publicar el Decreto Supremo (DS) N° 034-2026-EM con el que declara en emergencia el Sistema Eléctrico Nacional y…",
-   "puntos": [
-    "Precio del diésel de uso vehicular e industrial se redujo, ¿podrá mantener tendencia?",
-    "Tal como se anunció hace unos días, el Gobierno de Keiko Fujimori acaba de publicar el Decreto Supremo (DS) N° 034-2026-EM con el que declara en emergencia el Sistema Eléctrico Nacional y…"
-   ],
-   "acceso": "restringido"
-  },
-  {
-   "id": "7b1f7145b2",
-   "sector": "coyuntura",
-   "titulo": "Kevin Niezen, escritor peruano, presenta ‘Los casi muertos casi no hablan’, una cuentovela fantástica de horror y humor negro",
-   "resumen": "El autor propone relatos conectados por un monje que cruza épocas y territorios para romper una maldición, entre guerras, pobreza y personajes tan extraños como memorables.",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/28/kevin-niezen-escritor-peruano-presenta-los-casi-muertos-casi-no-hablan-una-cuentovela-fantastica-de-horror-y-humor-negro/",
-   "fecha": "2026-12-28T03:02:03Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/364OMUVON5C4FPCKDPXID5TUWY.png?auth=9a8da9ce80db5afc5727609b621c2392e8bd866fb3f7aae554b3fc168f00f88d&smart=true&width=1280&height=720",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/kevin-niezen-escritor-peruano-presenta-los-casi-muertos-casi-no-hablan-una-cuentovela-fantastica-de-horror-y-humor-negro/",
-   "sintesis": "El autor propone relatos conectados por un monje que cruza épocas y territorios para romper una maldición, entre guerras, pobreza y personajes tan extraños como memorables. El escritor Kevin Niezen publicó el libro 'Los casi muertos casi no hablan' bajo el sello de la editorial Mesa Redonda.",
-   "puntos": [
-    "El autor propone relatos conectados por un monje que cruza épocas y territorios para romper una maldición, entre guerras, pobreza y personajes tan extraños como memorables.",
-    "El escritor Kevin Niezen publicó el libro 'Los casi muertos casi no hablan' bajo el sello de la editorial Mesa Redonda.",
-    "EST Guardar El escritor peruano Kevin Niezen presenta «Los casi muertos casi no hablan» , un libro de 148 páginas publicado por la editorial Mesa Redonda que combina fantasía, horror, humor negro y absurdo en un universo narrativo construido alrededor de un monje que recorre el tiempo y el espacio."
-   ],
-   "datos": [
-    {
-     "v": "21 años",
-     "t": "cantidad",
-     "c": "La obra llega a librerías tras un proceso que comenzó más de una década atrás, cuando el autor escribió el primer manuscrito a los 21 años.."
-    }
    ],
    "acceso": "abierto"
   },
@@ -2143,132 +2384,6 @@ window.NOTICIAS = {
     "La Comunidad del Caribe (Caricom) denunció que podría producirse un “grave impacto” que tendría una acción militar estadounidense contra Cuba para el pueblo cubano y para la estabilidad de toda la región caribeña."
    ],
    "acceso": "restringido"
-  },
-  {
-   "id": "7340b0730c",
-   "sector": "coyuntura",
-   "titulo": "Comando FEN: MTC anuncia ruta alterna que conecta Lima y Arequipa",
-   "resumen": "El Ministerio de Transportes y Comunicaciones (MTC) instalará un puente modular de doble vía en el kilómetro 763 de la carretera Panamericana Sur, en el sector de Ocoña, Arequipa, donde los huaicos provocaron el desprendimiento de la plataforma vial. Asimismo, habilitó una ruta…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-comando-fen-mtc-anuncia-ruta-alterna-conecta-lima-y-arequipa-1105260.aspx",
-   "fecha": "2026-12-28T02:58:50Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/27/001343175W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-comando-fen-mtc-anuncia-ruta-alterna-conecta-lima-y-arequipa-1105260.aspx",
-   "sintesis": "El Ministerio de Transportes y Comunicaciones (MTC) instalará un puente modular de doble vía en el kilómetro 763 de la carretera Panamericana Sur, en el sector de Ocoña, Arequipa, donde los huaicos provocaron el desprendimiento de la plataforma vial.",
-   "puntos": [
-    "El Ministerio de Transportes y Comunicaciones (MTC) instalará un puente modular de doble vía en el kilómetro 763 de la carretera Panamericana Sur, en el sector de Ocoña, Arequipa, donde los huaicos provocaron el desprendimiento de la plataforma vial."
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "a90339322d",
-   "sector": "coyuntura",
-   "titulo": "Temblor en Perú últimos sismos, epicentro y reporte del IGP del domingo 27 de diciembre de 2026",
-   "resumen": "La vigilancia del organismo técnico registró temblores de hasta 4,3 en zonas marítimas próximas al litoral peruano durante la jornada previa",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-domingo-27-de-diciembre-de-2026/",
-   "fecha": "2026-12-28T02:58:16Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/7ZPO3TQJMRFVRLOTABYHAIXGFQ.png?auth=bf6292766aa39272e553d8d3e7e8d3788b2d4f4602a14c8191c572192159bc58&smart=true&width=1536&height=1024",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/temblor-hoy-en-peru-en-vivo-ultimos-sismos-epicentro-y-reporte-del-igp-del-domingo-27-de-diciembre-de-2026/",
-   "sintesis": "La vigilancia del organismo técnico registró temblores de hasta 4,3 en zonas marítimas próximas al litoral peruano durante la jornada previa El Instituto Geofísico del Perú (IGP) mantiene una vigilancia sísmica continua en el territorio nacional para difundir información técnica sobre los movimientos registrados y facilitar la respuesta de las autoridades y la población.",
-   "puntos": [
-    "La vigilancia del organismo técnico registró temblores de hasta 4,3 en zonas marítimas próximas al litoral peruano durante la jornada previa",
-    "El Instituto Geofísico del Perú (IGP) mantiene una vigilancia sísmica continua en el territorio nacional para difundir información técnica sobre los movimientos registrados y facilitar la respuesta de las autoridades y la población.",
-    "Los reportes del Centro Sismológico Nacional (Censis) precisan la magnitud, la profundidad, el epicentro y la intensidad percibida de cada evento."
-   ],
-   "datos": [
-    {
-     "v": "41 kilómetros",
-     "t": "cantidad",
-     "c": "…del Perú reportó un sismo de magnitud 4,6 ocurrido a 41 kilómetros al sur de Sancos, en el departamento de Ayacucho. (Imagen…"
-    },
-    {
-     "v": "19 kilómetros",
-     "t": "cantidad",
-     "c": "…este domingo 27 de diciembre a las 13:25, con epicentro a 19 kilómetros al este de Santa María de Nieva, en la provincia de…"
-    },
-    {
-     "v": "20 kilómetros",
-     "t": "cantidad",
-     "c": "El movimiento tuvo una profundidad de 20 kilómetros y fue percibido con una intensidad II en Santa María de Nieva.."
-    },
-    {
-     "v": "39 kilómetros",
-     "t": "cantidad",
-     "c": "…las 05:52 de este domingo 27 de diciembre, con epicentro a 39 kilómetros al suroeste de Ancón, en Lima."
-    },
-    {
-     "v": "54 kilómetros",
-     "t": "cantidad",
-     "c": "El movimiento telúrico tuvo una profundidad de 54 kilómetros y se percibió con una intensidad de II-III en Ancón, según…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "a88bf06e49",
-   "sector": "coyuntura",
-   "titulo": "Sismo de magnitud 4.6 sorprendió a Ayacucho este domingo: IGP informó la ubicación exacta del epicentro",
-   "resumen": "El movimiento telúrico se registró durante la la noche del domingo 27 de diciembre, con epicentro a 41 kilómetros al sur de Huanca Sancos y una profundidad de 108 kilómetros, según el Centro Sismológico Nacional",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/28/sancos-ayacucho-registra-un-sismo-de-magnitud-46/",
-   "fecha": "2026-12-28T02:53:29Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/O3NTJUVZUFGZDKU5RTILTYTASE.png?auth=118bb32dc465cce442d1ac516f8298d548896b439f0ea9fed5b9e2f021f42aad&smart=true&width=1536&height=1024",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/sancos-ayacucho-registra-un-sismo-de-magnitud-46/",
-   "sintesis": "El movimiento telúrico se registró durante la la noche del domingo 27 de diciembre, con epicentro a 41 kilómetros al sur de Huanca Sancos y una profundidad de 108 kilómetros, según el Centro Sismológico Nacional El Instituto Geofísico del Perú reportó un sismo de magnitud 4,6 ocurrido a 41 kilómetros al sur de Sancos, en el departamento de Ayacucho. (Imagen Ilustrativa Infobae) 27 Dic, 2026 09:53 p. m.",
-   "puntos": [
-    "El movimiento telúrico se registró durante la la noche del domingo 27 de diciembre, con epicentro a 41 kilómetros al sur de Huanca Sancos y una profundidad de 108 kilómetros, según el Centro Sismológico Nacional",
-    "El Instituto Geofísico del Perú reportó un sismo de magnitud 4,6 ocurrido a 41 kilómetros al sur de Sancos, en el departamento de Ayacucho. (Imagen Ilustrativa Infobae) 27 Dic, 2026 09:53 p. m.",
-    "EST Guardar Un nuevo movimiento telúrico se registró en el sur del país durante la tarde de este domingo 27 de diciembre."
-   ],
-   "datos": [
-    {
-     "v": "41 kilómetros",
-     "t": "cantidad",
-     "c": "…la la noche del domingo 27 de diciembre, con epicentro a 41 kilómetros al sur de Huanca Sancos y una profundidad de 108…"
-    },
-    {
-     "v": "108 kilómetros",
-     "t": "cantidad",
-     "c": "…41 kilómetros al sur de Huanca Sancos y una profundidad de 108 kilómetros, según el Centro Sismológico Nacional."
-    },
-    {
-     "v": "27 de diciembre",
-     "t": "fecha",
-     "c": "…telúrico se registró durante la la noche del domingo 27 de diciembre, con epicentro a 41 kilómetros al sur de Huanca Sancos y…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "71e99c42d7",
@@ -3138,41 +3253,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "87a2fb5890",
-   "sector": "politica",
-   "titulo": "López Aliaga a Keiko Fujimori: “Yo no quiero que se vaya, quiero que termine con triunfo su gestión, pero haga caso”",
-   "resumen": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a seis ministerios y recortar el gasto estatal",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
-   "fecha": "2026-12-28T00:47:44Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/QPUBOCN2QJGMVMNH6DXWJFXJ2I.jpg?auth=b60367e7df0d92aba55d1fa37bfe0c16df1fe672b370a9ac720ab58f0f20a8e5&smart=true&width=6609&height=4406",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
-   "sintesis": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a seis ministerios y recortar el gasto estatal López Aliaga respaldó la continuidad de Keiko Fujimori y aseguró que quiere que termine su gestión con éxito, en contraposición a los sectores de izquierda que, según dijo, buscan vacarla 27 Dic, 2026 07:47 p. m.",
-   "puntos": [
-    "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a seis ministerios y recortar el gasto estatal",
-    "López Aliaga respaldó la continuidad de Keiko Fujimori y aseguró que quiere que termine su gestión con éxito, en contraposición a los sectores de izquierda que, según dijo, buscan vacarla 27 Dic, 2026 07:47 p. m.",
-    "EST Guardar El líder de Renovación Popular Rafael López Aliaga felicitó este domingo a la presidenta Keiko Fujimori , al tiempo que le pidió reducir el número de ministerios, eliminar puestos que consideró “innecesarios” y recortar el gasto público."
-   ],
-   "datos": [
-    {
-     "v": "20.000 millones de dólares",
-     "t": "escala",
-     "c": "…sostuvo que el Estado peruano podría ahorrar hasta 20.000 millones de dólares y planteó destinar esos recursos a obras de agua potable…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "fffcadc97f",
    "sector": "investigacion",
    "titulo": "Juan Luis Cipriani, denunciado por abuso sexual, reaparece y desafía al Vaticano: “No hay que bajarse ante venganzas”",
@@ -3338,33 +3418,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "f73230c718",
-   "sector": "economia",
-   "titulo": "◉ ¿Ya salió el padrón del Bono FEN 2026? Así puedes consultar la lista de beneficiarios con tu DNI y verificar si recibirás el pago",
-   "resumen": "Conozca si ya salió el padrón del Bono FEN 2026 y cómo consultar la lista de beneficiarios con su DNI. Revise el estado del subsidio y las fechas confirmadas de pago.",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/mix/respuestas/ya-salio-el-padron-del-bono-fen-2026-asi-puedes-consultar-la-lista-de-beneficiarios-con-tu-dni-y-verificar-si-recibiras-el-pago-nnda-nnrt-noticia/",
-   "fecha": "2026-12-28T00:10:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/OOCUT3BJHJBM5A2NR64YB555UY.png?auth=6091441e626475b76037de3b2b4a2b37c6cca952d403e242873a9fa643477316&smart=true&width=2320&height=1320",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://gestion.pe/mix/respuestas/ya-salio-el-padron-del-bono-fen-2026-asi-puedes-consultar-la-lista-de-beneficiarios-con-tu-dni-y-verificar-si-recibiras-el-pago-nnda-nnrt-noticia/",
-   "sintesis": "Conozca si ya salió el padrón del Bono FEN 2026 y cómo consultar la lista de beneficiarios con su DNI. Revise el estado del subsidio y las fechas confirmadas de pago.",
-   "puntos": [
-    "Conozca si ya salió el padrón del Bono FEN 2026 y cómo consultar la lista de beneficiarios con su DNI.",
-    "Revise el estado del subsidio y las fechas confirmadas de pago."
-   ],
-   "acceso": "restringido"
-  },
-  {
    "id": "4a08295c0f",
    "sector": "investigacion",
    "titulo": "César Villanueva afrontará juicio oral por presunta corrupción: Fiscalía pide casi 30 años de cárcel para exministro",
@@ -3440,41 +3493,6 @@ window.NOTICIAS = {
      "v": "32 años",
      "t": "cantidad",
      "c": "El zaguero de 32 años publicó un video con recuerdos de su paso por el club…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "803b94b0f1",
-   "sector": "economia",
-   "titulo": "Precio del dólar en Perú: cuál fue el tipo de cambio del domingo 27 de diciembre",
-   "resumen": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 27 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-tipo-de-cambio-hoy-domingo-27-de-diciembre-de-2026-segun-el-bcrp-sunat-comprar-y-venta-sbs-cotizacion-lbposting-noticia/",
-   "fecha": "2026-12-28T00:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/227G2DUK4FDY3DFMUFNF5WKWNU.jpg?auth=9efd5c32428082484f87a1067fa72d1f89659ef3f41c8b5952fb84968592b95f&smart=true&width=1200&height=700",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-tipo-de-cambio-hoy-domingo-27-de-diciembre-de-2026-segun-el-bcrp-sunat-comprar-y-venta-sbs-cotizacion-lbposting-noticia/",
-   "sintesis": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 27 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-   "puntos": [
-    "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 27 de diciembre.",
-    "Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
-    "Soy Merlín , el agente de IA de El Comercio."
-   ],
-   "datos": [
-    {
-     "v": "27 de diciembre",
-     "t": "fecha",
-     "c": "Precio del dólar en Perú: cuál fue el tipo de cambio del domingo 27 de diciembre."
     }
    ],
    "acceso": "abierto"
@@ -3863,29 +3881,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "6de2df1189",
-   "sector": "mundo",
-   "titulo": "En Perú, El Niño afecta las cosechas de papa y el famoso pollo a la brasa - The New York Times",
-   "resumen": "En Perú, El Niño afecta las cosechas de papa y el famoso pollo a la brasa The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2VLeGdiZUhxM1BwV0pfWVdUQzlDR1FzR0NJOVhZV3NvT3p2NHNRMHhRUWU5NnhxSXQ0eW14b2x0TjJSZHJqeFVYS3FaQ2JqUW5xTUdNOUJpQzZXNWkxRHpZVEI2NV9hdWtDRnl5RXAtMFUzblBhSTFxWTY2Q2NuaDl6cHpOaTZxY0Y5Wng0LTVwTnI4cUVqc0JCdUU?oc=5",
-   "fecha": "2026-12-27T22:56:33Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/27/espanol/america-latina/peru-papas-pollo-brasa-el-nino.html",
-   "imagen_intentos": 4,
-   "acceso": "sin_verificar"
   },
   {
    "id": "4a2f765581",
@@ -5646,7 +5641,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/27/espanol/cultura/actores-cantantes-artistas-muertes-2026.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "sintesis": "Los artistas que perdimos en 2026, en sus propias palabras The New York Times",
    "puntos": [
     "Los artistas que perdimos en 2026, en sus propias palabras The New York Times"
@@ -7710,6 +7705,28 @@ window.NOTICIAS = {
    "url_medio": "https://rpp.pe/peru/actualidad/chiclayo-menor-fue-sustraida-de-su-madre-y-la-policia-nacional-investiga-el-caso-noticia-1724424"
   },
   {
+   "id": "0088e7fc26",
+   "sector": "ia",
+   "titulo": "Director de OpenAI advierte que la inteligencia artificial llegó a un punto de inflexión y pide más regulación",
+   "resumen": "",
+   "fuente": "El Nuevo Día",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0k5dkpPbU1jbXV0SnNDdTh3MU9TMWlQZ2NKY0YyakRTNmtjUEVCRnpkTFVkTkxVWTV2Yy1SWjFIUlBpckk1NG1qekNTUm1Xd3c3YXVmeFhiUzgzYURnYUFDZ2prYW9wSkw5M3N0a3FvRjJQWXIyQnhYSmE2cXplem1tdmJ3ZEtPVlhfOUVXZUI3VXpOekF4bnlIRnFQRzBCb0ltNXhyckd3Rjloa0NWd24xZWV0TnY1RHZfTVdkRHd3bnU3TjZwcGR2OGFXOE1FUlRhb1ltVXlQekdKckV3NnVrakFDNFljSWFmV2ItREpzNDQ?oc=5",
+   "fecha": "2026-12-26T02:54:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://www.elnuevodia.com/resizer/v2/64QSKUFECRGFTKYFG7C43EHPQU.jpg?auth=233e9ffa2007c17927ed1f5053591c6fb1b6a97b779c4c3dec3f5a5f66563261&quality=75&width=1200&height=717&focal=277%2C17",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://www.elnuevodia.com/tecnologia/otros/notas/director-de-openai-advierte-que-la-inteligencia-artificial-llego-a-un-punto-de-inflexion-y-pide-mas-regulacion/",
+   "acceso": "sin_verificar"
+  },
+  {
    "id": "c6da34dbfc",
    "sector": "investigacion",
    "titulo": "PNP captura a dos investigados por extorsión en La Libertad: uno habría filtrado datos de transportistas a una banda criminal",
@@ -8067,28 +8084,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "0088e7fc26",
-   "sector": "ia",
-   "titulo": "Director de OpenAI advierte que la inteligencia artificial llegó a un punto de inflexión y pide más regulación",
-   "resumen": "",
-   "fuente": "El Nuevo Día",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPV0k5dkpPbU1jbXV0SnNDdTh3MU9TMWlQZ2NKY0YyakRTNmtjUEVCRnpkTFVkTkxVWTV2Yy1SWjFIUlBpckk1NG1qekNTUm1Xd3c3YXVmeFhiUzgzYURnYUFDZ2prYW9wSkw5M3N0a3FvRjJQWXIyQnhYSmE2cXplem1tdmJ3ZEtPVlhfOUVXZUI3VXpOekF4bnlIRnFQRzBCb0ltNXhyckd3Rjloa0NWd24xZWV0TnY1RHZfTVdkRHd3bnU3TjZwcGR2OGFXOE1FUlRhb1ltVXlQekdKckV3NnVrakFDNFljSWFmV2ItREpzNDQ?oc=5",
-   "fecha": "2026-12-25T14:56:34Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://www.elnuevodia.com/resizer/v2/64QSKUFECRGFTKYFG7C43EHPQU.jpg?auth=233e9ffa2007c17927ed1f5053591c6fb1b6a97b779c4c3dec3f5a5f66563261&quality=75&width=1200&height=717&focal=277%2C17",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.elnuevodia.com/tecnologia/otros/notas/director-de-openai-advierte-que-la-inteligencia-artificial-llego-a-un-punto-de-inflexion-y-pide-mas-regulacion/",
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "679cc0518b",
    "sector": "mundo",
    "titulo": "Navidad en Gaza: deseos de paz y justicia para todos",
@@ -8339,8 +8334,8 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2026/12/25/espanol/cultura/mejores-libros-2026.html",
+   "imagen_intentos": 2,
    "sintesis": "100 libros destacados de 2026 The New York Times",
    "puntos": [
     "100 libros destacados de 2026 The New York Times"
@@ -8382,6 +8377,29 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "a6f3841a3d",
+   "sector": "mundo",
+   "titulo": "¿Cuándo podremos decir que exageramos con los teléfonos celulares? - The New York Times",
+   "resumen": "¿Cuándo podremos decir que exageramos con los teléfonos celulares? The New York Times",
+   "fuente": "The New York Times en Español",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUHU0XzNIWUo0a1hmSGtzUUU3RkhyWlJJeFJrMDRMbGVwdzd6T2hnNEVPOXF2NDEzSmE3MmlFSHZlZnFiMWpnQ2ZENUV3di1mMHNJUmlrQnY0dmUyNHVvbENScWtjblByQnhrTHdaVHpaUVo4V2N6cWNtOUFFdDJvYzhMMU82Rk0xOHZOcE40Y1hUaTYwOVlqaTlNMjBLNDdjQU9ia0JlSmtrSzg?oc=5",
+   "fecha": "2026-12-25T07:00:04Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": null,
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "imagen_intentos": 1,
+   "url_medio": "https://www.nytimes.com/es/2026/12/25/espanol/opinion/telefonos-celulares-moviles-adolescentes-efectos.html",
+   "acceso": "sin_verificar"
   },
   {
    "id": "61b79c7fe9",
@@ -9251,6 +9269,41 @@ window.NOTICIAS = {
      "v": "6.000 soles",
      "t": "cantidad",
      "c": "…recién egresado en Perú puede percibir entre 5.000 y 6.000 soles mensuales, según estimó el docente Alexis Ibáñez…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "f231fd0037",
+   "sector": "ia",
+   "titulo": "Interbank y Banco de la Nación en la mira: los ciberataques con IA y el riesgo de un apagón digital",
+   "resumen": "",
+   "fuente": "Willax",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNMEJKbm9mMW8wS0R6bnF4Q0swVkJJVENKX3IyZGNhaV9GUFlqa202RlU0Mkd6Mk55Y3RtMWt5UEhRWktzVjMwLWFwYlpSUkFWUnFyV3VOVEswTVlSZEhPdkVWdnRlNWtQeHdZUVpxeGtmazM4VmtsRy1kUE5vcm9fTzdsblVWekpJYmFYQmxWOU9PQQ?oc=5",
+   "fecha": "2026-12-24T02:22:18Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://repositorio-willax-prd.storage.googleapis.com/wp-content/uploads/2026/12/23210123/ciberataque-interbank-inteligencia-artificial-peru.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://willax.pe/actualidad/ciberataques-inteligencia-artificial-interbank-peru-riesgos",
+   "sintesis": "Ciberataques con IA ponen en alerta al Perú tras los casos Interbank y Banco de la Nación. Actualizado en diciembre 23, 2026 – 21:22.",
+   "puntos": [
+    "Ciberataques con IA ponen en alerta al Perú tras los casos Interbank y Banco de la Nación.",
+    "Actualizado en diciembre 23, 2026 – 21:22.",
+    "Australia , Estados Unidos y Europa enfrentan ataques similares que comprometen empresas y datos de usuarios, demostrando que una persona con agentes de IA puede ejecutar en horas acciones que antes tomaban semanas."
+   ],
+   "datos": [
+    {
+     "v": "180 millones de dólares",
+     "t": "escala",
+     "c": "…en diciembre que redujeron sus ventas en aproximadamente 180 millones de dólares australianos."
     }
    ],
    "acceso": "abierto"
@@ -10220,30 +10273,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/reel/1796766378075408/",
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "83818535cd",
-   "sector": "ia",
-   "titulo": "Perú va quedando fuera de la revolución de la IA",
-   "resumen": "",
-   "fuente": "Perú 21",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYVlVSDFudWdMeXB3TkxZZTE1cnFpMmR4UjhpZXNOTVVpVi14bzhfU3RsTG5ZNFZYZ0RnVl94SWJGWnFRQXB1Q09kWU9MYW1TU09uYVEyVFZFNUdPYW5iY2pjdmtFUTIwa1YzNV9FczRZR3ZvYjZCYXktTThyTXBSbUJlRnNfampHNEtzcGZyX0s?oc=5",
-   "fecha": "2026-12-21T07:03:40Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://peru21.pe/economia-y-negocios/peru-va-quedando-fuera-de-la-revolucion-de-la-ia/",
-   "imagen_intentos": 6,
+   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-/1796766378075408/",
    "acceso": "sin_verificar"
   },
   {
@@ -10424,28 +10454,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "165555cd4a",
-   "sector": "nino",
-   "titulo": "ENFEN y reporte meteorológico sobre el fenómeno El Niño en el Perú",
-   "resumen": "",
-   "fuente": "Infobae",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaHJuZy1aUTlLNFFkTTNDOUpaeHdvc0RXNWhhSmhYd015dWFRSm9oMXJfOEZwdDRmTmp4bWtXeFNwVUdTbng2T1k0N3l6cnFTZ2VUVEM5ekpta0x2RzRqX3U5VkIwU3VRZGpEOUJWU0Q1X3JvVjUzOF8xaDQwV3Y0SWVPdHhsbm1MQ2stMXRrMzVhTzBNNWlEQmJGbHhVamUtM0swaFM2cFJtNVVrY08zX1dZVERpXy1m?oc=5",
-   "fecha": "2026-12-17T08:00:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://cdn.jwplayer.com/v2/media/GeVgSMHP/poster.jpg?width=1280",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/video/actualidad/enfen-y-reporte-meteorologico-sobre-el-fenomeno-el-nino-en-el-peru/GeVgSMHP/",
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "818a9936d5",
    "sector": "politica",
    "titulo": "Digesa recomendó levantar la suspensión del glifosato cuatro días después de reunirse con dos ministros",
@@ -10543,6 +10551,41 @@ window.NOTICIAS = {
    "acceso": "restringido"
   },
   {
+   "id": "298ef95540",
+   "sector": "nino",
+   "titulo": "Magnitud extraordinaria “sin precedentes” de El Niño Costero podría extenderse hasta marzo del 2027",
+   "resumen": "",
+   "fuente": "Infobae",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNVTc5a2ZXcHlQMmJCWENmc3pITzlOQVBxMEdSeXVYUUhCZmN1N1BFeGFCQ0hWMHZqaGtyN19GTGloNzFBZDRVR1EtOVI1NVJtN0xxUk9obFZKeXJrSFYwX1hOUDJFXzRWaXFMRktOSk5aWHhnR0tYczhieU9mZXp3NVl3Q3BIVHROcWlUNFJJNTVkVnFTZVZHYXdOc19vcXA5LXRjYUpHemZ4VDRUSTZMLUNSaXZTdEFnUlBpUXpZWlY2M2FFQVQxN29JZ0VWdFgteVdIcNIB7wFBVV95cUxQQzNxcHZ2UmNWMTR2SzctTUdFVTAxZzdQOERRTGN2T0g3SWUxQk5XMVJOc0pHTEx6Q2s3em9FZ1lqNHVSN3o0djVmUy1hRVFDYXlnUG5nWVlFZHlzeTY2dFVqTUNwQk9FNS1JeWg5aFpoQ085eGJGa0RZMG9DWXZHakZDZ2hJUWgyTUFYWFVIU05rdWZEWUxnZXpPVDVUUjhEcnlFNU1NZDIxM1VWVVIxZlViX0J6UE5OY2dBMDNhQVdCYU52akRySzB2dEZkUzVvSEhyOXpLZl9CSjhpMTVoWDN3SlU2bGYwbnNIdXJWTQ?oc=5",
+   "fecha": "2026-12-15T08:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/VNHG4HC5NVFQNI3QVABXHAE5VA.jpg?auth=6d698e444cba7731087544377a82e2347c5b187d5f9532a8a854a4687a148468&smart=true&width=1024&height=512&quality=85",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/15/magnitud-extraordinaria-sin-precedentes-de-el-nino-costero-podria-extenderse-hasta-marzo-del-2027/",
+   "sintesis": "Según el ENFEN, el calentamiento del océano frente al litoral peruano supera los registros históricos y elevaría las precipitaciones, los caudales, el calor y el nivel marino Una madre y su hija permanecen frente a su vivienda en una calle anegada de Piura, una de las zonas expuestas al impacto de las lluvias por El Niño. (UNICEF) 15 Dic, 2026 07:38 a. m.",
+   "puntos": [
+    "Según el ENFEN, el calentamiento del océano frente al litoral peruano supera los registros históricos y elevaría las precipitaciones, los caudales, el calor y el nivel marino",
+    "Una madre y su hija permanecen frente a su vivienda en una calle anegada de Piura, una de las zonas expuestas al impacto de las lluvias por El Niño. (UNICEF) 15 Dic, 2026 07:38 a. m.",
+    "EST Guardar La Comisión Multisectorial encargada del Estudio Nacional del Fenómeno El Niño ( ENFEN ) declaró una alerta por El Niño Costero de magnitud extraordinaria que podría prolongarse hasta marzo de 2027 y llevar las lluvias, los caudales, el calor y el nivel del mar a valores superiores a los habituales en Perú."
+   ],
+   "datos": [
+    {
+     "v": "14 de diciembre de 2026",
+     "t": "fecha",
+     "c": "El organismo informó el 14 de diciembre de 2026 por medio de un comunicado que el calentamiento del océano…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "ddf6397b7f",
    "sector": "nino",
    "titulo": "Enfen: \"Magnitud extraordinaria sin precedentes de El Niño Costero podría extenderse hasta marzo\"",
@@ -10562,7 +10605,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://www.tvperu.gob.pe/noticias/nacionales/enfen-magnitud-extraordinaria-sin-precedentes-de-el-nino-costero-podria",
-   "imagen_intentos": 2,
+   "imagen_intentos": 3,
    "acceso": "sin_verificar"
   },
   {
@@ -10782,6 +10825,46 @@ window.NOTICIAS = {
      "v": "14 de diciembre",
      "t": "fecha",
      "c": "…con el Comunicado Oficial N.°22-2026 , publicado el 14 de diciembre, el fenómeno en la región Niño 1+2 podría mantener esa…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "20e253b5ef",
+   "sector": "nino",
+   "titulo": "ENFEN advierte que la magnitud extraordinaria \"sin precedentes\" de El Niño Costero podría extenderse hasta marzo",
+   "resumen": "",
+   "fuente": "RPP Noticias",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUZnRlYwMURyWlVTRmlvckttRDZMUTJqWVJxUWxBSGdYQjZfS1FQTVBWa09NeUtnRzh3Mk1IazFrQmpDM05ZRmozcW01ckJ4T2Z0czRSby1aVnpueWt6dV96Ym9FRGJyLUw3ZVY3X3Y2Mml3cGtDSm5tU25yZHZiWi05LW9ENjlCZ080bFVlMkJtd2REVlVnT05WSE9rUWRKdlFNRDNGdkNpMkktS24tc2szT0hmUW5jNDZz?oc=5",
+   "fecha": "2026-12-14T08:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/14/561356_1939475.jpg?width=860&quality=80",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/actualidad/enfen-el-nino-costero-alcanzara-magnitud-extraordinaria-hasta-marzo-2027-noticia-1722788",
+   "sintesis": "El calentamiento del mar frente al litoral peruano sigue superando los registros históricos. De acuerdo al último reporte del ENFEN el evento climático recién finalizaría entre julio y agosto de 2027, por lo que podría afectar el inicio del próximo invierno.",
+   "puntos": [
+    "El calentamiento del mar frente al litoral peruano sigue superando los registros históricos.",
+    "De acuerdo al último reporte del ENFEN el evento climático recién finalizaría entre julio y agosto de 2027, por lo que podría afectar el inicio del próximo invierno.",
+    "La Comisión Multisectorial encargada del Estudio Nacional del Fenómeno El Niño (ENFEN) mantuvo este lunes el estado de alerta de El Niño Costero y advirtió que el evento climático alcanzará durante el próximo verano una magnitud extraordinaria \"sin precedentes\" , superior a otros episodios históricos registrados en el país, condición que podría prolongarse hasta marzo de 2027."
+   ],
+   "datos": [
+    {
+     "v": "14 de diciembre",
+     "t": "fecha",
+     "c": "De acuerdo con un comunicado emitido este martes 14 de diciembre, tras el monitoreo realizado en la región Niño 1+2, el…"
+    },
+    {
+     "v": "21 de junio",
+     "t": "fecha",
+     "c": "…implica que el invierno de 2027 —que comienza el 21 de junio— también se vería parcialmente afectado en su tramo…"
     }
    ],
    "acceso": "abierto"
@@ -11345,14 +11428,14 @@ window.NOTICIAS = {
    "enlace": "https://www.iebschool.com/hub/ai-act-2026-la-ue-retrasa-el-cumplimiento-de-la-ia-de-alto-riesgo-a-diciembre-de-2027/"
   },
   "ia-infra": {
-   "url": "https://i0.wp.com/fourweekmba.com/wp-content/uploads/2026/10/daily-roundup-12-oct-2026-ai-chips-racks-large-loads.png?fit=2400%2C1260&ssl=1",
-   "fuente": "FourWeekMBA",
-   "enlace": "https://fourweekmba.com/ai-daily-roundup-12-oct-2026-ai-chips-racks-large-loads/"
+   "url": "https://news-api.bgov.com/v1/resize-image?url=https%3A%2F%2Fbloomberg-bna-brightspot.s3.us-east-1.amazonaws.com%2F67%2F3a%2F4b4b047c4c0ea9ceab449d6ec699%2F446274991.jpg&width=1200&height=630&fit=cover&removeAnimation=true&crop=3994x1539%2B3%2B188",
+   "fuente": "Bloomberg Government",
+   "enlace": "https://news.bgov.com/bloomberg-government-news/ai-regulation-chip-exports-data-centers-form-2026-tech-fights"
   },
   "deporte": {
-   "url": "https://www.infobae.com/resizer/v2/W6XQTQ5TXRAFRCAAPQUSMH2EOE.png?auth=a6d1474aa5efde4b988e04e13a9177f91f5a8ce0e815d138b9ce80329746b2df&smart=true&width=1024&height=512&quality=85",
-   "fuente": "Infobae",
-   "enlace": "https://www.infobae.com/peru/deportes/2026/08/15/tabla-de-posiciones-liga-1-peru-2026-en-vivo-hoy-partidos-fecha-5-torneo-clausura-acumulada-alianza-lima-universitario-sporting-cristal-melgar-cienciano-sport-boys/"
+   "url": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/10/08/6ac7c909f6daf0dda50fdcf4.jpg",
+   "fuente": "La República",
+   "enlace": "https://larepublica.pe/deportes/2026/10/08/tabla-de-posiciones-torneo-clausura-y-acumulado-de-la-liga-1-2026-683392"
   },
   "investigacion": {
    "url": "https://cpj.org/wp-content/uploads/2021/11/000_14M7IR.jpg?resize=1200,814&strip=all&quality=80",
@@ -12009,28 +12092,10 @@ window.NOTICIAS = {
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-28T05:18:45Z",
+  "comprobado": "2026-12-28T07:18:28Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-20T19:20:37Z",
-   "fuentes_ok": 27,
-   "fuentes": 28,
-   "nuevas": 363,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "ONU Noticias"
-   ]
-  },
   {
    "t": "2026-12-21T00:23:15Z",
    "fuentes_ok": 25,
@@ -12516,6 +12581,23 @@ window.NOTICIAS = {
   },
   {
    "t": "2026-12-28T05:17:41Z",
+   "fuentes_ok": 27,
+   "fuentes": 28,
+   "nuevas": 363,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": [
+    "OjoPúblico"
+   ]
+  },
+  {
+   "t": "2026-12-28T07:17:38Z",
    "fuentes_ok": 27,
    "fuentes": 28,
    "nuevas": 363,
