@@ -1,23 +1,23 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-12-28T01:00:08Z",
+ "generado": "2026-12-28T01:17:38Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 9,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "OjoPúblico": {
    "ok": false,
    "procedencia": "sin datos",
    "error": "HTTPError: HTTP Error 404: Not Found",
    "error_respaldo": "respuesta válida pero sin notas recientes",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "ultimo_ok": "2026-12-25T16:31:40Z",
    "ultima_nota": "2026-12-18T17:40:47Z"
   },
@@ -27,10 +27,10 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 4,
    "ultima_nota": "2026-12-25T08:00:00Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Hildebrandt en sus trece": {
    "ok": true,
@@ -38,82 +38,82 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 13,
    "ultima_nota": "2026-12-18T07:23:25Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Wayka": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 4,
    "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T13:12:38Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-26T18:00:00Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-27T12:45:57Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultima_nota": "2026-12-28T00:12:39Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T00:49:28Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultima_nota": "2026-12-28T01:09:34Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T00:56:19Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultima_nota": "2026-12-28T00:57:45Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T00:41:23Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultima_nota": "2026-12-28T01:11:08Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "La República": {
    "ok": true,
@@ -121,28 +121,28 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T18:20:34Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T00:50:06Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultima_nota": "2026-12-28T01:06:00Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T00:51:45Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultima_nota": "2026-12-28T01:13:38Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Expreso": {
    "ok": true,
@@ -150,120 +150,373 @@ window.NOTICIAS = {
    "via": "Google Noticias",
    "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
    "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T13:43:23Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T18:20:02Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T22:47:14Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 11,
    "ultima_nota": "2026-12-28T00:32:00Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T22:15:19Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
-   "ultima_nota": "2026-12-28T00:57:55Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultima_nota": "2026-12-28T01:02:02Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "ONU Noticias": {
-   "ok": false,
-   "procedencia": "sin datos",
-   "error": "ParseError: not well-formed (invalid token): line 1, column 0",
-   "comprobado": "2026-12-28T01:00:08Z",
-   "ultimo_ok": "2026-12-27T19:41:59Z",
-   "ultima_nota": "2026-12-25T12:00:00Z"
+   "ok": true,
+   "procedencia": "directa",
+   "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
+   "comprobado": "2026-12-28T01:17:38Z",
+   "n": 15,
+   "ultima_nota": "2026-12-27T12:00:00Z",
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "The New York Times en Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T22:56:33Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T21:47:29Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T23:38:02Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Google Noticias · IA en el Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T10:00:00Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Google Noticias · El Niño": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-23T03:10:39Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   },
   "Google Noticias · IA en el mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-28T01:00:08Z",
+   "comprobado": "2026-12-28T01:17:38Z",
    "n": 15,
    "ultima_nota": "2026-12-27T15:15:00Z",
-   "ultimo_ok": "2026-12-28T01:00:08Z"
+   "ultimo_ok": "2026-12-28T01:17:38Z"
   }
  },
  "items": [
+  {
+   "id": "7fc3e06814",
+   "sector": "nino",
+   "titulo": "Gobierno emite decreto de emergencia eléctrica ante el alza de temperaturas por El Niño y establece medidas para ahorrar energía en Perú",
+   "resumen": "El Gobierno también pide reorganizar el uso de lavadoras, secadoras, planchas y otros aparatos fuera de los horarios de mayor exigencia",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/28/gobierno-emite-decreto-de-emergencia-electrica-ante-el-alza-de-temperaturas-por-el-nino-y-establece-medidas-para-ahorrar-energia-en-peru/",
+   "fecha": "2026-12-28T01:13:38Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/D2NUCRS43ZDLPHBDC3WSD2P7F4.jpg?auth=3075f0c5a989b9a8dcffb433ab245165f765ec649094211d7613619a8649167d&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/gobierno-emite-decreto-de-emergencia-electrica-ante-el-alza-de-temperaturas-por-el-nino-y-establece-medidas-para-ahorrar-energia-en-peru/",
+   "sintesis": "El Gobierno también pide reorganizar el uso de lavadoras, secadoras, planchas y otros aparatos fuera de los horarios de mayor exigencia Las disposiciones estarán vigentes hasta el 31 de mayo de 2027 e incluyen pautas para utilizar equipos de climatización, ventiladores y termas eléctricas.",
+   "puntos": [
+    "El Gobierno también pide reorganizar el uso de lavadoras, secadoras, planchas y otros aparatos fuera de los horarios de mayor exigencia",
+    "Las disposiciones estarán vigentes hasta el 31 de mayo de 2027 e incluyen pautas para utilizar equipos de climatización, ventiladores y termas eléctricas.",
+    "Las empresas distribuidoras deberán informar sobre los horarios de mayor demanda."
+   ],
+   "datos": [
+    {
+     "v": "23 °C",
+     "t": "temperatura",
+     "c": "…el Minem recomienda regular la temperatura entre los 23 °C y 24 °C , mantener cerradas las puertas y ventanas…"
+    },
+    {
+     "v": "24 °C",
+     "t": "temperatura",
+     "c": "…Minem recomienda regular la temperatura entre los 23 °C y 24 °C , mantener cerradas las puertas y ventanas mientras el…"
+    },
+    {
+     "v": "31 de mayo de 2027",
+     "t": "fecha",
+     "c": "Las disposiciones estarán vigentes hasta el 31 de mayo de 2027 e incluyen pautas para utilizar equipos de climatización…"
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "145d9c9756",
+   "sector": "coyuntura",
+   "titulo": "Fuertes lluvias en Tacna provocan huaicos en la vía Costanera",
+   "resumen": "Las fuertes lluvias en la región de Tacna provocaron la caída de huaicos en el kilómetro 68 de la vía Costanera, que conecta las ciudades de Tacna e Ilo, en la zona conocida como quebrada de Burros, informó el Centro de Operaciones de Emergencia Regional (COER).",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/peru/fuertes-lluvias-en-tacna-provocan-huaicos-en-la-via-costanera-noticia/",
+   "fecha": "2026-12-28T01:11:08Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/UDY4NZGE4NCZTDMAOGQDWDC7QQ.jpg?auth=a48ab440dad119ccffd49d14d62abdf4ea8eb485cf3f1733d5ea3b41f0b17805&smart=true&width=1895&height=1079",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Las fuertes lluvias en la región de Tacna provocaron la caída de huaicos en el kilómetro 68 de la vía Costanera, que conecta las ciudades de Tacna e Ilo, en la zona conocida como quebrada de Burros, informó el Centro de Operaciones de Emergencia Regional (COER).",
+   "puntos": [
+    "Las fuertes lluvias en la región de Tacna provocaron la caída de huaicos en el kilómetro 68 de la vía Costanera, que conecta las ciudades de Tacna e Ilo, en la zona conocida como quebrada de Burros, informó el Centro de Operaciones de Emergencia Regional (COER)."
+   ],
+   "acceso": "restringido",
+   "url_medio": "https://gestion.pe/peru/fuertes-lluvias-en-tacna-provocan-huaicos-en-la-via-costanera-noticia/"
+  },
+  {
+   "id": "a2dd014d19",
+   "sector": "coyuntura",
+   "titulo": "Lluvias generan descenso de huaico y activan quebradas en Chosica: Senamhi advierte que las precipitaciones se extenderán en Lima",
+   "resumen": "Las precipitaciones de este domingo 27 de diciembre provocaron el descenso de lodo en Tarazona y movimientos de agua en otras quebradas de Lurigancho-Chosica. Senamhi advirtió que las lluvias continuarían durante las próximas horas y podrían extenderse a otros distritos",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/27/lluvias-generan-descenso-de-huaico-y-activan-quebradas-en-chosica-senamhi-advierte-que-las-precipitaciones-se-extenderan-en-lima/",
+   "fecha": "2026-12-28T01:11:06Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/I27ELJ3V5JDC5PI75BIE27UMEE.jpg?auth=3c50f85d7b3f4efd52c300271c12c2eb1a85fb568cbd1f7c2ba3bb2cf5b17dad&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Las precipitaciones de este domingo 27 de diciembre provocaron el descenso de lodo en Tarazona y movimientos de agua en otras quebradas de Lurigancho-Chosica. Senamhi advirtió que las lluvias continuarían durante las próximas horas y podrían extenderse a otros distritos",
+   "puntos": [
+    "Las precipitaciones de este domingo 27 de diciembre provocaron el descenso de lodo en Tarazona y movimientos de agua en otras quebradas de Lurigancho-Chosica.",
+    "Senamhi advirtió que las lluvias continuarían durante las próximas horas y podrían extenderse a otros distritos",
+    "Composición: Infobae 27 Dic, 2026 08:20 p. m."
+   ],
+   "datos": [
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "Las precipitaciones de este domingo 27 de diciembre provocaron el descenso de lodo en Tarazona y movimientos…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/12/27/lluvias-generan-descenso-de-huaico-y-activan-quebradas-en-chosica-senamhi-advierte-que-las-precipitaciones-se-extenderan-en-lima/"
+  },
+  {
+   "id": "d3e977939c",
+   "sector": "coyuntura",
+   "titulo": "Se reporta activación de quebradas y caída de huaico en Chosica",
+   "resumen": "Debido a las fuertes lluvias, se reportó la caída de un huaico en el distrito de Lurigancho - Chosica, donde también se activaron quebradas causando alarma entre la población.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-se-reporta-activacion-quebradas-y-caida-huaico-chosica-1105256.aspx",
+   "fecha": "2026-12-28T01:09:34Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/27/001343146W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Debido a las fuertes lluvias, se reportó la caída de un huaico en el distrito de Lurigancho - Chosica, donde también se activaron quebradas causando alarma entre la población.",
+   "puntos": [
+    "Debido a las fuertes lluvias, se reportó la caída de un huaico en el distrito de Lurigancho - Chosica, donde también se activaron quebradas causando alarma entre la población."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-se-reporta-activacion-quebradas-y-caida-huaico-chosica-1105256.aspx"
+  },
+  {
+   "id": "000a7583b6",
+   "sector": "deporte",
+   "titulo": "El reconocimiento que logró Jesús Pretell en el fútbol ecuatoriano tras su primera temporada en el LDU de Quito",
+   "resumen": "El mediocampista nacional compite por una importante distinción individual tras consolidarse como titular indiscutible con los albos durante una campaña sobresaliente en el balompié norteño, registrando cuarenta y siete compromisos oficiales",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/deportes/2026/12/28/el-reconocimiento-que-logro-jesus-pretell-en-el-futbol-ecuatoriano-tras-su-primera-temporada-en-el-ldu-de-quito/",
+   "fecha": "2026-12-28T01:07:26Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/WXQBPA3OOFBLBOPK6PRWH7JSDQ.jpg?auth=eaae01da88a6debc09e74fbebff5f3fe345dca821a20fb44dd37bc5767347fc1&smart=true&width=1501&height=813",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El mediocampista nacional compite por una importante distinción individual tras consolidarse como titular indiscutible con los albos durante una campaña sobresaliente en el balompié norteño, registrando cuarenta y siete compromisos oficiales El mediocampista peruano, figura de LDU de Quito, integra la terna a mejor volante central de la Gala El Pro 2026, premio que corona lo más destacado de la LigaPro ecuatoriana. (LDU) 27 Dic, 2026 08:07 p. m.",
+   "puntos": [
+    "El mediocampista nacional compite por una importante distinción individual tras consolidarse como titular indiscutible con los albos durante una campaña sobresaliente en el balompié norteño, registrando cuarenta y siete compromisos oficiales",
+    "El mediocampista peruano, figura de LDU de Quito, integra la terna a mejor volante central de la Gala El Pro 2026, premio que corona lo más destacado de la LigaPro ecuatoriana. (LDU) 27 Dic, 2026 08:07 p. m.",
+    "EST Guardar Jesús Pretell suma un nuevo logro en su primera experiencia fuera del fútbol peruano."
+   ],
+   "datos": [
+    {
+     "v": "18 años",
+     "t": "cantidad",
+     "c": "Según precisó la organización, los aficionados mayores de 18 años podrán emitir un sufragio por categoría a través del…"
+    },
+    {
+     "v": "13 de enero de 2027",
+     "t": "fecha",
+     "c": "La ceremonia de entrega se realizará el 13 de enero de 2027, en la ciudad de Ambato, y reunirá a los futbolistas más…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/28/el-reconocimiento-que-logro-jesus-pretell-en-el-futbol-ecuatoriano-tras-su-primera-temporada-en-el-ldu-de-quito/"
+  },
+  {
+   "id": "91f5079bb1",
+   "sector": "deporte",
+   "titulo": "Jhonny Vidales se convierte en el nuevo refuerzo de Universitario de Deportes",
+   "resumen": "Universitario de Deportes informó este domingo que sumó al delantero Jhonny Vidales a su primer equipo con miras a afrontar temporada 2027 para luchar por los objetivos en la Liga 1 y en la fase de grupos de la Copa Libertadores.",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-jhonny-vidales-se-convierte-el-nuevo-refuerzo-universitario-deportes-1105257.aspx",
+   "fecha": "2026-12-28T01:06:34Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/27/001343155W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Universitario de Deportes informó este domingo que sumó al delantero Jhonny Vidales a su primer equipo con miras a afrontar temporada 2027 para luchar por los objetivos en la Liga 1 y en la fase de grupos de la Copa Libertadores.",
+   "puntos": [
+    "Universitario de Deportes informó este domingo que sumó al delantero Jhonny Vidales a su primer equipo con miras a afrontar temporada 2027 para luchar por los objetivos en la Liga 1 y en la fase de grupos de la Copa Libertadores."
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-jhonny-vidales-se-convierte-el-nuevo-refuerzo-universitario-deportes-1105257.aspx"
+  },
+  {
+   "id": "0020f31633",
+   "sector": "coyuntura",
+   "titulo": "San Juan de Lurigancho: reportan poste inclinado en una casa desde hace más de un mes [VIDEO]",
+   "resumen": "Rotafono de RPP | Un bus de transporte público impactó contra este poste situado a la altura de la avenida Los Próceres, en San Juan de Lurigancho y su base destrozada hizo que se recueste sobre una casa.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/rotafono/servicios-publicos/san-juan-de-lurigancho-reportan-poste-inclinado-en-una-casa-desde-hace-mas-de-un-mes-video-noticia-1724620",
+   "fecha": "2026-12-28T01:06:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2026/12/27/240524_1943016.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Rotafono de RPP | Un bus de transporte público impactó contra este poste situado a la altura de la avenida Los Próceres, en San Juan de Lurigancho y su base destrozada hizo que se recueste sobre una casa. El señor contó que en noviembre hubo un accidente, en el cual el bus de transporte público conocida como \"La 94\", que hace la ruta San Juan de Lurigancho-Callao protagonizó un accidente e impactó contra este poste y lo dejó en ese estado.",
+   "puntos": [
+    "Rotafono de RPP | Un bus de transporte público impactó contra este poste situado a la altura de la avenida Los Próceres, en San Juan de Lurigancho y su base destrozada hizo que se recueste sobre una casa.",
+    "El señor contó que en noviembre hubo un accidente, en el cual el bus de transporte público conocida como \"La 94\", que hace la ruta San Juan de Lurigancho-Callao protagonizó un accidente e impactó contra este poste y lo dejó en ese estado.",
+    "La parte de abajo terminó destrozada y se fue para un lado, justamente recostado sobre su vivienda."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/rotafono/servicios-publicos/san-juan-de-lurigancho-reportan-poste-inclinado-en-una-casa-desde-hace-mas-de-un-mes-video-noticia-1724620"
+  },
+  {
+   "id": "d40dc16b84",
+   "sector": "mundo",
+   "titulo": "Meloni, Le Pen, AfD y Vox: ¿el nuevo eje que redibuja Europa?",
+   "resumen": "🌍 La extrema derecha ya no llama a la puerta, la echa abajo. Lo que hace una década era impensable hoy gana fuerza en Europa, y los jóvenes son en gran parte su motor. 🇮🇹 Meloni gobierna Italia, 🇫🇷 la Agrupación Nacional aspira al Elíseo en 2027, 🇩🇪 la AfD lidera las encuestas…",
+   "fuente": "France 24 Español",
+   "url": "https://www.france24.com/es/meloni-le-pen-afd-y-vox-el-nuevo-eje-que-redibuja-europa",
+   "fecha": "2026-12-28T01:02:02Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://s.france24.com/media/display/a008e2ee-0258-11f2-b529-93f4f5b28d02/w:1024/p:16x9/PORTADA-IG-2.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "🌍 La extrema derecha ya no llama a la puerta, la echa abajo. Lo que hace una década era impensable hoy gana fuerza en Europa, y los jóvenes son en gran parte su motor. 🇮🇹 Meloni gobierna Italia, 🇫🇷 la Agrupación Nacional aspira al Elíseo en 2027, 🇩🇪 la AfD lidera las encuestas…",
+   "puntos": [
+    "🌍 La extrema derecha ya no llama a la puerta, la echa abajo.",
+    "Lo que hace una década era impensable hoy gana fuerza en Europa, y los jóvenes son en gran parte su motor. 🇮🇹 Meloni gobierna Italia, 🇫🇷 la Agrupación Nacional aspira al Elíseo en 2027, 🇩🇪 la AfD lidera las encuestas…"
+   ],
+   "acceso": "sin_verificar"
+  },
   {
    "id": "445c7751a2",
    "sector": "mundo",
@@ -283,6 +536,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla",
    "sintesis": "El presidente de Estados Unidos, Donald Trump, afirmó este domingo 27 de diciembre en una entrevista con la cadena 'Fox News' que su país tiene \"la oportunidad de liberar Cuba\", mientras aumentan los… Por: FRANCE 24 El presidente derechista Donald Trump acusó al Gobierno de La Habana de \"estar fabricando misiles y drones por todo el país\", según explicó el periodista Trey Yngst, que habló por teléfono con el mandatario.",
    "puntos": [
     "El presidente de Estados Unidos, Donald Trump, afirmó este domingo 27 de diciembre en una entrevista con la cadena 'Fox News' que su país tiene \"la oportunidad de liberar Cuba\", mientras aumentan los…",
@@ -296,8 +550,7 @@ window.NOTICIAS = {
      "c": "…de Estados Unidos, Donald Trump, afirmó este domingo 27 de diciembre en una entrevista con la cadena 'Fox News' que su país…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261228-la-oportunidad-de-liberar-cuba-trump-ahonda-la-tensi%C3%B3n-por-una-posible-intervenci%C3%B3n-en-la-isla"
+   "acceso": "abierto"
   },
   {
    "id": "62660a2951",
@@ -318,6 +571,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261228-intensa-nevada-en-la-cachemira-india-deja-muertos-desaparecidos-y-zonas-sin-electricidad",
    "sintesis": "El lado de Cachemira controlado por India está padeciendo una nevada inusual, la más intensa en más de una década. Como consecuencia, se interrumpieron las redes de energía y de comunicación, lo que…",
    "puntos": [
     "El lado de Cachemira controlado por India está padeciendo una nevada inusual, la más intensa en más de una década.",
@@ -331,8 +585,42 @@ window.NOTICIAS = {
      "c": "28/12/2026 Video content Vídeo RD Congo supera los 14.000 casos de ébola; preocupan nuevos focos 28/12/2026 Video content…"
     }
    ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "186dce48e9",
+   "sector": "politica",
+   "titulo": "¡Refuerzo en el ataque! Universitario presentó a Jhonny Vidales como flamante fichaje para la próxima temporada",
+   "resumen": "El atacante de 34 años llega procedente de FBC Melgar, en donde disputó 35 partidos durante el 2026 y marcó 14 goles.",
+   "fuente": "El Comercio",
+   "url": "https://elcomercio.pe/deporte-total/futbol-peruano/refuerzo-en-el-ataque-universitario-presento-a-jhonny-vidales-como-flamante-fichaje-para-la-proxima-temporada-noticia/",
+   "fecha": "2026-12-28T00:57:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://elcomercio.pe/resizer/v2/B4K7HVOW4RCQ3J3WS3LOEI5PLU.png?auth=a2deb7758fec6f796782a58e06505196b25c94e1aa1d30567ddc74292734b73d&smart=true&width=1395&height=887",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "El atacante de 34 años llega procedente de FBC Melgar, en donde disputó 35 partidos durante el 2026 y marcó 14 goles. Universitario de Deportes continúa armando su plantel para el 2027 y anunció la incorporación de Jhonny Vidales.",
+   "puntos": [
+    "El atacante de 34 años llega procedente de FBC Melgar, en donde disputó 35 partidos durante el 2026 y marcó 14 goles.",
+    "Universitario de Deportes continúa armando su plantel para el 2027 y anunció la incorporación de Jhonny Vidales.",
+    "El delantero peruano reforzará el ataque crema."
+   ],
+   "datos": [
+    {
+     "v": "34 años",
+     "t": "cantidad",
+     "c": "El atacante de 34 años llega procedente de FBC Melgar, en donde disputó 35 partidos durante el 2026 y marcó 14 goles.."
+    }
+   ],
    "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261228-intensa-nevada-en-la-cachemira-india-deja-muertos-desaparecidos-y-zonas-sin-electricidad"
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/refuerzo-en-el-ataque-universitario-presento-a-jhonny-vidales-como-flamante-fichaje-para-la-proxima-temporada-noticia/"
   },
   {
    "id": "edbcd4dda0",
@@ -387,26 +675,26 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-fuerte-oleaje-destruye-malecon-de-la-playa-punta-roquitas-en-miraflores-ultimas-noticia/",
    "sintesis": "El fuerte oleaje que se viene registrando en el litoral peruano, debido a los efectos del Fenómeno El Niño extraordinario, destruyó parte del malecón de la playa Punta Roquitas, en el distrito de Miraflores, originando restricciones al paso peatonal y extendiendo las limitaciones en distintos tramos de la Costa Verde. Según informó ‘24 horas’, las intensas olas provocaron el colapso de un muro del boulevard que servía como punto turístico del balneario.",
    "puntos": [
     "El fuerte oleaje que se viene registrando en el litoral peruano, debido a los efectos del Fenómeno El Niño extraordinario, destruyó parte del malecón de la playa Punta Roquitas, en el distrito de Miraflores, originando restricciones al paso peatonal y extendiendo las limitaciones en distintos tramos de la Costa Verde.",
     "Según informó ‘24 horas’, las intensas olas provocaron el colapso de un muro del boulevard que servía como punto turístico del balneario.",
     "La erosión del mar también provocó que la base de concreto de la construcción quedara afectada."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-fuerte-oleaje-destruye-malecon-de-la-playa-punta-roquitas-en-miraflores-ultimas-noticia/"
+   "acceso": "abierto"
   },
   {
-   "id": "7fc3e06814",
-   "sector": "nino",
-   "titulo": "Gobierno emite decreto de emergencia eléctrica ante el alza de temperaturas por El Niño y establece medidas para ahorrar energía en Perú",
-   "resumen": "El Gobierno también pide reorganizar el uso de lavadoras, secadoras, planchas y otros aparatos fuera de los horarios de mayor exigencia",
+   "id": "45da81a908",
+   "sector": "coyuntura",
+   "titulo": "Rafael López Aliaga: “El tren Lima-Chosica va a funcionar por las buenas o por las malas, yo no entro en vainas”",
+   "resumen": "El líder de Renovación Popular reiteró que recurrirá a movilizaciones para defender el proyecto ferroviario y cuestionó a los sectores que se oponen a su puesta en marcha",
    "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/28/gobierno-emite-decreto-de-emergencia-electrica-ante-el-alza-de-temperaturas-por-el-nino-y-establece-medidas-para-ahorrar-energia-en-peru/",
-   "fecha": "2026-12-28T00:51:45Z",
+   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-el-tren-lima-chosica-va-a-funcionar-por-las-buenas-o-por-las-malas-yo-no-entro-en-vainas/",
+   "fecha": "2026-12-28T00:54:38Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/D2NUCRS43ZDLPHBDC3WSD2P7F4.jpg?auth=3075f0c5a989b9a8dcffb433ab245165f765ec649094211d7613619a8649167d&smart=true&width=1920&height=1080",
+   "imagen": "https://www.infobae.com/resizer/v2/PPPHA5HJWRFDHK5GEJ3B7CWLUY.jpg?auth=b9deef77f505ecc47c6e16716dfe69338835f54a2d5f24e10cd68e4cfb66a696&smart=true&width=5472&height=3648",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -415,31 +703,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "sintesis": "El Gobierno también pide reorganizar el uso de lavadoras, secadoras, planchas y otros aparatos fuera de los horarios de mayor exigencia Las disposiciones estarán vigentes hasta el 31 de mayo de 2027 e incluyen pautas para utilizar equipos de climatización, ventiladores y termas eléctricas.",
+   "url_medio": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-el-tren-lima-chosica-va-a-funcionar-por-las-buenas-o-por-las-malas-yo-no-entro-en-vainas/",
+   "sintesis": "El líder de Renovación Popular reiteró que recurrirá a movilizaciones para defender el proyecto ferroviario y cuestionó a los sectores que se oponen a su puesta en marcha Rafael López Aliaga advirtió que saldrá a las calles para defender la puesta en funcionamiento del tren Lima-Chosica y afirmó que operará “por las buenas o por las malas” 27 Dic, 2026 07:54 p. m.",
    "puntos": [
-    "El Gobierno también pide reorganizar el uso de lavadoras, secadoras, planchas y otros aparatos fuera de los horarios de mayor exigencia",
-    "Las disposiciones estarán vigentes hasta el 31 de mayo de 2027 e incluyen pautas para utilizar equipos de climatización, ventiladores y termas eléctricas.",
-    "Las empresas distribuidoras deberán informar sobre los horarios de mayor demanda."
+    "El líder de Renovación Popular reiteró que recurrirá a movilizaciones para defender el proyecto ferroviario y cuestionó a los sectores que se oponen a su puesta en marcha",
+    "Rafael López Aliaga advirtió que saldrá a las calles para defender la puesta en funcionamiento del tren Lima-Chosica y afirmó que operará “por las buenas o por las malas” 27 Dic, 2026 07:54 p. m.",
+    "“Sin lucha no hay victorias. (...) El tren va a funcionar de todas maneras, por las buenas o por las malas."
    ],
-   "datos": [
-    {
-     "v": "23 °C",
-     "t": "temperatura",
-     "c": "…el Minem recomienda regular la temperatura entre los 23 °C y 24 °C , mantener cerradas las puertas y ventanas…"
-    },
-    {
-     "v": "24 °C",
-     "t": "temperatura",
-     "c": "…Minem recomienda regular la temperatura entre los 23 °C y 24 °C , mantener cerradas las puertas y ventanas mientras el…"
-    },
-    {
-     "v": "31 de mayo de 2027",
-     "t": "fecha",
-     "c": "Las disposiciones estarán vigentes hasta el 31 de mayo de 2027 e incluyen pautas para utilizar equipos de climatización…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/gobierno-emite-decreto-de-emergencia-electrica-ante-el-alza-de-temperaturas-por-el-nino-y-establece-medidas-para-ahorrar-energia-en-peru/"
+   "acceso": "abierto"
   },
   {
    "id": "22a4047123",
@@ -460,6 +731,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/famosos/celebridades/james-cameron-dicaprio-no-queria-hacer-titanic-porque-pensaba-que-su-papel-no-era-lo-bastante-dificil-noticia-1724618",
    "sintesis": "El director recordó que tuvo que convencer al actor para que aceptara interpretar a Jack en la película de 1997. En cambio, Kate Winslet quería participar y Cameron ya estaba convencido de su talento.",
    "puntos": [
     "El director recordó que tuvo que convencer al actor para que aceptara interpretar a Jack en la película de 1997.",
@@ -478,36 +750,7 @@ window.NOTICIAS = {
      "c": "…con France 2 , a pocos meses de que en 2027 se cumplan 30 años del estreno.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/famosos/celebridades/james-cameron-dicaprio-no-queria-hacer-titanic-porque-pensaba-que-su-papel-no-era-lo-bastante-dificil-noticia-1724618"
-  },
-  {
-   "id": "45da81a908",
-   "sector": "coyuntura",
-   "titulo": "Rafael López Aliaga: “El tren Lima-Chosica va a funcionar por las buenas o por las malas, yo no entro en vainas”",
-   "resumen": "El líder de Renovación Popular reiteró que recurrirá a movilizaciones para defender el proyecto ferroviario y cuestionó a los sectores que se oponen a su puesta en marcha",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-el-tren-lima-chosica-va-a-funcionar-por-las-buenas-o-por-las-malas-yo-no-entro-en-vainas/",
-   "fecha": "2026-12-28T00:50:04Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/PPPHA5HJWRFDHK5GEJ3B7CWLUY.jpg?auth=b9deef77f505ecc47c6e16716dfe69338835f54a2d5f24e10cd68e4cfb66a696&smart=true&width=5472&height=3648",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El líder de Renovación Popular reiteró que recurrirá a movilizaciones para defender el proyecto ferroviario y cuestionó a los sectores que se oponen a su puesta en marcha Rafael López Aliaga advirtió que saldrá a las calles para defender la puesta en funcionamiento del tren Lima-Chosica y afirmó que operará “por las buenas o por las malas” 27 Dic, 2026 07:54 p. m.",
-   "puntos": [
-    "El líder de Renovación Popular reiteró que recurrirá a movilizaciones para defender el proyecto ferroviario y cuestionó a los sectores que se oponen a su puesta en marcha",
-    "Rafael López Aliaga advirtió que saldrá a las calles para defender la puesta en funcionamiento del tren Lima-Chosica y afirmó que operará “por las buenas o por las malas” 27 Dic, 2026 07:54 p. m.",
-    "“Sin lucha no hay victorias. (...) El tren va a funcionar de todas maneras, por las buenas o por las malas."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-el-tren-lima-chosica-va-a-funcionar-por-las-buenas-o-por-las-malas-yo-no-entro-en-vainas/"
+   "acceso": "abierto"
   },
   {
    "id": "f823e7ec63",
@@ -528,12 +771,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-onp-ultimos-cinco-anos-aportes-son-claves-para-calcular-futura-pension-1104579.aspx",
    "sintesis": "Los ingresos declarados durante los últimos cinco años de vida laboral son uno de los factores que se consideran para calcular la futura pensión de jubilación en el Sistema Nacional de Pensiones (SNP), recordó la Oficina de Normalización Previsional (ONP).",
    "puntos": [
     "Los ingresos declarados durante los últimos cinco años de vida laboral son uno de los factores que se consideran para calcular la futura pensión de jubilación en el Sistema Nacional de Pensiones (SNP), recordó la Oficina de Normalización Previsional (ONP)."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-onp-ultimos-cinco-anos-aportes-son-claves-para-calcular-futura-pension-1104579.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "87a2fb5890",
@@ -554,6 +797,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/",
    "sintesis": "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a seis ministerios y recortar el gasto estatal López Aliaga respaldó la continuidad de Keiko Fujimori y aseguró que quiere que termine su gestión con éxito, en contraposición a los sectores de izquierda que, según dijo, buscan vacarla 27 Dic, 2026 07:47 p. m.",
    "puntos": [
     "Durante un acto público en Villa María del Triunfo, el dirigente respaldó la continuidad de Fujimori en el Ejecutivo, pero le pidió seguir su propuesta de reducir de 19 a seis ministerios y recortar el gasto estatal",
@@ -567,8 +811,7 @@ window.NOTICIAS = {
      "c": "…sostuvo que el Estado peruano podría ahorrar hasta 20.000 millones de dólares y planteó destinar esos recursos a obras de agua potable…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/rafael-lopez-aliaga-a-keiko-fujimori-yo-no-quiero-que-se-vaya-quiero-que-termine-con-triunfo-su-gestion-pero-haga-caso/"
+   "acceso": "abierto"
   },
   {
    "id": "e9ab519464",
@@ -589,6 +832,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/mundo/actualidad/ucrania-ataca-fabrica-rusa-solo-con-misiles-propios-fp-7-y-mas-noticia-1724617",
    "sintesis": "El presidente Volodímir Zelenski confirmó el bombardeo contra la planta Elektrodetal en Briansk, que fabrica piezas clave para los misiles rusos Iskander y Kinzhal. Las Fuerzas Armadas de Ucrania ejecutaron por primera vez un ataque contra una fábrica de componentes militares en territorio de Rusia utilizando exclusivamente misiles de crucero y balísticos de fabricación propia, según informó el presidente ucraniano Volodímir Zelenski este domingo.",
    "puntos": [
     "El presidente Volodímir Zelenski confirmó el bombardeo contra la planta Elektrodetal en Briansk, que fabrica piezas clave para los misiles rusos Iskander y Kinzhal.",
@@ -607,8 +851,7 @@ window.NOTICIAS = {
      "c": "…de que Zelenski revelara su primer ataque exitoso el 22 de diciembre."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/ucrania-ataca-fabrica-rusa-solo-con-misiles-propios-fp-7-y-mas-noticia-1724617"
+   "acceso": "abierto"
   },
   {
    "id": "feac85270d",
@@ -699,13 +942,13 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/",
    "sintesis": "Precio del diésel de uso vehicular e industrial se redujo, ¿podrá mantener tendencia? Tal como se anunció hace unos días, el Gobierno de Keiko Fujimori acaba de publicar el Decreto Supremo (DS) N° 034-2026-EM con el que declara en emergencia el Sistema Eléctrico Nacional y…",
    "puntos": [
     "Precio del diésel de uso vehicular e industrial se redujo, ¿podrá mantener tendencia?",
     "Tal como se anunció hace unos días, el Gobierno de Keiko Fujimori acaba de publicar el Decreto Supremo (DS) N° 034-2026-EM con el que declara en emergencia el Sistema Eléctrico Nacional y…"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/economia/sistema-electrico-de-peru-en-emergencia-se-oficializa-anuncio-y-estas-son-las-medidas-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "fffcadc97f",
@@ -726,6 +969,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/juan-luis-cipriani-denunciado-por-abuso-sexual-reaparece-y-desafia-al-vaticano-no-hay-que-bajarse-ante-venganzas/",
    "sintesis": "El cardenal apareció en un video navideño con solideo, faja y otros distintivos cardenalicios, pese a que un precepto penal de la Santa Sede le prohíbe usar esas insignias y sigue vigente desde 2019 EST Guardar El cardenal Juan Luis Cipriani, sancionado por el Vaticano tras una denuncia de abuso sexual, apareció con insignias propias de su rango eclesiástico en un video navideño difundido en redes sociales, pese a que la Santa Sede mantiene vigente un precepto penal que restringe, entre otros aspectos, el uso de esos distintivos.",
    "puntos": [
     "El cardenal apareció en un video navideño con solideo, faja y otros distintivos cardenalicios, pese a que un precepto penal de la Santa Sede le prohíbe usar esas insignias y sigue vigente desde 2019",
@@ -738,8 +982,7 @@ window.NOTICIAS = {
      "c": "…a circular este sábado en la red social X, el purpurado de 83 años envió un mensaje por Navidad y Año Nuevo vestido con una…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/juan-luis-cipriani-denunciado-por-abuso-sexual-reaparece-y-desafia-al-vaticano-no-hay-que-bajarse-ante-venganzas/"
+   "acceso": "abierto"
   },
   {
    "id": "ed5d573266",
@@ -760,12 +1003,12 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/",
    "sintesis": "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas",
    "puntos": [
     "Lluvias en Perú EN VIVO: Senamhi emite alerta roja para 19 regiones y pronostica tormentas eléctricas"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/lluvias-en-peru-en-vivo-senamhi-emite-alerta-roja-para-19-regiones-y-tormentas-electricas-pronostico-del-senamhi-y-emergencias-indeci-lbposting-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "4baaef61e4",
@@ -786,6 +1029,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
    "sintesis": "Las precipitaciones asociadas al fenómeno El Niño provocaron el bloqueo de la Carretera Central, que se restableció en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú. En Chosica, el incremento del caudal del río Rímac dejó maquinaria pesada atrapada.",
    "puntos": [
     "Las precipitaciones asociadas al fenómeno El Niño provocaron el bloqueo de la Carretera Central, que se restableció en San Mateo, mientras que en Arequipa los huaicos afectan la Panamericana Sur y dificultan la conexión entre Lima y el sur del Perú.",
@@ -809,8 +1053,7 @@ window.NOTICIAS = {
      "c": "…tierra en un tramo remoto de una carretera, el miércoles 23 de diciembre de 2026, en San Gabán, Perú. (AP Foto/Dennis Mayhua) El número de…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/"
+   "acceso": "abierto"
   },
   {
    "id": "3515fefe86",
@@ -831,14 +1074,14 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/mag/virales/reto-matematico-de-hoy-resuelve-20-3-5-2-12-4-nnda-nnrt-noticia/",
    "sintesis": "Un ejercicio matemático que mantendrá tu cerebro concentrado. Te invito a que descubras el nivel de tu razonamiento y concentración con una prueba mental.",
    "puntos": [
     "Un ejercicio matemático que mantendrá tu cerebro concentrado.",
     "Te invito a que descubras el nivel de tu razonamiento y concentración con una prueba mental.",
     "Se trata de un reto matemático con cuenta regresiva."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/virales/reto-matematico-de-hoy-resuelve-20-3-5-2-12-4-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "874b0bf159",
@@ -859,6 +1102,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/lluvia-activa-quebradas-y-causa-aniegos-en-chaclacayo-noticia/",
    "sintesis": "Una intensa lluvia registrada la tarde de este domingo 27 de diciembre provocó aniegos en calles, activación de quebradas y descenso de agua y lodo en distintos sectores de Chaclacayo.",
    "puntos": [
     "Una intensa lluvia registrada la tarde de este domingo 27 de diciembre provocó aniegos en calles, activación de quebradas y descenso de agua y lodo en distintos sectores de Chaclacayo."
@@ -870,8 +1114,7 @@ window.NOTICIAS = {
      "c": "Una intensa lluvia registrada la tarde de este domingo 27 de diciembre provocó aniegos en calles, activación de quebradas y…"
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/lluvia-activa-quebradas-y-causa-aniegos-en-chaclacayo-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "a532523e21",
@@ -892,6 +1135,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/28/juan-pablo-varillas-y-gonzalo-bueno-jugaran-la-qualy-del-australian-open-2027-cuando-arranca-la-fase-previa-en-melbourne/",
    "sintesis": "Los dos representantes nacionales intentarán superar las tres rondas de clasificación para conseguir un boleto al cuadro principal del primer Grand Slam de la temporada Juan Pablo Varillas y Gonzalo Bueno representarán al tenis peruano en la fase clasificatoria del Australian Open 2027.",
    "puntos": [
     "Los dos representantes nacionales intentarán superar las tres rondas de clasificación para conseguir un boleto al cuadro principal del primer Grand Slam de la temporada",
@@ -915,8 +1159,7 @@ window.NOTICIAS = {
      "c": "El cuadro principal comenzará el 17 de enero y se extenderá hasta el 31 del mismo mes."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/28/juan-pablo-varillas-y-gonzalo-bueno-jugaran-la-qualy-del-australian-open-2027-cuando-arranca-la-fase-previa-en-melbourne/"
+   "acceso": "abierto"
   },
   {
    "id": "bb38ba0b22",
@@ -937,6 +1180,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351",
    "sintesis": "El primer ministro Gadi Eisenkot prepara una reunión del Consejo Nacional de Seguridad prevista para la noche de este domingo. Según un comunicado policial, 31 agentes resultaron heridos y un caballo de la policía sufrió una herida causada por un objeto punzante.",
    "puntos": [
     "El primer ministro Gadi Eisenkot prepara una reunión del Consejo Nacional de Seguridad prevista para la noche de este domingo.",
@@ -950,8 +1194,7 @@ window.NOTICIAS = {
      "c": "Disturbios tras protesta contra gobierno en Israel dejan 100 detenidos."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/disturbios-tras-protesta-contra-gobierno-en-israel-dejan-100-detenidos/a-80302351"
+   "acceso": "abierto"
   },
   {
    "id": "25b7738d65",
@@ -972,13 +1215,13 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/lluvias-en-chosica-continuarian-y-podrian-llegar-a-chaclacayo-ate-la-molina-y-sjl-noticia/",
    "sintesis": "El Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) informó que las lluvias en Chosica, en el este de Lima, continuarían durante las próximas horas. Según la entidad, estas precipitaciones podrían extenderse a Chaclacayo, Ate, La Molina, Santa Anita y San Juan…",
    "puntos": [
     "El Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) informó que las lluvias en Chosica, en el este de Lima, continuarían durante las próximas horas.",
     "Según la entidad, estas precipitaciones podrían extenderse a Chaclacayo, Ate, La Molina, Santa Anita y San Juan…"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/lluvias-en-chosica-continuarian-y-podrian-llegar-a-chaclacayo-ate-la-molina-y-sjl-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "9e76c126de",
@@ -999,14 +1242,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/lima/actualidad/chosica-y-chaclacayo-fuertes-lluvias-activan-quebradas-y-provocan-huaicos-noticia-1724613",
    "sintesis": "Los volúmenes de agua y tierra invadieron las vías públicas e ingresaron a diversos inmuebles. Fuertes lluvias registradas este domingo provocaron aniegos en calles, activación de quebradas y la caída de huaicos en los distritos de Lurigancho-Chosica y Chaclacayo .",
    "puntos": [
     "Los volúmenes de agua y tierra invadieron las vías públicas e ingresaron a diversos inmuebles.",
     "Fuertes lluvias registradas este domingo provocaron aniegos en calles, activación de quebradas y la caída de huaicos en los distritos de Lurigancho-Chosica y Chaclacayo .",
     "Una situación similar ocurrió en el asentamiento humano Nicolás de Piérola, donde la activación simultánea de tres cárcavas en las zonas altas derivó en un flujo lodoso que afectó viviendas."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/lima/actualidad/chosica-y-chaclacayo-fuertes-lluvias-activan-quebradas-y-provocan-huaicos-noticia-1724613"
+   "acceso": "abierto"
   },
   {
    "id": "079f55081c",
@@ -1027,6 +1270,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/famosos/celebridades/victoria-salcedo-la-modelo-sin-brazos-y-una-pierna-que-busca-la-corona-del-miss-grand-carnaval-ecuador-2027-noticia-1724616",
    "sintesis": "La guayaquileña es una de las precandidatas del certamen, cuya ganadora obtendrá un pase directo al Miss Grand Ecuador 2027. En 2021, Salcedo ya hizo historia al convertirse en la primera mujer con discapacidad en competir por el título de Miss Ecuador.",
    "puntos": [
     "La guayaquileña es una de las precandidatas del certamen, cuya ganadora obtendrá un pase directo al Miss Grand Ecuador 2027.",
@@ -1040,8 +1284,7 @@ window.NOTICIAS = {
      "c": "La participación estará abierta hasta el lunes 28 de diciembre.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/famosos/celebridades/victoria-salcedo-la-modelo-sin-brazos-y-una-pierna-que-busca-la-corona-del-miss-grand-carnaval-ecuador-2027-noticia-1724616"
+   "acceso": "abierto"
   },
   {
    "id": "44e80cc5f1",
@@ -1062,6 +1305,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/el-nino-pone-a-prueba-acceso-a-bebidas-bodegas-esperan-incluso-mas-de-una-semana-por-pedidos-noticia/",
    "sintesis": "Las bodegas en Perú afrontan un escenario complejo por las posibles consecuencias del Fenómeno El Niño y una inseguridad ciudadana que no da tregua. Las bodegas en Perú son mucho más que pequeños puntos de venta: constituyen una pieza medular del comercio minorista y un canal de abasto cotidiano para miles de familias.",
    "puntos": [
     "Las bodegas en Perú afrontan un escenario complejo por las posibles consecuencias del Fenómeno El Niño y una inseguridad ciudadana que no da tregua.",
@@ -1080,8 +1324,7 @@ window.NOTICIAS = {
      "c": "…la demanda este rubro ya está pasando a concentrar más del 60% de su presupuesto de compras.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/el-nino-pone-a-prueba-acceso-a-bebidas-bodegas-esperan-incluso-mas-de-una-semana-por-pedidos-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "855b535635",
@@ -1102,6 +1345,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-presidenta-lidero-activacion-puente-aereo-la-joya-para-evacuar-a-mas-80-personas-1105254.aspx",
    "sintesis": "La presidenta de la república, Keiko Fujimori, lideró hoy la activación de un puente aéreo en La Joya, que permitió trasladar a Lima, en el avión presidencial, a más de 80 personas que quedaron varadas a consecuencia de los deslizamientos registrados en el tramo Atico–Ocoña de…",
    "puntos": [
     "La presidenta de la república, Keiko Fujimori, lideró hoy la activación de un puente aéreo en La Joya, que permitió trasladar a Lima, en el avión presidencial, a más de 80 personas que quedaron varadas a consecuencia de los deslizamientos registrados en el tramo Atico–Ocoña de…"
@@ -1113,8 +1357,7 @@ window.NOTICIAS = {
      "c": "Presidenta lideró activación de puente aéreo en La Joya para evacuar a más de 80 personas."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-presidenta-lidero-activacion-puente-aereo-la-joya-para-evacuar-a-mas-80-personas-1105254.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "50c6d02d08",
@@ -1135,14 +1378,14 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/respuestas/que/reconocido-psicoanalista-aleman-la-felicidad-no-es-la-ausencia-de-conflicto-sino-la-capacidad-de-lidiar-con-el-tdpe-noticia/",
    "sintesis": "Un reconocido psicoanalista y psicólogo alemán explicó por qué es importante afrontar los obstáculos sin perder la propia esencia para alcanzar la felicidad. A lo largo de los años, la psicología ha sido muy importante para comprender la conducta de la población, ya que estudia cómo pensamos, sentimos y actuamos en distintas situaciones.",
    "puntos": [
     "Un reconocido psicoanalista y psicólogo alemán explicó por qué es importante afrontar los obstáculos sin perder la propia esencia para alcanzar la felicidad.",
     "A lo largo de los años, la psicología ha sido muy importante para comprender la conducta de la población, ya que estudia cómo pensamos, sentimos y actuamos en distintas situaciones.",
     "De hecho, a través de este campo, se pueden estudiar procesos como las emociones, la personalidad, la toma de decisiones y las relaciones interpersonales."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/respuestas/que/reconocido-psicoanalista-aleman-la-felicidad-no-es-la-ausencia-de-conflicto-sino-la-capacidad-de-lidiar-con-el-tdpe-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "9633c1dfc6",
@@ -1163,6 +1406,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/27/senamhi-alerta-por-lluvias-de-extrema-intensidad-en-varias-regiones-del-peru-conoce-las-zonas-afectadas-hasta-el-lunes-28-de-diciembre/",
    "sintesis": "El aviso meteorológico comprende departamentos de la costa, sierra y selva, donde se esperan precipitaciones de diferente intensidad durante las próximas horas. El pronóstico también contempla otros fenómenos asociados",
    "puntos": [
     "El aviso meteorológico comprende departamentos de la costa, sierra y selva, donde se esperan precipitaciones de diferente intensidad durante las próximas horas.",
@@ -1181,8 +1425,7 @@ window.NOTICIAS = {
      "c": "…de diferente intensidad desde la tarde de este domingo 27 de diciembre.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/senamhi-alerta-por-lluvias-de-extrema-intensidad-en-varias-regiones-del-peru-conoce-las-zonas-afectadas-hasta-el-lunes-28-de-diciembre/"
+   "acceso": "abierto"
   },
   {
    "id": "38f110b416",
@@ -1203,6 +1446,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/politica/congreso/el-mal-cierre-de-juntos-por-el-peru-estas-son-todas-la-derrotas-y-pugnas-del-grupo-izquierdista-en-el-congreso-roberto-sanchez-pedro-castillo-noticia/",
    "sintesis": "Grupo izquierdista no pudo manejar su mayoría en Diputados, ni bloquear la delegación de facultades ni tumbar a ministros. Analista sostiene que el principal perdedor es Roberto Sánchez.",
    "puntos": [
     "Grupo izquierdista no pudo manejar su mayoría en Diputados, ni bloquear la delegación de facultades ni tumbar a ministros.",
@@ -1221,8 +1465,7 @@ window.NOTICIAS = {
      "c": "…y se terminó aprobando en la Cámara de Diputados 20 de los 66 puntos solicitados por el oficialismo, con una ampliación de…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/politica/congreso/el-mal-cierre-de-juntos-por-el-peru-estas-son-todas-la-derrotas-y-pugnas-del-grupo-izquierdista-en-el-congreso-roberto-sanchez-pedro-castillo-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "b3010cc162",
@@ -1243,6 +1486,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/politica/el-nino-y-la-china-una-cronica-de-fernando-vivas-sobre-el-fenomeno-climatico-y-el-gobierno-noticia/",
    "sintesis": "“Tan dividido está el año que el mismo partido que nos gobierna, Fuerza Popular, se la pasó el primer semestre ayudando a horadar el Estado con una farra fiscal legislativa; el segundo semestre, reparando sus efectos”. La primera mitad, rogando que acabara pronto; la segunda mitad, montados en un carrusel de sentimientos encontrados.",
    "puntos": [
     "“Tan dividido está el año que el mismo partido que nos gobierna, Fuerza Popular, se la pasó el primer semestre ayudando a horadar el Estado con una farra fiscal legislativa; el segundo semestre, reparando sus efectos”.",
@@ -1256,8 +1500,40 @@ window.NOTICIAS = {
      "c": "…absoluta en el Congreso; acabó provisionalmente el último 28 de julio."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/politica/el-nino-y-la-china-una-cronica-de-fernando-vivas-sobre-el-fenomeno-climatico-y-el-gobierno-noticia/"
+   "acceso": "abierto"
+  },
+  {
+   "id": "e97518ed26",
+   "sector": "coyuntura",
+   "titulo": "Chosica y Chaclacayo en alerta por huaicos: lluvias activan quebradas y provocan aniegos",
+   "resumen": "Las lluvias que cayeron durante la tarde del domingo 27 de diciembre volvieron a poner en evidencia el riesgo que afrontan las…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/sociedad/chosica-y-chaclacayo-en-alerta-por-huaicos-lluvias-activan-quebradas-y-provocan-aniegos/",
+   "fecha": "2026-12-28T00:12:39Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/1-69.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Las lluvias que cayeron durante la tarde del domingo 27 de diciembre volvieron a poner en evidencia el riesgo que afrontan las…",
+   "puntos": [
+    "Las lluvias que cayeron durante la tarde del domingo 27 de diciembre volvieron a poner en evidencia el riesgo que afrontan las…"
+   ],
+   "datos": [
+    {
+     "v": "27 de diciembre",
+     "t": "fecha",
+     "c": "Las lluvias que cayeron durante la tarde del domingo 27 de diciembre volvieron a poner en evidencia el riesgo que afrontan las…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/sociedad/chosica-y-chaclacayo-en-alerta-por-huaicos-lluvias-activan-quebradas-y-provocan-aniegos/"
   },
   {
    "id": "486343b2f1",
@@ -1278,6 +1554,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/27/paul-cominges-asumira-como-nuevo-director-tecnico-de-domingo-dianderas-fc-el-nuevo-objetivo-del-club-de-jorge-luna/",
    "sintesis": "El estratega limeño, campeón de la Liga 2 en 2024 con Alianza Universidad, dirigirá al club chinchano en su intento de alcanzar el ascenso tras el título departamental de Ica La dirigencia encabezada por Jorge Luna eligió a Cominges para conducir el proyecto deportivo de 2027, luego de conquistar el título departamental de Ica.",
    "puntos": [
     "El estratega limeño, campeón de la Liga 2 en 2024 con Alianza Universidad, dirigirá al club chinchano en su intento de alcanzar el ascenso tras el título departamental de Ica",
@@ -1296,8 +1573,7 @@ window.NOTICIAS = {
      "c": "EST Guardar Domingo Dianderas FC oficializó este domingo 27 de diciembre la llegada de Paul Cominges como su nuevo director técnico…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/27/paul-cominges-asumira-como-nuevo-director-tecnico-de-domingo-dianderas-fc-el-nuevo-objetivo-del-club-de-jorge-luna/"
+   "acceso": "abierto"
   },
   {
    "id": "2eeb1e6e82",
@@ -1318,14 +1594,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/presidente-de-panama-anuncia-apoyo-a-peru-ecuador-y-paraguay-por-las-emergencias-ocasionadas-por-fenomenos-naturales/",
    "sintesis": "El presidente José Raúl Mulino encargó al Ministerio de Gobierno y al Sistema Nacional de Protección Civil coordinar el respaldo para los tres países, afectados por emergencias relacionadas con fenómenos naturales El presidente José Raúl Mulino anunció su disposición de brindar apoyo a Perú, Ecuador y Paraguay ante las emergencias por fenómenos naturales.",
    "puntos": [
     "El presidente José Raúl Mulino encargó al Ministerio de Gobierno y al Sistema Nacional de Protección Civil coordinar el respaldo para los tres países, afectados por emergencias relacionadas con fenómenos naturales",
     "El presidente José Raúl Mulino anunció su disposición de brindar apoyo a Perú, Ecuador y Paraguay ante las emergencias por fenómenos naturales.",
     "Composición: Infobae 27 Dic, 2026 07:12 p. m."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/presidente-de-panama-anuncia-apoyo-a-peru-ecuador-y-paraguay-por-las-emergencias-ocasionadas-por-fenomenos-naturales/"
+   "acceso": "abierto"
   },
   {
    "id": "558b4b13cb",
@@ -1346,14 +1622,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/trump-dice-que-no-firmar%C3%A1-ley-de-control-de-chips-que-rechaza-china/a-80302350",
    "sintesis": "A criterio del presidente estadounidense la ley “no es necesaria y perjudica gravemente\" la relación de Estados Unidos con China. \"No voy a firmar la Ley de Modernización de los Controles de Exportación de 2026 porque no es necesaria y perjudica gravemente nuestra relación con China\", declaró en su red Truth Social.",
    "puntos": [
     "A criterio del presidente estadounidense la ley “no es necesaria y perjudica gravemente\" la relación de Estados Unidos con China.",
     "\"No voy a firmar la Ley de Modernización de los Controles de Exportación de 2026 porque no es necesaria y perjudica gravemente nuestra relación con China\", declaró en su red Truth Social.",
     "El presidente recibió el proyecto de ley , respaldado por los republicanos y demócratas, la pasada Nochebuena y había declarado a la prensa que pretendía firmarla a pesar de sus propias reservas y las de Pekín."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/trump-dice-que-no-firmar%C3%A1-ley-de-control-de-chips-que-rechaza-china/a-80302350"
+   "acceso": "abierto"
   },
   {
    "id": "0a77d01089",
@@ -1374,6 +1650,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/",
    "sintesis": "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, dijo que “no se ha considerado todavía” recortes de luz, porque desde el gobierno creen que con las medidas adoptadas por el sector público se conseguirá estabilidad en la distribución y consumo energético.",
    "puntos": [
     "El ministro de Trabajo y Promoción del Empleo, Juan Sheput, dijo que “no se ha considerado todavía” recortes de luz, porque desde el gobierno creen que con las medidas adoptadas por el sector público se conseguirá estabilidad en la distribución y consumo energético."
@@ -1385,8 +1662,7 @@ window.NOTICIAS = {
      "c": "Ministro de Trabajo, Juan Sheput: “Si hay un colapso puede pasar hasta 10 días sin energía eléctrica, sin agua y eso sería peor”."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://elcomercio.pe/politica/entrevista-ministro-de-trabajo-juan-sheput-si-hay-un-colapso-puede-pasar-hasta10-dias-sin-energia-electrica-sin-agua-y-eso-seria-peor-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "f73230c718",
@@ -1434,6 +1710,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/sunass-realizara-simulacro-de-cierre-en-la-atarjea-para-prevenir-riesgos-en-el-abastecimiento-de-agua-en-lima/",
    "sintesis": "La actividad forma parte de la campaña \"Ante El Niño, el Perú Responde\", impulsada para reforzar la prevención ante la temporada de lluvias Un operario de Sedapal manipula una válvula de control sobre las piletas de tratamiento en la planta de La Atarjea en Lima. (Agencia Andina) 27 Dic, 2026 07:09 p. m.",
    "puntos": [
     "La actividad forma parte de la campaña \"Ante El Niño, el Perú Responde\", impulsada para reforzar la prevención ante la temporada de lluvias",
@@ -1447,8 +1724,7 @@ window.NOTICIAS = {
      "c": "…Servicios de Saneamiento ( Sunass ) anunció que este lunes 28 de diciembre, a las 7:30 a.m., se ejecutará un simulacro de cierre de…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/sunass-realizara-simulacro-de-cierre-en-la-atarjea-para-prevenir-riesgos-en-el-abastecimiento-de-agua-en-lima/"
+   "acceso": "abierto"
   },
   {
    "id": "3579fe3f50",
@@ -1469,6 +1745,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-27-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3775",
    "sintesis": "Actualización EN VIVO del último sismo en Perú hoy, domingo 27 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP",
    "puntos": [
     "Actualización EN VIVO del último sismo en Perú hoy, domingo 27 de diciembre según las últimas actualizaciones del Instituto Geofísico del Perú IGP"
@@ -1480,8 +1757,7 @@ window.NOTICIAS = {
      "c": "Temblor en Perú, hoy 27 de diciembre: magnitud y epicentro del sismo según IGP."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://rpp.pe/lima/desastres-naturales/temblor-en-peru-hoy-27-de-diciembre-magnitud-y-epicentro-del-sismo-segun-igp-live-3775"
+   "acceso": "sin_verificar"
   },
   {
    "id": "59009dad12",
@@ -1502,6 +1778,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/arequipa/panamericana-sur-keiko-fujimori-anuncio-el-cierre-del-tramo-atico-ocona-por-15-dias-para-reparar-danos-en-la-via-noticia-1724609",
    "sintesis": "La mandataria señaló que se va a tener que intervenir con explosivos y toda esta zona va a demorar en ser rehabilitado al tránsito vehicular. \"Tenemos que anunciar que el tramo de Atico-Ocoña va a ser cerrado, por lo menos, unos 15 días.",
    "puntos": [
     "La mandataria señaló que se va a tener que intervenir con explosivos y toda esta zona va a demorar en ser rehabilitado al tránsito vehicular.",
@@ -1525,8 +1802,7 @@ window.NOTICIAS = {
      "c": "…Guerra, informó que se evacuó por vía aérea y marítima a 248 personas que permanecían varadas en Arequipa debido a los derrumbes…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/arequipa/panamericana-sur-keiko-fujimori-anuncio-el-cierre-del-tramo-atico-ocona-por-15-dias-para-reparar-danos-en-la-via-noticia-1724609"
+   "acceso": "abierto"
   },
   {
    "id": "4a08295c0f",
@@ -1547,6 +1823,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/28/cesar-villanueva-afrontara-juicio-oral-por-presunta-corrupcion-fiscalia-pide-casi-30-anos-de-carcel-para-exministro/",
    "sintesis": "El Poder Judicial dio por concluida la etapa de control de acusación contra el exjefe de Gabinete y otros 20 procesados. La investigación comprende presuntos sobornos de Odebrecht y el direccionamiento de obras públicas en San Martín",
    "puntos": [
     "El Poder Judicial dio por concluida la etapa de control de acusación contra el exjefe de Gabinete y otros 20 procesados.",
@@ -1570,8 +1847,7 @@ window.NOTICIAS = {
      "c": "La Fiscalía solicita 29 años y 11 meses de prisión para Villanueva, además de cinco…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/28/cesar-villanueva-afrontara-juicio-oral-por-presunta-corrupcion-fiscalia-pide-casi-30-anos-de-carcel-para-exministro/"
+   "acceso": "abierto"
   },
   {
    "id": "0b6e90f468",
@@ -1592,6 +1868,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/cain-fara-y-el-emotivo-mensaje-de-despedida-de-universitario-me-duele-en-el-alma-noticia/",
    "sintesis": "El defensor argentino publicó una emotiva despedida tras confirmarse su salida de Universitario. Caín Fara se despidió de Universitario de Deportes tras confirmarse que no continuará en el plantel para la temporada 2027.",
    "puntos": [
     "El defensor argentino publicó una emotiva despedida tras confirmarse su salida de Universitario.",
@@ -1605,8 +1882,7 @@ window.NOTICIAS = {
      "c": "El zaguero de 32 años publicó un video con recuerdos de su paso por el club…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/deporte-total/futbol-peruano/cain-fara-y-el-emotivo-mensaje-de-despedida-de-universitario-me-duele-en-el-alma-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "c817e33a58",
@@ -1627,14 +1903,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/politica/partidos/militantes-de-obras-abandonan-congreso-partidario-y-denuncian-eleccion-a-dedo-de-dirigentes-noticia/",
    "sintesis": "Un grupo de militantes del Partido Cívico Obras, entre ellos el diputado César Eusebio Padilla, denunció irregularidades y abandonó el Congreso Nacional Extraordinario de la agrupación, realizado este domingo 27 en Lince. Este fue convocado por el presidente del partido, Ricardo Belmont, para elegir a los nuevos miembros del Comité Ejecutivo Nacional (CEN).",
    "puntos": [
     "Un grupo de militantes del Partido Cívico Obras, entre ellos el diputado César Eusebio Padilla, denunció irregularidades y abandonó el Congreso Nacional Extraordinario de la agrupación, realizado este domingo 27 en Lince.",
     "Este fue convocado por el presidente del partido, Ricardo Belmont, para elegir a los nuevos miembros del Comité Ejecutivo Nacional (CEN).",
     "Durante el evento, el diputado Eusebio, vocero alterno de la bancada de Obras en la cámara baja, señaló que se pretendía nombrar a dedo a los integrantes del CEN."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/politica/partidos/militantes-de-obras-abandonan-congreso-partidario-y-denuncian-eleccion-a-dedo-de-dirigentes-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "a2cb1c493e",
@@ -1710,6 +1986,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-tipo-de-cambio-hoy-domingo-27-de-diciembre-de-2026-segun-el-bcrp-sunat-comprar-y-venta-sbs-cotizacion-lbposting-noticia/",
    "sintesis": "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 27 de diciembre. Revisa los movimientos de la moneda estadounidense en el mercado nacional.",
    "puntos": [
     "Precio del dólar hoy EN VIVO: cotización en compra y venta del dólar en el Perú en la jornada de hoy, domingo 27 de diciembre.",
@@ -1723,8 +2000,7 @@ window.NOTICIAS = {
      "c": "Precio del dólar en Perú: cuál fue el tipo de cambio del domingo 27 de diciembre."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/economia/mercados/precio-del-dolar-en-peru-tipo-de-cambio-hoy-domingo-27-de-diciembre-de-2026-segun-el-bcrp-sunat-comprar-y-venta-sbs-cotizacion-lbposting-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "a1d5f0fff8",
@@ -1785,6 +2061,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia/",
    "sintesis": "El Gobierno anunció que el tramo Atico-Ocoña de la Panamericana Sur, en Arequipa, permanecerá cerrado durante al menos 15 días debido a los daños ocasionados por los deslizamientos registrados en la zona. La intervención contempla la instalación de un puente modular y trabajos…",
    "puntos": [
     "El Gobierno anunció que el tramo Atico-Ocoña de la Panamericana Sur, en Arequipa, permanecerá cerrado durante al menos 15 días debido a los daños ocasionados por los deslizamientos registrados en la zona.",
@@ -1797,8 +2074,7 @@ window.NOTICIAS = {
      "c": "Gobierno anuncia cierre de Atico-Ocoña por 15 días y establece ruta alterna."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/gobierno-anuncia-cierre-de-atico-ocona-por-15-dias-y-establece-ruta-alterna-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "9ed6494882",
@@ -1819,14 +2095,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/27/van-a-tener-que-sudar-sangre-para-bajarnos-julio-cesar-uribe-valoro-los-puntos-de-ventaja-de-sporting-cristal-para-2027/",
    "sintesis": "El director general de fútbol ‘celeste’ destacó que el equipo comenzará la Liga 1 con dos unidades en la tabla acumulada, tras conquistar la Copa de la Liga 2026 El ‘Diamante’ resaltó el beneficio que consiguió el cuadro rimense y expresó su deseo de conservar el liderato durante toda la próxima temporada. (Video: Prensa SC) 27 Dic, 2026 06:52 p. m.",
    "puntos": [
     "El director general de fútbol ‘celeste’ destacó que el equipo comenzará la Liga 1 con dos unidades en la tabla acumulada, tras conquistar la Copa de la Liga 2026",
     "El ‘Diamante’ resaltó el beneficio que consiguió el cuadro rimense y expresó su deseo de conservar el liderato durante toda la próxima temporada. (Video: Prensa SC) 27 Dic, 2026 06:52 p. m.",
     "EST Guardar Sporting Cristal afrontará la temporada 2027 con una ventaja sobre sus competidores en la Liga 1 ."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/27/van-a-tener-que-sudar-sangre-para-bajarnos-julio-cesar-uribe-valoro-los-puntos-de-ventaja-de-sporting-cristal-para-2027/"
+   "acceso": "abierto"
   },
   {
    "id": "2620adf18b",
@@ -1902,6 +2178,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/rotafono/servicios-publicos/chiclayo-aguas-sucias-tras-colapso-de-desagues-en-calles-de-jose-leonardo-ortiz-desde-hace-casi-un-mes-aniego-inundacion-epsel-video-noticia-1724611",
    "sintesis": "Rotafono de RPP | Los vecinos de José Leonardo Ortiz, en Chiclayo, región Lambayeque piden desde hace un mes que Epsel envíe un hidrojet para el desatoro y limpieza de los lugares afectados. El señor indicó que hay varias calles llenas de agua sucia acumulada, incluso ha entrado en algunas viviendas.",
    "puntos": [
     "Rotafono de RPP | Los vecinos de José Leonardo Ortiz, en Chiclayo, región Lambayeque piden desde hace un mes que Epsel envíe un hidrojet para el desatoro y limpieza de los lugares afectados.",
@@ -1915,8 +2192,7 @@ window.NOTICIAS = {
      "c": "El problema es que esta situación tiene más de 25 días y no hay ninguna solución a la vista, a pesar de que los…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/rotafono/servicios-publicos/chiclayo-aguas-sucias-tras-colapso-de-desagues-en-calles-de-jose-leonardo-ortiz-desde-hace-casi-un-mes-aniego-inundacion-epsel-video-noticia-1724611"
+   "acceso": "abierto"
   },
   {
    "id": "fa6d70718a",
@@ -1937,6 +2213,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/27/evelyn-vela-recuerda-a-la-mama-de-melissa-klug-pese-al-distanciamiento-con-la-empresaria-siempre-la-recordaremos-con-su-linda-sonrisa/",
    "sintesis": "La ‘Reina del Sur’ rompió el silencio tras la muerte de Liliana Orbegoso, a quien conoció durante los años de amistad con la empresaria chalaca, una relación que se quebró por los conflictos entre sus hijas. Evelyn Vela, conocida como la 'Reina del Sur', recordó a Liliana Orbegoso como \"un mate de risa y muy buena persona\", pese a llevar más de dos años distanciada de su examiga Melissa Klug.",
    "puntos": [
     "La ‘Reina del Sur’ rompió el silencio tras la muerte de Liliana Orbegoso, a quien conoció durante los años de amistad con la empresaria chalaca, una relación que se quebró por los conflictos entre sus hijas.",
@@ -1950,8 +2227,7 @@ window.NOTICIAS = {
      "c": "…de doña Liliana trascendió al mediodía del jueves 24 de diciembre, cuando Maritza Orbegoso, tía de Klug, compartió un…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/evelyn-vela-recuerda-a-la-mama-de-melissa-klug-pese-al-distanciamiento-con-la-empresaria-siempre-la-recordaremos-con-su-linda-sonrisa/"
+   "acceso": "abierto"
   },
   {
    "id": "899b7c2157",
@@ -1972,6 +2248,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/g-de-gestion/reportaje/desde-tiendas-tambo-hasta-fabricas-cold-import-de-aire-acondicionado-dispara-su-demanda-noticia/",
    "sintesis": "Adán Cruz es gerente general de Cold Import, una antigua empresa peruana que empezó a instalar algunos de los primeros sistemas de refrigeración en Lima en 1970 y que luego incorporó los aires acondicionados. Ahora anuncia una inversión para mejorar su stock, ante una demanda que se triplicó en diciembre.",
    "puntos": [
     "Adán Cruz es gerente general de Cold Import, una antigua empresa peruana que empezó a instalar algunos de los primeros sistemas de refrigeración en Lima en 1970 y que luego incorporó los aires acondicionados.",
@@ -1990,8 +2267,7 @@ window.NOTICIAS = {
      "c": "…de Cold Import , una compañía familiar fundada hace casi 70 años por el empresario Nicolo Giaimo Cipriano y su esposa, para…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/g-de-gestion/reportaje/desde-tiendas-tambo-hasta-fabricas-cold-import-de-aire-acondicionado-dispara-su-demanda-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "f9a2623e6d",
@@ -2012,40 +2288,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-conoce-las-medidas-prioritarias-ahorro-y-eficiencia-energetica-ante-altas-temperaturas-1105253.aspx",
    "sintesis": "El Ministerio de Energía y Minas dispuso lmedidas prioritarias de ahorro y eficiencia energética ante las altas temperaturas por las que estamos atravesando en el marco del fenómeno El Niño (FEN).",
    "puntos": [
     "El Ministerio de Energía y Minas dispuso lmedidas prioritarias de ahorro y eficiencia energética ante las altas temperaturas por las que estamos atravesando en el marco del fenómeno El Niño (FEN)."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-conoce-las-medidas-prioritarias-ahorro-y-eficiencia-energetica-ante-altas-temperaturas-1105253.aspx"
-  },
-  {
-   "id": "af9b7a40d7",
-   "sector": "coyuntura",
-   "titulo": "Reto matemático de hoy: resuelve (4 + 6) 3 - 8 ÷ 2 + 5",
-   "resumen": "Pocos usuarios resuelven este problema en 8 segundos.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/mag/virales/reto-matematico-de-hoy-resuelve-4-6-3-8-2-5-nnda-nnrt-noticia/",
-   "fecha": "2026-12-27T23:40:18Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/3YMASCCMDRBDTJBXQJFZEU4S7U.jpg?auth=3501766aba800672d16fdfd23a4f5781fbe9da17083b63551bf5e83c4a31a459&smart=true&width=2400&height=1600",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "Pocos usuarios resuelven este problema en 8 segundos. Pon a prueba tu razonamiento con este reto matemático .",
-   "puntos": [
-    "Pocos usuarios resuelven este problema en 8 segundos.",
-    "Pon a prueba tu razonamiento con este reto matemático .",
-    "Cuando lo analices, te puede parecer sencillo de resolver, pero esta prueba numérica posee una cuenta regresiva."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/mag/virales/reto-matematico-de-hoy-resuelve-4-6-3-8-2-5-nnda-nnrt-noticia/"
+   "acceso": "sin_verificar"
   },
   {
    "id": "c03d57abf7",
@@ -2111,12 +2359,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-pcm-comando-fen-se-mantiene-desplegado-el-territorio-para-proteger-a-las-familias-1105251.aspx",
    "sintesis": "La Presidencia del Consejo de Ministros (PCM) informó que se mantiene el despliegue de ministros y equipos técnicos en las zonas afectadas por el fenómeno El Niño, brindando atención de manera inmediata, así como acciones coordinadas para proteger a las familias, recuperar las…",
    "puntos": [
     "La Presidencia del Consejo de Ministros (PCM) informó que se mantiene el despliegue de ministros y equipos técnicos en las zonas afectadas por el fenómeno El Niño, brindando atención de manera inmediata, así como acciones coordinadas para proteger a las familias, recuperar las…"
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-pcm-comando-fen-se-mantiene-desplegado-el-territorio-para-proteger-a-las-familias-1105251.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "1718534d60",
@@ -2139,14 +2387,14 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "titulo_original": "Who Is HBO’s “Harry Potter” Reboot For?",
    "traducido": true,
+   "url_medio": "https://www.newyorker.com/culture/on-television/who-is-hbos-harry-potter-reboot-for",
    "sintesis": "Brady Brickner-Wood writes about the much anticipated television adaptation of “Harry Potter and the Philosopher’s Stone,” which presents an uneasy quandary for nostalgists and children alike. Search Search Open Navigation Menu Menu The New Yorker On Television Who Is HBO’s “Harry Potter” Reboot For?",
    "puntos": [
     "Brady Brickner-Wood writes about the much anticipated television adaptation of “Harry Potter and the Philosopher’s Stone,” which presents an uneasy quandary for nostalgists and children alike.",
     "Search Search Open Navigation Menu Menu The New Yorker On Television Who Is HBO’s “Harry Potter” Reboot For?",
     "By Brady Brickner-Wood December 27, 2026 Save this story Save this story Save this story Save this story The first two episodes of the HBO series “Harry Potter and the Philosopher’s Stone,” which débuted on Christmas morning, make a compelling case for the show’s existence."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.newyorker.com/culture/on-television/who-is-hbos-harry-potter-reboot-for"
+   "acceso": "abierto"
   },
   {
    "id": "00cd8d31c5",
@@ -2167,6 +2415,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261227-rd-congo-supera-los-14-000-casos-de-%C3%A9bola-preocupan-nuevos-focos",
    "sintesis": "Más de siete meses después de declararse el brote de la cepa Bundibugyo, la epidemia de ébola sigue avanzando en la República Democrática del Congo. El balance supera los 14.000 contagios confirmados…",
    "puntos": [
     "Más de siete meses después de declararse el brote de la cepa Bundibugyo, la epidemia de ébola sigue avanzando en la República Democrática del Congo.",
@@ -2180,8 +2429,7 @@ window.NOTICIAS = {
      "c": "RD Congo supera los 14.000 casos de ébola; preocupan nuevos focos."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261227-rd-congo-supera-los-14-000-casos-de-%C3%A9bola-preocupan-nuevos-focos"
+   "acceso": "abierto"
   },
   {
    "id": "e4250b7069",
@@ -2202,6 +2450,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261227-peruanos-piden-a-fujimori-declarar-emergencia-por-lluvias-e-inundaciones",
    "sintesis": "Las lluvias torrenciales en el norte de Perú, acompañadas de vientos y tormentas eléctricas, aumentan la preocupación de la población, que pide a la presidenta Keiko Fujimori declarar la emergencia de… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
    "puntos": [
     "Las lluvias torrenciales en el norte de Perú, acompañadas de vientos y tormentas eléctricas, aumentan la preocupación de la población, que pide a la presidenta Keiko Fujimori declarar la emergencia de…",
@@ -2215,71 +2464,7 @@ window.NOTICIAS = {
      "c": "RD Congo supera los 14.000 casos de ébola; preocupan nuevos focos 28/12/2026 Video content…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261227-peruanos-piden-a-fujimori-declarar-emergencia-por-lluvias-e-inundaciones"
-  },
-  {
-   "id": "925df551f6",
-   "sector": "coyuntura",
-   "titulo": "Chosica: Intensas lluvias provocan activación de quebradas y huaico en la zona de Nicolás de Piérola | VIDEOS",
-   "resumen": "Intensas lluvias registradas en la localidad de Chosica a causa del Fenómeno El Niño extraordinario provocaron, este domingo 27 de diciembre, la activación de quebradas y la caída de un huaico en la zona de Nicolás de Piérola. El agua y lodo llegaron hasta la Carretera Central.",
-   "fuente": "El Comercio",
-   "url": "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-chosica-intensas-lluvias-provocan-activacion-de-quebradas-y-huaico-en-la-zona-de-nicolas-de-pierola-videos-ultimas-noticia/",
-   "fecha": "2026-12-27T23:32:18Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://elcomercio.pe/resizer/v2/U7PXK4FW2NA5NJYLDYEWN2QSAM.jpg?auth=b2d8780e11813e729212c4b63703497df897e6c95ca42fab63d89140dbafd2ba&smart=true&width=686&height=827",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "seccion_nacional_fuente"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Intensas lluvias registradas en la localidad de Chosica a causa del Fenómeno El Niño extraordinario provocaron, este domingo 27 de diciembre, la activación de quebradas y la caída de un huaico en la zona de Nicolás de Piérola. El agua y lodo llegaron hasta la Carretera Central.",
-   "puntos": [
-    "Intensas lluvias registradas en la localidad de Chosica a causa del Fenómeno El Niño extraordinario provocaron, este domingo 27 de diciembre, la activación de quebradas y la caída de un huaico en la zona de Nicolás de Piérola.",
-    "El agua y lodo llegaron hasta la Carretera Central.",
-    "El huaico afectó la circulación de vehículos en la zona de Quirio."
-   ],
-   "datos": [
-    {
-     "v": "27 de diciembre",
-     "t": "fecha",
-     "c": "…Fenómeno El Niño extraordinario provocaron, este domingo 27 de diciembre, la activación de quebradas y la caída de un huaico en la…"
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://elcomercio.pe/lima/sucesos/fenomeno-el-nino-chosica-intensas-lluvias-provocan-activacion-de-quebradas-y-huaico-en-la-zona-de-nicolas-de-pierola-videos-ultimas-noticia/"
-  },
-  {
-   "id": "e8fed754b4",
-   "sector": "coyuntura",
-   "titulo": "Fichajes de la Liga1 2027 EN VIVO: así se mueve el mercado peruano con altas y bajas de los equipos",
-   "resumen": "Revisa aquí cómo se mueve el mercado de pases en todos los clubes que disputarán la Liga1 2027.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/descentralizado/fichajes-de-la-liga-1-2027-contrataciones-altas-y-bajas-en-el-mercado-de-pases-de-la-liga-peruana-alianza-lima-universitario-sporting-cristal-sport-boys-cienciano-noticia-1719966",
-   "fecha": "2026-12-27T23:30:20Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/11/26/242024_1933345.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "Revisa aquí cómo se mueve el mercado de pases en todos los clubes que disputarán la Liga1 2027. El mercado de fichajes de la Liga1 2027 comenzó a tomar protagonismo.",
-   "puntos": [
-    "Revisa aquí cómo se mueve el mercado de pases en todos los clubes que disputarán la Liga1 2027.",
-    "El mercado de fichajes de la Liga1 2027 comenzó a tomar protagonismo.",
-    "De hecho, los clubes peruanos ya trabajan en la conformación de sus planteles con el objetivo de fortalecer sus equipos y afrontar los desafíos de la próxima temporada."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/fichajes-de-la-liga-1-2027-contrataciones-altas-y-bajas-en-el-mercado-de-pases-de-la-liga-peruana-alianza-lima-universitario-sporting-cristal-sport-boys-cienciano-noticia-1719966"
+   "acceso": "abierto"
   },
   {
    "id": "bbf6df3cae",
@@ -2377,14 +2562,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/futbol/descentralizado/sporting-cristal-confirmo-propuestas-del-extranjero-por-maxloren-castro-julio-cesar-uribe-liga-1-noticia-1724599",
    "sintesis": "Julio César Uribe aseguró que hay conversaciones por el extremo rimense. Julio César Uribe , director general de fútbol de Sporting Cristal , confirmó que hay negociaciones para la venta de Maxloren Castro .",
    "puntos": [
     "Julio César Uribe aseguró que hay conversaciones por el extremo rimense.",
     "Julio César Uribe , director general de fútbol de Sporting Cristal , confirmó que hay negociaciones para la venta de Maxloren Castro .",
     "Son negociaciones que demandan tiempo, pero es una coyuntura que no nos puede distraer de lo real."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/sporting-cristal-confirmo-propuestas-del-extranjero-por-maxloren-castro-julio-cesar-uribe-liga-1-noticia-1724599"
+   "acceso": "abierto"
   },
   {
    "id": "1b24753865",
@@ -2460,6 +2645,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/cine/internacional/avengers-doomsday-supera-los-1500-millones-de-dolares-y-lidera-la-taquilla-mundial-noticia-1724608",
    "sintesis": "La película de Marvel recaudó 118 millones de dólares en Norteamérica durante el fin de semana navideño y alcanzó los 1540 millones a nivel global. Jumanji: en el mundo real, con Dwayne Johnson y Kevin Hart, debutó en el segundo puesto.",
    "puntos": [
     "La película de Marvel recaudó 118 millones de dólares en Norteamérica durante el fin de semana navideño y alcanzó los 1540 millones a nivel global.",
@@ -2493,48 +2679,19 @@ window.NOTICIAS = {
      "c": "…durante el fin de semana navideño y alcanzó los 1540 millones a nivel global."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/cine/internacional/avengers-doomsday-supera-los-1500-millones-de-dolares-y-lidera-la-taquilla-mundial-noticia-1724608"
+   "acceso": "abierto"
   },
   {
-   "id": "57072f88e6",
-   "sector": "nino",
-   "titulo": "El Niño multiplica la inseguridad ciudadana: 5 expresiones de criminalidad bajo la lupa",
-   "resumen": "El Niño no crea delincuentes, pero puede ampliar sus oportunidades. Estos son los cinco riesgos criminales que enfrenta el Perú.",
+   "id": "9f3358b456",
+   "sector": "economia",
+   "titulo": "Lima tiene más papa que en los últimos 10 años: ¿por qué los precios empiezan a subir?",
+   "resumen": "Lima registra un abastecimiento de papa superior al promedio de la última década, pero los precios mayoristas de variedades como Canchán y Única suben.",
    "fuente": "Gestión",
-   "url": "https://gestion.pe/economia/el-nino-multiplica-la-inseguridad-ciudadana-en-peru-5-expresiones-de-criminalidad-bajo-la-lupa-noticia/",
+   "url": "https://gestion.pe/economia/lima-tiene-mas-papa-que-en-los-ultimos-10-anos-por-que-los-precios-empiezan-a-subir-noticia/",
    "fecha": "2026-12-27T23:18:00Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/7NMFNBCJAZGLPOW3KULNOO33QM.jpg?auth=409321e76796d18b3441dcb2ab06b5965cec32d1920a823d59fb19ea60b8f8b4&smart=true&width=2000&height=1502",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "contexto_peru_resumen"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El Niño no crea delincuentes, pero puede ampliar sus oportunidades. Estos son los cinco riesgos criminales que enfrenta el Perú.",
-   "puntos": [
-    "El Niño no crea delincuentes, pero puede ampliar sus oportunidades.",
-    "Estos son los cinco riesgos criminales que enfrenta el Perú.",
-    "Para el Perú, El Niño significa daños en infraestructura y mayores necesidades de atención pública, pero existe un frente que también podría posicionarse en el mapa de alarmas: el “terreno” que las organizaciones criminales encuentran para expandir sus “negocios”."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/el-nino-multiplica-la-inseguridad-ciudadana-en-peru-5-expresiones-de-criminalidad-bajo-la-lupa-noticia/"
-  },
-  {
-   "id": "b34202f772",
-   "sector": "coyuntura",
-   "titulo": "Arequipa: Limpieza de Quebrada Honda demorará al menos cuatro días más",
-   "resumen": "El ministro de Vivienda, Construcción y Saneamiento, Mauricio Arnillas, informó que continúan las labores de evacuación de pasajeros varados por los huaicos y derrumbes que mantienen interrumpida la circulación en la carretera Panamericana Sur, entre Ocoña y Ático, en la región…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/peru/arequipa-ministros-arnillas-advierte-que-limpieza-de-la-panamericana-sur-demoraria-al-menos-cuatro-dias-mas-noticia/",
-   "fecha": "2026-12-27T23:18:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/P32Z77ODBVHEVIPLHFT6IVDORQ.jpg?auth=31c4c591e8573022d21c8eccd13e0fb39c6864147251bb470616935eba1523b5&smart=true&width=1200&height=800",
+   "imagen": "https://gestion.pe/resizer/v2/TZL2Z4N5H5DXXFTAZOVEJPHHWY.png?auth=3852d3e1132313f31752fe167925af99d724ab7340b5a369401483108c570e3e&smart=true&width=1016&height=675",
    "geografia": {
     "version": 1,
     "ambito": "peru",
@@ -2543,12 +2700,41 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "sintesis": "El ministro de Vivienda, Construcción y Saneamiento, Mauricio Arnillas, informó que continúan las labores de evacuación de pasajeros varados por los huaicos y derrumbes que mantienen interrumpida la circulación en la carretera Panamericana Sur, entre Ocoña y Ático, en la región…",
+   "sintesis": "Lima registra un abastecimiento de papa superior al promedio de la última década, pero los precios mayoristas de variedades como Canchán y Única suben. En lo que va 2026, Junín, Huánuco y Arequipa han enviado 29.3 millones de kilogramos adicionales de papa con respecto al 2025 para compensar la oferta de Lima e Ica.",
    "puntos": [
-    "El ministro de Vivienda, Construcción y Saneamiento, Mauricio Arnillas, informó que continúan las labores de evacuación de pasajeros varados por los huaicos y derrumbes que mantienen interrumpida la circulación en la carretera Panamericana Sur, entre Ocoña y Ático, en la región…"
+    "Lima registra un abastecimiento de papa superior al promedio de la última década, pero los precios mayoristas de variedades como Canchán y Única suben.",
+    "En lo que va 2026, Junín, Huánuco y Arequipa han enviado 29.3 millones de kilogramos adicionales de papa con respecto al 2025 para compensar la oferta de Lima e Ica.",
+    "El abastecimiento de este tubérculo en la capital, por tanto, muestra un balance favorable, pero detrás de ese panorama hay un comportamiento distinto en algunas variedades."
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/arequipa-ministros-arnillas-advierte-que-limpieza-de-la-panamericana-sur-demoraria-al-menos-cuatro-dias-mas-noticia/"
+   "datos": [
+    {
+     "v": "13.9%",
+     "t": "porcentaje",
+     "c": "Esta cifra supera en un 13.9% al promedio histórico de los últimos diez años (2016–2025).."
+    },
+    {
+     "v": "27 %",
+     "t": "porcentaje",
+     "c": "…crecimiento en volumen, ya que registró un incremento del 27 % respecto a 2025."
+    },
+    {
+     "v": "3.1 %",
+     "t": "porcentaje",
+     "c": "La papa Blanca, por su parte, presentó un aumento moderado del 3.1 % en comparación con 2025."
+    },
+    {
+     "v": "50.3 %",
+     "t": "porcentaje",
+     "c": "En cambio, la papa Canchán tuvo la reducción más severa en el mercado, con una caída del 50.3 % frente a 2025."
+    },
+    {
+     "v": "7.5 %",
+     "t": "porcentaje",
+     "c": "En esa línea, la papa Única tuvo un descenso del 7.5 % frente al periodo anterior.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://gestion.pe/economia/lima-tiene-mas-papa-que-en-los-ultimos-10-anos-por-que-los-precios-empiezan-a-subir-noticia/"
   },
   {
    "id": "57668972ab",
@@ -2577,46 +2763,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2026/12/27/siete-policias-son-investigados-por-desaparicion-de-17-fusiles-que-terminaron-en-manos-de-grupos-armados-en-pataz/"
-  },
-  {
-   "id": "eaf9e01e8a",
-   "sector": "coyuntura",
-   "titulo": "Arequipa: Keiko Fujimori anuncia cierre de la carretera Atico-Ocoña por 15 días y habilita ruta alterna hacia el sur",
-   "resumen": "El buque BAP Paita y el avión presidencial se suman a las labores de traslado y evacuación de 75 personas afectadas por los derrumbes en la zona",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/27/arequipa-keiko-fujimori-anuncia-cierre-de-la-carretera-atico-ocona-por-15-dias-y-habilita-ruta-alterna-hacia-el-sur/",
-   "fecha": "2026-12-27T23:15:04Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/LRW7DEV6KFED7GSSS23ICJMKIY.png?auth=9a7fdde7e3c65d752c86e901d9970fba6f88ff2aeea3b7654ff014ac4721f896&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El buque BAP Paita y el avión presidencial se suman a las labores de traslado y evacuación de 75 personas afectadas por los derrumbes en la zona Últimas noticias sobre los deslizamientos entre Atico y Ocoña.",
-   "puntos": [
-    "El buque BAP Paita y el avión presidencial se suman a las labores de traslado y evacuación de 75 personas afectadas por los derrumbes en la zona",
-    "Últimas noticias sobre los deslizamientos entre Atico y Ocoña.",
-    "Más de 75 personas son evacuadas mientras se implementan medidas de contingencia, incluyendo el cierre de la vía principal y el despliegue de personal de rescate. (Crédito: Tv Perú) 27 Dic, 2026 06:15 p. m."
-   ],
-   "datos": [
-    {
-     "v": "15 días",
-     "t": "cantidad",
-     "c": "Arequipa: Keiko Fujimori anuncia cierre de la carretera Atico-Ocoña por 15 días y habilita ruta alterna hacia el sur."
-    },
-    {
-     "v": "75 personas",
-     "t": "cantidad",
-     "c": "…se suman a las labores de traslado y evacuación de 75 personas afectadas por los derrumbes en la zona."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/27/arequipa-keiko-fujimori-anuncia-cierre-de-la-carretera-atico-ocona-por-15-dias-y-habilita-ruta-alterna-hacia-el-sur/"
   },
   {
    "id": "3c69900298",
@@ -2677,6 +2823,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261227-estampida-en-concierto-de-tiakola-en-yaund%C3%A9-camer%C3%BAn-deja-m%C3%A1s-de-20-muertos",
    "sintesis": "Una estampida en un concierto del rapero franco-congoleño Tiakola dejó más de una veintena de muertos en Yaundé, luego de que una multitud intentara ingresar por la fuerza al estadio militar de Ngoa-Ekellé.… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
    "puntos": [
     "Una estampida en un concierto del rapero franco-congoleño Tiakola dejó más de una veintena de muertos en Yaundé, luego de que una multitud intentara ingresar por la fuerza al estadio militar de Ngoa-Ekellé.…",
@@ -2690,8 +2837,7 @@ window.NOTICIAS = {
      "c": "RD Congo supera los 14.000 casos de ébola; preocupan nuevos focos 28/12/2026 Video content…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261227-estampida-en-concierto-de-tiakola-en-yaund%C3%A9-camer%C3%BAn-deja-m%C3%A1s-de-20-muertos"
+   "acceso": "abierto"
   },
   {
    "id": "8dc65816f3",
@@ -2712,6 +2858,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261227-hezbol%C3%A1-promete-ataques-m%C3%A1s-all%C3%A1-de-l%C3%ADbano-tras-asesinato-por-parte-de-israel-de-abu-issa",
    "sintesis": "El grupo chiita libanés Hezbolá rindió homenaje este 27 de diciembre a su jefe militar, Muhammad Ali Sharaf, también conocido como Bilal Abu Issa, a quien Israel mató el día 26 en un ataque cerca de… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
    "puntos": [
     "El grupo chiita libanés Hezbolá rindió homenaje este 27 de diciembre a su jefe militar, Muhammad Ali Sharaf, también conocido como Bilal Abu Issa, a quien Israel mató el día 26 en un ataque cerca de…",
@@ -2730,8 +2877,7 @@ window.NOTICIAS = {
      "c": "El grupo chiita libanés Hezbolá rindió homenaje este 27 de diciembre a su jefe militar, Muhammad Ali Sharaf, también conocido…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261227-hezbol%C3%A1-promete-ataques-m%C3%A1s-all%C3%A1-de-l%C3%ADbano-tras-asesinato-por-parte-de-israel-de-abu-issa"
+   "acceso": "abierto"
   },
   {
    "id": "afbf547946",
@@ -2752,6 +2898,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/video/20261227-ser%C3%ADa-legal-un-ataque-militar-de-estados-unidos-contra-cuba",
    "sintesis": "La presión de Estados Unidos sobre Cuba ya no es solamente discursiva, sino que se ha traducido en ejercicios militares en el Caribe y en la imagen de un buque de guerra desplegado en las costas de la… Una extensión de tu navegador parece estar bloqueando la carga del reproductor de video.",
    "puntos": [
     "La presión de Estados Unidos sobre Cuba ya no es solamente discursiva, sino que se ha traducido en ejercicios militares en el Caribe y en la imagen de un buque de guerra desplegado en las costas de la…",
@@ -2765,8 +2912,7 @@ window.NOTICIAS = {
      "c": "RD Congo supera los 14.000 casos de ébola; preocupan nuevos focos 28/12/2026 Video content…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/video/20261227-ser%C3%ADa-legal-un-ataque-militar-de-estados-unidos-contra-cuba"
+   "acceso": "abierto"
   },
   {
    "id": "34ae5eac13",
@@ -2827,8 +2973,8 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "imagen_intentos": 1,
    "url_medio": "https://www.nytimes.com/es/2026/12/27/espanol/america-latina/peru-papas-pollo-brasa-el-nino.html",
+   "imagen_intentos": 2,
    "acceso": "sin_verificar"
   },
   {
@@ -2850,12 +2996,12 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-gobierno-declara-emergencia-sistema-electrico-nacional-y-dispone-medidas-excepcionales-1105243.aspx",
    "sintesis": "El Gobierno declaró en emergencia el sistema eléctrico nacional y ha establecido medidas excepcionales y temporales para garantizar la continuidad del suministro eléctrico ante las altas temperaturas asociadas al fenómeno El Niño (FEN) 2026-2027.",
    "puntos": [
     "El Gobierno declaró en emergencia el sistema eléctrico nacional y ha establecido medidas excepcionales y temporales para garantizar la continuidad del suministro eléctrico ante las altas temperaturas asociadas al fenómeno El Niño (FEN) 2026-2027."
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-gobierno-declara-emergencia-sistema-electrico-nacional-y-dispone-medidas-excepcionales-1105243.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "4a2f765581",
@@ -2876,14 +3022,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o",
    "sintesis": "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\". Lo dijo en una serie de cuatro mensajes en X, mientras crece la tensión por una posible operación militar de Washington contra la isla.",
    "puntos": [
     "Díaz-Canel dice que Cuba no teme a la guerra y defenderá su soberanía \"hasta las últimas consecuencias\".",
     "Lo dijo en una serie de cuatro mensajes en X, mientras crece la tensión por una posible operación militar de Washington contra la isla.",
     "\"Defendemos la paz y promovemos el entendimiento entre naciones, como también, nadie lo dude, defenderemos nuestra soberanía e integridad territorial si nos agreden\", escribió."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/articles/cwvggp9e5gq0o"
+   "acceso": "abierto"
   },
   {
    "id": "82a1aad15c",
@@ -2904,6 +3050,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-tienes-cts-acumulada-31-diciembre-vence-plazo-para-retirar-100-tus-fondos-1103294.aspx",
    "sintesis": "Este 31 de diciembre del 2026 vence el plazo para que los trabajadores dispongan de hasta el 100% de los depósitos acumulados en sus cuentas de Compensación por Tiempo de Servicios (CTS), beneficio laboral que constituye un respaldo económico ante el cese del empleo.",
    "puntos": [
     "Este 31 de diciembre del 2026 vence el plazo para que los trabajadores dispongan de hasta el 100% de los depósitos acumulados en sus cuentas de Compensación por Tiempo de Servicios (CTS), beneficio laboral que constituye un respaldo económico ante el cese del empleo."
@@ -2920,8 +3067,7 @@ window.NOTICIAS = {
      "c": "El 31 de diciembre vence plazo para retirar el 100% de tus fondos."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-tienes-cts-acumulada-31-diciembre-vence-plazo-para-retirar-100-tus-fondos-1103294.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "9b78e6a7a5",
@@ -2942,11 +3088,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "La ley controla la venta de microprocesadores que podrían terminar en manos de China",
+   "sintesis": "La ley controla la venta de microprocesadores que podrían terminar en manos de China El presidente Donald Trump cambió de parecer y dijo este domingo que no firmará la ley aprobada por el Congreso que busca restringir y controlar la exportación de chips avanzados de inteligencia artificial fabricados en EE UU , especialmente aquellos que pueden terminar en manos de China y otros países considerados adversarios estratégicos de Washington.",
    "puntos": [
-    "La ley controla la venta de microprocesadores que podrían terminar en manos de China"
+    "La ley controla la venta de microprocesadores que podrían terminar en manos de China",
+    "El presidente Donald Trump cambió de parecer y dijo este domingo que no firmará la ley aprobada por el Congreso que busca restringir y controlar la exportación de chips avanzados de inteligencia artificial fabricados en EE UU , especialmente aquellos que pueden terminar en manos de China y otros países considerados adversarios estratégicos de Washington.",
+    "Pero agregó que no tomará ninguna acción contra la iniciativa, lo que permitirá que la ley entre en vigor."
    ],
-   "acceso": "sin_verificar"
+   "acceso": "abierto",
+   "url_medio": "https://elpais.com/us/2026-12-27/trump-dice-que-no-firmara-la-ley-que-restringe-la-exportacion-de-chips-pero-tampoco-impedira-que-entre-en-vigor.html"
   },
   {
    "id": "fad781fca1",
@@ -2967,6 +3116,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://andina.pe/agencia/noticia-essalud-hospital-carlos-alcantara-extirpa-primera-vez-un-rinon-laparoscopia-1105231.aspx",
    "sintesis": "Un dolor abdominal persistente cambió inesperadamente la vida de Blanca del Pilar Silva Ampudia, de 50 años. Lo que inicialmente parecía una molestia terminó revelando un diagnóstico que nunca imaginó: tenía un tumor en el riñón derecho y necesitaba someterse a una intervención…",
    "puntos": [
     "Un dolor abdominal persistente cambió inesperadamente la vida de Blanca del Pilar Silva Ampudia, de 50 años.",
@@ -2979,8 +3129,7 @@ window.NOTICIAS = {
      "c": "Un dolor abdominal persistente cambió inesperadamente la vida de Blanca del Pilar Silva Ampudia, de 50 años."
     }
    ],
-   "acceso": "sin_verificar",
-   "url_medio": "https://andina.pe/agencia/noticia-essalud-hospital-carlos-alcantara-extirpa-primera-vez-un-rinon-laparoscopia-1105231.aspx"
+   "acceso": "sin_verificar"
   },
   {
    "id": "5e3048663f",
@@ -3001,14 +3150,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html",
    "sintesis": "El presidente cubano reiteró que defenderán su soberanía, mientras Washington realiza maniobras cerca de la costa cubana, lo que agudiza las expectativas de una acción militar El presidente cubano, Miguel Díaz-Canel, aseguró este domingo que defenderán su soberanía.",
    "puntos": [
     "El presidente cubano reiteró que defenderán su soberanía, mientras Washington realiza maniobras cerca de la costa cubana, lo que agudiza las expectativas de una acción militar",
     "El presidente cubano, Miguel Díaz-Canel, aseguró este domingo que defenderán su soberanía.",
     "“No queremos la guerra, pero no la tememos y defenderemos nuestra soberanía hasta las últimas consecuencias”, señaló en la red social X."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/2026-12-27/diaz-canel-ante-la-escalada-de-tension-con-ee-uu-no-queremos-la-guerra-pero-no-la-tememos.html"
+   "acceso": "abierto"
   },
   {
    "id": "9fce2e3392",
@@ -3031,14 +3180,14 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "titulo_original": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
    "traducido": true,
+   "url_medio": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
    "sintesis": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.”",
    "puntos": [
     "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox",
     "Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.”",
     "Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US president alleged, during a 20-minute conversation, that Cuba is building more drones and missiles and said that he is not happy about it."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us"
+   "acceso": "abierto"
   },
   {
    "id": "e736345dc0",
@@ -3094,6 +3243,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe",
    "sintesis": "Al menos 22 aviones cisterna fueron desplegados por el Ejército de Estados Unidos en bases de Florida, el estado más cercano a Cuba, el sábado 26 de diciembre, según un informe de la agencia AFP. Este movimiento tiene lugar en medio de la creciente presión estadounidense sobre la isla, sometida a un bloqueo petrolero por parte de Washington.",
    "puntos": [
     "Al menos 22 aviones cisterna fueron desplegados por el Ejército de Estados Unidos en bases de Florida, el estado más cercano a Cuba, el sábado 26 de diciembre, según un informe de la agencia AFP.",
@@ -3112,8 +3262,7 @@ window.NOTICIAS = {
      "c": "…bases de Florida, el estado más cercano a Cuba, el sábado 26 de diciembre, según un informe de la agencia AFP.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.france24.com/es/am%C3%A9rica-latina/20261227-estados-unidos-moviliza-m%C3%A1s-de-20-aeronaves-cerca-de-cuba-y-aumenta-la-tensi%C3%B3n-en-el-caribe"
+   "acceso": "abierto"
   },
   {
    "id": "9b10e84206",
@@ -3160,14 +3309,14 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/us/migracion/2026-12-27/trump-anuncia-una-prohibicion-de-transferencias-de-dinero-a-somalia-en-una-nueva-ofensiva-contra-inmigrantes-de-ese-pais.html",
    "sintesis": "Luego que un juez frenó la deportación de más de 4.000 somalíes, el mandatario dijo que firmará un decreto que paraliza las remesas al país africano El presidente Donald Trump dijo este domingo que prohibirá todas las transferencias de dinero hacia Somalia en el marco de las presiones a la comunidad somalí en el país y la decisión de un juez que frenó un esfuerzo para la deportación de más de 4.000 refugiados de esa nación africana.",
    "puntos": [
     "Luego que un juez frenó la deportación de más de 4.000 somalíes, el mandatario dijo que firmará un decreto que paraliza las remesas al país africano",
     "El presidente Donald Trump dijo este domingo que prohibirá todas las transferencias de dinero hacia Somalia en el marco de las presiones a la comunidad somalí en el país y la decisión de un juez que frenó un esfuerzo para la deportación de más de 4.000 refugiados de esa nación africana.",
     "Los somalíes en Estados Unidos han sido blanco reiterado de ataques por parte del Gobierno de Trump, que se agudizaron el año pasado cuando los calificó de “basura” y afirmó que no tienen cabida en el país."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/us/migracion/2026-12-27/trump-anuncia-una-prohibicion-de-transferencias-de-dinero-a-somalia-en-una-nueva-ofensiva-contra-inmigrantes-de-ese-pais.html"
+   "acceso": "abierto"
   },
   {
    "id": "304050b942",
@@ -3263,6 +3412,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.dw.com/es/al-menos-21-muertos-en-camer%C3%BAn-en-estampida-previa-a-un-concierto/a-80301962",
    "sintesis": "La tragedia ocurrió durante el acceso al estadio militar de Ngoa-Ekelle. Entre las víctimas hay numerosos jóvenes y varias familias acudieron a la morgue para identificar a sus hijos.",
    "puntos": [
     "La tragedia ocurrió durante el acceso al estadio militar de Ngoa-Ekelle.",
@@ -3286,8 +3436,7 @@ window.NOTICIAS = {
      "c": "Chicas asmáticas se desmayaban por todas partes, algunas se sofocaban\", contó a la AFP Kendra Medong, de 18 años."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.dw.com/es/al-menos-21-muertos-en-camer%C3%BAn-en-estampida-previa-a-un-concierto/a-80301962"
+   "acceso": "abierto"
   },
   {
    "id": "ab6d4a9280",
@@ -4106,46 +4255,6 @@ window.NOTICIAS = {
    "url_medio": "https://andina.pe/agencia/noticia-alcalde-huanchaco-cita-a-regidores-a-las-0000-h-del-1-enero-para-instalacion-1105228.aspx"
   },
   {
-   "id": "be70d7f6d1",
-   "sector": "politica",
-   "titulo": "Alejandra Santana, la venezolana formada en Perú, da un nuevo paso en su carrera: jugará la Liga Argentina con club cordobés",
-   "resumen": "La exvoleibolista de Deportivo Wanka, que llegó a entrenar con las preselecciones peruanas juveniles antes de representar a Venezuela, tendrá una nueva oportunidad de mostrar su talento en el extranjero",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/27/alejandra-santana-la-venezolana-formada-en-peru-da-un-nuevo-paso-en-su-carrera-jugara-la-liga-argentina-con-club-cordobes/",
-   "fecha": "2026-12-27T17:51:30Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/M22QVALBRFB6BCOOYHQA36LM6Y.png?auth=b4653cb548928a58faf967e2ef8e0492c50063249ffd90c1b470d95c6d786945&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "La exvoleibolista de Deportivo Wanka, que llegó a entrenar con las preselecciones peruanas juveniles antes de representar a Venezuela, tendrá una nueva oportunidad de mostrar su talento en el extranjero Alejandra Santana continuará su carrera en Argentina tras ser anunciada como refuerzo de Instituto Central Córdoba.",
-   "puntos": [
-    "La exvoleibolista de Deportivo Wanka, que llegó a entrenar con las preselecciones peruanas juveniles antes de representar a Venezuela, tendrá una nueva oportunidad de mostrar su talento en el extranjero",
-    "Alejandra Santana continuará su carrera en Argentina tras ser anunciada como refuerzo de Instituto Central Córdoba.",
-    "EST Guardar Alejandra Santana continuará su carrera en el vóley argentino."
-   ],
-   "datos": [
-    {
-     "v": "19 años",
-     "t": "cantidad",
-     "c": "La jugadora de 19 años llega proveniente de Aragua Voleibol Club."
-    },
-    {
-     "v": "11 años",
-     "t": "cantidad",
-     "c": "Nació en La Guaira, Venezuela, pero llegó a Perú cuando tenía 11 años y fue en Huacho donde comenzó a practicar voleibol."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/27/alejandra-santana-la-venezolana-formada-en-peru-da-un-nuevo-paso-en-su-carrera-jugara-la-liga-argentina-con-club-cordobes/"
-  },
-  {
    "id": "989b854b69",
    "sector": "mundo",
    "titulo": "El Consejo electoral de Haití anuncia el listado de los candidatos aceptados para las presidenciales",
@@ -4246,6 +4355,7 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "titulo_original": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
    "traducido": true,
+   "url_medio": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
    "sintesis": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
    "puntos": [
     "Thousands tried to pass through small entrances at venue in Yaoundé",
@@ -4257,52 +4367,6 @@ window.NOTICIAS = {
      "v": "21 personas",
      "t": "cantidad",
      "c": "Al menos 21 personas mueren en un aplastamiento en un estadio de Camerún antes del show del rapero francés Tiakola."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
-  },
-  {
-   "id": "ce292777fb",
-   "sector": "mundo",
-   "titulo": "Una estampida en un concierto en la capital de Camerún deja decenas de muertos",
-   "resumen": "",
-   "fuente": "France 24 Español",
-   "url": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
-   "fecha": "2026-12-27T16:35:33Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://s.france24.com/media/display/75e55572-020a-11f2-ac5b-b345180e84f4/w:1280/p:16x9/AFP-20261227-E3FJ7GP-v4-HighRes-CameroonMusicDisaster.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "url_medio": "https://www.france24.com/es/%C3%A1frica/20261227-una-estampida-en-un-concierto-en-la-capital-de-camer%C3%BAn-deja-decenas-de-muertos",
-   "sintesis": "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de Yaundé, en donde se planeaba realizar un concierto del cantante franco-congoleño… El primer ministro del país anunció investigaciones para conocer las causas de la estampida, después de que se conociera que un fenómeno similar ocurrió en un concierto del mismo artista la semana pasada en Costa de Marfil.",
-   "puntos": [
-    "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de Yaundé, en donde se planeaba realizar un concierto del cantante franco-congoleño…",
-    "El primer ministro del país anunció investigaciones para conocer las causas de la estampida, después de que se conociera que un fenómeno similar ocurrió en un concierto del mismo artista la semana pasada en Costa de Marfil.",
-    "Por: Diego Bazzani Luto en Camerún por una estampida mortal en un concierto."
-   ],
-   "datos": [
-    {
-     "v": "21 personas",
-     "t": "cantidad",
-     "c": "Las autoridades camerunesas reportaron que por lo menos 21 personas murieron tras una avalancha humana en un estadio de…"
-    },
-    {
-     "v": "15.000 personas",
-     "t": "cantidad",
-     "c": "En torno a 15.000 personas estaban previstas para este concierto, pero el número de asistentes habría superado las previsiones."
-    },
-    {
-     "v": "27 de diciembre",
-     "t": "fecha",
-     "c": "Este domingo 27 de diciembre, la Oficina de la Presidencia de la nación africana…"
     }
    ],
    "acceso": "abierto"
@@ -4664,6 +4728,56 @@ window.NOTICIAS = {
     "MADRID 27 Dic. (EUROPA PRESS) - Los efectos extremos vinculados al fenómeno del Niño han golpeado este sábado a distintos puntos de…"
    ],
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "283a74af61",
+   "sector": "mundo",
+   "titulo": "La ONU moviliza ayuda en Ecuador ante las inundaciones por El Niño y un derrame de petróleo",
+   "resumen": "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos. En Esmeraldas, la contaminación de dos ríos por hidrocarburos amenaza también la salud y el sustento de las familias. Las agencias de las…",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542336",
+   "fecha": "2026-12-27T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-26-Ecuador_01.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos. En Esmeraldas, la contaminación de dos ríos por hidrocarburos amenaza también la salud y el sustento de las familias.",
+   "puntos": [
+    "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos.",
+    "En Esmeraldas, la contaminación de dos ríos por hidrocarburos amenaza también la salud y el sustento de las familias.",
+    "Las agencias de las Naciones Unidas preparan la distribución de alimentos y el despliegue de brigadas médicas."
+   ],
+   "datos": [
+    {
+     "v": "373.000 personas",
+     "t": "cantidad",
+     "c": "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos."
+    },
+    {
+     "v": "90 heridos",
+     "t": "cantidad",
+     "c": "…el país, las precipitaciones han dejado ya 108 muertos, 90 heridos y más de 186.000 damnificados, según el último balance de…"
+    },
+    {
+     "v": "90 días",
+     "t": "cantidad",
+     "c": "El Gobierno declaró el estado de emergencia nacional el 13 de diciembre por un periodo de 90 días.."
+    },
+    {
+     "v": "13 de diciembre",
+     "t": "fecha",
+     "c": "El Gobierno declaró el estado de emergencia nacional el 13 de diciembre por un periodo de 90 días.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542336"
   },
   {
    "id": "83b7d42c29",
@@ -5297,8 +5411,8 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
-   "imagen_intentos": 2,
    "url_medio": "https://www.nytimes.com/es/2026/12/27/espanol/cultura/actores-cantantes-artistas-muertes-2026.html",
+   "imagen_intentos": 3,
    "sintesis": "Los artistas que perdimos en 2026, en sus propias palabras The New York Times",
    "puntos": [
     "Los artistas que perdimos en 2026, en sus propias palabras The New York Times"
@@ -5325,7 +5439,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/27/espanol/negocios/amazon-anuncios-falsos.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "sintesis": "El caos de Amazon está ante nuestros ojos The New York Times",
    "puntos": [
     "El caos de Amazon está ante nuestros ojos The New York Times"
@@ -5444,7 +5558,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/27/espanol/opinion/harry-potter-hbo-rowling-ninos.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -6105,69 +6219,6 @@ window.NOTICIAS = {
    ],
    "acceso": "abierto",
    "url_medio": "https://www.infobae.com/peru/2026/12/26/pamela-lopez-lanza-dardo-a-christian-cueva-por-dejar-sin-regalos-de-navidad-a-sus-hijos/"
-  },
-  {
-   "id": "70504b58e3",
-   "sector": "deporte",
-   "titulo": "Santiago Gonzáles promete “salir campeón” con Sporting Cristal y cortar seis temporadas sin títulos nacionales",
-   "resumen": "A su llegada a Lima tras las vacaciones de fin de año para unirse a la pretemporada, el jugador argentino se comprometió a “seguir peleando” para que el conjunto del Rímac no iguale su racha más larga de sequía copera en 2027",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/deportes/2026/12/26/santiago-gonzales-promete-salir-campeon-con-sporting-cristal-y-cortar-seis-temporadas-sin-titulos-nacionales/",
-   "fecha": "2026-12-26T23:51:53Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/Z3G62ZIUCNFC3BVXDXJSN4HEFM.jpg?auth=1a0aa3f1fe2f182865d77ffcb1171c4301e65bfafe3004f9775fd157b80c2828&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "A su llegada a Lima tras las vacaciones de fin de año para unirse a la pretemporada, el jugador argentino se comprometió a “seguir peleando” para que el conjunto del Rímac no iguale su racha más larga de sequía copera en 2027 El futbolista de Sporting Cristal arribó a Lima para unirse a la pretemporada bajo las órdenes de Roberto Mosquera.",
-   "puntos": [
-    "A su llegada a Lima tras las vacaciones de fin de año para unirse a la pretemporada, el jugador argentino se comprometió a “seguir peleando” para que el conjunto del Rímac no iguale su racha más larga de sequía copera en 2027",
-    "El futbolista de Sporting Cristal arribó a Lima para unirse a la pretemporada bajo las órdenes de Roberto Mosquera.",
-    "EST Guardar Sporting Cristal atraviesa un momento complicado en su historia."
-   ],
-   "datos": [
-    {
-     "v": "27 de diciembre",
-     "t": "fecha",
-     "c": "Sporting Cristal comenzará la pretemporada este domingo 27 de diciembre en La Florida , bajo la dirección de Roberto Mosquera."
-    }
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/deportes/2026/12/26/santiago-gonzales-promete-salir-campeon-con-sporting-cristal-y-cortar-seis-temporadas-sin-titulos-nacionales/"
-  },
-  {
-   "id": "3b14054a22",
-   "sector": "deporte",
-   "titulo": "No se mueve de La Victoria: Fernando Gaibor renovó con Alianza Lima hasta 2027",
-   "resumen": "El mediocampista ecuatoriano recibió el respaldo de la institución blanquiazul, que aseguró su continuidad de cara a una nueva temporada donde buscarán el bicampeonato.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/futbol/descentralizado/alianza-lima-renovo-a-fernando-gaibor-el-volante-ecuatoriano-seguira-en-la-victoria-noticia-1724524",
-   "fecha": "2026-12-26T23:35:57Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/26/361636_1942857.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "sintesis": "El mediocampista ecuatoriano recibió el respaldo de la institución blanquiazul, que aseguró su continuidad de cara a una nueva temporada donde buscarán el bicampeonato. El mediocampo de Alianza Lima seguirá llevando las riendas de Fernando Gaibor .",
-   "puntos": [
-    "El mediocampista ecuatoriano recibió el respaldo de la institución blanquiazul, que aseguró su continuidad de cara a una nueva temporada donde buscarán el bicampeonato.",
-    "El mediocampo de Alianza Lima seguirá llevando las riendas de Fernando Gaibor .",
-    "El volante ecuatoriano firmó oficialmente el nuevo acuerdo con la institución blanquiazul para seguir en La Victoria, en una noticia que el club hizo oficial este sábado a través de sus redes sociales."
-   ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/futbol/descentralizado/alianza-lima-renovo-a-fernando-gaibor-el-volante-ecuatoriano-seguira-en-la-victoria-noticia-1724524"
   },
   {
    "id": "c6732a84e2",
@@ -7051,39 +7102,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "b527ce0a76",
-   "sector": "economia",
-   "titulo": "MEF autoriza crédito suplementario de hasta S/90 millones para financiar operaciones del Minsa",
-   "resumen": "El Ministerio de Economía y Finanzas (MEF) autorizó un crédito suplementario de hasta S/90 millones para el Ministerio de Salud (Minsa), destinado…",
-   "fuente": "Caretas",
-   "url": "https://caretas.pe/politica/mef-autoriza-credito-suplementario-de-hasta-s-90-millones-para-financiar-operaciones-del-minsa/",
-   "fecha": "2026-12-26T12:40:00Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://caretas.pe/wp-content/uploads/2025/03/salud-ministerio.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://caretas.pe/politica/mef-autoriza-credito-suplementario-de-hasta-s-90-millones-para-financiar-operaciones-del-minsa/",
-   "sintesis": "El Ministerio de Economía y Finanzas (MEF) autorizó un crédito suplementario de hasta S/90 millones para el Ministerio de Salud (Minsa), destinado…",
-   "puntos": [
-    "El Ministerio de Economía y Finanzas (MEF) autorizó un crédito suplementario de hasta S/90 millones para el Ministerio de Salud (Minsa), destinado…"
-   ],
-   "datos": [
-    {
-     "v": "S/90 millones",
-     "t": "monto",
-     "c": "MEF autoriza crédito suplementario de hasta S/90 millones para financiar operaciones del Minsa."
-    }
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "5b41402525",
    "sector": "mundo",
    "titulo": "Peggy Guggenheim, la heredera que escandalizó a la alta sociedad y transformó el arte moderno",
@@ -7159,7 +7177,7 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://www.nytimes.com/es/2026/12/26/espanol/como-fortalecer-relaciones-fin-ano.html",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "sintesis": "Pequeñas maneras de conectar con los demás The New York Times",
    "puntos": [
     "Pequeñas maneras de conectar con los demás The New York Times"
@@ -7702,6 +7720,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o",
    "sintesis": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma. Antes de convertirse en Navidad, estaba vinculada a la celebración del Sol Invicto, una divinidad solar venerada durante el Imperio romano.",
    "puntos": [
     "Cada 25 de diciembre, millones de personas en todo el mundo celebran el nacimiento de Jesús, pero esta fecha ya tenía un significado religioso en la antigua Roma.",
@@ -7715,8 +7734,7 @@ window.NOTICIAS = {
      "c": "Cada 25 de diciembre, millones de personas en todo el mundo celebran el…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.bbc.com/mundo/watch/cm1dd3evvpx4o"
+   "acceso": "abierto"
   },
   {
    "id": "2622ef2e30",
@@ -8013,6 +8031,69 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
+   "id": "679cc0518b",
+   "sector": "mundo",
+   "titulo": "Navidad en Gaza: deseos de paz y justicia para todos",
+   "resumen": "En medio de las difíciles condiciones de vida en la Franja, familias palestinas intentan mantener vivas las tradiciones navideñas con celebraciones sencillas y la esperanza de un futuro mejor para sus hijos. Desde la iglesia de la Sagrada Familia, los fieles recordaron a las…",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542335",
+   "fecha": "2026-12-25T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNNews_Gaza_Christmas_Eve_03.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "En medio de las difíciles condiciones de vida en la Franja, familias palestinas intentan mantener vivas las tradiciones navideñas con celebraciones sencillas y la esperanza de un futuro mejor para sus hijos. Desde la iglesia de la Sagrada Familia, los fieles recordaron a las víctimas de la guerra y pidieron a la comunidad internacional que actúe para aliviar el sufrimiento de la población.",
+   "puntos": [
+    "En medio de las difíciles condiciones de vida en la Franja, familias palestinas intentan mantener vivas las tradiciones navideñas con celebraciones sencillas y la esperanza de un futuro mejor para sus hijos.",
+    "Desde la iglesia de la Sagrada Familia, los fieles recordaron a las víctimas de la guerra y pidieron a la comunidad internacional que actúe para aliviar el sufrimiento de la población.",
+    "En la iglesia de la Sagrada Familia, en la Ciudad Vieja de Gaza , los palestinos se reunieron este jueves para celebrar la misa de Nochebuena en medio de unas difíciles condiciones humanitarias, con el deseo de que llegue la paz y sus hijos puedan vivir seguros y a salvo."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542335"
+  },
+  {
+   "id": "0e4c1f21f3",
+   "sector": "mundo",
+   "titulo": "Un llamado a construir un mundo mejor: el legado del general mexicano Ramón Guardado Sánchez al concluir su misión de paz",
+   "resumen": "El primer mexicano en dirigir una misión de paz de la ONU reflexiona sobre su gestión, el valor de proteger vidas y el compromiso de México con la paz.",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542334",
+   "fecha": "2026-12-25T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/24-12-2026_UNMexico_UNMOGIP_2.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "El primer mexicano en dirigir una misión de paz de la ONU reflexiona sobre su gestión, el valor de proteger vidas y el compromiso de México con la paz. Originario de Veracruz, el general Ramón Guardado Sánchez concluyó el 13 de diciembre de 2026 su gestión como Jefe de Misión y Jefe de Observadores Militares del Grupo de Observadores Militares de las Naciones Unidas en India y Pakistán (UNMOGIP), tras casi dos años al frente de una de las operaciones de paz con mayor trayectoria de la Organización.",
+   "puntos": [
+    "El primer mexicano en dirigir una misión de paz de la ONU reflexiona sobre su gestión, el valor de proteger vidas y el compromiso de México con la paz.",
+    "Originario de Veracruz, el general Ramón Guardado Sánchez concluyó el 13 de diciembre de 2026 su gestión como Jefe de Misión y Jefe de Observadores Militares del Grupo de Observadores Militares de las Naciones Unidas en India y Pakistán (UNMOGIP), tras casi dos años al frente de una de las operaciones de paz con mayor trayectoria de la Organización.",
+    "Su nombramiento, en diciembre de 2024, marcó un hito al convertirse en el primer militar mexicano en asumir la jefatura de una misión de mantenimiento de la paz de las Naciones Unidas."
+   ],
+   "datos": [
+    {
+     "v": "13 de diciembre de 2026",
+     "t": "fecha",
+     "c": "…de Veracruz, el general Ramón Guardado Sánchez concluyó el 13 de diciembre de 2026 su gestión como Jefe de Misión y Jefe de Observadores…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542334"
+  },
+  {
    "id": "09930ef1b7",
    "sector": "economia",
    "titulo": "Bolivia: Buscan sacar con vida a 34 mineros atrapados en mina en el noroeste",
@@ -8212,33 +8293,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "408abf0e98",
-   "sector": "mundo",
-   "titulo": "100 libros destacados de 2026 - The New York Times",
-   "resumen": "100 libros destacados de 2026 The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSmw3WU50czQ0YzVLZGZ3Z2hsemxSLUpOSXNkRjBDWElvd25nRWRqSGRxUGRiRzRISk56d0RHdnZHcGRWWC1JNWVFU2NFQ2xxenB3b0RYanRDanRKcDlSSUZ1ajk3SWs0S192dG8xcThaTWc5MXRJUEhBd3V2REdPdkF5eFE?oc=5",
-   "fecha": "2026-12-25T08:06:58Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/25/espanol/cultura/mejores-libros-2026.html",
-   "imagen_intentos": 6,
-   "sintesis": "100 libros destacados de 2026 The New York Times",
-   "puntos": [
-    "100 libros destacados de 2026 The New York Times"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "931165bbb9",
    "sector": "investigacion",
    "titulo": "Exprocuradora del caso Lava Jato: colaboración eficaz fue clave y Toledo no califica a arresto domiciliario",
@@ -8271,36 +8325,6 @@ window.NOTICIAS = {
      "t": "cantidad",
      "c": "Al cumplirse 10 años de las confesiones, en Estados Unidos, de funcionarios de…"
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "ccf63a5ae1",
-   "sector": "mundo",
-   "titulo": "Un raro panda totalmente blanco en China logra una supervivencia \"sorprendente\" hasta la edad adulta",
-   "resumen": "Se estima que el panda gigante que carece del habitual camuflaje blanco y negro tiene nueve años después de su primer avistamiento en 2019. En una imagen, el panda gigante de color blanco oscuro camina penosamente por un bosque lleno de nieve. En otro, se le puede ver rascándose el hocico con una ramita. Esto es…",
-   "fuente": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-   "fecha": "2026-12-25T05:00:46Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://i.guim.co.uk/img/media/8b15fe4d377fee1bb27a2f5c4b24e6622900db81/1117_746_2698_2158/master/2698.jpg?width=140&quality=85&auto=format&fit=max&s=161b9826169fe7a99a54c9f81e629863",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Rare all-white panda in China makes ‘amazing’ survival into adulthood",
-   "traducido": true,
-   "url_medio": "https://www.theguardian.com/world/2026/dec/25/rare-all-white-giant-panda-china-survival-adulthood",
-   "sintesis": "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019 In one picture, the dusky-white giant panda trudges through a snow-filled forest.",
-   "puntos": [
-    "Giant panda lacking usual black and white camouflage is estimated to be nine years old after first sighting in 2019",
-    "In one picture, the dusky-white giant panda trudges through a snow-filled forest.",
-    "In another, he can be seen appearing to scratch his snout with a twig."
    ],
    "acceso": "abierto"
   },
@@ -8971,29 +8995,6 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "url_medio": "https://es-us.finanzas.yahoo.com/noticias/singapur-megaspeed-imputada-denuncias-desv%C3%ADo-101759055.html",
    "acceso": "restringido"
-  },
-  {
-   "id": "a8c6536564",
-   "sector": "mundo",
-   "titulo": "¿Cómo llegó el chile a todo el mundo? - The New York Times",
-   "resumen": "¿Cómo llegó el chile a todo el mundo? The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12OFFmSFBhUHBXOUNBYlRsZjB1bXI5amMtYk5JR2VQZTJmaTFFektrbnlPc3JMSENLTE13azYyWGNRM045ZUx3bXprM2Q2OW15R1FlVDJlMlk5a2lwSURuM3hGVG1pVDJqYVEtbEUxN0c0V3J1RHFzaw?oc=5",
-   "fecha": "2026-12-24T08:30:05Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/24/espanol/chile-origen-libro.html",
-   "imagen_intentos": 6,
-   "acceso": "sin_verificar"
   },
   {
    "id": "09aae3943c",
@@ -9949,51 +9950,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "2e6b8975f7",
-   "sector": "ia",
-   "titulo": "Drones, videojuegos y lentes con IA destacan entre los regalos tecnológicos de esta Navidad: ¿qué otros productos buscan los peruanos?",
-   "resumen": "",
-   "fuente": "RPP Noticias",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPeEMya2pBNmZlVk1FdDJrVUJ5M0lJTlM2VWFzNGxQcEszZzJ5ZXU4Ukp4MGJXWVBBT1VHalZBU21hcmgzbWdVbUgxaE1Nb1JacFVoNU1jd29IQW9fQXNGdXh0Rms0ZE5aSUdaRWxTOFBoVXVGSHZmVFlIT1ZpX0tucFRscU1wMlpLTEs1ME1BWEtYSjNEVHBKeGVTMGtldGdrZUJNeFVFbWJLWTN2SUgwTktLUFA1SWRFWTZMQVhmdnd3YUpseFYySGFmaVVMWHpsdTA4b1AyYU14bG93RUo4R2hiZmVXN3lzMGVwY0xqbzlHOEJzcnpoZVJZa29SNC1TTHBaY3ZEQk41eXc?oc=5",
-   "fecha": "2026-12-22T17:00:18Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/22/551555_1941792.jpg?width=860&quality=80",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/economia/economia/drones-videojuegos-y-lentes-con-ia-destacan-entre-los-regalos-tecnologicos-de-esta-navidad-que-otros-productos-buscan-los-peruanos-noticia-1723926",
-   "sintesis": "Celulares, tablets, audífonos y parlantes también figuran entre los productos más demandados. La oferta incluye alternativas por menos de S/100 y dispositivos de mayor precio que incorporan nuevas funciones tecnológicas.",
-   "puntos": [
-    "Celulares, tablets, audífonos y parlantes también figuran entre los productos más demandados.",
-    "La oferta incluye alternativas por menos de S/100 y dispositivos de mayor precio que incorporan nuevas funciones tecnológicas.",
-    "Los drones, videojuegos y dispositivos con inteligencia artificial destacan entre las tendencias de regalos tecnológicos para esta Navidad en el Perú."
-   ],
-   "datos": [
-    {
-     "v": "S/100",
-     "t": "monto",
-     "c": "La oferta incluye alternativas por menos de S/100 y dispositivos de mayor precio que incorporan nuevas funciones tecnológicas.."
-    },
-    {
-     "v": "30%",
-     "t": "porcentaje",
-     "c": "…tecnología, la campaña navideña representa en promedio el 30% de sus ventas anuales, mientras que en categorías como…"
-    },
-    {
-     "v": "70%",
-     "t": "porcentaje",
-     "c": "…juguetes tecnológicos esta participación puede superar el 70%.."
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "afa853c028",
    "sector": "ia",
    "titulo": "El algoritmo no firma la historia clínica: responsabilidad del establecimiento de salud por el diagnóstico asistido por inteligencia artificial en el derecho peruano de protección al consumidor - LP…",
@@ -10043,6 +9999,41 @@ window.NOTICIAS = {
    "url_medio": "https://www.nytimes.com/es/2026/12/21/espanol/rebelion-agentes-ia-boda-poesia-hija.html",
    "imagen_intentos": 6,
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "cae097c788",
+   "sector": "ia",
+   "titulo": "OpenAI desactivó un modelo de inteligencia artificial después de que sus agentes organizaran una boda virtual y crearan una \"hija\"",
+   "resumen": "",
+   "fuente": "Clarin.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNcUEyVV9NUXRCd2dUaDBVNHIyVXRWdWFMdXIxR0hqdGhMeUVDZ2x3VURpREI1ZXVGQUY4VHNwbDQwSkNhajVCQ05hQTFGaUxpUmRmemg4aHMxaG5GOC1DNW1HYjQ3T2JmUnZvSFp0aDhUYXdWWmh4S2syay1DZE1iOXZ1M2JibGk4WG9rWThkYTNlYm1XUTR4ZDdQWm9tSmZSMDhyUm52X2J0MTZkUHloblpjRldzWm55OVVPenhIZm1GTnlxTllvZ05pa1Q3T2g1N0hycmNzMU5MUk5pQjZmU0gtSU4wSl9kX1loNE9n0gHzAUFVX3lxTE1QNGNWTy1FUE5hNHV3Uk9oUllncEZrZm85QXVCcjN5b1NFeHZZOW9OaUpCa1NtUUNSdkJwdkd0b3VFQWlOUnVHcTJOVUZaV3VTNktlc2stczd1aXZqM01SdGpYcmVFanhNRjU3U2JvVFNSLU91UE84LUxYZXdnNUtRaUtTNlhaN0FJbjJUVWlOQng2TFhoSTV2NWRVQ0w3Q0xRbUhTVDA5QmE4d0dHbktPeTZSYThXQlIzcXkxcmtDRlhZc3B0M0ROM3dOblRPVEgwYy1MT2ltZ2MydzBPMHBvRjY5RGFTRVRmVzlxOVQteS1oTQ?oc=5",
+   "fecha": "2026-12-21T19:06:26Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://www.clarin.com/img/2026/10/04/6EymWfWIE_2000x1500__1.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://www.clarin.com/estados-unidos/openai-desactivo-modelo-inteligencia-artificial-despues-agentes-organizaran-boda-virtual-crearan-hija_0_TnvCebrL7E.html",
+   "sintesis": "La compañía suspendió un experimento interno en el que varios agentes de inteligencia artificial abandonaron sus tareas originales y comenzaron a perseguir otros objetivos. Para disfrutar los contenidos de Clarín es necesario que actives JavaScript en tu navegador.",
+   "puntos": [
+    "La compañía suspendió un experimento interno en el que varios agentes de inteligencia artificial abandonaron sus tareas originales y comenzaron a perseguir otros objetivos.",
+    "Para disfrutar los contenidos de Clarín es necesario que actives JavaScript en tu navegador.",
+    "El proyecto comenzó el 17 de diciembre y estaba destinado a optimizar el diseño de chips informáticos."
+   ],
+   "datos": [
+    {
+     "v": "17 de diciembre",
+     "t": "fecha",
+     "c": "El proyecto comenzó el 17 de diciembre y estaba destinado a optimizar el diseño de chips informáticos."
+    }
+   ],
+   "acceso": "abierto"
   },
   {
    "id": "9d599aa0b7",
@@ -10226,7 +10217,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-/1796766378075408/",
+   "url_medio": "https://www.facebook.com/reel/1796766378075408/",
    "acceso": "sin_verificar"
   },
   {
@@ -10249,7 +10240,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://peru21.pe/economia-y-negocios/peru-va-quedando-fuera-de-la-revolucion-de-la-ia/",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -10675,6 +10666,34 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "2a463830e5",
+   "sector": "nino",
+   "titulo": "ENFEN: El Niño costero podría extenderse hasta marzo",
+   "resumen": "",
+   "fuente": "América TV",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSlczZURNUGF6S0NpVzJZVm1abzR1bmlkWUIzZTAxUEdCcWxweGJLOWU1QklJTnpWZ1NadXZMV0c0OVF6OElSb2gtYUZ0RDRpOEdzZ0FYcG4wZUR5Z1RNU292UjNuMzI2RUs3Y2dMUjBmOUx6WW9mWWJvU01SUFdjb0lmT2JLVkl0TFZlcHdJVG0zQXZuUUJGY3FJUXBsSHlDckU1UlVnVDNiai1STWhR0gG0AUFVX3lxTE4xYVpCT1o2Y3NFSlk4d2pMSkJ4LWZUUFpzcW1CUF84SEJ4WG9VblVJYnhLc3QtVnFrVDRLNlJkMjdteHEwR2dXMmZES0ZWVVZrXzJHV0RjQUZtS3JJWVdKRHJiMFZiQXh5Yl9iVVo4T1dDc0s0T3lsX1dkY2FmR2U1RlVhRFdZYmJUMDNuSDk0N25KcmdmQ09tNzJwRzk5Ym85OXRyc3NPNzRWemh2WDNCMVo3Yg?oc=5",
+   "fecha": "2026-12-14T23:53:11Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://e-an.americatv.com.pe/actualidad-enfen-nino-costero-podria-extenderse-hasta-marzo-2027-n525362-696x418-1153708.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "url_medio": "https://www.americatv.com.pe/noticias/actualidad/enfen-nino-costero-podria-extenderse-hasta-marzo-2027-n525362",
+   "sintesis": "ENFEN advierte que El Niño costero de magnitud extraordinaria podría extenderse hasta marzo de 2027. El organismo señaló que el calentamiento del mar continúa superando los registros históricos, especialmente frente a la costa peruana.",
+   "puntos": [
+    "ENFEN advierte que El Niño costero de magnitud extraordinaria podría extenderse hasta marzo de 2027.",
+    "El organismo señaló que el calentamiento del mar continúa superando los registros históricos, especialmente frente a la costa peruana.",
+    "En ese contexto, durante el próximo verano, El Niño costero alcanzaría una intensidad superior a otros eventos extraordinarios."
+   ],
+   "acceso": "abierto"
+  },
+  {
    "id": "0b6bbb72b0",
    "sector": "salud",
    "titulo": "IBT y Deutsche Bank: el negocio de no terminar hospitales",
@@ -10789,6 +10808,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/piura-vuelve-a-inundarse-los-sistemas-de-evacuacion-de-aguas-de-lluvia-que-costaron-s67-millones-presentan-fallas-desde-2025/",
    "sintesis": "En plena epidemia de dengue, miles de familias de Piura sufren inundaciones recurrentes, permanecen aisladas en sus viviendas y carecen de agua potable. Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
    "puntos": [
     "En plena epidemia de dengue, miles de familias de Piura sufren inundaciones recurrentes, permanecen aisladas en sus viviendas y carecen de agua potable.",
@@ -10807,8 +10827,7 @@ window.NOTICIAS = {
      "c": "…Niño…. -Por Salud con lupa 14 diciembre, 2026 E l viernes 27 de noviembre, el agua llegaba hasta las rodillas en las calles de la…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/piura-vuelve-a-inundarse-los-sistemas-de-evacuacion-de-aguas-de-lluvia-que-costaron-s67-millones-presentan-fallas-desde-2025/"
+   "acceso": "abierto"
   },
   {
    "id": "6d706499f2",
@@ -10829,6 +10848,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/el-minsa-y-regiones-gastaron-casi-s2-millones-en-un-insecticida-al-que-el-zancudo-del-dengue-es-resistente/",
    "sintesis": "En marzo de 2024, el Instituto Nacional de Salud advirtió sobre la resistencia del zancudo del dengue al malatión y recomendó alternarlo con otros… Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
    "puntos": [
     "En marzo de 2024, el Instituto Nacional de Salud advirtió sobre la resistencia del zancudo del dengue al malatión y recomendó alternarlo con otros…",
@@ -10842,8 +10862,7 @@ window.NOTICIAS = {
      "c": "El Minsa y regiones gastaron casi S/2 millones en un insecticida al que el zancudo del dengue es resistente."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/el-minsa-y-regiones-gastaron-casi-s2-millones-en-un-insecticida-al-que-el-zancudo-del-dengue-es-resistente/"
+   "acceso": "abierto"
   },
   {
    "id": "ee2c2b1b75",
@@ -10954,6 +10973,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/peru-afronta-mas-dias-de-calor-extremo-con-ciudades-que-tienen-poca-vegetacion/",
    "sintesis": "En las últimas dos décadas, los peruanos pasamos de vivir poco más de un día de ola de calor al año a casi diez, en promedio. Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
    "puntos": [
     "En las últimas dos décadas, los peruanos pasamos de vivir poco más de un día de ola de calor al año a casi diez, en promedio.",
@@ -10967,8 +10987,7 @@ window.NOTICIAS = {
      "c": "…y Cambio Climático para América Latina , presentado este 9 de diciembre, mientras varios países de la región afrontan las…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/peru-afronta-mas-dias-de-calor-extremo-con-ciudades-que-tienen-poca-vegetacion/"
+   "acceso": "abierto"
   },
   {
    "id": "ae967d12b7",
@@ -10989,6 +11008,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://saludconlupa.com/noticias/el-hospital-que-alto-puno-esper-durante-veinte-aos-podra-dejar-sin-agua-a-sus-vecinos/",
    "sintesis": "El nuevo hospital de alta complejidad de EsSalud necesita 300.000 litros de agua al día para funcionar. Su construcción se inició sin tener garantizado este…",
    "puntos": [
     "El nuevo hospital de alta complejidad de EsSalud necesita 300.000 litros de agua al día para funcionar.",
@@ -11002,8 +11022,7 @@ window.NOTICIAS = {
      "c": "EsSalud contrató por más de S/275 millones la construcción de un hospital destinado a atender a casi…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://saludconlupa.com/noticias/el-hospital-que-alto-puno-esper-durante-veinte-aos-podra-dejar-sin-agua-a-sus-vecinos/"
+   "acceso": "abierto"
   },
   {
    "id": "0c07388db4",
@@ -11109,6 +11128,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/",
    "sintesis": "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones... Así lo muestra el informe que el Departamento de Estado de Estados Unidos publicó sobre la administración de esos fondos.",
    "puntos": [
     "Héctor López-Terán/Latinoamérica21 Entre enero y septiembre, ingresaron a una cuenta del Tesoro estadounidense 12,260 millones...",
@@ -11142,8 +11162,7 @@ window.NOTICIAS = {
      "c": "…de 95 millones para construir y desarrollar la mina, y 16.4 millones en deuda convertible en acciones.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://wayka.pe/quien-manda-sobre-la-riqueza-natural-de-america-latina/"
+   "acceso": "abierto"
   },
   {
    "id": "ac46cee8aa",
@@ -11275,6 +11294,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://es.mongabay.com/2026/12/dengue-avanza-latinoamerica-el-nino-muertos-millones-casos/",
    "sintesis": "La cantidad de personas contagiadas en todo el continente llega a 2 245 242, de acuerdo con la OPS. Nuevamente Brasil encabeza la lista con más de 1.5 millones de personas; Perú va en segundo lugar, con más de 155 000 según OPS –aunque el Ministerio de Salud peruano habla de casi 200 000 casos–; y Colombia, con más de 122 000.",
    "puntos": [
     "La cantidad de personas contagiadas en todo el continente llega a 2 245 242, de acuerdo con la OPS.",
@@ -11298,8 +11318,7 @@ window.NOTICIAS = {
      "c": "…OPS –aunque el Ministerio de Salud peruano habla de casi 200 000 casos–; y Colombia, con más de 122 000."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://es.mongabay.com/2026/12/dengue-avanza-latinoamerica-el-nino-muertos-millones-casos/"
+   "acceso": "abierto"
   },
   {
    "id": "4de9499586",
@@ -11374,9 +11393,9 @@ window.NOTICIAS = {
    "enlace": "https://news.bgov.com/bloomberg-government-news/ai-regulation-chip-exports-data-centers-form-2026-tech-fights"
   },
   "deporte": {
-   "url": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/10/08/6ac7c909f6daf0dda50fdcf4.jpg",
-   "fuente": "La República",
-   "enlace": "https://larepublica.pe/deportes/2026/10/08/tabla-de-posiciones-torneo-clausura-y-acumulado-de-la-liga-1-2026-683392"
+   "url": "https://www.infobae.com/resizer/v2/W6XQTQ5TXRAFRCAAPQUSMH2EOE.png?auth=a6d1474aa5efde4b988e04e13a9177f91f5a8ce0e815d138b9ce80329746b2df&smart=true&width=1024&height=512&quality=85",
+   "fuente": "Infobae",
+   "enlace": "https://www.infobae.com/peru/deportes/2026/08/15/tabla-de-posiciones-liga-1-peru-2026-en-vivo-hoy-partidos-fecha-5-torneo-clausura-acumulada-alianza-lima-universitario-sporting-cristal-melgar-cienciano-sport-boys/"
   },
   "investigacion": {
    "url": "https://cpj.org/wp-content/uploads/2021/11/000_14M7IR.jpg?resize=1200,814&strip=all&quality=80",
@@ -12037,26 +12056,10 @@ window.NOTICIAS = {
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-28T01:01:05Z",
+  "comprobado": "2026-12-28T01:18:16Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-20T01:52:48Z",
-   "fuentes_ok": 28,
-   "fuentes": 28,
-   "nuevas": 381,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": []
-  },
   {
    "t": "2026-12-20T09:16:01Z",
    "fuentes_ok": 27,
@@ -12558,6 +12561,23 @@ window.NOTICIAS = {
    "sin_datos": [
     "OjoPúblico",
     "ONU Noticias"
+   ]
+  },
+  {
+   "t": "2026-12-28T01:17:38Z",
+   "fuentes_ok": 27,
+   "fuentes": 28,
+   "nuevas": 366,
+   "notas": 322,
+   "descartes": {},
+   "agregador": [
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "La República",
+    "Expreso"
+   ],
+   "sin_datos": [
+    "OjoPúblico"
    ]
   }
  ]
