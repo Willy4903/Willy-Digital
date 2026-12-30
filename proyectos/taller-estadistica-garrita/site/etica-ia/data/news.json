@@ -1,12 +1,24 @@
 {
- "checked": "2026-12-30T20:48:22.935894+00:00",
+ "checked": "2026-12-30T22:20:13.922693+00:00",
  "changes": {
-  "checked": "2026-12-30T20:48:22.935894+00:00",
-  "baseline": "2026-12-30T20:41:13.546139+00:00",
+  "checked": "2026-12-30T22:20:13.922693+00:00",
+  "baseline": "2026-12-30T22:07:14.590766+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 3,
   "items": [
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+    "d": "2026-12-30T21:22:23+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
    {
     "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
@@ -17,18 +29,6 @@
     "src": "gestion-gn",
     "c": "etica",
     "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
-    "d": "2026-12-30T16:51:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
     "change": "revised"
    },
    {
@@ -46,12 +46,24 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-30T20:48:22.935894+00:00",
-  "baseline": "2026-12-30T20:41:13.546139+00:00",
+  "checked": "2026-12-30T22:20:13.922693+00:00",
+  "baseline": "2026-12-30T22:07:14.590766+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 3,
   "items": [
+   {
+    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+    "d": "2026-12-30T21:22:23+00:00",
+    "f": "Gestión",
+    "r": "Perú",
+    "s": "",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
+    "change": "revised"
+   },
    {
     "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
     "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
@@ -62,18 +74,6 @@
     "src": "gestion-gn",
     "c": "etica",
     "topic": "seguridad",
-    "change": "revised"
-   },
-   {
-    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
-    "d": "2026-12-30T16:51:00+00:00",
-    "f": "Gestión",
-    "r": "Perú",
-    "s": "",
-    "src": "gestion-gn",
-    "c": "uso",
-    "topic": "uso",
     "change": "revised"
    },
    {
@@ -90,8 +90,8 @@
    }
   ]
  },
- "updated": "2026-12-30T20:48:22.935894+00:00",
- "updated_lima": "30/12/2026 15:48",
+ "updated": "2026-12-30T22:20:13.922693+00:00",
+ "updated_lima": "30/12/2026 17:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -137,7 +137,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 10
+   "count": 11
   },
   {
    "id": "elcomercio",
@@ -167,7 +167,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Aelperuano.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 23
+   "count": 28
   },
   {
    "id": "gobpe",
@@ -177,7 +177,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "id": "infobae",
@@ -187,7 +187,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 9
+   "count": 7
   },
   {
    "id": "cepal",
@@ -262,6 +262,28 @@
  ],
  "items": [
   {
+   "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
+   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
+   "d": "2026-12-30T21:22:23+00:00",
+   "f": "Gestión",
+   "r": "Perú",
+   "s": "",
+   "src": "gestion-gn",
+   "c": "uso",
+   "topic": "uso"
+  },
+  {
+   "t": "Corte Suprema dicta regulación para el uso de inteligencia artificial en el Poder Judicial",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFhIdTJncWFULXdfLWdvOTNqQURrenhWaVBMcnUzVDhCM0tUWGlxN2xVcGw4UTYwUUVEeG9aenNMRDNtVTcyZllQd1k0NkN3SHhTR0dOYU9zYzhxSnI4bWVxREc3V1RNVzRvZmZYS0RBd2tzYkhzdS1XWlEzb0tIa2Q4VHJEZ0RlemJURnJRWGxxM19kMS0xcW5CLS1sM3dEUGJYOGtNWkFsVk1PTW9lUHpTLTdrUkllNzFYZEZuT3BMQWNuT2tPcWw2M2J5VGl3ZWc?oc=5",
+   "d": "2026-12-30T20:56:48+00:00",
+   "f": "Radio Camila TV",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
    "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYVY2VFFzQ0U2bldmVWM1NTFzXzVzek5GUkl3bm1iMERRZW0xdzNPM0wydTR3ZTBDb21EY0RTS3dWakRxSkRIdXFmMUstOFZSal81S2RNcm0tWGtoVXNBaU1OZGh0Tlc1SlE2RFJfOVNaQlBRYzhOWkNGWHFYZnpXM1lxdG1wXzh1WW9yWlJnLVBScWR5X0I2cHZ3ei04Nm1pbFVveWRTckVDVXBwN2pEenFZRk4zX0RRYm9tdHppbVFkTWtUYmxvZTd5b051NVpSQUZMc25scmtqMUlXb2c?oc=5",
    "d": "2026-12-30T17:28:38+00:00",
@@ -271,17 +293,6 @@
    "src": "gestion-gn",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
-   "d": "2026-12-30T16:51:00+00:00",
-   "f": "Gestión",
-   "r": "Perú",
-   "s": "",
-   "src": "gestion-gn",
-   "c": "uso",
-   "topic": "uso"
   },
   {
    "t": "¿Quién es Alexandr Wang, el jefe de IA de Meta que llamó “estúpidos” a los humanos y predice que la tecnología los reemplazará?",
@@ -3120,17 +3131,6 @@
    "src": "privacidad-pe",
    "c": "etica",
    "topic": "seguridad"
-  },
-  {
-   "t": "CONSULTORÍA EN POLÍTICAS, ESTRATEGIAS Y DIDÁCTICAS EN EDUCACIÓN, TECNOLOGÍAS DIGITALES E IA",
-   "u": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQaDFZSWhCc0loNEF0YlRqa3pKWmtGVXBTZThNUWF0SnZ2ZFR0MnpIUDJ6T0JkZ0FEamcwa0d4Ukhpc3VWaEFFOTcyVEtIN2h5WXVjTjVpVmNXY29jMDR4LV9QUGJsZ2M5OFJVNnNQa2RaU18wMF9rMFFvNlZMaV9VSGM1NTcxOVdxSTR4V1czeWhGb0VsRW5Pd19yS3JhMnR2Mm5lMUJaNVIzNzctb3NCQ1IxdGdZNW5ENHBJRXpCTXA2RzFyc3dvN1NBZldMYTZpUlEyRmlSZm4zZUVHSXhpQkFFdlFuTE40U2h2WmpkbEpubncxMnZLd0JPYjBEX0FUZTZoYURR?oc=5",
-   "d": "2026-11-30T21:06:46+00:00",
-   "f": "Careers UNESCO",
-   "r": "Mundo",
-   "s": "",
-   "src": "unesco",
-   "c": "uso",
-   "topic": "uso"
   }
  ]
 }
