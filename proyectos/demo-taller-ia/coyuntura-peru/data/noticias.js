@@ -1,270 +1,574 @@
 /* Generado por scripts/actualizar_noticias.py (GitHub Actions, cada 2 horas, hora de Lima). No editar a mano. */
 window.NOTICIAS = {
- "generado": "2026-12-30T07:17:34Z",
+ "generado": "2026-12-30T09:18:00Z",
  "modo": "automatico",
  "estado_fuentes": {
   "IDL-Reporteros": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.idl-reporteros.pe/feed/",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 9,
    "ultima_nota": "2026-12-18T23:01:10Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "OjoPúblico": {
    "ok": false,
    "procedencia": "sin datos",
    "error": "HTTPError: HTTP Error 404: Not Found",
-   "error_respaldo": "respuesta válida pero sin notas recientes",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "error_respaldo": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
    "ultimo_ok": "2026-12-25T16:31:40Z",
    "ultima_nota": "2026-12-18T17:40:47Z"
   },
   "Convoca": {
-   "ok": true,
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url": "https://news.google.com/rss/search?q=site:convoca.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 4,
-   "ultima_nota": "2026-12-29T21:53:57Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "error_respaldo": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-29T21:53:57Z"
   },
   "Hildebrandt en sus trece": {
-   "ok": true,
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url": "https://news.google.com/rss/search?q=site:hildebrandtensustrece.com+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 15,
-   "ultima_nota": "2026-12-29T04:23:45Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "error_respaldo": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-29T04:23:45Z"
   },
   "Wayka": {
-   "ok": true,
-   "procedencia": "directa",
-   "url": "https://wayka.pe/feed/",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 4,
-   "ultima_nota": "2026-12-16T18:37:56Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 415: Unsupported Media Type",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-16T18:37:56Z"
   },
   "La Mula": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.lamula.pe/feed/",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-29T18:00:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Salud con Lupa": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://saludconlupa.com/feed/",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-29T17:27:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Mongabay Latam": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://es.mongabay.com/feed/",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": null,
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Caretas": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://caretas.pe/feed/",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-30T00:39:06Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Agencia Andina": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://andina.pe/agencia/rss.aspx",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
-   "ultima_nota": "2026-12-30T05:09:12Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultima_nota": "2026-12-30T08:00:00Z",
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "El Comercio": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elcomercio.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-29T20:10:12Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Gestión": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
-   "ultima_nota": "2026-12-30T07:00:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultima_nota": "2026-12-30T08:00:00Z",
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "La República": {
-   "ok": true,
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url": "https://news.google.com/rss/search?q=site:larepublica.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 15,
-   "ultima_nota": "2026-12-29T06:12:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "error_respaldo": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-29T06:12:00Z"
   },
   "RPP": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rpp.pe/feed",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
-   "ultima_nota": "2026-12-30T05:37:42Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultima_nota": "2026-12-30T09:00:45Z",
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Infobae Perú": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/peru/",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
-   "ultima_nota": "2026-12-30T06:45:37Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultima_nota": "2026-12-30T07:53:49Z",
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Expreso": {
-   "ok": true,
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url": "https://news.google.com/rss/search?q=site:expreso.com.pe+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "error_directo": "HTTPError: HTTP Error 404: Not Found",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 15,
-   "ultima_nota": "2026-12-30T00:20:52Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 404: Not Found",
+   "error_respaldo": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-30T00:20:52Z"
   },
   "El Búho": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://elbuho.pe/feed/",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-29T23:20:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "BBC Mundo": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-30T04:58:22Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "DW Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://rss.dw.com/xml/rss-sp-all",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
-   "ultima_nota": "2026-12-30T03:58:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultima_nota": "2026-12-30T08:49:00Z",
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "El País América": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-30T06:51:40Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "France 24 Español": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.france24.com/es/rss",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-30T01:46:09Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "ONU Noticias": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://news.un.org/feed/subscribe/es/news/all/rss.xml",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-29T12:00:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "The New York Times en Español": {
-   "ok": true,
-   "procedencia": "directa",
-   "url": "https://news.google.com/rss/search?q=site:nytimes.com/es+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 15,
-   "ultima_nota": "2026-12-29T22:15:00Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-29T22:15:00Z"
   },
   "The Guardian": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.theguardian.com/world/rss",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
-   "ultima_nota": "2026-12-30T06:05:02Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultima_nota": "2026-12-30T09:04:28Z",
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "The New Yorker": {
    "ok": true,
    "procedencia": "directa",
    "url": "https://www.newyorker.com/feed/everything",
-   "comprobado": "2026-12-30T07:17:34Z",
+   "comprobado": "2026-12-30T09:18:00Z",
    "n": 15,
    "ultima_nota": "2026-12-29T20:24:40Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ultimo_ok": "2026-12-30T09:18:00Z"
   },
   "Google Noticias · IA en el Perú": {
-   "ok": true,
-   "procedencia": "directa",
-   "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+Per%C3%BA+when:7d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 15,
-   "ultima_nota": "2026-12-29T19:28:59Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-29T19:28:59Z"
   },
   "Google Noticias · El Niño": {
-   "ok": true,
-   "procedencia": "directa",
-   "url": "https://news.google.com/rss/search?q=%22Fen%C3%B3meno+El+Ni%C3%B1o%22+OR+%22Ni%C3%B1o+costero%22+ENFEN+when:14d&hl=es-419&gl=PE&ceid=PE:es-419",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 15,
-   "ultima_nota": "2026-12-28T16:47:38Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-28T16:47:38Z"
   },
   "Google Noticias · IA en el mundo": {
-   "ok": true,
-   "procedencia": "directa",
-   "url": "https://news.google.com/rss/search?q=%22inteligencia+artificial%22+(OpenAI+OR+Anthropic+OR+Google+OR+regulaci%C3%B3n+OR+NVIDIA)+when:7d&hl=es-419&gl=US&ceid=US:es-419",
-   "comprobado": "2026-12-30T07:17:34Z",
-   "n": 15,
-   "ultima_nota": "2026-12-30T03:14:18Z",
-   "ultimo_ok": "2026-12-30T07:17:34Z"
+   "ok": false,
+   "procedencia": "sin datos",
+   "error": "HTTPError: HTTP Error 503: Service Unavailable",
+   "comprobado": "2026-12-30T09:18:00Z",
+   "ultimo_ok": "2026-12-30T07:17:34Z",
+   "ultima_nota": "2026-12-30T03:14:18Z"
   }
  },
  "items": [
+  {
+   "id": "b619b5f366",
+   "sector": "mundo",
+   "titulo": "Trump afirma que Rubio mantuvo “buenas conversaciones” con Cuba mientras el mundo advierte contra nuevos ataques – actualizaciones en vivo",
+   "resumen": "El presidente de EE.UU. no dio más detalles de las conversaciones mientras recibía a líderes latinoamericanos y sugirió que las armas de Cuba podrían haber venido de Irán. EE.UU. aislado mientras los miembros del consejo de seguridad de la ONU condenan el ataque a Cuba \"Muy básico y bastante antiguo\": imágenes de supuestos drones cubanos dejan a los expertos...",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+   "fecha": "2026-12-30T09:04:28Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&quality=85&auto=format&fit=max&s=149ce55087f8c3f9bed087e4a3480108",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Trump claims Rubio held ‘good talks’ with Cuba as world warns against fresh strikes – live updates",
+   "traducido": true,
+   "sintesis": "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran ‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
+   "puntos": [
+    "US president gave no more details of talks as he hosted Latin American leaders and suggested Cuba’s weapons could have come from Iran",
+    "‘Very basic and pretty old’: images of alleged Cuban drones leave experts sceptical over threat to US",
+    "Experts and officials question what’s next after Trump’s strikes on Cuba"
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates"
+  },
+  {
+   "id": "498d62aec2",
+   "sector": "coyuntura",
+   "titulo": "SENAMHI: Pronóstico del clima hoy miércoles 30 de diciembre 2026",
+   "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+   "fuente": "RPP",
+   "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-miercoles-30-de-diciembre-2026-noticia-1724937",
+   "fecha": "2026-12-30T09:00:45Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://f.rpp-noticias.io/2025/12/03/213221_1818086.jpg?imgdimension=look",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado. ¿Cómo es el clima en el Perú y cuál sería el mejor por regiones?",
+   "puntos": [
+    "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+    "¿Cómo es el clima en el Perú y cuál sería el mejor por regiones?",
+    "El clima en el Perú es altamente diverso debido a su geografía, que incluye costa, sierra y selva, además de la influencia de la Cordillera de los Andes y la corriente de Humboldt."
+   ],
+   "datos": [
+    {
+     "v": "88%",
+     "t": "porcentaje",
+     "c": "30°/25° Humedad 88% Índice UV 0 / Bajo Viento 19 km/h Arequipa Actualizado 4:00 am hora Perú 15° Mayormente despejado Día 22° • Noche 17°."
+    },
+    {
+     "v": "67%",
+     "t": "porcentaje",
+     "c": "23°/14° Humedad 67% Índice UV 0 / Bajo Viento 6 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "19 km",
+     "t": "cantidad",
+     "c": "30°/25° Humedad 88% Índice UV 0 / Bajo Viento 19 km/h Arequipa Actualizado 4:00 am hora Perú 15° Mayormente despejado Día 22° • Noche 17°."
+    },
+    {
+     "v": "6 km",
+     "t": "cantidad",
+     "c": "23°/14° Humedad 67% Índice UV 0 / Bajo Viento 6 km/h Trujillo Actualizado 4:00 am hora Perú 27° Nublado Día 29° • Noche 28°"
+    },
+    {
+     "v": "30 de diciembre",
+     "t": "fecha",
+     "c": "SENAMHI: Pronóstico del clima hoy miércoles 30 de diciembre 2026."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-miercoles-30-de-diciembre-2026-noticia-1724937"
+  },
+  {
+   "id": "f551293d04",
+   "sector": "mundo",
+   "titulo": "Tragedia en Leverkusen: derrumbe de edificio deja ocho muertos",
+   "resumen": "Los equipos de rescate han recuperado ocho cadáveres entre los escombros de un edificio de Leverkusen. La Fiscalía investiga a un residente de 56 años por su posible implicación en la explosión.",
+   "fuente": "DW Español",
+   "url": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-30T08:49:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://static.dw.com/image/80318483_6.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Los equipos de rescate han recuperado ocho cadáveres entre los escombros de un edificio de Leverkusen. La Fiscalía investiga a un residente de 56 años por su posible implicación en la explosión.",
+   "puntos": [
+    "Los equipos de rescate han recuperado ocho cadáveres entre los escombros de un edificio de Leverkusen.",
+    "La Fiscalía investiga a un residente de 56 años por su posible implicación en la explosión.",
+    "Los bomberos confirmaron el miércoles 30 de diciembre de 2026 que ya no hay personas oficialmente desaparecidas , aunque no descartan que pueda haber más víctimas bajo las ruinas."
+   ],
+   "datos": [
+    {
+     "v": "56 años",
+     "t": "cantidad",
+     "c": "La Fiscalía investiga a un residente de 56 años por su posible implicación en la explosión.."
+    },
+    {
+     "v": "30 de diciembre de 2026",
+     "t": "fecha",
+     "c": "Los bomberos confirmaron el miércoles 30 de diciembre de 2026 que ya no hay personas oficialmente desaparecidas , aunque…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.dw.com/es/tragedia-en-leverkusen-derrumbe-de-edificio-deja-ocho-muertos/a-80318848"
+  },
+  {
+   "id": "b87201cd10",
+   "sector": "mundo",
+   "titulo": "El “sueño febril” de Trump de hacer de Cuba una segunda Venezuela fracasará, dicen expertos",
+   "resumen": "John Feeley y otros dicen que políticas e historias profundamente diferentes hacen improbable la perspectiva de un 'Delcy cubano'. El \"sueño de la fiebre tropical\" de Donald Trump de convertir a Cuba en una segunda Venezuela se hundirá, dijo uno de los principales ex expertos en América Latina del Departamento de Estado de Estados Unidos...",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert",
+   "fecha": "2026-12-30T08:00:13Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/91bd0334fe780f46d8e4dcfbf9db5a2fae04b42e/399_0_4001_3200/master/4001.jpg?width=140&quality=85&auto=format&fit=max&s=23475913cbb546082e667768ded0ca65",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Trump’s ‘fever dream’ of making Cuba a second Venezuela will fail, experts say",
+   "traducido": true,
+   "sintesis": "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted.",
+   "puntos": [
+    "John Feeley and others say profoundly different politics and histories make prospect of a ‘Cuban Delcy’ unlikely",
+    "Donald Trump’s “tropical fever dream” of turning Cuba into a second Venezuela will founder, one of the US state department’s top former Latin America experts has predicted.",
+    "The US president captured Venezuela’s leader, Nicolás Maduro, and took control of its oil reserves in his brief invasion of the South American country on 3 January 2026."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/2026/dec/30/donald-trump-fever-dream-cuba-former-latin-america-expert"
+  },
+  {
+   "id": "87701393ce",
+   "sector": "economia",
+   "titulo": "Adex: exportaciones peruanas de lencería crecieron 23.4% entre enero y octubre",
+   "resumen": "Las exportaciones peruanas de lencería alcanzaron los 5 millones 888,000 dólares entre enero y octubre del 2026, lo que representó un crecimiento de 23.4% respecto al mismo periodo del año anterior, cuando sumaron 4 millones 772,000 dólares, informó la Gerencia de Manufacturas…",
+   "fuente": "Agencia Andina",
+   "url": "https://andina.pe/agencia/noticia-adex-exportaciones-peruanas-lenceria-crecieron-234-entre-enero-y-octubre-1105528.aspx",
+   "fecha": "2026-12-30T08:00:00Z",
+   "tipo": "estatal",
+   "genero": "noticia",
+   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/29/001343851W.webp",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Las exportaciones peruanas de lencería alcanzaron los 5 millones 888,000 dólares entre enero y octubre del 2026, lo que representó un crecimiento de 23.4% respecto al mismo periodo del año anterior, cuando sumaron 4 millones 772,000 dólares, informó la Gerencia de Manufacturas…",
+   "puntos": [
+    "Las exportaciones peruanas de lencería alcanzaron los 5 millones 888,000 dólares entre enero y octubre del 2026, lo que representó un crecimiento de 23.4% respecto al mismo periodo del año anterior, cuando sumaron 4 millones 772,000 dólares, informó la Gerencia de Manufacturas…"
+   ],
+   "datos": [
+    {
+     "v": "23.4%",
+     "t": "porcentaje",
+     "c": "Adex: exportaciones peruanas de lencería crecieron 23.4% entre enero y octubre."
+    },
+    {
+     "v": "5 millones",
+     "t": "escala",
+     "c": "Las exportaciones peruanas de lencería alcanzaron los 5 millones 888,000 dólares entre enero y octubre del 2026, lo que…"
+    },
+    {
+     "v": "4 millones",
+     "t": "escala",
+     "c": "…respecto al mismo periodo del año anterior, cuando sumaron 4 millones 772,000 dólares, informó la Gerencia de Manufacturas…"
+    },
+    {
+     "v": "888,000 dólares",
+     "t": "cantidad",
+     "c": "…peruanas de lencería alcanzaron los 5 millones 888,000 dólares entre enero y octubre del 2026, lo que representó un…"
+    },
+    {
+     "v": "772,000 dólares",
+     "t": "cantidad",
+     "c": "…mismo periodo del año anterior, cuando sumaron 4 millones 772,000 dólares, informó la Gerencia de Manufacturas…"
+    }
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://andina.pe/agencia/noticia-adex-exportaciones-peruanas-lenceria-crecieron-234-entre-enero-y-octubre-1105528.aspx"
+  },
+  {
+   "id": "410861b8f7",
+   "sector": "salud",
+   "titulo": "Certificación de producción de medicamentos: 120 laboratorios extranjeros aún no lo tienen",
+   "resumen": "según datos oficiales de la Dirección General de Medicamentos, Insumos y Drogas (DIGEMID); a noviembre del año en curso son 120 laboratorios extranjeros los que no han obtenido la certificación de Buenas Prácticas de Manufactura (BPM) para determinadas plantas o áreas de…",
+   "fuente": "Gestión",
+   "url": "https://gestion.pe/peru/certificacion-de-produccion-de-medicamentos-120-laboratorios-extranjeros-aun-no-lo-tienen-noticia/",
+   "fecha": "2026-12-30T08:00:00Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://gestion.pe/resizer/v2/5LVDGBEADRFJ5KY3VC6JNJLSXA.jpg?auth=ac8ad690555f09c2dc8d4f3fcd4efc6de9bcd72c7c1690c84c802925fc1a3939&smart=true&width=1200&height=800",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/certificacion-de-produccion-de-medicamentos-120-laboratorios-extranjeros-aun-no-lo-tienen-noticia/",
+   "sintesis": "según datos oficiales de la Dirección General de Medicamentos, Insumos y Drogas (DIGEMID); a noviembre del año en curso son 120 laboratorios extranjeros los que no han obtenido la certificación de Buenas Prácticas de Manufactura (BPM) para determinadas plantas o áreas de…",
+   "puntos": [
+    "según datos oficiales de la Dirección General de Medicamentos, Insumos y Drogas (DIGEMID); a noviembre del año en curso son 120 laboratorios extranjeros los que no han obtenido la certificación de Buenas Prácticas de Manufactura (BPM) para determinadas plantas o áreas de…"
+   ],
+   "acceso": "restringido"
+  },
+  {
+   "id": "4a6602f0db",
+   "sector": "coyuntura",
+   "titulo": "Resultados de la Kábala de este martes 29 de diciembre: ganadores del último sorteo",
+   "resumen": "¿Se rompió el pozo millonario este martes? Averigüe si fue el afortunado ganador del premio mayor",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/30/resultados-de-la-kabala-de-este-martes-29-de-diciembre-ganadores-del-ultimo-sorteo/",
+   "fecha": "2026-12-30T07:53:49Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/2U26JAHABFASFJEYB6GM4R6MUA.jpg?auth=d87935a2718fd6e6000493d68cfc0783ef8a5ec61e6cb43c79e9dd479a34ce8e&smart=true&width=1455&height=759",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/30/resultados-de-la-kabala-de-este-martes-29-de-diciembre-ganadores-del-ultimo-sorteo/",
+   "sintesis": "¿Se rompió el pozo millonario este martes? Averigüe si fue el afortunado ganador del premio mayor",
+   "puntos": [
+    "¿Se rompió el pozo millonario este martes?",
+    "Averigüe si fue el afortunado ganador del premio mayor",
+    "Kábala realiza tres sorteos a la semana, los martes, jueves y sábados. (Infobae/Jovani Pérez) 30 Dic, 2026 12:46 a. m."
+   ],
+   "datos": [
+    {
+     "v": "30 días",
+     "t": "cantidad",
+     "c": "…calendario estipulado para reclamar los premios de Kábala: 30 días si el premio es mayor a los 5.000 soles y menor al millón…"
+    },
+    {
+     "v": "5.000 soles",
+     "t": "cantidad",
+     "c": "…los premios de Kábala: 30 días si el premio es mayor a los 5.000 soles y menor al millón de soles."
+    },
+    {
+     "v": "90 días",
+     "t": "cantidad",
+     "c": "90 días si el premio es mayor al millón de soles."
+    },
+    {
+     "v": "180 días",
+     "t": "cantidad",
+     "c": "180 días si el premio es menor a los 5.000 soles."
+    },
+    {
+     "v": "29 de diciembre",
+     "t": "fecha",
+     "c": "Resultados de la Kábala de este martes 29 de diciembre: ganadores del último sorteo."
+    }
+   ],
+   "acceso": "abierto"
+  },
+  {
+   "id": "29d90dc0ff",
+   "sector": "coyuntura",
+   "titulo": "Samahara Lobatón y su curioso mensaje tras rumores de ruptura con Renato Rossini Jr.: “Hice lo mejor que pude con lo que sentía”",
+   "resumen": "Luego de que el periodista Samuel Suárez asegurara que la influencer y el hijo del actor decidieron poner fin a su relación tras dos meses juntos, la hija de Melissa Klug difundió un texto personal sobre los momentos difíciles que atravesó este año",
+   "fuente": "Infobae Perú",
+   "url": "https://www.infobae.com/peru/2026/12/30/samahara-lobaton-y-su-curioso-mensaje-tras-rumores-de-ruptura-con-renato-rossini-jr-hice-lo-mejor-que-pude-con-lo-que-sentia/",
+   "fecha": "2026-12-30T07:42:24Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://www.infobae.com/resizer/v2/7EG3S4KCXNG2FCP4PJAVH67GLE.jpg?auth=2d15cb80f41a1f957346510d51852553d57e077164bdf79a8a0fe2b992f893bd&smart=true&width=1920&height=1080",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "sintesis": "Luego de que el periodista Samuel Suárez asegurara que la influencer y el hijo del actor decidieron poner fin a su relación tras dos meses juntos, la hija de Melissa Klug difundió un texto personal sobre los momentos difíciles que atravesó este año En el programa Magaly TV La Firme, la conductora Magaly Medina entrevista en el set a Renato Rossini Jr. sobre el vínculo sentimental que mantiene con Samahara Lobatón.",
+   "puntos": [
+    "Luego de que el periodista Samuel Suárez asegurara que la influencer y el hijo del actor decidieron poner fin a su relación tras dos meses juntos, la hija de Melissa Klug difundió un texto personal sobre los momentos difíciles que atravesó este año",
+    "En el programa Magaly TV La Firme, la conductora Magaly Medina entrevista en el set a Renato Rossini Jr. sobre el vínculo sentimental que mantiene con Samahara Lobatón.",
+    "Durante la emisión televisiva, el invitado aborda los comentarios del público y explica la etapa actual en la que se encuentra su relación tras coincidir en un reality show."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.infobae.com/peru/2026/12/30/samahara-lobaton-y-su-curioso-mensaje-tras-rumores-de-ruptura-con-renato-rossini-jr-hice-lo-mejor-que-pude-con-lo-que-sentia/"
+  },
   {
    "id": "8c57dc41f7",
    "sector": "economia",
@@ -284,6 +588,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mundo/internacional/argentina-eleva-hasta-us500000-el-aporte-para-obtener-la-ciudadania-por-inversion-noticia/",
    "sintesis": "Argentina elevó los montos exigidos a los extranjeros que busquen obtener la ciudadanía mediante inversiones, al incrementar de US$350,000 a US$500,000 el aporte no reembolsable al Tesoro Nacional.",
    "puntos": [
     "Argentina elevó los montos exigidos a los extranjeros que busquen obtener la ciudadanía mediante inversiones, al incrementar de US$350,000 a US$500,000 el aporte no reembolsable al Tesoro Nacional."
@@ -300,14 +605,13 @@ window.NOTICIAS = {
      "c": "…la ciudadanía mediante inversiones, al incrementar de US$350,000 a US$500,000 el aporte no reembolsable al Tesoro Nacional."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mundo/internacional/argentina-eleva-hasta-us500000-el-aporte-para-obtener-la-ciudadania-por-inversion-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "a9eb5c146a",
    "sector": "mundo",
-   "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su ataque contra Cuba",
-   "resumen": "En una cita deslucida ante la ausencia de varios dirigentes de la región, el presidente de EE UU presume de sus maniobras y operaciones para controlar el hemisferio occidental: “Tenemos Groenlandia, tenemos Venezuela y están pasando otras muchas cosas”",
+   "titulo": "Trump se envuelve en el abrazo de la ultraderecha latinoamericana tras su criticado ataque contra Cuba",
+   "resumen": "En una deslucida cita a la que faltaron varios dirigentes de la región, el presidente estadounidense asegura que su Gobierno habla con los dirigentes de La Habana “cada día” tras el bombardeo",
    "fuente": "El País América",
    "url": "https://elpais.com/us/2026-12-30/trump-se-envuelve-en-el-abrazo-de-la-ultraderecha-latinoamericana-tras-su-ataque-contra-cuba.html",
    "fecha": "2026-12-30T06:51:40Z",
@@ -388,6 +692,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://www.infobae.com/peru/2026/12/30/magaly-medina-gana-juicio-a-charlene-castro-esposa-de-cuto-guadalupe-tras-ampay-archivan-querella-por-apelacion-la-fe-no-se-pierde/",
    "sintesis": "El tribunal rechazó por unanimidad la apelación de la expareja de Luis Guadalupe y ratificó el fallo emitido en diciembre de 2025, con lo que el expediente quedó archivado de manera definitiva Charlene Castro, esposa del ‘Cuto’ Guadalupe, se lucía sola en fiestas en Colombia | Magaly TV La Firme 30 Dic, 2026 01:43 a. m.",
    "puntos": [
     "El tribunal rechazó por unanimidad la apelación de la expareja de Luis Guadalupe y ratificó el fallo emitido en diciembre de 2025, con lo que el expediente quedó archivado de manera definitiva",
@@ -401,8 +706,7 @@ window.NOTICIAS = {
      "c": "La noticia salió a la luz este martes 29 de diciembre gracias a una publicación realizada por Gianfranco Pérez…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/30/magaly-medina-gana-juicio-a-charlene-castro-esposa-de-cuto-guadalupe-tras-ampay-archivan-querella-por-apelacion-la-fe-no-se-pierde/"
+   "acceso": "abierto"
   },
   {
    "id": "6843003c60",
@@ -423,6 +727,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/usa/hinojosa-llega-a-la-gobernacion-de-texas-que-puede-cambiar-con-la-ley-sb-8-para-los-migrantes-nnda-nnlt-noticia/",
    "sintesis": "El plazo para que los alguaciles firmaran acuerdos con ICE ya venció, y el cambio de gobierno llega en pocas semanas. Estas son las fechas clave y lo que está en juego.",
    "puntos": [
     "El plazo para que los alguaciles firmaran acuerdos con ICE ya venció, y el cambio de gobierno llega en pocas semanas.",
@@ -446,8 +751,7 @@ window.NOTICIAS = {
      "c": "Al 30 de noviembre, 17 de los 232 condados obligados no tenían acuerdo registrado con ICE."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/usa/hinojosa-llega-a-la-gobernacion-de-texas-que-puede-cambiar-con-la-ley-sb-8-para-los-migrantes-nnda-nnlt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "762137993d",
@@ -498,67 +802,42 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mundo/internacional/trump-advierte-a-cuba-que-estados-unidos-se-reserva-todas-las-opciones-para-defenderse-noticia/",
    "sintesis": "Por qué 2026 fue un año de extremos, según Financial Times El presidente estadounidense, Donald Trump, advirtió a Cuba que Washington se reserva “todas las opciones” para defenderse y reivindicó el uso de la fuerza militar en el continente, durante una reunión del Escudo de las…",
    "puntos": [
     "Por qué 2026 fue un año de extremos, según Financial Times El presidente estadounidense, Donald Trump, advirtió a Cuba que Washington se reserva “todas las opciones” para defenderse y reivindicó el uso de la fuerza militar en el continente, durante una reunión del Escudo de las…"
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mundo/internacional/trump-advierte-a-cuba-que-estados-unidos-se-reserva-todas-las-opciones-para-defenderse-noticia/"
+   "acceso": "restringido"
   },
   {
-   "id": "4a6602f0db",
-   "sector": "coyuntura",
-   "titulo": "Resultados de la Kábala de este martes 29 de diciembre: ganadores del último sorteo",
-   "resumen": "¿Se rompió el pozo millonario este martes? Averigüe si fue el afortunado ganador del premio mayor",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/30/resultados-de-la-kabala-de-este-martes-29-de-diciembre-ganadores-del-ultimo-sorteo/",
-   "fecha": "2026-12-30T05:46:04Z",
-   "tipo": "comercial",
+   "id": "34ad576b12",
+   "sector": "mundo",
+   "titulo": "Dune: La tercera parte se publica en China a pesar de la disputa por los comentarios del Dalai Lama",
+   "resumen": "Las primeras proyecciones se cancelaron después de que un diseñador de vestuario citara al líder espiritual tibetano como inspiración para una túnica usada por Timothée Chalamet. Las proyecciones en China de Dune: Part Three continuarán a partir del jueves, según mostraron un aviso oficial y las plataformas de venta de entradas, a pesar de la reciente…",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks",
+   "fecha": "2026-12-30T05:40:44Z",
+   "tipo": "internacional",
    "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/3GDAIF66HRGZ5OMMHWCTHET4M4.png?auth=11758beae35421f9845fee7d366cc0f60555acc906bb20240a61e557ff545ff5&smart=true&width=1920&height=1080",
+   "imagen": "https://i.guim.co.uk/img/media/c074a8d72827feb5482c5602a2db954809d6054a/678_0_6781_5425/master/6781.jpg?width=140&quality=85&auto=format&fit=max&s=a163ba0b8263ef8cd61920c392145ad6",
    "geografia": {
     "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "referencia_internacional_titulo"
    },
-   "ambito": "pendiente",
+   "ambito": "mundo",
    "procedencia": "directa",
-   "sintesis": "¿Se rompió el pozo millonario este martes? Averigüe si fue el afortunado ganador del premio mayor",
+   "titulo_original": "Dune: Part Three gets China release despite row over Dalai Lama remarks",
+   "traducido": true,
+   "sintesis": "Early screenings cancelled after the film’s costume designer cited the Dalai Lama as an inspiration for robe worn by lead actor Timothée Chalamet Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama.",
    "puntos": [
-    "¿Se rompió el pozo millonario este martes?",
-    "Averigüe si fue el afortunado ganador del premio mayor",
-    "Kábala realiza tres sorteos a la semana, los martes, jueves y sábados. (Infobae/Jovani Pérez) 30 Dic, 2026 12:46 a. m."
-   ],
-   "datos": [
-    {
-     "v": "30 días",
-     "t": "cantidad",
-     "c": "…calendario estipulado para reclamar los premios de Kábala: 30 días si el premio es mayor a los 5.000 soles y menor al millón…"
-    },
-    {
-     "v": "5.000 soles",
-     "t": "cantidad",
-     "c": "…los premios de Kábala: 30 días si el premio es mayor a los 5.000 soles y menor al millón de soles."
-    },
-    {
-     "v": "90 días",
-     "t": "cantidad",
-     "c": "90 días si el premio es mayor al millón de soles."
-    },
-    {
-     "v": "180 días",
-     "t": "cantidad",
-     "c": "180 días si el premio es menor a los 5.000 soles."
-    },
-    {
-     "v": "29 de diciembre",
-     "t": "fecha",
-     "c": "Resultados de la Kábala de este martes 29 de diciembre: ganadores del último sorteo."
-    }
+    "Early screenings cancelled after the film’s costume designer cited the Dalai Lama as an inspiration for robe worn by lead actor Timothée Chalamet",
+    "Screenings in China of Dune: Part Three will go ahead from Thursday, an official notice and ticket platforms showed, despite the recent cancellation of its local premiere after a row involving the Dalai Lama.",
+    "Earlier this month, the film’s costume designer was quoted as saying that a robe worn by lead actor Timothée Chalamet, who plays Paul Atreides, was inspired by a garment worn by the Tibetan spiritual leader."
    ],
    "acceso": "abierto",
-   "url_medio": "https://www.infobae.com/peru/2026/12/30/resultados-de-la-kabala-de-este-martes-29-de-diciembre-ganadores-del-ultimo-sorteo/"
+   "url_medio": "https://www.theguardian.com/world/2026/dec/30/dune-part-three-shows-china-despite-row-dalai-lama-remarks"
   },
   {
    "id": "cfd7dc558e",
@@ -579,6 +858,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/mundo/actualidad/donald-trump-utilizaremos-todos-los-medios-necesarios-para-impulsar-nuestra-nueva-y-reforzada-doctrina-monroe-noticia-1724934",
    "sintesis": "Desde su residencia de Mar-a-Lago, donde reunió a los integrantes del denominado Escudo de las Américas, Trump defendió la operación militar estadounidense contra instalaciones en Cuba y aseguró que Washington defenderá sus intereses y su visión de seguridad en el continente. El presidente de Estados Unidos, Donald Trump , reivindicó este martes una versión reforzada de la doctrina Monroe para justificar el uso de la fuerza militar en el continente y advirtió a Cuba que la paciencia de Washington \"no es ilimitada\", durante una reunión en Florida con mandatarios y representantes de catorce países latinoamericanos y caribeños que…",
    "puntos": [
     "Desde su residencia de Mar-a-Lago, donde reunió a los integrantes del denominado Escudo de las Américas, Trump defendió la operación militar estadounidense contra instalaciones en Cuba y aseguró que Washington defenderá sus intereses y su visión de seguridad en el continente.",
@@ -591,8 +871,7 @@ window.NOTICIAS = {
      "c": "…reivindicó la operación estadounidense en Venezuela del 3 de enero de 2026 y aseguró que Washington ha asumido el control del negocio…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/mundo/actualidad/donald-trump-utilizaremos-todos-los-medios-necesarios-para-impulsar-nuestra-nueva-y-reforzada-doctrina-monroe-noticia-1724934"
+   "acceso": "abierto"
   },
   {
    "id": "f0abf0cff2",
@@ -613,14 +892,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://rpp.pe/peru/piura/rio-piura-supero-umbral-rojo-con-mas-de-2-000-m3-s-mientras-lluvias-se-intensifican-en-diversas-zonas-de-la-region-noticia-1724933",
    "sintesis": "Ciudadanos informaron en el Rotafono que la ciudad de Chulucanas, provincia de Morropón, se registra desde las 10 de la noche una lluvia fuerte que ya ha anegado algunas calles. Diversos puntos de la región Piura registran una intensa lluvia desde aproximadamente las 10 de la noche.",
    "puntos": [
     "Ciudadanos informaron en el Rotafono que la ciudad de Chulucanas, provincia de Morropón, se registra desde las 10 de la noche una lluvia fuerte que ya ha anegado algunas calles.",
     "Diversos puntos de la región Piura registran una intensa lluvia desde aproximadamente las 10 de la noche.",
     "Ciudadanos comunicaron al Rotafono de RPP que, en la ciudad de Chulucanas, ubicada en la provincia de Morropón, la precipitación es muy fuerte y ha comenzado a anegar las calles."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://rpp.pe/peru/piura/rio-piura-supero-umbral-rojo-con-mas-de-2-000-m3-s-mientras-lluvias-se-intensifican-en-diversas-zonas-de-la-region-noticia-1724933"
+   "acceso": "abierto"
   },
   {
    "id": "2dee250b76",
@@ -707,6 +986,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mundo/internacional/corea-del-norte-habria-robado-us7000-millones-en-criptomonedas-segun-inteligencia-surcoreana-noticia/",
    "sintesis": "Corea del Norte habría obtenido un botín récord de US$7.000 millones mediante ataques informáticos contra empresas extranjeras de activos virtuales, entre ellas Binance, de acuerdo con un informe de la agencia de inteligencia de Corea del Sur.",
    "puntos": [
     "Corea del Norte habría obtenido un botín récord de US$7.000 millones mediante ataques informáticos contra empresas extranjeras de activos virtuales, entre ellas Binance, de acuerdo con un informe de la agencia de inteligencia de Corea del Sur."
@@ -718,8 +998,7 @@ window.NOTICIAS = {
      "c": "Corea del Norte habría robado US$7.000 millones en criptomonedas, según inteligencia surcoreana."
     }
    ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/mundo/internacional/corea-del-norte-habria-robado-us7000-millones-en-criptomonedas-segun-inteligencia-surcoreana-noticia/"
+   "acceso": "restringido"
   },
   {
    "id": "be4f427b4b",
@@ -794,6 +1073,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/usa/calendario-del-seguro-social-2027-encuentra-tu-fecha-de-pago-mes-por-mes-nnda-nnlt-noticia/",
    "sintesis": "Hay pagos que llegan antes de lo habitual y meses que pueden parecer distintos al resto. Revisa cuándo te toca cobrar el Seguro Social en 2027.",
    "puntos": [
     "Hay pagos que llegan antes de lo habitual y meses que pueden parecer distintos al resto.",
@@ -817,8 +1097,7 @@ window.NOTICIAS = {
      "c": "Los pagos de enero empiezan el 31 de diciembre de 2026, y el SSI se adelanta en tres meses del año.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/usa/calendario-del-seguro-social-2027-encuentra-tu-fecha-de-pago-mes-por-mes-nnda-nnlt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "0746f950e6",
@@ -867,14 +1146,14 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/management-empleo/vuelve-el-horario-de-verano-a-peru-en-el-congreso-proponen-adelantar-los-relojes-por-60-minutos-noticia/",
    "sintesis": "La medida busca generar ahorro en energía eléctrica, al aprovechar la luz del día por más tiempo, indica un proyecto de ley presentado en el Congreso de la República. El Perú podría volver a tener un horario de verano , donde se adelantan los relojes por 60 minutos.",
    "puntos": [
     "La medida busca generar ahorro en energía eléctrica, al aprovechar la luz del día por más tiempo, indica un proyecto de ley presentado en el Congreso de la República.",
     "El Perú podría volver a tener un horario de verano , donde se adelantan los relojes por 60 minutos.",
     "Cabe recordar que en el Perú se aplicó varias veces esta medida a lo largo del siglo pasado."
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/management-empleo/vuelve-el-horario-de-verano-a-peru-en-el-congreso-proponen-adelantar-los-relojes-por-60-minutos-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "1772134eac",
@@ -909,32 +1188,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "410861b8f7",
-   "sector": "salud",
-   "titulo": "Certificación de producción de medicamentos: 120 laboratorios extranjeros aún no lo tienen",
-   "resumen": "según datos oficiales de la Dirección General de Medicamentos, Insumos y Drogas (DIGEMID); a noviembre del año en curso son 120 laboratorios extranjeros los que no han obtenido la certificación de Buenas Prácticas de Manufactura (BPM) para determinadas plantas o áreas de…",
-   "fuente": "Gestión",
-   "url": "https://gestion.pe/peru/certificacion-de-produccion-de-medicamentos-120-laboratorios-extranjeros-aun-no-lo-tienen-noticia/",
-   "fecha": "2026-12-30T04:37:43Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://gestion.pe/resizer/v2/5LVDGBEADRFJ5KY3VC6JNJLSXA.jpg?auth=ac8ad690555f09c2dc8d4f3fcd4efc6de9bcd72c7c1690c84c802925fc1a3939&smart=true&width=1200&height=800",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "directa",
-   "sintesis": "según datos oficiales de la Dirección General de Medicamentos, Insumos y Drogas (DIGEMID); a noviembre del año en curso son 120 laboratorios extranjeros los que no han obtenido la certificación de Buenas Prácticas de Manufactura (BPM) para determinadas plantas o áreas de…",
-   "puntos": [
-    "según datos oficiales de la Dirección General de Medicamentos, Insumos y Drogas (DIGEMID); a noviembre del año en curso son 120 laboratorios extranjeros los que no han obtenido la certificación de Buenas Prácticas de Manufactura (BPM) para determinadas plantas o áreas de…"
-   ],
-   "acceso": "restringido",
-   "url_medio": "https://gestion.pe/peru/certificacion-de-produccion-de-medicamentos-120-laboratorios-extranjeros-aun-no-lo-tienen-noticia/"
   },
   {
    "id": "927accd864",
@@ -1018,6 +1271,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/respuestas/150-felicitaciones-bonitas-del-brindis-de-ano-nuevo-2027-para-dedicar-a-la-familia-y-amigos-saludos-especiales-mensajes-emotivos-y-buenos-deseos-nnda-nnrt-noticia/",
    "sintesis": "Recibe el 2027 con una felicitación sincera. Revisa saludos de Año Nuevo, mensajes de agradecimiento y buenos deseos para compartir.",
    "puntos": [
     "Recibe el 2027 con una felicitación sincera.",
@@ -1031,8 +1285,7 @@ window.NOTICIAS = {
      "c": "El 1 de enero de 2027 puede ser el momento ideal para agradecer su compañía…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/respuestas/150-felicitaciones-bonitas-del-brindis-de-ano-nuevo-2027-para-dedicar-a-la-familia-y-amigos-saludos-especiales-mensajes-emotivos-y-buenos-deseos-nnda-nnrt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "f6b8d1d707",
@@ -1053,6 +1306,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/peru/lluvias-en-peru-hoy-huaicos-desborde-de-rios-y-otros-estragos-que-deja-el-nino-en-lima-y-regiones-senamhi-noticia/",
    "sintesis": "El Fenómeno El Niño ha generado diversos estragos en el Perú, principalmente por las lluvias intensas, inundaciones, desbordes de ríos y huaicos que afectan a distintas regiones del país. Conoce las últimas incidencias, daños y medidas de respuesta de las autoridades.",
    "puntos": [
     "El Fenómeno El Niño ha generado diversos estragos en el Perú, principalmente por las lluvias intensas, inundaciones, desbordes de ríos y huaicos que afectan a distintas regiones del país.",
@@ -1066,8 +1320,7 @@ window.NOTICIAS = {
      "c": "El martes 29 de diciembre, a las 18:00 horas, la estación hidrológica Cabo Inga…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/peru/lluvias-en-peru-hoy-huaicos-desborde-de-rios-y-otros-estragos-que-deja-el-nino-en-lima-y-regiones-senamhi-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "d4fba14aec",
@@ -1088,6 +1341,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/el-nino-en-peru-abre-la-puerta-a-nuevo-agro-pero-no-con-cultivos-distintos-la-apuesta-noticia/",
    "sintesis": "La reconversión productiva busca un agro más rentable y resiliente en medio del FEN. ¿Qué cambios implica para los cultivos y las empresas agroexportadoras del Perú?",
    "puntos": [
     "La reconversión productiva busca un agro más rentable y resiliente en medio del FEN.",
@@ -1101,8 +1355,7 @@ window.NOTICIAS = {
      "c": "En el caso del arándano, suplirlo puede costar más de US$ 100,000 por hectárea, además de requerir entre uno y dos años para…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/el-nino-en-peru-abre-la-puerta-a-nuevo-agro-pero-no-con-cultivos-distintos-la-apuesta-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "2db3e1f350",
@@ -1293,6 +1546,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/empresas/la-marca-australiana-de-lentes-de-sol-le-specs-puso-el-ojo-en-peru-que-planes-tiene-para-2027-noticia/",
    "sintesis": "La apuesta de Le Specs por el mercado peruano entra en una nueva etapa. La marca de lentes de sol fundada en Australia en 1979, que hasta ahora se comercializaba en el país a través de las ópticas de The Friend of Pablo, inició el desarrollo de un canal retail propio con la apertura de una pop-up en el Jockey Plaza.",
    "puntos": [
     "La apuesta de Le Specs por el mercado peruano entra en una nueva etapa.",
@@ -1311,8 +1565,7 @@ window.NOTICIAS = {
      "c": "…piso de la nave central del centro comercial, abrió el 20 de noviembre y tiene aproximadamente 10 metros cuadrados."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/empresas/la-marca-australiana-de-lentes-de-sol-le-specs-puso-el-ojo-en-peru-que-planes-tiene-para-2027-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "cab229f49c",
@@ -1333,6 +1586,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/mix/usa/tendran-horario-normal-asi-sera-el-horario-de-bancos-y-correos-el-31-de-diciembre-y-el-1-de-enero-en-eeuu-nnda-nnlt-noticia/",
    "sintesis": "Si tienes trámites pendientes, conviene saber qué abre y qué cierra antes de que termine el año. Cuando termina el año, muchas personas dejan trámites pendientes, como enviar un pago, depositar un cheque, mandar un paquete o resolver algo en el banco.",
    "puntos": [
     "Si tienes trámites pendientes, conviene saber qué abre y qué cierra antes de que termine el año.",
@@ -1351,8 +1605,7 @@ window.NOTICIAS = {
      "c": "Así será el horario de bancos y correos el 31 de diciembre y el 1 de enero en EE.UU."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/mix/usa/tendran-horario-normal-asi-sera-el-horario-de-bancos-y-correos-el-31-de-diciembre-y-el-1-de-enero-en-eeuu-nnda-nnlt-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "2a1ca2f07d",
@@ -1536,6 +1789,7 @@ window.NOTICIAS = {
    },
    "ambito": "pendiente",
    "procedencia": "directa",
+   "url_medio": "https://gestion.pe/economia/oxi-expres-moveria-mas-de-s-1000-millones-en-primera-mitad-del-2027-pero-necesitaria-cambios-de-cara-a-la-reconstruccion-noticia/",
    "sintesis": "Si bien la modalidad de OxI Exprés viene avanzando bien, se requerirían cambios para financiar grandes obras de reconstrucción que se necesitarán tras el fenómeno de El Niño. Aunque tuvo un inicio lento, ahora, tras tres meses de aplicación, el mecanismo de Obras por Impuestos (OxI) Exprés -creado para acelerar intervenciones frente al fenómeno de El Niño- ha logrado adjudicaciones por más de S/ 500 millones.",
    "puntos": [
     "Si bien la modalidad de OxI Exprés viene avanzando bien, se requerirían cambios para financiar grandes obras de reconstrucción que se necesitarán tras el fenómeno de El Niño.",
@@ -1569,8 +1823,7 @@ window.NOTICIAS = {
      "c": "…que el mecanismo permite tener un convenio firmado en 24 días hábiles.."
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://gestion.pe/economia/oxi-expres-moveria-mas-de-s-1000-millones-en-primera-mitad-del-2027-pero-necesitaria-cambios-de-cara-a-la-reconstruccion-noticia/"
+   "acceso": "abierto"
   },
   {
    "id": "f0f98f49d6",
@@ -2253,34 +2506,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "fce7b293e5",
-   "sector": "coyuntura",
-   "titulo": "Luciana Roy es captada con nuevo galán y deja atrás shippeo con Israel Dreyfus",
-   "resumen": "Samuel Suárez difundió fotos de la conductora en una reunión de amigos, donde un hombre la rodea por la cintura. Ella no ha confirmado si mantiene una relación",
-   "fuente": "Infobae Perú",
-   "url": "https://www.infobae.com/peru/2026/12/30/luciana-roy-es-captada-con-nuevo-galan-y-deja-atras-shippeo-con-israel-dreyfus/",
-   "fecha": "2026-12-30T02:39:16Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.infobae.com/resizer/v2/WSDRRSBWL5AH3L6LEOEFDY5TV4.jpg?auth=ca67bc1fcdcb51e2259ff5b287cce571dfc4afdc491516cb73ac84470b9a8aa9&smart=true&width=1920&height=1080",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.infobae.com/peru/2026/12/30/luciana-roy-es-captada-con-nuevo-galan-y-deja-atras-shippeo-con-israel-dreyfus/",
-   "sintesis": "Samuel Suárez difundió fotos de la conductora en una reunión de amigos, donde un hombre la rodea por la cintura. Ella no ha confirmado si mantiene una relación",
-   "puntos": [
-    "Samuel Suárez difundió fotos de la conductora en una reunión de amigos, donde un hombre la rodea por la cintura.",
-    "Ella no ha confirmado si mantiene una relación",
-    "Luciana Roy posa junto a un acompañante durante una reunión con amigos en una composición fotográfica."
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "1bc4e303e8",
    "sector": "deporte",
    "titulo": "Alexander Succar vuelve a la Liga 1: el equipo que lo fichó para disputar la temporada 2027 del fútbol peruano",
@@ -2399,46 +2624,6 @@ window.NOTICIAS = {
    "url_medio": "https://www.infobae.com/peru/deportes/2026/12/30/alianza-lima-oficializo-la-salida-de-alejandro-schneider-el-comunicado-del-club-tras-finalizar-su-contrato-por-mutuo-acuerdo/"
   },
   {
-   "id": "62b9894dd9",
-   "sector": "coyuntura",
-   "titulo": "Mongolia entroniza a niño de 11 años nacido en EE. UU. como máximo líder budista y reaviva tensión con China",
-   "resumen": "El menor, reconocido por el dalái lama como la décima reencarnación del Jebtsundamba Khutuktu, asumió el cargo en Ulán Bator en medio de tensiones diplomáticas con Pekín.",
-   "fuente": "RPP",
-   "url": "https://rpp.pe/mundo/actualidad/mongolia-entroniza-nino-11-anos-lider-budista-china-noticia-1724925",
-   "fecha": "2026-12-30T02:22:16Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://f.rpp-noticias.io/2026/12/29/531253_1943587.jpg?imgdimension=look",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://rpp.pe/mundo/actualidad/mongolia-entroniza-nino-11-anos-lider-budista-china-noticia-1724925",
-   "sintesis": "El menor, reconocido por el dalái lama como la décima reencarnación del Jebtsundamba Khutuktu, asumió el cargo en Ulán Bator en medio de tensiones diplomáticas con Pekín. Un niño de 11 años, reconocido por el dalái lama como la décima reencarnación del Jebtsundamba Khutuktu, fue entronizado este martes 29 de diciembre en Ulán Bator como la máxima autoridad del budismo mongol , en una ceremonia celebrada en el monasterio de Gandantegchenling que generó la reacción inmediata de China .",
-   "puntos": [
-    "El menor, reconocido por el dalái lama como la décima reencarnación del Jebtsundamba Khutuktu, asumió el cargo en Ulán Bator en medio de tensiones diplomáticas con Pekín.",
-    "Un niño de 11 años, reconocido por el dalái lama como la décima reencarnación del Jebtsundamba Khutuktu, fue entronizado este martes 29 de diciembre en Ulán Bator como la máxima autoridad del budismo mongol , en una ceremonia celebrada en el monasterio de Gandantegchenling que generó la reacción inmediata de China .",
-    "El menor, nacido en Estados Unidos en mayo de 2015 e identificado públicamente solo como A."
-   ],
-   "datos": [
-    {
-     "v": "11 años",
-     "t": "cantidad",
-     "c": "Mongolia entroniza a niño de 11 años nacido en EE."
-    },
-    {
-     "v": "29 de diciembre",
-     "t": "fecha",
-     "c": "…del Jebtsundamba Khutuktu, fue entronizado este martes 29 de diciembre en Ulán Bator como la máxima autoridad del budismo mongol…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "a29577db10",
    "sector": "mundo",
    "titulo": "EEUU tiene conversaciones extremadamente buenas con Cuba, según Trump",
@@ -2465,32 +2650,6 @@ window.NOTICIAS = {
     "Creo que puedo decir que está manteniendo conversaciones extraordinariamente positivas."
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "1d9ff505bd",
-   "sector": "salud",
-   "titulo": "INEN realiza por primera vez en Perú cirugía robótica para extirpar cáncer de esófago",
-   "resumen": "Cirujanos oncólogos del Instituto Nacional de Enfermedades Neoplásicas (INEN) realizaron, por primera vez en el Perú, una cirugía robótica con resección completa de esófago y reconstrucción digestiva (esofagectomía total más ascenso gástrico), procedimiento de alta complejidad…",
-   "fuente": "Agencia Andina",
-   "url": "https://andina.pe/agencia/noticia-inen-realiza-primera-vez-peru-cirugia-robotica-para-extirpar-cancer-esofago-1105527.aspx",
-   "fecha": "2026-12-30T02:03:09Z",
-   "tipo": "estatal",
-   "genero": "noticia",
-   "imagen": "https://portal.andina.pe/EDPfotografia3/Thumbnail/2026/12/29/001343852W.webp",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "directa",
-   "url_medio": "https://andina.pe/agencia/noticia-inen-realiza-primera-vez-peru-cirugia-robotica-para-extirpar-cancer-esofago-1105527.aspx",
-   "sintesis": "Cirujanos oncólogos del Instituto Nacional de Enfermedades Neoplásicas (INEN) realizaron, por primera vez en el Perú, una cirugía robótica con resección completa de esófago y reconstrucción digestiva (esofagectomía total más ascenso gástrico), procedimiento de alta complejidad…",
-   "puntos": [
-    "Cirujanos oncólogos del Instituto Nacional de Enfermedades Neoplásicas (INEN) realizaron, por primera vez en el Perú, una cirugía robótica con resección completa de esófago y reconstrucción digestiva (esofagectomía total más ascenso gástrico), procedimiento de alta complejidad…"
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "93af8e864a",
@@ -2860,42 +3019,6 @@ window.NOTICIAS = {
    "url_medio": "https://rpp.pe/famosos/celebridades/katherine-jackson-madre-de-michael-jackson-reaparece-a-sus-96-anos-video-noticia-1724904"
   },
   {
-   "id": "e0faed5651",
-   "sector": "coyuntura",
-   "titulo": "Crónica de una despedida a Luis Alva Castro",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQNDNPb0RZYklZMWJBZHlrY1lzV0pUY210empSZEw3UTRpNFhIcWpwNmR5OHhYRHoxal9XYzZRczRYUTE3T0ZTZzJ2R1FKMnJmaTVPX0IzUGg5UjBHd0p3eXhNaDRyM1dKQnJsMXZaWmZ2VUNoZ0pKcWdpR3FmdTRTMk4tSjhkclV0cUJidHU5MFM3Y2F6Rjc0Ykktdk5zQi0xN0RraTRvRFNTZWc?oc=5",
-   "fecha": "2026-12-30T00:20:52Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/12/Luis-Alva-Castro.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/actualidad/cronica-de-una-despedida-a-luis-alva-castro-congreso-noticia/1343575/",
-   "sintesis": "A veces la historia de un país se mide en elecciones, en crisis y en discursos desde un balcón; otras veces se mide en el silencio súbito que deja una silla vacía en un local partidario de la avenida Alfonso Ugarte. Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-   "puntos": [
-    "A veces la historia de un país se mide en elecciones, en crisis y en discursos desde un balcón; otras veces se mide en el silencio súbito que deja una silla vacía en un local partidario de la avenida Alfonso Ugarte.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-    "Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est?"
-   ],
-   "datos": [
-    {
-     "v": "84 años",
-     "t": "cantidad",
-     "c": "Con la muerte de Luis Alva Castro, ocurrida a los 84 años, no solo se apaga la voz de un ex primer ministro, ex…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "f0a95bb8fc",
    "sector": "mundo",
    "titulo": "Rusia lanza misiles contra Kiev horas antes de tregua de Año Nuevo",
@@ -2931,45 +3054,26 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "2fad14b460",
+   "id": "667daf949a",
    "sector": "coyuntura",
-   "titulo": "La TV paga pierde terreno en Perú: qué eligen ahora",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNS2o0WXZkcFZFS1I5RThwSGh1VURGTnVXU29sdV94ZGNDYnhLbW92TlZEVnpFODdLVmhkeVg5YTZsRHBXMGd6YVkyYmhpdEtHRjJsbk9LZFNtX0taN21Ua1FGdW8wY3ZBZ3U2UVpVaVB5cGo3ZWFuaS1MeWxFbVgwVUNZU211dw?oc=5",
-   "fecha": "2026-12-30T00:06:22Z",
+   "titulo": "Calor extremo dispara la demanda de agua y hielo: proveedores no abastecen a las bodegas y distribuidoras condicionan las ventas",
+   "resumen": "Las bodegas de Lima enfrentan dificultades para abastecerse de agua embotellada, hielo y bebidas refrescantes debido al incremento de la demanda por… The post Calor extremo dispara la demanda de agua y hielo: proveedores no abastecen a las bodegas y distribuidoras condicionan…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/sociedad/calor-extremo-dispara-la-demanda-de-agua-y-hielo-proveedores-no-abastecen-a-las-bodegas-y-distribuidoras-condicionan-las-ventas/",
+   "fecha": "2026-12-29T23:49:47Z",
    "tipo": "comercial",
    "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2026/12/Pexels.jpg",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/image-60-1280x720.jpg",
    "geografia": {
     "version": 1,
     "ambito": "peru",
     "zona": "peru",
-    "motivo": "referencia_peru_titulo"
+    "motivo": "contexto_peru_resumen"
    },
    "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/entretenimiento/tv-paga-pierde-terreno-peru/1343572/",
-   "sintesis": "La caída del cable en Perú convive con más apps, directos y deportes por streaming. Qué cambió en la sala y en la cuenta de fin de mes.",
-   "puntos": [
-    "La caída del cable en Perú convive con más apps, directos y deportes por streaming.",
-    "Qué cambió en la sala y en la cuenta de fin de mes.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit."
-   ],
-   "datos": [
-    {
-     "v": "2,2 millones",
-     "t": "escala",
-     "c": "…Orihuela, de Claro Perú, puso dos cifras sobre la mesa: 2,2 millones en 2018 y 1,2 millones en el primer trimestre de 2026."
-    },
-    {
-     "v": "1,2 millones",
-     "t": "escala",
-     "c": "…puso dos cifras sobre la mesa: 2,2 millones en 2018 y 1,2 millones en el primer trimestre de 2026."
-    }
-   ],
-   "acceso": "abierto"
+   "procedencia": "directa",
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/sociedad/calor-extremo-dispara-la-demanda-de-agua-y-hielo-proveedores-no-abastecen-a-las-bodegas-y-distribuidoras-condicionan-las-ventas/"
   },
   {
    "id": "69108b04d3",
@@ -2990,6 +3094,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/america-colombia/2026-12-29/colombia-queda-como-el-unico-apoyo-de-estados-unidos-en-el-consejo-de-seguridad-tras-el-ataque-a-cuba.html",
    "sintesis": "El embajador de Colombia ante la ONU, Mauricio Gaona, arremete contra el gobierno cubano y defiende la intervención militar ordenada por Donald Trump Colombia ha sido el único Estado miembro del Consejo de Seguridad de las Naciones Unidas en respaldar el ataque de Estados Unidos a Cuba.",
    "puntos": [
     "El embajador de Colombia ante la ONU, Mauricio Gaona, arremete contra el gobierno cubano y defiende la intervención militar ordenada por Donald Trump",
@@ -3013,8 +3118,7 @@ window.NOTICIAS = {
      "c": "…residente de Naciones Unidas, advierten de que hay 4,2 millones de cubanos en condiciones de necesidad humanitaria y que el 45 % de…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/america-colombia/2026-12-29/colombia-queda-como-el-unico-apoyo-de-estados-unidos-en-el-consejo-de-seguridad-tras-el-ataque-a-cuba.html"
+   "acceso": "abierto"
   },
   {
    "id": "11e0e6ec6b",
@@ -3117,6 +3221,33 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "935bcdc57d",
+   "sector": "coyuntura",
+   "titulo": "Lucía Lay, la joven cantante peruana que apuesta por el pop-rock presenta su primer álbum",
+   "resumen": "La escena musical peruana suma una nueva propuesta juvenil. Lucía Lay, cantante y compositora, presenta su primer álbum, una producción de diez…",
+   "fuente": "Caretas",
+   "url": "https://caretas.pe/ellosellas/lucia-lay-primer-album-who-do-i-have-to-be-pop-rock-peru/",
+   "fecha": "2026-12-29T22:49:48Z",
+   "tipo": "comercial",
+   "genero": "noticia",
+   "imagen": "https://caretas.pe/wp-content/uploads/2026/12/image-4-3-1280x720.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "La escena musical peruana suma una nueva propuesta juvenil. Lucía Lay, cantante y compositora, presenta su primer álbum, una producción de diez…",
+   "puntos": [
+    "La escena musical peruana suma una nueva propuesta juvenil.",
+    "Lucía Lay, cantante y compositora, presenta su primer álbum, una producción de diez…"
+   ],
+   "acceso": "sin_verificar",
+   "url_medio": "https://caretas.pe/ellosellas/lucia-lay-primer-album-who-do-i-have-to-be-pop-rock-peru/"
+  },
+  {
    "id": "b519d7000f",
    "sector": "mundo",
    "titulo": "¿Por qué Vladimir Putin ha reconocido que uno de sus misiles ha cruzado la frontera de la OTAN?",
@@ -3179,29 +3310,6 @@ window.NOTICIAS = {
    "puntos": [
     "Los vecinos del barrio atacado en La Habana temen otro bombardeo y piden al exilio que no celebre la agresión"
    ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "8e8f6a545b",
-   "sector": "mundo",
-   "titulo": "Así es como verificamos y evaluamos las afirmaciones de Trump sobre los ataques a Cuba - The New York Times",
-   "resumen": "Así es como verificamos y evaluamos las afirmaciones de Trump sobre los ataques a Cuba The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4xR0dxdmRxWklRUXQxS2R1ZkJ2dk40NGZ0UWJrYWNSaF83VFdac1ZQOGtKR19SMzdaOFdfRWNLQ2l4bXV3WFBvdU9hMjRwQUhEdG9zWV96elhLTF80dmpfd1ZuVkxrTkwtT2JHWjl1ZFYtakNzVWpRN2dGRWIwRlE?oc=5",
-   "fecha": "2026-12-29T22:15:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "imagen_intentos": 1,
-   "url_medio": "https://www.nytimes.com/es/2026/12/29/espanol/imagenes-ataque-cuba-ia.html",
    "acceso": "sin_verificar"
   },
   {
@@ -3994,6 +4102,7 @@ window.NOTICIAS = {
    },
    "ambito": "mundo",
    "procedencia": "directa",
+   "url_medio": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html",
    "sintesis": "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos El régimen cubano ha desatado una oleada de represión en las horas posteriores al bombardeo de Estados Unidos al puerto de La Habana.",
    "puntos": [
     "Las organizaciones que abogan por los derechos de los presos políticos y documentan el acoso a los críticos denuncian cinco arrestos",
@@ -4007,8 +4116,7 @@ window.NOTICIAS = {
      "c": "…detenciones masivas y la represión violenta que hubo el 11 de julio de 2021 en todo el país, después de las mayores protestas…"
     }
    ],
-   "acceso": "abierto",
-   "url_medio": "https://elpais.com/america/2026-12-29/el-gobierno-cubano-aumenta-la-vigilancia-domiciliaria-y-las-detenciones-de-activistas-y-opositores-tras-el-ataque-de-estados-unidos.html"
+   "acceso": "abierto"
   },
   {
    "id": "644b70c9ae",
@@ -4491,7 +4599,7 @@ window.NOTICIAS = {
    "ambito": "peru",
    "procedencia": "directa",
    "url_medio": "https://www.turiweb.pe/solo-el-83-de-empresas-en-peru-logra-ampliar-uso-de-la-inteligencia-artificial-en-sus-negocios/",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "sintesis": "La falta de personal capacitado y las dificultades para integrar esta tecnología en los procesos empresariales figuran entre los principales desafíos para 2027. Pese al creciente interés por la inteligencia artificial (IA) en el sector empresarial peruano, solo el 8,3% de las organizaciones encuestadas por EY Perú ha logrado alcanzar los niveles más avanzados de adopción de esta tecnología e incorporarla de manera estructurada en distintas áreas de sus negocios.",
    "puntos": [
     "La falta de personal capacitado y las dificultades para integrar esta tecnología en los procesos empresariales figuran entre los principales desafíos para 2027.",
@@ -4768,36 +4876,6 @@ window.NOTICIAS = {
      "t": "fecha",
      "c": "…que “sufrió una intrusión informática” los días 24 y 25 de diciembre en un entorno independiente de pruebas en la nube que…"
     }
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "f7240dfc5e",
-   "sector": "mundo",
-   "titulo": "Burnham dice que el Reino Unido \"no puede apoyar\" los ataques de Trump contra Cuba mientras los ministros instan a reducir la tensión",
-   "resumen": "El primer ministro no llega a condenar el ataque de Estados Unidos, una medida que, según un ex embajador, podría desencadenar una respuesta “vengativa” al ataque de Estados Unidos a Cuba: actualizaciones en vivo ¿Podría ser contraproducente el ataque de Trump? Lo que necesita saber Burnham evita el riesgo de represalias al moderar los ataques de Trump a Cuba...",
-   "fuente": "The Guardian",
-   "url": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "fecha": "2026-12-29T18:57:39Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&quality=85&auto=format&fit=max&s=448bdb703b023f0f2c61d8d30aa608e9",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Burnham says UK ‘can’t support’ Trump’s strikes on Cuba as ministers urge de-escalation",
-   "traducido": true,
-   "url_medio": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-   "sintesis": "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
-   "puntos": [
-    "PM stops short of condemning US attack, a move one former ambassador said could trigger ‘vindictive’ response",
-    "Burnham avoids risk of retaliation by pulling punches over Trump’s Cuba strikes",
-    "The UK “can’t support” Donald Trump’s military strikes on Cuba, Andy Burnham has said, as ministers urged the US to de-escalate the growing crisis."
    ],
    "acceso": "abierto"
   },
@@ -5385,53 +5463,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "c84ae6f2c2",
-   "sector": "mundo",
-   "titulo": "Decenas de cuentas de Polymarket apostaron sobre el ataque de Estados Unidos a Cuba horas antes de la acción militar: informe",
-   "resumen": "Una firma de análisis dijo que 61 nuevas cuentas hicieron apuestas por valor de $17,000 en el ataque de Estados Unidos, lo que generó preocupaciones sobre el uso de información privilegiada. Docenas de cuentas recién creadas hicieron apuestas en la plataforma de mercado de predicción Polymarket antes del ataque de Estados Unidos a Cuba a primera hora del lunes, lo que generó preocupaciones sobre…",
-   "fuente": "The Guardian",
-   "url": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-   "fecha": "2026-12-29T17:22:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://i.guim.co.uk/img/media/ce270d27341cd4286aaad1c26af16e1b99eaf892/307_0_3154_2524/master/3154.jpg?width=140&quality=85&auto=format&fit=max&s=62de77bf146d00a5e3689d1f13f6b2ba",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "titulo_original": "Dozens of Polymarket accounts placed bets on US strike on Cuba hours before military action – report",
-   "traducido": true,
-   "url_medio": "https://www.theguardian.com/world/2026/dec/29/polymarket-bets-us-attack-cuba",
-   "sintesis": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt.",
-   "puntos": [
-    "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading",
-    "Dozens of newly created accounts placed bets on the prediction market platform Polymarket ahead of the US strike on Cuba early on Monday, raising concerns about insider trading, according to a report from analytics firm BetInt.",
-    "The report says 61 newly created Polymarket accounts ‌placed bets worth a total of about $17,000 on a ‌US strike against Cuba, with many making their first and only wagers within an hour ‌of creating their accounts."
-   ],
-   "datos": [
-    {
-     "v": "$17,000",
-     "t": "monto",
-     "c": "An analytics firm said 61 new accounts placed bets worth $17,000 on US strike, raising concerns about insider trading."
-    },
-    {
-     "v": "$143,000",
-     "t": "monto",
-     "c": "The accounts stood to collect roughly $143,000 ​as of early Monday, the company said.."
-    },
-    {
-     "v": "$1,127",
-     "t": "monto",
-     "c": "…less than two hours before the strike and placed a single $1,127 bet just 70 minutes before Donald Trump announced it…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "776912e55c",
    "sector": "ia",
    "titulo": "Nvidia pierde fuerza en el mercado de la inteligencia artificial mientras se prolongan los problemas de Huang",
@@ -5451,7 +5482,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://es.marketscreener.com/noticias/el-dominio-de-nvidia-en-el-mercado-de-la-inteligencia-artificial-se-debilita-mientras-persisten-los-ce7959d8dd89fe25",
-   "imagen_intentos": 4,
+   "imagen_intentos": 5,
    "acceso": "sin_verificar"
   },
   {
@@ -5824,7 +5855,7 @@ window.NOTICIAS = {
    "ambito": "pendiente",
    "procedencia": "directa",
    "url_medio": "https://expert.com.ua/es/243299-bezpeka-shtuchnogo-intelektu-openai-anthropic.html",
-   "imagen_intentos": 3,
+   "imagen_intentos": 4,
    "acceso": "sin_verificar"
   },
   {
@@ -6644,29 +6675,6 @@ window.NOTICIAS = {
    "url_medio": "https://elcomercio.pe/opinion/columnistas/columnas-de-opinion-por-martin-tanaka-noticia/"
   },
   {
-   "id": "3743d99850",
-   "sector": "mundo",
-   "titulo": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia - The New York Times",
-   "resumen": "El escándalo de los ‘sexocontratos’ de Gustavo Petro conmociona a Colombia The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSzJtTktyY0lzbFRoOUVmemYwQU1Wa0Vic1BNbTNMQlFWMVU5Q21MLTV1dk1EckZGQnV5dmFjMG5MZTc5OUx3Qnp1eUM5eVBwa192VF8tenJrRzB0MmxsODA3RzJPWHU0SV9tQ2NxTDNBTnB2SmZ6Yk8tTU40cTdKYWJBN0MzUXcwSGhjSnhwVVFaOGJjN05UX2RR?oc=5",
-   "fecha": "2026-12-29T10:10:06Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/29/espanol/america-latina/colombia-petro-sexocontratos.html",
-   "imagen_intentos": 5,
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "96c067c326",
    "sector": "ia",
    "titulo": "China presenta en Pekín el borrador de la ley de inteligencia artificial",
@@ -6686,67 +6694,8 @@ window.NOTICIAS = {
    "ambito": "mundo",
    "procedencia": "directa",
    "url_medio": "https://pasqualepillitteri.it/es/news/49354/china-presenta-borrador-ley-inteligencia-artificial",
-   "imagen_intentos": 5,
+   "imagen_intentos": 6,
    "acceso": "sin_verificar"
-  },
-  {
-   "id": "2b0d15d791",
-   "sector": "mundo",
-   "titulo": "Las mujeres japonesas con la misión patriótica de tener más bebés - The New York Times",
-   "resumen": "Las mujeres japonesas con la misión patriótica de tener más bebés The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPam02c29LalhUS3RFQ0NVOUFFbzIwbHZPVEdTNVVaY3ZMby1vWVl4VFBpTENvRW04QjhEMEZtbzBIc0xjWTVSMEdzeWdCMmdla0FBb0hvRi1SWmpSY3hWT0tuR2FnMGRmXzg0NXFSYUdNQ1RtOUI3RERRYUJVeTFUQUZpclFhdDRvZjg5bkNlRnlyUk0?oc=5",
-   "fecha": "2026-12-29T08:30:05Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "http://www.nytimes.com/es/2026/12/29/espanol/mundo/japon-mujeres-embarazos-natalidad.html",
-   "imagen_intentos": 5,
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "5a156bddcd",
-   "sector": "salud",
-   "titulo": "Servicios de seguridad y salud en el trabajo: ¿otros catorce años de espera?",
-   "resumen": "",
-   "fuente": "Expreso",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUHVQX3JHTC1FSDZvdndfS2hLWVZveGpVckVfWnVXangteFFLUHdpQjg4UEdrazJLUVJWRU9WQlpib1hPWXR2a19Cd1BpamIzaTN3djJwcHlZUU9UTy1WWjJ5ME9raWdkU0pnOVh6MTZ2OG1KZmtOanl1ZDF5enpOTmRPQ1NTa0FHdzlfUERHWVNZUjRSc3ZPMVJkZEpCcG1HU256M1doZk12WmlVQmc?oc=5",
-   "fecha": "2026-12-29T08:22:46Z",
-   "tipo": "comercial",
-   "genero": "noticia",
-   "imagen": "https://www.expreso.com.pe/wp-content/uploads/2025/04/Columnista-Invitado-Diario-Expreso-scaled.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.expreso.com.pe/opinion/servicios-de-seguridad-y-salud-en-el-trabajo-otros-catorce-anos-de-espera/",
-   "sintesis": "En abril de 2012, el Decreto Supremo N.° 005-2012-TR estableció un plazo de 180 días calendario para desarrollar disposiciones sobre los servicios de seguridad y salud en el trabajo. Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-   "puntos": [
-    "En abril de 2012, el Decreto Supremo N.° 005-2012-TR estableció un plazo de 180 días calendario para desarrollar disposiciones sobre los servicios de seguridad y salud en el trabajo.",
-    "Lorem ipsum, dolor sit amet consectetur adipisicing elit.",
-    "Ullam minus dicta doloremque nostrum dolores eius quos aspernatur corporis, placeat eligendi magnam molestiae dolorum est?"
-   ],
-   "datos": [
-    {
-     "v": "180 días",
-     "t": "cantidad",
-     "c": "…el Decreto Supremo N.° 005-2012-TR estableció un plazo de 180 días calendario para desarrollar disposiciones sobre los…"
-    }
-   ],
-   "acceso": "abierto"
   },
   {
    "id": "0d815aa9c2",
@@ -6782,33 +6731,6 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "0c36b2be88",
-   "sector": "mundo",
-   "titulo": "Qué quiere Trump en Cuba - The New York Times",
-   "resumen": "Qué quiere Trump en Cuba The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPallLYmJFZ2lEdmRqUHdjQjBSQUJ4SUVtcDR1WFI3YjZ6NnJuYlJ5RGF2OHUxdUFtYmlpWFdtWVRkNE1ZYTJJRnFVTER1dHJITFlieU9WMlZEWW14VmQtYmdmVU1Vb1ctcUdrWVZPTTFuOHpoNUtoUGdxQ0t4QnpEeEM3NHJfTi1MVmc?oc=5",
-   "fecha": "2026-12-29T07:00:03Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/29/espanol/mundo/trump-ataque-cuba-razones.html",
-   "imagen_intentos": 5,
-   "sintesis": "Qué quiere Trump en Cuba The New York Times",
-   "puntos": [
-    "Qué quiere Trump en Cuba The New York Times"
-   ],
-   "acceso": "sin_verificar"
   },
   {
    "id": "c93da9f605",
@@ -7103,33 +7025,6 @@ window.NOTICIAS = {
    "acceso": "sin_verificar"
   },
   {
-   "id": "0ea8ecfee2",
-   "sector": "mundo",
-   "titulo": "Trump advierte horas después de los ataques de EE. UU. a Cuba: ‘No hemos terminado’ - The New York Times",
-   "resumen": "Trump advierte horas después de los ataques de EE. UU. a Cuba: ‘No hemos terminado’ The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc1VQQWI4VE5RT25CNlM0bXhiQW8tRGZQNk9TVXZ6dXF4dHZWRkhqeGVyN2NTTEEyTDNtd3ZfSk5XSjZjdzdtWlJGajlubWpoT1dyTGRLeHlGdkpUVXpFOHlPQlF1a204UHM1X3ctV0szeUJ5cVo0U3E5YkRxZ3ROT0puTWU1a3U2ZEsw?oc=5",
-   "fecha": "2026-12-29T02:03:29Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/28/espanol/america-latina/cuba-trump-futuro.html",
-   "imagen_intentos": 5,
-   "sintesis": "UU. a Cuba: ‘No hemos terminado’ The New York Times",
-   "puntos": [
-    "UU. a Cuba: ‘No hemos terminado’ The New York Times"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "4d6b524ce1",
    "sector": "deporte",
    "titulo": "López Aliaga resalta proyecto de US$70 millones para convertir el Matute de Alianza Lima en “el estadio más moderno del Perú”",
@@ -7392,29 +7287,6 @@ window.NOTICIAS = {
     "Saman, a Pulitzer-winning photographer who has documented crises around the world, including in Syria , Bangladesh , and Egypt , has spent much of…"
    ],
    "acceso": "abierto"
-  },
-  {
-   "id": "1a2fecf3ee",
-   "sector": "mundo",
-   "titulo": "Taiwán rechaza la afirmación de Trump de que la isla es parte de China - The New York Times",
-   "resumen": "Taiwán rechaza la afirmación de Trump de que la isla es parte de China The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUkg0ejVJdUNLUzdpSk5CYnIwTkR4SkkwY2hXcjI3aFE0NU5famJVNG1hWUJka1k1NlNONDJzQ3k4QzlrT0k2Y0hmLTZWZ1ByYmYtUU9tell0enVmdFh1ZDdZYV9VV01BUS0tbjNBcnBZMnc3NjJiZDBVSFZCc29mNQ?oc=5",
-   "fecha": "2026-12-28T21:10:22Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/28/espanol/mundo/china-taiwan-trump.html",
-   "imagen_intentos": 5,
-   "acceso": "sin_verificar"
   },
   {
    "id": "989d14d56a",
@@ -7701,33 +7573,6 @@ window.NOTICIAS = {
    "sintesis": "Con el ataque a Cuba, Estados Unidos vuelve a arrogarse el derecho a intervenir en un país soberano al margen de la ley internacional",
    "puntos": [
     "Con el ataque a Cuba, Estados Unidos vuelve a arrogarse el derecho a intervenir en un país soberano al margen de la ley internacional"
-   ],
-   "acceso": "sin_verificar"
-  },
-  {
-   "id": "2ec674f2c0",
-   "sector": "mundo",
-   "titulo": "El ataque de Trump a Cuba es ilegal e indisciplinado - The New York Times",
-   "resumen": "El ataque de Trump a Cuba es ilegal e indisciplinado The New York Times",
-   "fuente": "The New York Times en Español",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkZiSHRjTFVNWlFUOWtqd09VaUZSeUYxbS1vQ0FyMUJWQ09CMkxGLXJLd2dMZ2VZZjJuRkIzVHZiZDMxb2xmYXh2NWpwNXhHbTgxU3I5SXVhc2RRLUNtTF9ITnhScHlta0dDaThQNHh4YWlhQU5TZmRnSllMNVljaF9rckhSQjYteExJ?oc=5",
-   "fecha": "2026-12-28T19:02:11Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": null,
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "latam",
-    "motivo": "referencia_latinoamerica_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.nytimes.com/es/2026/12/28/espanol/opinion/cuba-trump-ataque-ilegal.html",
-   "imagen_intentos": 4,
-   "sintesis": "El ataque de Trump a Cuba es ilegal e indisciplinado The New York Times",
-   "puntos": [
-    "El ataque de Trump a Cuba es ilegal e indisciplinado The New York Times"
    ],
    "acceso": "sin_verificar"
   },
@@ -8035,7 +7880,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/reel/2473517117374921/",
+   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/-megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-la-jefa-del-senamhi-grinia-%C3%A1valos-ex/2473517117374921/",
    "acceso": "sin_verificar"
   },
   {
@@ -8271,34 +8116,6 @@ window.NOTICIAS = {
     "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues",
     "Colonialism did not end with independence but has been perpetuated through international debt and economic relationships that continue to benefit former imperial powers, according to a new book.",
     "In Prisoners of Empire: How Former Colonies Were Set Up to Fail, Amal Chatterjee examines the links between today’s global economy and colonialism."
-   ],
-   "acceso": "abierto"
-  },
-  {
-   "id": "5b396a45bc",
-   "sector": "mundo",
-   "titulo": "Derrumbe de edificio deja un muerto y varios desaparecidos en Alemania",
-   "resumen": "Un edificio de viviendas en Leverkusen, en el oeste de Alemania, colapsó tras un incendio y una explosión. Los bomberos buscan a varios desaparecidos entre los escombros; la causa sigue bajo investigación.",
-   "fuente": "DW Español",
-   "url": "https://www.dw.com/es/derrumbe-de-edificio-deja-un-muerto-y-varios-desaparecidos-en-alemania/a-80306765?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-28T12:58:00Z",
-   "tipo": "internacional",
-   "genero": "noticia",
-   "imagen": "https://static.dw.com/image/80302918_6.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "mundo",
-    "zona": "mundo",
-    "motivo": "referencia_internacional_titulo"
-   },
-   "ambito": "mundo",
-   "procedencia": "directa",
-   "url_medio": "https://www.dw.com/es/derrumbe-de-edificio-deja-un-muerto-y-varios-desaparecidos-en-alemania/a-80306765",
-   "sintesis": "Un edificio de viviendas en Leverkusen, en el oeste de Alemania, colapsó tras un incendio y una explosión. Los bomberos buscan a varios desaparecidos entre los escombros; la causa sigue bajo investigación.",
-   "puntos": [
-    "Un edificio de viviendas en Leverkusen, en el oeste de Alemania, colapsó tras un incendio y una explosión.",
-    "Los bomberos buscan a varios desaparecidos entre los escombros; la causa sigue bajo investigación.",
-    "\"Los bomberos de Leverkusen están buscando actualmente a personas atrapadas entre los escombros\", indicó el gobierno local en un comunicado."
    ],
    "acceso": "abierto"
   },
@@ -8542,6 +8359,66 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "8b5f5542ed",
+   "sector": "mundo",
+   "titulo": "Un originalista dice que la Corte Suprema se equivoca sobre la religión",
+   "resumen": "Los descubrimientos de un académico conservador están poniendo a prueba la amplia comprensión de los jueces sobre la libertad religiosa y su compromiso de seguir la evidencia histórica.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2027/01/04/the-free-exercise-clause-and-the-rights-of-conscience-donald-drakeman-book-review",
+   "fecha": "2026-12-28T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b2588d5082dc4b798762a45/master/pass/r50546.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "titulo_original": "An Originalist Says the Supreme Court Gets Religion Wrong",
+   "traducido": true,
+   "sintesis": "Jeannie Suk Gersen reviews “The Free Exercise Clause and the Rights of Conscience,” by Donald L. Search Search Open Navigation Menu Menu The New Yorker Books An Originalist Says the Supreme Court Gets Religion Wrong A conservative scholar’s discoveries are testing the Justices’ expansive understanding of religious freedom—and their commitment to following historical evidence.",
+   "puntos": [
+    "Jeannie Suk Gersen reviews “The Free Exercise Clause and the Rights of Conscience,” by Donald L.",
+    "Search Search Open Navigation Menu Menu The New Yorker Books An Originalist Says the Supreme Court Gets Religion Wrong A conservative scholar’s discoveries are testing the Justices’ expansive understanding of religious freedom—and their commitment to following historical evidence.",
+    "By Jeannie Suk Gersen December 28, 2026 Donald Drakeman’s archival research shows that following historical evidence can be at odds with preserving settled constitutional rights."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.newyorker.com/magazine/2027/01/04/the-free-exercise-clause-and-the-rights-of-conscience-donald-drakeman-book-review"
+  },
+  {
+   "id": "e6abcf4ebb",
+   "sector": "mundo",
+   "titulo": "¿Tiene razón Michael Burry sobre la IA? ¿Auge?",
+   "resumen": "Burry, quien predijo la crisis de las hipotecas de alto riesgo, ve paralelismos con ciclos pasados ​​de auge y caída.",
+   "fuente": "The New Yorker",
+   "url": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom",
+   "fecha": "2026-12-28T11:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://media.newyorker.com/photos/6b2ab70149aa947b80df17ec/master/pass/r50886_RD.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "pendiente",
+    "zona": "pendiente",
+    "motivo": "sin_evidencia_geografica"
+   },
+   "ambito": "pendiente",
+   "procedencia": "directa",
+   "titulo_original": "Is Michael Burry Right About the A.I. Boom?",
+   "traducido": true,
+   "sintesis": "Burry, who famously predicted the subprime-mortgage crisis, sees parallels with past boom-and-bust cycles. Now, with Huang reinstated, Nvidia’s stock jumped by more than forty dollars at the opening of trading, raising the market value of the company by almost a trillion.",
+   "puntos": [
+    "Burry, who famously predicted the subprime-mortgage crisis, sees parallels with past boom-and-bust cycles.",
+    "Now, with Huang reinstated, Nvidia’s stock jumped by more than forty dollars at the opening of trading, raising the market value of the company by almost a trillion.",
+    "Even in the A.I. era, when big price movements have become routine, this was unprecedented."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.newyorker.com/magazine/2027/01/04/is-michael-burry-right-about-the-ai-boom"
+  },
+  {
    "id": "957c864200",
    "sector": "ia",
    "titulo": "Sam Altman pide una agencia federal de IA en EE.UU.",
@@ -8582,6 +8459,36 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "53772bf4d5",
+   "sector": "mundo",
+   "titulo": "Nevadas extremas matan al menos a nueve personas en la región de Cachemira",
+   "resumen": "Hasta 2 metros de nieve provocan avalanchas y desprendimientos de rocas, mientras que fuertes nevadas en el norte de Japón causan perturbaciones generalizadas. La gente en partes de Japón y Cachemira ha experimentado nevadas extremas en los últimos días, causando perturbaciones generalizadas y, en esta última región, una serie de...",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan",
+   "fecha": "2026-12-28T09:36:50Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/a773540c6007119e61e9fd71390c60a738241a27/59_0_4883_3906/master/4883.jpg?width=140&quality=85&auto=format&fit=max&s=faee702b32f437ca311de86d63738d52",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "Extreme snowfall kills at least nine in Kashmir region",
+   "traducido": true,
+   "sintesis": "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths.",
+   "puntos": [
+    "Up to 2 metres of snow triggers avalanches and rockfall, while heavy snow in northern Japan causes widespread disruption",
+    "People in parts of Japan and Kashmir have experienced extreme snowfall in recent days, causing widespread disruption and, in the latter region, a number of deaths.",
+    "Kashmir’s exceptional snowfall was caused by a western disturbance – a storm that begins in the Mediterranean before sweeping rain into the Indian subcontinent."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/2026/dec/28/extreme-snowfall-deaths-kashmir-india-japan"
+  },
+  {
    "id": "d126420243",
    "sector": "ia",
    "titulo": "La inteligencia artificial de Anthropic obliga a las empresas de software tradicionales a consolidarse y buscar adquisiciones.",
@@ -8602,6 +8509,36 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "url_medio": "https://fr.tradingview.com/news/moodys:dcfa589848816:0/",
    "acceso": "sin_verificar"
+  },
+  {
+   "id": "c26f67c7cc",
+   "sector": "mundo",
+   "titulo": "“Caos controlado”: ​​los hilanderos sudafricanos buscan llevar el deporte del motor a nuevas alturas",
+   "resumen": "El spinning ha evolucionado desde una persecución entre mafiosos hasta un deporte de motor oficial y familiar y atención internacional. Los neumáticos chirriaban mientras los autos trucados corrían por la arena de grava, levantando nubes de humo que cubrían a los espectadores con una capa de fino polvo negro. En un momento,…",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+   "fecha": "2026-12-28T05:00:10Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/77538be6b57198049f7d6b4533d4291302188a12/312_0_3220_2577/master/3220.jpg?width=140&quality=85&auto=format&fit=max&s=631f043b2f55a9e764b421a9f6acccae",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+   "traducido": true,
+   "sintesis": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Spinning is a uniquely South African form of drifting.",
+   "puntos": [
+    "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention",
+    "Spinning is a uniquely South African form of drifting.",
+    "T yres screeched as souped-up cars careened around the gravel arena, sending up clouds of smoke that covered spectators in a coat of fine black dust."
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport"
   },
   {
    "id": "50dafbae72",
@@ -8781,6 +8718,43 @@ window.NOTICIAS = {
    "url_medio": "https://www.infobae.com/peru/2026/12/27/las-mas-reproducidas-estas-son-las-10-canciones-de-k-pop-mas-escuchadas-en-itunes-peru/"
   },
   {
+   "id": "328164314b",
+   "sector": "mundo",
+   "titulo": "Al menos 21 personas mueren en un aplastamiento en un estadio de Camerún antes del show del rapero francés Tiakola",
+   "resumen": "Miles intentaron pasar por pequeñas entradas en un recinto en Yaundé. Al menos 21 personas murieron y otras 31 resultaron heridas en una aglomeración en un estadio en Camerún mientras los fanáticos hacían cola para un concierto del rapero franco-congoleño Tiakola. Testigos dijeron a Reuters que el aplastamiento...",
+   "fuente": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon",
+   "fecha": "2026-12-27T16:48:23Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://i.guim.co.uk/img/media/a1a0ef587e5d6c37e99eb525b123a41093768d8f/158_0_1737_1390/master/1737.jpg?width=140&quality=85&auto=format&fit=max&s=49b2c939720415c1cbf4187efc2e7d96",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "seccion_internacional_fuente"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "titulo_original": "At least 21 die in Cameroon stadium crush before show by French rapper Tiakola",
+   "traducido": true,
+   "sintesis": "Thousands tried to pass through small entrances at venue in Yaoundé At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
+   "puntos": [
+    "Thousands tried to pass through small entrances at venue in Yaoundé",
+    "At ⁠least 21 people have been killed and ⁠31 ⁠others injured in ​a crush at a ⁠stadium in Cameroon as fans ‌queued ‌for a concert ‌by the French-Congolese rapper Tiakola.",
+    "“There ​were even people clinging ‌to the walls,” ‌said Talles Ndongo, a 21-year-old witness."
+   ],
+   "datos": [
+    {
+     "v": "21 personas",
+     "t": "cantidad",
+     "c": "Al menos 21 personas mueren en un aplastamiento en un estadio de Camerún antes del show del rapero francés Tiakola."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.theguardian.com/world/2026/dec/27/stadium-crush-tiakola-french-rapper-cameroon"
+  },
+  {
    "id": "7b49da73e5",
    "sector": "tecnologia",
    "titulo": "¿Está el Perú preparado para un ciberataque masivo potenciado por la IA?",
@@ -8815,6 +8789,56 @@ window.NOTICIAS = {
     }
    ],
    "acceso": "abierto"
+  },
+  {
+   "id": "283a74af61",
+   "sector": "mundo",
+   "titulo": "La ONU moviliza ayuda en Ecuador ante las inundaciones por El Niño y un derrame de petróleo",
+   "resumen": "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos. En Esmeraldas, la contaminación de dos ríos por hidrocarburos amenaza también la salud y el sustento de las familias. Las agencias de las…",
+   "fuente": "ONU Noticias",
+   "url": "https://news.un.org/feed/view/es/story/2026/12/1542336",
+   "fecha": "2026-12-27T12:00:00Z",
+   "tipo": "internacional",
+   "genero": "noticia",
+   "imagen": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/21-12-26-Ecuador_01.jpg/image560x340cropped.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "latam",
+    "motivo": "referencia_latinoamerica_titulo"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos. En Esmeraldas, la contaminación de dos ríos por hidrocarburos amenaza también la salud y el sustento de las familias.",
+   "puntos": [
+    "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos.",
+    "En Esmeraldas, la contaminación de dos ríos por hidrocarburos amenaza también la salud y el sustento de las familias.",
+    "Las agencias de las Naciones Unidas preparan la distribución de alimentos y el despliegue de brigadas médicas."
+   ],
+   "datos": [
+    {
+     "v": "373.000 personas",
+     "t": "cantidad",
+     "c": "Las lluvias asociadas al fenómeno de El Niño han afectado ya a más de 373.000 personas en Ecuador y dejado más de un centenar de muertos."
+    },
+    {
+     "v": "90 heridos",
+     "t": "cantidad",
+     "c": "…el país, las precipitaciones han dejado ya 108 muertos, 90 heridos y más de 186.000 damnificados, según el último balance de…"
+    },
+    {
+     "v": "90 días",
+     "t": "cantidad",
+     "c": "El Gobierno declaró el estado de emergencia nacional el 13 de diciembre por un periodo de 90 días.."
+    },
+    {
+     "v": "13 de diciembre",
+     "t": "fecha",
+     "c": "El Gobierno declaró el estado de emergencia nacional el 13 de diciembre por un periodo de 90 días.."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://news.un.org/es/story/2026/12/1542336"
   },
   {
    "id": "a23d49f350",
@@ -10067,62 +10091,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "93fa8f40dd",
-   "sector": "salud",
-   "titulo": "Dengue en Lima: dos hospitales con observaciones de la Contraloría ya no tienen camas para nuevos casos",
-   "resumen": "",
-   "fuente": "Convoca",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQemtPRUItMV9EZ24xd0k4Q2VZQUhHdW9ES0hYLWREbm5WM0djanpibDExUS14VDI5ZG82c3hfb2tVRTFvbkpIMkx0eDFUbjJUTzJ0dGJBZm5odnVuYWdiSDBLTFJ2Y0pWYkhkQTA4Qm5XY1h3dG0zRC1OSmRqTXdrRzFkUTVER3dBZHdSQVlHM0hCM0V6WTN6dTFIMllmb0NibW1NdHo0bjNpdG9lV1dob1Q2dHdNRldI?oc=5",
-   "fecha": "2026-12-23T15:14:04Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://convoca.pe/sites/default/files/2026-12/Foto%20portada%20nota%20hospitales%20%28Yamil%C3%A9%29.png",
-   "geografia": {
-    "version": 1,
-    "ambito": "peru",
-    "zona": "peru",
-    "motivo": "referencia_peru_titulo"
-   },
-   "ambito": "peru",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://convoca.pe/agenda-propia/dengue-en-lima-dos-hospitales-con-observaciones-de-la-contraloria-ya-no-tienen-camas",
-   "sintesis": "Convoca.pe recorrió tres hospitales para verificar la situación de las camas para pacientes de dengue. Logramos entrar al nosocomio de San Juan de Lurigancho, donde confirmamos que no tienen espacio en la Unidad de Vigilancia Clínica (UVICLIN) para más contagiados, e incluso algunos están en los pasillos del área de emergencia.",
-   "puntos": [
-    "Convoca.pe recorrió tres hospitales para verificar la situación de las camas para pacientes de dengue.",
-    "Logramos entrar al nosocomio de San Juan de Lurigancho, donde confirmamos que no tienen espacio en la Unidad de Vigilancia Clínica (UVICLIN) para más contagiados, e incluso algunos están en los pasillos del área de emergencia.",
-    "En Casimiro Ulloa tampoco hay camas libres, y a los que llegan los derivan a centros más grandes."
-   ],
-   "datos": [
-    {
-     "v": "1 millón",
-     "t": "escala",
-     "c": "…ubicado en el distrito más grande del Perú, con más de 1 millón 280 mil habitantes."
-    },
-    {
-     "v": "2.375 casos",
-     "t": "cantidad",
-     "c": "…del Minsa , señala que al 12 de diciembre se registraron 2.375 casos notificados de dengue en ese distrito, 585 de ellos se…"
-    },
-    {
-     "v": "23 años",
-     "t": "cantidad",
-     "c": "Las seis que tiene estaban llenas: el paciente más joven tiene 23 años y el de mayor edad registra 51.."
-    },
-    {
-     "v": "22 de diciembre",
-     "t": "fecha",
-     "c": "Así lo comprobó Convoca.pe tras realizar un recorrido por tres nosocomios de Lima el martes 22 de diciembre."
-    },
-    {
-     "v": "12 de diciembre",
-     "t": "fecha",
-     "c": "…y Control de Enfermedades del Minsa , señala que al 12 de diciembre se registraron 2.375 casos notificados de dengue en ese…"
-    }
-   ],
-   "acceso": "abierto"
-  },
-  {
    "id": "fc24b48f8a",
    "sector": "nino",
    "titulo": "Fenómeno El Niño: ¿Cómo proteger a las personas y al negocio?",
@@ -10366,7 +10334,7 @@ window.NOTICIAS = {
    },
    "ambito": "peru",
    "procedencia": "directa",
-   "url_medio": "https://www.facebook.com/Exitosanoticias/videos/megani%C3%B1oenelper%C3%BA-%EF%B8%8F%EF%B8%8F-en-di%C3%A1logo-con-exitosa-rina-gabriel-vocera-del-enfen-se%C3%B1al%C3%B3-/1796766378075408/",
+   "url_medio": "https://www.facebook.com/reel/1796766378075408/",
    "acceso": "sin_verificar"
   },
   {
@@ -10579,6 +10547,41 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "a3d4cf51bf",
+   "sector": "salud",
+   "titulo": "Senasa retira del cargo al director que defendió mantener suspendido el glifosato",
+   "resumen": "Un día después de que Josué Carrasco, director general de Insumos Agropecuarios e Inocuidad Agroalimentaria, defendiera en el Senado la aplicación del principio de precaución ante los riesgos del glifosato para la salud humana, la jefa del Senasa puso fin a su designación.",
+   "fuente": "Salud con Lupa",
+   "url": "https://saludconlupa.com/noticias/senasa-retira-del-cargo-al-director-que-defendio-mantener-suspendido-el-glifosato/",
+   "fecha": "2026-12-18T17:00:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://saludconlupa.com/media/images/v8_scl_senasa-relevo_portada_16x9.87633987.fill-1800x945.png",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "referencia_peru_titulo"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "Un día después de que Josué Carrasco, director general de Insumos Agropecuarios e Inocuidad Agroalimentaria, defendiera en el Senado la aplicación del… Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
+   "puntos": [
+    "Un día después de que Josué Carrasco, director general de Insumos Agropecuarios e Inocuidad Agroalimentaria, defendiera en el Senado la aplicación del…",
+    "Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
+    "908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?"
+   ],
+   "datos": [
+    {
+     "v": "16 de diciembre",
+     "t": "fecha",
+     "c": "…Torres y Jason Martínez 18 diciembre, 2026 L a tarde del 16 de diciembre, durante una mesa de trabajo en el Senado sobre el…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://saludconlupa.com/noticias/senasa-retira-del-cargo-al-director-que-defendio-mantener-suspendido-el-glifosato/"
+  },
+  {
    "id": "469ae50b45",
    "sector": "nino",
    "titulo": "¿Por qué el ENFEN advierte que El Niño costero podría durar hasta agosto de 2027 y qué relación hay entre el mar cálido?",
@@ -10746,6 +10749,41 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
+   "id": "6dacec0d1a",
+   "sector": "salud",
+   "titulo": "El carbofurano sigue presente en nuestros alimentos cuatro años después de su prohibición",
+   "resumen": "En nuestro Sexto Monitoreo Ciudadano de Pesticidas en los Alimentos encontramos que 15 de las 20 muestras de apio, cebollita china, fresa y tomate compradas en el Gran Mercado Mayorista de Lima superaron los límites permitidos de residuos de pesticidas. Los hallazgos se conocen…",
+   "fuente": "Salud con Lupa",
+   "url": "https://saludconlupa.com/noticias/el-carbofurano-sigue-presente-en-nuestros-alimentos-cuatro-anos-despues-de-su-prohibicion/",
+   "fecha": "2026-12-16T13:00:00Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://saludconlupa.com/media/images/scl_sexto-monitoreo_00_portada-co.2e16d0ba.fill-1800x945.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "peru",
+    "zona": "peru",
+    "motivo": "contexto_peru_resumen"
+   },
+   "ambito": "peru",
+   "procedencia": "directa",
+   "sintesis": "En nuestro Sexto Monitoreo Ciudadano de Pesticidas en los Alimentos encontramos que 15 de las 20 muestras de apio, cebollita china, fresa y tomate compradas… Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
+   "puntos": [
+    "En nuestro Sexto Monitoreo Ciudadano de Pesticidas en los Alimentos encontramos que 15 de las 20 muestras de apio, cebollita china, fresa y tomate compradas…",
+    "Apóyanos Ayúdanos a investigar lo que afecta nuestra salud",
+    "908 821 142 Copiar ¿Quieres saber cómo usamos los fondos, conocer nuestras políticas o resolver alguna duda?"
+   ],
+   "datos": [
+    {
+     "v": "16 de octubre de 2026",
+     "t": "fecha",
+     "c": "…muestra de apio y dos de cebollita china que compramos el 16 de octubre de 2026 en el Gran Mercado Mayorista de Lima , como parte del…"
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://saludconlupa.com/noticias/el-carbofurano-sigue-presente-en-nuestros-alimentos-cuatro-anos-despues-de-su-prohibicion/"
+  },
+  {
    "id": "fe6eea1028",
    "sector": "nino",
    "titulo": "ENFEN advierte que el invierno de 2027 podría registrar temperaturas más cálidas de lo habitual | PERU",
@@ -10766,6 +10804,61 @@ window.NOTICIAS = {
    "procedencia": "directa",
    "url_medio": "https://gestion.pe/peru/enfen-advierte-que-el-invierno-de-2027-podria-registrar-temperaturas-mas-calidas-de-lo-habitual-noticia/",
    "acceso": "restringido"
+  },
+  {
+   "id": "0b6bbb72b0",
+   "sector": "salud",
+   "titulo": "IBT y Deutsche Bank: el negocio de no terminar hospitales",
+   "resumen": "El gobierno de Ricardo Martinelli adjudicó a IBT Group la construcción de cuatro hospitales por $237 millones en 2010. Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que…",
+   "fuente": "IDL-Reporteros",
+   "url": "https://www.idl-reporteros.pe/ibt-y-deutsche-bank-el-negocio-de-no-terminar-hospitales/",
+   "fecha": "2026-12-14T23:10:49Z",
+   "tipo": "independiente",
+   "genero": "noticia",
+   "imagen": "https://www.idl-reporteros.pe/wp-content/uploads/2026/12/portada.jpg",
+   "geografia": {
+    "version": 1,
+    "ambito": "mundo",
+    "zona": "mundo",
+    "motivo": "contexto_internacional_resumen"
+   },
+   "ambito": "mundo",
+   "procedencia": "directa",
+   "sintesis": "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional.",
+   "puntos": [
+    "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la",
+    "Pasaron tres gobiernos de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional.",
+    "Durante una década, el banco alemán siguió financiando a la compañía pese a las denuncias públicas por incumplimientos e irregularidades que la rodeaban."
+   ],
+   "datos": [
+    {
+     "v": "$237 millones",
+     "t": "monto",
+     "c": "…a IBT Group la construcción de cuatro hospitales por $237 millones en 2010."
+    },
+    {
+     "v": "$181 millones",
+     "t": "monto",
+     "c": "…de tres partidos distintos y el precio subió otros $181 millones, pero la empresa española no terminó ninguno y demandó al…"
+    },
+    {
+     "v": "$60.7 millones",
+     "t": "monto",
+     "c": "…terminó ninguno y demandó al Estado, que tuvo que pagarle $60.7 millones para que soltara las obras por un acuerdo transaccional."
+    },
+    {
+     "v": "237 millones de dólares",
+     "t": "escala",
+     "c": "…en una licitación para construir cuatro hospitales por 237 millones de dólares, dos de ellos en zonas que no tenían ni siquiera uno: el…"
+    },
+    {
+     "v": "13 años",
+     "t": "cantidad",
+     "c": "Amarilis Batista llevó a su hijo de 13 años al centro de salud de Metetí, un pequeño pueblo en la."
+    }
+   ],
+   "acceso": "abierto",
+   "url_medio": "https://www.idl-reporteros.pe/ibt-y-deutsche-bank-el-negocio-de-no-terminar-hospitales/"
   },
   {
    "id": "e3029b4c91",
@@ -11094,29 +11187,6 @@ window.NOTICIAS = {
    "acceso": "abierto"
   },
   {
-   "id": "ddc7230bce",
-   "sector": "economia",
-   "titulo": "Oro de indios",
-   "resumen": "",
-   "fuente": "Hildebrandt en sus trece",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE10WHEyUHF1X3dpdzZBZExmdkdyU0hIZUs5aWRHY3QzVjdxTHN6UkR6NTBhNWJneHN6QS13a1NWMVZSZ3F5aGszQWlBYk1zaGJtbnFMVzFTR0NKd0prY2hKcE9HdTJiSEFudVl2bDRR?oc=5",
-   "fecha": "2026-12-04T07:29:59Z",
-   "tipo": "independiente",
-   "genero": "noticia",
-   "imagen": "https://www.hildebrandtensustrece.com/storage/archivo/i1W3RBIq3yN58wiXNVABuNopTfKjwjst51bu1g6z.jpg",
-   "geografia": {
-    "version": 1,
-    "ambito": "pendiente",
-    "zona": "pendiente",
-    "motivo": "sin_evidencia_geografica"
-   },
-   "ambito": "pendiente",
-   "procedencia": "agregador",
-   "via": "Google Noticias",
-   "url_medio": "https://www.hildebrandtensustrece.com/reportaje/articulo/3170",
-   "acceso": "sin_verificar"
-  },
-  {
    "id": "3bba1baaa2",
    "sector": "investigacion",
    "titulo": "Investigación global advierte precariedad, estigma y falta de atención intercultural para mujeres indígenas con VIH en el Perú",
@@ -11257,9 +11327,9 @@ window.NOTICIAS = {
    "enlace": "https://news.bgov.com/bloomberg-government-news/ai-regulation-chip-exports-data-centers-form-2026-tech-fights"
   },
   "deporte": {
-   "url": "https://www.infobae.com/resizer/v2/W6XQTQ5TXRAFRCAAPQUSMH2EOE.png?auth=a6d1474aa5efde4b988e04e13a9177f91f5a8ce0e815d138b9ce80329746b2df&smart=true&width=1024&height=512&quality=85",
-   "fuente": "Infobae",
-   "enlace": "https://www.infobae.com/peru/deportes/2026/08/15/tabla-de-posiciones-liga-1-peru-2026-en-vivo-hoy-partidos-fecha-5-torneo-clausura-acumulada-alianza-lima-universitario-sporting-cristal-melgar-cienciano-sport-boys/"
+   "url": "https://imgmedia.larepublica.pe/1200x735/larepublica/original/2026/10/08/6ac7c909f6daf0dda50fdcf4.jpg",
+   "fuente": "La República",
+   "enlace": "https://larepublica.pe/deportes/2026/10/08/tabla-de-posiciones-torneo-clausura-y-acumulado-de-la-liga-1-2026-683392"
   },
   "investigacion": {
    "url": "https://cpj.org/wp-content/uploads/2021/11/000_14M7IR.jpg?resize=1200,814&strip=all&quality=80",
@@ -11920,28 +11990,10 @@ window.NOTICIAS = {
   "numero": "22-2026",
   "fecha": null,
   "url": "https://www.gob.pe/institucion/senamhi/colecciones/1308-comunicados-enfen",
-  "comprobado": "2026-12-30T07:18:23Z",
+  "comprobado": "2026-12-30T09:20:43Z",
   "ok": true
  },
  "registro": [
-  {
-   "t": "2026-12-22T07:30:16Z",
-   "fuentes_ok": 27,
-   "fuentes": 28,
-   "nuevas": 349,
-   "notas": 322,
-   "descartes": {},
-   "agregador": [
-    "OjoPúblico",
-    "Convoca",
-    "Hildebrandt en sus trece",
-    "La República",
-    "Expreso"
-   ],
-   "sin_datos": [
-    "Wayka"
-   ]
-  },
   {
    "t": "2026-12-22T16:42:06Z",
    "fuentes_ok": 28,
@@ -12437,6 +12489,27 @@ window.NOTICIAS = {
    ],
    "sin_datos": [
     "OjoPúblico"
+   ]
+  },
+  {
+   "t": "2026-12-30T09:18:00Z",
+   "fuentes_ok": 18,
+   "fuentes": 28,
+   "nuevas": 264,
+   "notas": 321,
+   "descartes": {},
+   "agregador": [],
+   "sin_datos": [
+    "OjoPúblico",
+    "Convoca",
+    "Hildebrandt en sus trece",
+    "Wayka",
+    "La República",
+    "Expreso",
+    "The New York Times en Español",
+    "Google Noticias · IA en el Perú",
+    "Google Noticias · El Niño",
+    "Google Noticias · IA en el mundo"
    ]
   }
  ]
