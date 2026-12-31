@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-30T22:20:13.922693+00:00",
+ "checked": "2026-12-31T00:20:03.087308+00:00",
  "changes": {
-  "checked": "2026-12-30T22:20:13.922693+00:00",
-  "baseline": "2026-12-30T22:07:14.590766+00:00",
+  "checked": "2026-12-31T00:20:03.087308+00:00",
+  "baseline": "2026-12-31T00:07:14.844573+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 3,
@@ -46,8 +46,8 @@
   ]
  },
  "last_changes": {
-  "checked": "2026-12-30T22:20:13.922693+00:00",
-  "baseline": "2026-12-30T22:07:14.590766+00:00",
+  "checked": "2026-12-31T00:20:03.087308+00:00",
+  "baseline": "2026-12-31T00:07:14.844573+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 3,
@@ -90,8 +90,8 @@
    }
   ]
  },
- "updated": "2026-12-30T22:20:13.922693+00:00",
- "updated_lima": "30/12/2026 17:20",
+ "updated": "2026-12-31T00:20:03.087308+00:00",
+ "updated_lima": "30/12/2026 19:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -177,7 +177,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 27
   },
   {
    "id": "infobae",
@@ -197,7 +197,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Acepal.org&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 30
+   "count": 31
   },
   {
    "id": "unesco",
@@ -217,7 +217,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 54
   },
   {
    "id": "uso-pe",
@@ -227,7 +227,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22uso%20responsable%22%20OR%20capacitaci%C3%B3n%20OR%20%22sector%20p%C3%BAblico%22%20OR%20educaci%C3%B3n%20OR%20salud%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 41
+   "count": 39
   },
   {
    "id": "privacidad-pe",
@@ -237,7 +237,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28%22datos%20personales%22%20OR%20deepfakes%20OR%20fraude%20OR%20ciberseguridad%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 49
+   "count": 48
   },
   {
    "id": "normas-latam",
@@ -247,7 +247,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20%28regulaci%C3%B3n%20OR%20gobernanza%20OR%20%C3%A9tica%20OR%20reglamento%29%20%28%22Am%C3%A9rica%20Latina%22%20OR%20Chile%20OR%20Colombia%20OR%20Brasil%20OR%20M%C3%A9xico%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Latam",
    "ok": true,
-   "count": 72
+   "count": 66
   },
   {
    "id": "normas-mundo",
@@ -262,6 +262,17 @@
  ],
  "items": [
   {
+   "t": "Corte Suprema dicta regulación para el uso de inteligencia artificial en el Poder Judicial",
+   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFhIdTJncWFULXdfLWdvOTNqQURrenhWaVBMcnUzVDhCM0tUWGlxN2xVcGw4UTYwUUVEeG9aenNMRDNtVTcyZllQd1k0NkN3SHhTR0dOYU9zYzhxSnI4bWVxREc3V1RNVzRvZmZYS0RBd2tzYkhzdS1XWlEzb0tIa2Q4VHJEZ0RlemJURnJRWGxxM19kMS0xcW5CLS1sM3dEUGJYOGtNWkFsVk1PTW9lUHpTLTdrUkllNzFYZEZuT3BMQWNuT2tPcWw2M2J5VGl3ZWc?oc=5",
+   "d": "2026-12-30T23:48:45+00:00",
+   "f": "Radio Camila TV",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
+  },
+  {
    "t": "¿Buscas empleo? Avisos que exigen competencias en IA se triplican y estas áreas son clave",
    "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPLXR3TmNpbFJoZmp3RGtIOTJ3SDMyM3JFeVBpbHcxUWQzYVRPZ0pld2VvX0R5QTdTWDBNTVlpWk51cFM4UzU0RWYwU3N4V3pBZFFvaFlzZGVqV2p4WWRFS1djTDZ0U2NsV0dkZVl2Vk1wby04ampUMDVVV0Y2cS11RzA5anBodkFpSWtvVzRMMnMxQTJBbWNZWVJNV25ETWswNXJiRWRXTVA2bjJfVk1ENzVhZThJQmh6ay11SEtmUG9XSUVJZ1NkNVowWEVxQ25kZHVvbVh2N2Rsdzk5R1pXOXJtWXZVWTE0VkE?oc=5",
    "d": "2026-12-30T21:22:23+00:00",
@@ -271,17 +282,6 @@
    "src": "gestion-gn",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Corte Suprema dicta regulación para el uso de inteligencia artificial en el Poder Judicial",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPNFhIdTJncWFULXdfLWdvOTNqQURrenhWaVBMcnUzVDhCM0tUWGlxN2xVcGw4UTYwUUVEeG9aenNMRDNtVTcyZllQd1k0NkN3SHhTR0dOYU9zYzhxSnI4bWVxREc3V1RNVzRvZmZYS0RBd2tzYkhzdS1XWlEzb0tIa2Q4VHJEZ0RlemJURnJRWGxxM19kMS0xcW5CLS1sM3dEUGJYOGtNWkFsVk1PTW9lUHpTLTdrUkllNzFYZEZuT3BMQWNuT2tPcWw2M2J5VGl3ZWc?oc=5",
-   "d": "2026-12-30T20:56:48+00:00",
-   "f": "Radio Camila TV",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
   },
   {
    "t": "Estafas digitales: tiendas falsas e IA elevan riesgo de compras por internet a fin de año",
@@ -315,6 +315,17 @@
    "src": "gestion-gn",
    "c": "uso",
    "topic": "uso"
+  },
+  {
+   "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
+   "d": "2026-12-30T11:22:53+00:00",
+   "f": "Blogthinkbig.com",
+   "r": "Mundo",
+   "s": "",
+   "src": "normas-mundo",
+   "c": "etica",
+   "topic": "normativa"
   },
   {
    "t": "De Musk a Zuckerberg: quiénes son los CEO citados por el Congreso de EE. UU. debido a la seguridad de la IA",
@@ -1047,17 +1058,6 @@
    "u": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFU4U2pva1NmSmMtS0p0VV9QVmdJa2JmVzllYVU1dFBRS2pkdHFuUUg5bEFuTS1rdV9BcUVHVWpCUjdORDRNc2E3Y1ZJaDFRbnJ5MUdaeDJNUXUzcWZjdkJhbDRtek5OQUNzazdQcEdqWGhuWllOcnJHZGhKZXJ1OFI0bE9MUHNDTkJYdjdRWk1qR0hOXzFGQUl4S2NRR0l2bVBaaENjUGhmVWotRi1VN2hhd1VjM21HZ19r?oc=5",
    "d": "2026-12-18T13:29:21+00:00",
    "f": "El Siglo de Durango",
-   "r": "Mundo",
-   "s": "",
-   "src": "normas-mundo",
-   "c": "etica",
-   "topic": "normativa"
-  },
-  {
-   "t": "Regulación de la IA: el choque entre Europa, EEUU y China",
-   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPWWFpWnpUOVNDdWtZNFhvWE9aa09PRHRFRDZjcGxib25Jam9QZ3pKOEJqbXJ1ZDctNE1Zc3FXT0RIS1R2OE9DSzRaZVVFOFlNSmhFaGFIVkwzQ1FqTzhwU3V1QjhTcmltbUNFWXY2Y3oyaW5qQmZTSG0zZC1zbklpaUFhMA?oc=5",
-   "d": "2026-12-18T11:58:53+00:00",
-   "f": "Blogthinkbig.com",
    "r": "Mundo",
    "s": "",
    "src": "normas-mundo",
@@ -3120,17 +3120,6 @@
    "src": "uso-pe",
    "c": "uso",
    "topic": "uso"
-  },
-  {
-   "t": "Fortinet prevé que la IA transformará las amenazas de ciberseguridad en 2027",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWTZHb2JiMUJmT1Nsb2hxLWdqZUtMNC1YcTZoNjVLbDZpWGNCY1BFenlEUlRXdzVJSVBFczhfR1IyNjFWNWtaQUxUV2VBdHdPNUlJdzFiekdsZDJyWjNaVzlFNHVhTUxTYkhyYk5iek5nN3p6RG9aTUxfR1V0VHJBZm85c0RsRG5jTHBMRjdtRUQzRGlETUFfZGtTMG9kcXB1cmJSRExIYnNrMzh6?oc=5",
-   "d": "2026-11-30T22:33:53+00:00",
-   "f": "Serperuano",
-   "r": "Perú",
-   "s": "",
-   "src": "privacidad-pe",
-   "c": "etica",
-   "topic": "seguridad"
   }
  ]
 }
