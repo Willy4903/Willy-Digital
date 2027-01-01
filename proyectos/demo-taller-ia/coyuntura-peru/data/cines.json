@@ -1,5 +1,5 @@
 {
- "corte": "2026-12-31T13:19:37-05:00",
+ "corte": "2026-12-31T18:57:04-05:00",
  "peliculas": [
   {
    "id": "angry birds 3 la pelicula",
@@ -27,6 +27,7 @@
        "Lima",
        "Piura",
        "Pucallpa",
+       "Puno",
        "Trujillo"
       ],
       "2027-01-02": [
@@ -40,6 +41,7 @@
        "Lima",
        "Piura",
        "Pucallpa",
+       "Puno",
        "Trujillo"
       ],
       "2027-01-03": [
@@ -53,6 +55,7 @@
        "Lima",
        "Piura",
        "Pucallpa",
+       "Puno",
        "Trujillo"
       ],
       "2027-01-04": [
@@ -97,70 +100,36 @@
      }
     },
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/angry-birds-3-la-pelicula-dob",
-     "dias": {
-      "2027-01-01": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2027-01-02": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-03": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-04": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-05": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-06": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/angry-birds-3-la-pelicula-dob",
      "dias": {
       "2027-01-01": [
        "Cajamarca",
+       "Cañete",
+       "Chincha",
        "Huaral",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-02": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-03": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-04": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima"
       ],
@@ -173,6 +142,58 @@
        "Cajamarca",
        "Jaén",
        "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/angry-birds-3-la-pelicula-dob",
+     "dias": {
+      "2027-01-01": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-02": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-03": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-04": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
+      ],
+      "2027-01-05": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
+      ],
+      "2027-01-06": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
       ]
      }
     },
@@ -185,6 +206,7 @@
        "Huancayo",
        "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2027-01-02": [
@@ -240,54 +262,67 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/angry-birds-3-la-pelicula-funcion-matine",
-     "dias": {
-      "2027-01-01": [
-       "Chimbote",
-       "Lima",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2027-01-02": [
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-03": [
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/angry-birds-3-la-pelicula-funcion-matine",
      "dias": {
       "2027-01-01": [
        "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-02": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-03": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ]
      }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/angry-birds-3-la-pelicula-funcion-matine",
+     "dias": {
+      "2027-01-01": [
+       "Ayacucho",
+       "Chimbote",
+       "Lima",
+       "Moquegua",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-02": [
+       "Ayacucho",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-03": [
+       "Ayacucho",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ]
+     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/58c19845-48dd-43bf-b037-a1ee9f5d1d76.png",
-   "fuente_sinopsis": "Cine Star",
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/58c19845-48dd-43bf-b037-a1ee9f5d1d76.png",
+   "fuente_sinopsis": "Movie Time",
    "nueva_desde": "2026-12-30"
   },
   {
@@ -357,60 +392,6 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
-     "dias": {
-      "2026-12-31": [
-       "Ayacucho",
-       "Callao",
-       "Chimbote",
-       "Ilo",
-       "Lima",
-       "Moquegua",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2027-01-01": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Sullana",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2027-01-02": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Sullana",
-       "Tingo María"
-      ],
-      "2027-01-03": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Sullana",
-       "Tingo María"
-      ],
-      "2027-01-04": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-05": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-06": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/avengers-doomsday-dob-r",
      "dias": {
@@ -427,25 +408,31 @@
       ],
       "2027-01-01": [
        "Cajamarca",
+       "Cañete",
+       "Chincha",
        "Huaral",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-02": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-03": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-04": [
        "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima"
       ],
@@ -457,6 +444,96 @@
       "2027-01-06": [
        "Cajamarca",
        "Jaén",
+       "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/avengers-doomsday-dob-r",
+     "dias": {
+      "2026-12-31": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-01": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Moquegua",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-02": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-03": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Sullana",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-04": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
+      ],
+      "2027-01-05": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
+      ],
+      "2027-01-06": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
+      ]
+     }
+    },
+    {
+     "cadena": "Cinépolis",
+     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Lima"
+      ],
+      "2027-01-04": [
+       "Lima"
+      ],
+      "2027-01-05": [
+       "Lima"
+      ],
+      "2027-01-06": [
        "Lima"
       ]
      }
@@ -468,6 +545,17 @@
       "2026-12-31": [
        "Arequipa",
        "Cajamarca",
+       "Huánuco",
+       "Juliaca",
+       "Lima",
+       "Piura",
+       "Pucallpa",
+       "Puno",
+       "Trujillo"
+      ],
+      "2027-01-01": [
+       "Arequipa",
+       "Cajamarca",
        "Chiclayo",
        "Cusco",
        "Huancayo",
@@ -477,20 +565,6 @@
        "Piura",
        "Pucallpa",
        "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2027-01-01": [
-       "Arequipa",
-       "Cajamarca",
-       "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Huánuco",
-       "Juliaca",
-       "Lima",
-       "Piura",
-       "Pucallpa",
        "Trujillo"
       ],
       "2027-01-02": [
@@ -504,6 +578,7 @@
        "Lima",
        "Piura",
        "Pucallpa",
+       "Puno",
        "Trujillo"
       ],
       "2027-01-03": [
@@ -517,36 +592,10 @@
        "Lima",
        "Piura",
        "Pucallpa",
+       "Puno",
        "Trujillo"
       ],
       "2027-01-04": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cinépolis",
-     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
-     "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
-      "2027-01-01": [
-       "Lima"
-      ],
-      "2027-01-02": [
-       "Lima"
-      ],
-      "2027-01-03": [
-       "Lima"
-      ],
-      "2027-01-04": [
-       "Lima"
-      ],
-      "2027-01-05": [
-       "Lima"
-      ],
-      "2027-01-06": [
        "Lima"
       ]
      }
@@ -555,19 +604,12 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/avengers-doomsday",
      "dias": {
-      "2026-12-31": [
-       "Arequipa",
-       "Huancayo",
-       "Huanuco",
-       "Lima",
-       "Piura",
-       "Trujillo"
-      ],
       "2027-01-01": [
        "Arequipa",
        "Huancayo",
        "Huanuco",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2027-01-02": [
@@ -590,11 +632,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1085",
      "dias": {
-      "2026-12-31": [
-       "Ilo",
-       "Lima",
-       "Tumbes"
-      ],
       "2027-01-01": [
        "Ilo",
        "Lima",
@@ -628,8 +665,8 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/d9380499-2133-4dc2-81df-368f8a87744b.jpeg",
-   "fuente_sinopsis": "Cine Star"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/d9380499-2133-4dc2-81df-368f8a87744b.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
    "id": "avengers doomsday infinity vision",
@@ -697,9 +734,6 @@
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/cobarde",
      "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
       "2027-01-01": [
        "Lima"
       ],
@@ -748,6 +782,21 @@
      }
     },
     {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Lima"
+      ]
+     }
+    },
+    {
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/coquito-la-pelicula",
      "dias": {
@@ -760,16 +809,11 @@
        "Tarapoto"
       ],
       "2027-01-02": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/coquito-la-pelicula",
-     "dias": {
-      "2027-01-01": [
-       "Lima"
+       "Lima",
+       "Tarapoto"
+      ],
+      "2027-01-03": [
+       "Tarapoto"
       ]
      }
     }
@@ -793,6 +837,12 @@
       ],
       "2027-01-01": [
        "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Lima"
       ]
      }
     }
@@ -808,6 +858,49 @@
    "reparto": [],
    "origen": "",
    "cines": [
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-dob",
+     "dias": {
+      "2026-12-31": [
+       "Barranca",
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2027-01-01": [
+       "Iquitos",
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Iquitos",
+       "Jaén",
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Iquitos",
+       "Jaén",
+       "Lima"
+      ],
+      "2027-01-04": [
+       "Iquitos",
+       "Jaén",
+       "Lima"
+      ],
+      "2027-01-05": [
+       "Jaén",
+       "Lima"
+      ],
+      "2027-01-06": [
+       "Jaén",
+       "Lima"
+      ]
+     }
+    },
     {
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/duna-parte-3-dob",
@@ -839,49 +932,10 @@
        "Lima"
       ]
      }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/duna-parte-3-dob",
-     "dias": {
-      "2026-12-31": [
-       "Barranca",
-       "Cajamarca",
-       "Cañete",
-       "Chincha",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2027-01-01": [
-       "Lima"
-      ],
-      "2027-01-02": [
-       "Jaén",
-       "Lima"
-      ],
-      "2027-01-03": [
-       "Jaén",
-       "Lima"
-      ],
-      "2027-01-04": [
-       "Jaén",
-       "Lima"
-      ],
-      "2027-01-05": [
-       "Jaén",
-       "Lima"
-      ],
-      "2027-01-06": [
-       "Jaén",
-       "Lima"
-      ]
-     }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/75ce8628-13bd-45e8-8124-29193866f042.jpeg",
-   "fuente_sinopsis": "Cine Star"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/75ce8628-13bd-45e8-8124-29193866f042.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
    "id": "duna parte tres",
@@ -899,18 +953,8 @@
      "dias": {
       "2026-12-31": [
        "Arequipa",
-       "Cajamarca",
        "Chiclayo",
-       "Cusco",
-       "Huancayo",
-       "Huánuco",
-       "Juliaca",
-       "Lima",
-       "Piura",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
+       "Lima"
       ],
       "2027-01-01": [
        "Arequipa",
@@ -922,7 +966,8 @@
        "Juliaca",
        "Lima",
        "Piura",
-       "Pucallpa"
+       "Pucallpa",
+       "Puno"
       ],
       "2027-01-02": [
        "Arequipa",
@@ -934,7 +979,8 @@
        "Juliaca",
        "Lima",
        "Piura",
-       "Pucallpa"
+       "Pucallpa",
+       "Puno"
       ],
       "2027-01-03": [
        "Arequipa",
@@ -946,7 +992,8 @@
        "Juliaca",
        "Lima",
        "Piura",
-       "Pucallpa"
+       "Pucallpa",
+       "Puno"
       ],
       "2027-01-04": [
        "Lima"
@@ -957,9 +1004,6 @@
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
       "2027-01-01": [
        "Lima"
       ],
@@ -984,15 +1028,11 @@
      "cadena": "Cinemark",
      "url": "https://www.cinemark-peru.com/pelicula/duna-parte-tres",
      "dias": {
-      "2026-12-31": [
-       "Arequipa",
-       "Lima",
-       "Trujillo"
-      ],
       "2027-01-01": [
        "Arequipa",
        "Huancayo",
        "Lima",
+       "Piura",
        "Trujillo"
       ],
       "2027-01-02": [
@@ -1013,9 +1053,6 @@
      "cadena": "UVK",
      "url": "https://uvk.pe/peliculas/1080",
      "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
       "2027-01-01": [
        "Lima"
       ],
@@ -1086,9 +1123,30 @@
    "origen": "",
    "cines": [
     {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/el-conjuro-de-la-novia-dob",
+     "dias": {
+      "2027-01-01": [
+       "Iquitos"
+      ],
+      "2027-01-02": [
+       "Iquitos"
+      ],
+      "2027-01-03": [
+       "Iquitos"
+      ],
+      "2027-01-04": [
+       "Iquitos"
+      ]
+     }
+    },
+    {
      "cadena": "Cine Star",
      "url": "https://www.cinestar.com.pe/peliculas/el-conjuro-de-la-novia-dob",
      "dias": {
+      "2026-12-31": [
+       "Ilo"
+      ],
       "2027-01-01": [
        "Lima"
       ],
@@ -1098,8 +1156,8 @@
      }
     }
    ],
-   "poster": "https://www.cinestar.com.pe/bucket/images/cine/30e65e0d-70d9-49b6-8065-45b6331d4db3.jpeg",
-   "fuente_sinopsis": "Cine Star"
+   "poster": "https://www.movietime.com.pe/bucket/images/cine/30e65e0d-70d9-49b6-8065-45b6331d4db3.jpeg",
+   "fuente_sinopsis": "Movie Time"
   },
   {
    "id": "hechizo bienvenidos a hexe",
@@ -1112,53 +1170,9 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/hechizo-bienvenidos-a-hexe",
-     "dias": {
-      "2026-12-31": [
-       "Chiclayo",
-       "Cusco",
-       "Huánuco",
-       "Lima",
-       "Piura",
-       "Pucallpa",
-       "Puno",
-       "Tacna",
-       "Trujillo"
-      ],
-      "2027-01-01": [
-       "Chiclayo",
-       "Cusco",
-       "Huánuco",
-       "Lima",
-       "Piura"
-      ],
-      "2027-01-02": [
-       "Chiclayo",
-       "Cusco",
-       "Huánuco",
-       "Lima",
-       "Piura"
-      ],
-      "2027-01-03": [
-       "Chiclayo",
-       "Cusco",
-       "Huánuco",
-       "Lima",
-       "Piura"
-      ],
-      "2027-01-04": [
-       "Lima"
-      ]
-     }
-    },
-    {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
       "2027-01-01": [
        "Lima"
       ],
@@ -1180,27 +1194,37 @@
      }
     },
     {
-     "cadena": "UVK",
-     "url": "https://uvk.pe/peliculas/1136",
+     "cadena": "Cineplanet",
+     "url": "https://www.cineplanet.com.pe/peliculas/hechizo-bienvenidos-a-hexe",
      "dias": {
       "2026-12-31": [
-       "Ilo",
+       "Chiclayo",
+       "Cusco",
        "Lima",
-       "Tumbes"
-      ]
-     }
-    },
-    {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/hechizo-bienvenidos-a-hexe-dob",
-     "dias": {
+       "Piura"
+      ],
       "2027-01-01": [
-       "Lima"
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Lima",
+       "Piura"
       ],
       "2027-01-02": [
-       "Lima"
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Lima",
+       "Piura"
       ],
       "2027-01-03": [
+       "Chiclayo",
+       "Cusco",
+       "Huánuco",
+       "Lima",
+       "Piura"
+      ],
+      "2027-01-04": [
        "Lima"
       ]
      }
@@ -1225,6 +1249,21 @@
        "Lima"
       ],
       "2027-01-06": [
+       "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/hechizo-bienvenidos-a-hexe-dob",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
        "Lima"
       ]
      }
@@ -1272,6 +1311,21 @@
    "origen": "Internacional",
    "cines": [
     {
+     "cadena": "Cinépolis",
+     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
+     "dias": {
+      "2027-01-04": [
+       "Lima"
+      ],
+      "2027-01-05": [
+       "Lima"
+      ],
+      "2027-01-06": [
+       "Lima"
+      ]
+     }
+    },
+    {
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/la-nueva-focker",
      "dias": {
@@ -1285,21 +1339,6 @@
        "Lima"
       ],
       "2027-01-04": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cinépolis",
-     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
-     "dias": {
-      "2027-01-04": [
-       "Lima"
-      ],
-      "2027-01-05": [
-       "Lima"
-      ],
-      "2027-01-06": [
        "Lima"
       ]
      }
@@ -1375,13 +1414,34 @@
      }
     },
     {
+     "cadena": "Cinépolis",
+     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Lima"
+      ],
+      "2027-01-04": [
+       "Lima"
+      ],
+      "2027-01-05": [
+       "Lima"
+      ],
+      "2027-01-06": [
+       "Lima"
+      ]
+     }
+    },
+    {
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha",
      "dias": {
       "2026-12-31": [
-       "Arequipa",
-       "Chiclayo",
-       "Cusco",
        "Lima"
       ],
       "2027-01-01": [
@@ -1405,12 +1465,9 @@
      }
     },
     {
-     "cadena": "Cinépolis",
-     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
      "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
       "2027-01-01": [
        "Lima"
       ],
@@ -1440,31 +1497,11 @@
        "Tarapoto"
       ],
       "2027-01-02": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/los-juegos-del-hambre-amanecer-en-la-cosecha-dob",
-     "dias": {
-      "2027-01-01": [
-       "Lima"
-      ],
-      "2027-01-02": [
-       "Lima"
+       "Lima",
+       "Tarapoto"
       ],
       "2027-01-03": [
-       "Lima"
-      ],
-      "2027-01-04": [
-       "Lima"
-      ],
-      "2027-01-05": [
-       "Lima"
-      ],
-      "2027-01-06": [
-       "Lima"
+       "Tarapoto"
       ]
      }
     }
@@ -1555,27 +1592,6 @@
    "origen": "",
    "cines": [
     {
-     "cadena": "Cineplanet",
-     "url": "https://www.cineplanet.com.pe/peliculas/olaya",
-     "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
-      "2027-01-01": [
-       "Lima"
-      ],
-      "2027-01-02": [
-       "Lima"
-      ],
-      "2027-01-03": [
-       "Lima"
-      ],
-      "2027-01-04": [
-       "Lima"
-      ]
-     }
-    },
-    {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
      "dias": {
@@ -1601,6 +1617,33 @@
        "Lima"
       ]
      }
+    },
+    {
+     "cadena": "Cineplanet",
+     "url": "https://www.cineplanet.com.pe/peliculas/olaya",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Lima"
+      ],
+      "2027-01-04": [
+       "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/olaya",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ]
+     }
     }
    ],
    "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003100?referenceScheme=HeadOffice&allowPlaceHolder=true",
@@ -1608,7 +1651,7 @@
   },
   {
    "id": "puedes verlo todo",
-   "titulo": "Puedes Verlo Todo",
+   "titulo": "Puedes verlo todo",
    "generos": [
     "Documental"
    ],
@@ -1616,6 +1659,30 @@
    "reparto": [],
    "origen": "",
    "cines": [
+    {
+     "cadena": "Cinépolis",
+     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Lima"
+      ],
+      "2027-01-04": [
+       "Lima"
+      ],
+      "2027-01-05": [
+       "Lima"
+      ],
+      "2027-01-06": [
+       "Lima"
+      ]
+     }
+    },
     {
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/puedes-verlo-todo",
@@ -1636,7 +1703,21 @@
        "Lima"
       ]
      }
-    },
+    }
+   ],
+   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
+   "fuente_sinopsis": "Cineplanet"
+  },
+  {
+   "id": "sanguine sangre maldita",
+   "titulo": "Sanguine: Sangre maldita",
+   "generos": [
+    "Terror"
+   ],
+   "sinopsis": "Margot es una joven interna que trabaja en una de las salas de urgencias más exigentes del país.",
+   "reparto": [],
+   "origen": "",
+   "cines": [
     {
      "cadena": "Cinépolis",
      "url": "https://cinepolis.com.pe/cartelera/lima-peru",
@@ -1663,21 +1744,7 @@
        "Lima"
       ]
      }
-    }
-   ],
-   "poster": "https://cdn.apis.cineplanet.com.pe/CDN/media/entity/get/FilmPosterGraphic/HO00003185?referenceScheme=HeadOffice&allowPlaceHolder=true",
-   "fuente_sinopsis": "Cineplanet"
-  },
-  {
-   "id": "sanguine sangre maldita",
-   "titulo": "Sanguine: Sangre Maldita",
-   "generos": [
-    "Terror"
-   ],
-   "sinopsis": "Margot es una joven interna que trabaja en una de las salas de urgencias más exigentes del país.",
-   "reparto": [],
-   "origen": "",
-   "cines": [
+    },
     {
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/sanguine-sangre-maldita",
@@ -1715,22 +1782,29 @@
      }
     },
     {
-     "cadena": "Cinépolis",
-     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
+     "cadena": "Cinemark",
+     "url": "https://www.cinemark-peru.com/pelicula/sanguine-sangre-maldita",
      "dias": {
-      "2026-12-31": [
-       "Lima"
-      ],
       "2027-01-01": [
-       "Lima"
+       "Arequipa",
+       "Lima",
+       "Piura"
       ],
       "2027-01-02": [
+       "Arequipa",
        "Lima"
       ],
       "2027-01-03": [
+       "Arequipa",
        "Lima"
-      ],
-      "2027-01-04": [
+      ]
+     }
+    },
+    {
+     "cadena": "UVK",
+     "url": "https://uvk.pe/peliculas/1174",
+     "dias": {
+      "2027-01-03": [
        "Lima"
       ],
       "2027-01-05": [
@@ -1742,25 +1816,48 @@
      }
     },
     {
-     "cadena": "Cinemark",
-     "url": "https://www.cinemark-peru.com/pelicula/sanguine-sangre-maldita",
+     "cadena": "Movie Time",
+     "url": "https://www.movietime.com.pe/peliculas/sanguine-sangre-maldita",
      "dias": {
       "2026-12-31": [
-       "Arequipa",
-       "Huancayo",
+       "Chincha",
+       "Iquitos",
+       "Jaén",
        "Lima",
-       "Piura"
+       "Pisco"
       ],
       "2027-01-01": [
-       "Arequipa",
-       "Lima"
+       "Cañete",
+       "Chincha",
+       "Huaral",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
       ],
       "2027-01-02": [
-       "Arequipa",
-       "Lima"
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
       ],
       "2027-01-03": [
-       "Arequipa",
+       "Iquitos",
+       "Jaén",
+       "Lima",
+       "Pisco"
+      ],
+      "2027-01-04": [
+       "Iquitos",
+       "Jaén",
+       "Lima"
+      ],
+      "2027-01-05": [
+       "Jaén",
+       "Lima"
+      ],
+      "2027-01-06": [
+       "Jaén",
        "Lima"
       ]
      }
@@ -1772,80 +1869,47 @@
       "2026-12-31": [
        "Ayacucho",
        "Chimbote",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-01": [
+       "Ayacucho",
+       "Chimbote",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-02": [
+       "Ayacucho",
+       "Chimbote",
        "Ilo",
        "Lima",
        "Tarapoto",
        "Tingo María"
       ],
-      "2027-01-01": [
+      "2027-01-03": [
+       "Ayacucho",
        "Chimbote",
+       "Ilo",
        "Lima",
        "Tarapoto",
        "Tingo María"
       ],
-      "2027-01-02": [
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-03": [
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ],
       "2027-01-04": [
+       "Ayacucho",
        "Lima",
        "Tingo María"
       ],
       "2027-01-05": [
+       "Ayacucho",
        "Lima",
        "Tingo María"
       ],
       "2027-01-06": [
+       "Ayacucho",
        "Lima",
        "Tingo María"
-      ]
-     }
-    },
-    {
-     "cadena": "Movie Time",
-     "url": "https://www.movietime.com.pe/peliculas/sanguine-sangre-maldita",
-     "dias": {
-      "2026-12-31": [
-       "Cañete",
-       "Chincha",
-       "Iquitos",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2027-01-01": [
-       "Huaral",
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2027-01-02": [
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2027-01-03": [
-       "Jaén",
-       "Lima",
-       "Pisco"
-      ],
-      "2027-01-04": [
-       "Jaén",
-       "Lima"
-      ],
-      "2027-01-05": [
-       "Jaén",
-       "Lima"
-      ],
-      "2027-01-06": [
-       "Jaén",
-       "Lima"
       ]
      }
     }
@@ -1864,6 +1928,30 @@
    "reparto": [],
    "origen": "",
    "cines": [
+    {
+     "cadena": "Cinépolis",
+     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
+     "dias": {
+      "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
+       "Lima"
+      ],
+      "2027-01-04": [
+       "Lima"
+      ],
+      "2027-01-05": [
+       "Lima"
+      ],
+      "2027-01-06": [
+       "Lima"
+      ]
+     }
+    },
     {
      "cadena": "Cineplanet",
      "url": "https://www.cineplanet.com.pe/peliculas/werwulf",
@@ -1899,30 +1987,6 @@
        "Trujillo"
       ],
       "2027-01-04": [
-       "Lima"
-      ]
-     }
-    },
-    {
-     "cadena": "Cinépolis",
-     "url": "https://cinepolis.com.pe/cartelera/lima-peru",
-     "dias": {
-      "2027-01-01": [
-       "Lima"
-      ],
-      "2027-01-02": [
-       "Lima"
-      ],
-      "2027-01-03": [
-       "Lima"
-      ],
-      "2027-01-04": [
-       "Lima"
-      ],
-      "2027-01-05": [
-       "Lima"
-      ],
-      "2027-01-06": [
        "Lima"
       ]
      }
@@ -1991,50 +2055,13 @@
      }
     },
     {
-     "cadena": "Cine Star",
-     "url": "https://www.cinestar.com.pe/peliculas/werwulf-dob",
-     "dias": {
-      "2027-01-01": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Tarapoto",
-       "Tingo María"
-      ],
-      "2027-01-02": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-03": [
-       "Callao",
-       "Chimbote",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-04": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-05": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ],
-      "2027-01-06": [
-       "Callao",
-       "Lima",
-       "Tingo María"
-      ]
-     }
-    },
-    {
      "cadena": "Movie Time",
      "url": "https://www.movietime.com.pe/peliculas/werwulf-dob",
      "dias": {
       "2027-01-01": [
+       "Cajamarca",
+       "Cañete",
+       "Chincha",
        "Huaral",
        "Iquitos",
        "Jaén",
@@ -2042,26 +2069,85 @@
        "Pisco"
       ],
       "2027-01-02": [
+       "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-03": [
+       "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima",
        "Pisco"
       ],
       "2027-01-04": [
+       "Cajamarca",
+       "Iquitos",
        "Jaén",
        "Lima"
       ],
       "2027-01-05": [
+       "Cajamarca",
        "Jaén",
        "Lima"
       ],
       "2027-01-06": [
+       "Cajamarca",
        "Jaén",
        "Lima"
+      ]
+     }
+    },
+    {
+     "cadena": "Cine Star",
+     "url": "https://www.cinestar.com.pe/peliculas/werwulf-dob",
+     "dias": {
+      "2027-01-01": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-02": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-03": [
+       "Ayacucho",
+       "Callao",
+       "Chimbote",
+       "Ilo",
+       "Lima",
+       "Tarapoto",
+       "Tingo María"
+      ],
+      "2027-01-04": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
+      ],
+      "2027-01-05": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
+      ],
+      "2027-01-06": [
+       "Ayacucho",
+       "Callao",
+       "Lima",
+       "Tingo María"
       ]
      }
     }
@@ -2087,6 +2173,12 @@
      "url": "https://www.movietime.com.pe/peliculas/yo-soy-rocky-sub",
      "dias": {
       "2027-01-01": [
+       "Lima"
+      ],
+      "2027-01-02": [
+       "Lima"
+      ],
+      "2027-01-03": [
        "Lima"
       ]
      }
