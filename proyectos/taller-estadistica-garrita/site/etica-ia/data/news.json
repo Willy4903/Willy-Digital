@@ -1,36 +1,48 @@
 {
- "checked": "2027-01-02T10:20:16.680009+00:00",
+ "checked": "2027-01-02T12:20:15.663118+00:00",
  "changes": {
-  "checked": "2027-01-02T10:20:16.680009+00:00",
-  "baseline": "2027-01-02T10:07:11.411932+00:00",
+  "checked": "2027-01-02T12:20:15.663118+00:00",
+  "baseline": "2027-01-02T12:07:08.404547+00:00",
   "comparable": true,
   "added_count": 0,
   "revised_count": 0,
   "items": []
  },
  "last_changes": {
-  "checked": "2027-01-02T06:02:45.950033+00:00",
-  "baseline": "2027-01-02T04:20:05.649837+00:00",
+  "checked": "2027-01-02T11:18:10.660350+00:00",
+  "baseline": "2027-01-02T10:20:16.680009+00:00",
   "comparable": true,
-  "added_count": 0,
+  "added_count": 1,
   "revised_count": 1,
   "items": [
    {
-    "t": "La IA entra en una nueva etapa en 2027: ¿por qué la ciberseguridad y la gobernanza serán claves?",
-    "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQODV0WnVxM2t4LTZaeHlQbFpManJBdTJSRDNrR1BITkhFMFVPS0pRdWd5LVRwZDk4dkM2NS11M2FueTF1ZkJQYTRZT3hGaDh6VGFNa0JkTVhvYmhVc3NGOUlGNWlCdng4OXBWMTNwNVpHS1pyZTRZSW5lbDZtb3pyaHVSNlNUalgwQzJ5dWhGLV9pWl9qTEFNeGtOd1NyNkhmRjJCRFR1UHRkR3lUZmszNmV5cElpbFZLeWlfYU94MkN1RExqZFRFbnNGeEd0UmNGbkdZSWF5MnVMS3hWWXh2N1JoNTVBaHRsblg0MDRab1JQdndj0gGIAkFVX3lxTFB3ZnlhS3gxNUlYbDJvQWlxeFZkN1VSR19JUTh2a0ZhN0Y1N2ctaFpMUFBOb1dmTURDVWRuMUI3ekNXYURIRmh2N0R4YzctclpuWURPeUlsaFR4YjNzZVpFaEdnMUVPQmI0TFZKMzJpTWUzYlFfUDFKb21qUVgtNS1LcmNBQ2ZNX0s4dzVQa3dFbjk5RXFlcDBPeVduYk5WRktYeW1lT3p1OFpsdUdHMlg3M2lNU29jbTE2NU1iSFlEbVpBSG8yUWdVOVNpMm5VdFVmNWdmaGlEWUVCYXQyVEk5MnJjaWFlTXRVRnBJby1WTmtkYkpyMHNQVldpaWhncXpZMzBqOG5JRQ?oc=5",
-    "d": "2026-12-31T22:49:28+00:00",
-    "f": "El Comercio Perú",
+    "t": "México busca regular la IA con multas millonarias",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWlWUHhmYzE0S3pvZlpHN19UcElnNktwN3pSS2JMaGZQc05mTmFUM3p0NEctT29Od2N0WFc5SWg2X2F3dkV0azNfT1ZKSlM1Y1RubEpnZUhEZXdKUUhjdjZLcHlfUVI3SXR4X3BWRWdLaXNGX1pJVHZnb1RsUm5uR0wyOWRyOTJVMVRPanZneDZTaXdtSEd0VE8xVjgzZGs?oc=5",
+    "d": "2027-01-02T11:11:50+00:00",
+    "f": "El Sol de México",
+    "r": "Latam",
+    "s": "",
+    "src": "normas-latam",
+    "c": "etica",
+    "topic": "normativa",
+    "change": "new"
+   },
+   {
+    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
+    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
+    "d": "2027-01-01T10:00:00+00:00",
+    "f": "Gestión",
     "r": "Perú",
     "s": "",
-    "src": "privacidad-pe",
-    "c": "etica",
-    "topic": "seguridad",
+    "src": "gestion-gn",
+    "c": "uso",
+    "topic": "uso",
     "change": "revised"
    }
   ]
  },
- "updated": "2027-01-02T10:20:16.680009+00:00",
- "updated_lima": "02/01/2027 05:20",
+ "updated": "2027-01-02T12:20:15.663118+00:00",
+ "updated_lima": "02/01/2027 07:20",
  "schedule_lima": [
   "01:07",
   "03:07",
@@ -56,7 +68,7 @@
    "feed": "https://gestion.pe/arc/outboundfeeds/rss/?outputType=xml",
    "region": "Perú",
    "ok": true,
-   "count": 1
+   "count": 0
   },
   {
    "id": "gestion-tec",
@@ -76,7 +88,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agestion.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "id": "elcomercio",
@@ -116,7 +128,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20site%3Agob.pe&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "id": "infobae",
@@ -126,7 +138,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20site%3Ainfobae.com&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "id": "cepal",
@@ -156,7 +168,7 @@
    "feed": "https://news.google.com/rss/search?q=%22inteligencia%20artificial%22%20Per%C3%BA%20%28ley%20OR%20reglamento%20OR%20regulaci%C3%B3n%20OR%20%22Ley%2031814%22%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Perú",
    "ok": true,
-   "count": 58
+   "count": 59
   },
   {
    "id": "uso-pe",
@@ -196,10 +208,21 @@
    "feed": "https://news.google.com/rss/search?q=%28%22inteligencia%20artificial%22%20OR%20%22artificial%20intelligence%22%29%20%28%22AI%20Act%22%20OR%20%22AI%20safety%22%20OR%20%22AI%20governance%22%20OR%20regulaci%C3%B3n%29&hl=es-419&gl=PE&ceid=PE:es-419",
    "region": "Mundo",
    "ok": true,
-   "count": 93
+   "count": 92
   }
  ],
  "items": [
+  {
+   "t": "México busca regular la IA con multas millonarias",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPLWlWUHhmYzE0S3pvZlpHN19UcElnNktwN3pSS2JMaGZQc05mTmFUM3p0NEctT29Od2N0WFc5SWg2X2F3dkV0azNfT1ZKSlM1Y1RubEpnZUhEZXdKUUhjdjZLcHlfUVI3SXR4X3BWRWdLaXNGX1pJVHZnb1RsUm5uR0wyOWRyOTJVMVRPanZneDZTaXdtSEd0VE8xVjgzZGs?oc=5",
+   "d": "2027-01-02T11:11:50+00:00",
+   "f": "El Sol de México",
+   "r": "Latam",
+   "s": "",
+   "src": "normas-latam",
+   "c": "etica",
+   "topic": "normativa"
+  },
   {
    "t": "Nueva York puso en vigor una ley que obliga a las empresas de IA a reportar incidentes críticos de seguridad en 72 horas",
    "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPcHYwMGp6QUxLQmJkOGRrWEx0d0g1c2NRcnM3cUk3VXU5cldUaDdlV0R2ZjJfaW5iRWprU0VSM2pPbGNfWE1rNXRxT1lNWHBiYnpOWGgtNGtKc0RsR2g3aDR3Q2RWU1FrN1FqWGowdlpMN204WkVmQUFoZzhBTmZHdl9IT2RjWUpCT09CazdOd2lFVXRJMFhKTUVJRzVaQnJ1TGk4RG5GeFdfZlFRbko5djhWcnRhVmNlQTJUdVBjWWFGUTdmdXZqM3ZpLW1HYXJGSXYxV1VRWV9yTGcwNjNrR0JIYzJPdk9HWVVfZHJURThlSlVBMW83RDd6aHlqVW9f0gGbAkFVX3lxTFB6N1Q3REJibjNnMnk4eUtkdGZaN0VZSllXVTdCZHJNMTk0SkpNR3IwT3hVaHB6WkNvcHNBTU44SC03bWFYUVJsQ0ZjLVFnOTk0YzVfU1l5TnloNWdCR3ZZeVFxd3AwM1hGZVBSSGNSRlR1S0dXbW5FNXdGZmhQR0dJOWtFYTlNVVhFdHZhaFhzSmdzaDdJSGppRFA0WldUeWhiQkxsYy02RGR2QWtBblM1YndvSE5vNVZZajVYV0dZZmdnYnBCd1hrOGsxWWtoNjRsOFFKdEZGa1lmV2kyeG4wZjNabHROeWZISUlORi1LbWZqUS10MklsTFJmUzgwb0wtUE1sQ1BzMzFMdGw1RmN6eVE1OGdfMmoydjA?oc=5",
@@ -213,12 +236,12 @@
   },
   {
    "t": "Shadow AI: trabajadores en Perú usan IA con cuentas personales y nadie sabe qué datos suben",
-   "u": "https://gestion.pe/economia/empresas/prohibir-la-ia-empresas-peruanas-optan-por-licencias-pagadas-frente-al-riesgo-del-shadow-ai-noticia/",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQ1hNLVlfR1A3Sk96eTlKTmlLcVNDY2M4VE56NXNueTU5OUREOTgteFRxWDhENVJkeU11WGhZenU0WEl2akU2ZlQ5RFBsLV9sUEZGQlU0S3c0UXQ3RDFodGtfWU1xRFhUc3pBZ01pWGtzdWcyRkJYUzM5SzlUQ3ZiejVJZFhlN1pINzFuWnBsYjczOG5neFlrbENDb05OSTdhZ08zV00tY01PT183c2Mxa3U1NUNtbjd5YmdDY1RYbklSZUFwWEZKVlN1czR3akRZalM4?oc=5",
    "d": "2027-01-01T10:00:00+00:00",
    "f": "Gestión",
    "r": "Perú",
-   "s": "Los trabajadores ya usan IA con cuentas personales y sin reglas de la empresa, y eso expone datos sensibles. Un estudio de NEO Consulting revela por qué prohibirla no funciona y qué cambia en la selección de personal.",
-   "src": "gestion",
+   "s": "",
+   "src": "gestion-gn",
    "c": "uso",
    "topic": "uso"
   },
@@ -2495,7 +2518,7 @@
    "f": "Mexico Business News",
    "r": "Latam",
    "s": "",
-   "src": "normas-latam",
+   "src": "normas-mundo",
    "c": "etica",
    "topic": "normativa"
   },
@@ -2815,17 +2838,6 @@
    "r": "Perú",
    "s": "",
    "src": "gobpe",
-   "c": "uso",
-   "topic": "uso"
-  },
-  {
-   "t": "Janet Tello destaca logros de Corte de Lima Norte como el uso de la IA en notificaciones",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMjVmaElkclk1WWN0aV93TmdhaEpCVy1laWxDOWVia193WkZhZE9MakdFTms5TXRsSTByUU5UQjM2MnRKeDRfQWdUQkpjTUliZ2V5Q05YTkJjMDhKLURLNjBoSktOOU02WnBDUy14QTRyaS1XLS1UenJEUWJpQW9pWHhQV2ZnTTRTTEN5bU5OXzNIRHNLR0VWSUQ5Nl9EX0JRQS1aVW9RbzhtQ2hRanVxRDEwMF8wSlIxUDRHWA?oc=5",
-   "d": "2026-12-03T11:57:27+00:00",
-   "f": "Agencia Andina",
-   "r": "Perú",
-   "s": "",
-   "src": "andina",
    "c": "uso",
    "topic": "uso"
   }
